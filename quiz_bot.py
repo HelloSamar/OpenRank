@@ -14,6 +14,7 @@ All other behaviour remains as in the original project.
 import argparse
 import hashlib
 import hmac
+import html as htmllib
 import json
 import logging
 import os
@@ -88,6 +89,11 @@ SCHEDULE_WARN_DAYS = 14         # tell the owner when less than this many days a
 ALERT_REPEAT_HOURS = 6          # a problem that is still there is repeated this often
 PIN_WEEKLY_LEADERBOARD = False  # True: pin the weekly leaderboard (the bot needs the "pin" right)
 SYNC_COMMANDS = True            # keep the bot's command menu equal to COMMANDS in responder.py
+
+# After the last quiz of a run, post two extra messages: tomorrow's schedule and the list of
+# all quizzes, each with a "contact the owner" note. Set to False to switch one off.
+POST_NEXT_DAY_SCHEDULE = True
+POST_QUIZ_LIST = True
 
 POST_WEEKLY = True
 LOCAL_TZ_NAME = "IST"
@@ -700,8 +706,12 @@ def call_telegram(
 
 
 def send_message(token: str, chat_id: str, text: str,
-                 session: Optional[requests.Session] = None) -> TelegramResult:
-    payload = {"chat_id": chat_id, "text": text}
+                 session: Optional[requests.Session] = None,
+                 html: bool = False) -> TelegramResult:
+    payload: Dict[str, Any] = {"chat_id": chat_id, "text": text}
+    if html:
+        payload["parse_mode"] = "HTML"
+        payload["disable_web_page_preview"] = True
     if session is not None:
         return call_telegram(session, token, "sendMessage", payload)
     with requests.Session() as own_session:
@@ -709,7 +719,9 @@ def send_message(token: str, chat_id: str, text: str,
 
 
 def send_text(token: str, chat_id: str, text: str,
-              session: Optional[requests.Session] = None) -> bool:
+              session: Optional[requests.Session] = None, html: bool = False) -> bool:
+    if html:
+        return send_message(token, chat_id, text, session, html=True).ok
     return send_message(token, chat_id, text, session).ok
 
 
@@ -998,9 +1010,9 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
             max_score = format_marks(total * MARKS_CORRECT)
             for rank, card in ranked(board[:RESULTS_MAX_ROWS],
                                      lambda c: (c.score, round(c.seconds))):
-                medal = f"{MEDALS[rank]} " if rank in MEDALS else ""
+                marker = rank_marker(rank)
                 lines.append(
-                    f"{medal}{card.name} - {format_marks(card.score)}/{max_score}, "
+                    f"{marker} {card.name} - {format_marks(card.score)}/{max_score}, "
                     f"\u2705 {card.correct}, \u274C {card.wrong}, "
                     f"\u23ED {card.skipped}, \u23F1 {format_duration(card.seconds)}"
                 )
@@ -1186,6 +1198,72 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                        asked=[(poll.qid, poll.question) for poll in sent_polls])
 
 # --------------------------------------------------------------------------- #
+# Messages posted after the quizzes: tomorrow's schedule and the list of all quizzes
+# --------------------------------------------------------------------------- #
+
+def owner_contact_text() -> str:
+    """'the owner' as a link to the owner's Telegram chat (HTML), from OWNER_USERNAME.
+
+    Without a valid username it is plain text; the owner's numeric ID is never put in a message.
+    """
+    username = owner_username()
+    return f'<a href="https://t.me/{username}">the owner</a>' if username else "the owner"
+
+
+def format_clock(moment: datetime) -> str:
+    local = moment.astimezone(LOCAL_TZ)
+    return f"{local.hour % 12 or 12}:{local.minute:02d} {'AM' if local.hour < 12 else 'PM'}"
+
+
+def build_next_day_message(schedule: List[ScheduleEntry], now: datetime) -> str:
+    """Tomorrow's quizzes (the next calendar day in local time), as HTML for Telegram."""
+    tomorrow = now.astimezone(LOCAL_TZ).date() + timedelta(days=1)
+    rows = sorted((e for e in schedule if e.when.astimezone(LOCAL_TZ).date() == tomorrow),
+                  key=lambda e: e.when)
+    lines = ["\U0001F4C5 Tomorrow's Quiz Schedule", f"{tomorrow:%a %d %b}", ""]
+    if rows:
+        for entry in rows:
+            count = ""
+            if entry.pick:
+                count = f" \u2013 {entry.pick} question{'' if entry.pick == 1 else 's'}"
+            lines.append(f"\u23F0 {format_clock(entry.when)} {LOCAL_TZ_NAME} \u2013 "
+                         f"{htmllib.escape(quiz_display_name(entry.quiz_id), quote=False)}{count}")
+    else:
+        lines.append("No quiz is scheduled for tomorrow.")
+    lines += ["", f"\U0001F4E9 To change this schedule, contact {owner_contact_text()}."]
+    return join_message(lines)
+
+
+def build_quiz_list_message() -> str:
+    """Every stored quiz with its question count, as HTML for Telegram."""
+    return "\n".join([
+        "\U0001F4DA All Quizzes",
+        "",
+        htmllib.escape(quiz_list_text(), quote=False),
+        "",
+        f"\U0001F4E9 Want more quizzes? Contact {owner_contact_text()}.",
+    ])
+
+
+def post_after_quiz_messages(token: str, chat_id: str, schedule: List[ScheduleEntry],
+                             now: datetime) -> None:
+    """Post tomorrow's schedule and the quiz list. A failure is only logged; never raises."""
+    posts = []
+    if POST_NEXT_DAY_SCHEDULE:
+        posts.append(("tomorrow's schedule", lambda: build_next_day_message(schedule, now)))
+    if POST_QUIZ_LIST:
+        posts.append(("quiz list", build_quiz_list_message))
+    for label, build in posts:
+        try:
+            if send_text(token, chat_id, build(), html=True):
+                logger.info("SUCCESS: %s posted.", label)
+            else:
+                logger.warning("The %s could not be posted.", label)
+        except Exception as exc:  # noqa: BLE001 - this extra must never stop the quiz run
+            logger.warning("The %s could not be posted: %s", label, exc)
+
+
+# --------------------------------------------------------------------------- #
 # Weekly and monthly leaderboards
 # --------------------------------------------------------------------------- #
 
@@ -1333,9 +1411,9 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
         wrong = count_of(entry, "wrong")
         skipped = count_of(entry, "skipped")
         max_score = format_marks((correct + wrong + skipped) * MARKS_CORRECT)
-        medal = f"{MEDALS[rank]} " if rank in MEDALS else ""
+        marker = rank_marker(rank)
         lines.append(
-            f"{medal}{entry.get('name', 'Unknown')} - "
+            f"{marker} {entry.get('name', 'Unknown')} - "
             f"{format_marks(number_of(entry, 'points'))}/{max_score}, "
             f"\u2705 {correct}, \u274C {wrong}, "
             f"\u23ED {skipped}, \u23F1 {format_duration(number_of(entry, 'seconds'))}"
@@ -1716,6 +1794,7 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
     schedule = load_schedule()
     sent_record = load_sent()
     exit_code = 0
+    quizzes_posted = 0
 
     scores: Optional[Dict[str, Any]]
     try:
@@ -1815,6 +1894,7 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
                 "skipped": outcome.skipped,
                 "questions": [{"id": qid, "q": text[:60]} for qid, text in outcome.asked],
             }
+            quizzes_posted += 1
             trim_sent_questions(sent_record)
             if not save_data(SENT_FILE, sent_record,
                              "Stopping to avoid duplicate posts.", logging.CRITICAL):
@@ -1839,6 +1919,9 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
             logger.info("Waiting %d seconds before the next quiz set...",
                         DELAY_BETWEEN_POLLS)
             shutdown_event.wait(DELAY_BETWEEN_POLLS)
+
+    if quizzes_posted and not shutdown_event.is_set():
+        post_after_quiz_messages(token, chat_id, schedule, current_time())
 
     if scores is not None and not post_weekly_if_due(token, chat_id, scores, current_time()):
         exit_code = 1

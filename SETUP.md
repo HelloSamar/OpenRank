@@ -115,12 +115,12 @@ Nothing expires, except `scores.json`:
 
 | File | What it remembers | For how long |
 |---|---|---|
-| `sent.json` | Each scheduled quiz: when it was posted and **its question list** in posted order (id plus the first 60 characters) | Forever |
+| `sent.json` | Each scheduled quiz: when it was posted and **its question list** in posted order (id plus the first 60 characters); only the newest 14 quizzes keep the list, older records keep just the posted facts | Records forever, question lists for the last 14 quizzes |
 | `stats.json` | Each question: times asked, right, wrong, skipped, and when it was last asked | Forever |
 | `scores.json` | Weekly and monthly totals per person: Telegram name and an anonymous key (a keyed hash; the Telegram ID is not stored) | Last 8 weeks and last 12 months |
 
 - A quiz in `sent.json` is found by its ID and time, for example `Idioms_idm@2026-10-20T09:00Z`.
-- Both grow slowly, roughly 1 KB per 10 questions asked. Manual runs are not recorded.
+- `stats.json` grows slowly, roughly 1 KB per 10 questions asked; `sent.json` stays small because old question lists are dropped. Manual runs are not recorded.
 - **Question statistics:** the rate is right / (right + wrong) among people who answered at least once; skipped answers are counted separately. A new question counts as 50%, and the rate is pulled towards 50% while there is little data, so reliable numbers need several quizzes with real participants. They need polls that show names, which means a group. Editing a question or its correct answer starts its numbers from zero. `python quiz_bot.py --dry-run` lists the five questions with the lowest rate.
 - `scores.json` holds names and IDs. In a **public** repository anyone can read it, so make the repository private before you have real members. (`stats.json` has no personal data.)
 
@@ -148,6 +148,19 @@ contact - Request a quiz or chat with the owner directly
 - **Limits:** at most 5 commands per person per run, messages up to 1000 characters. Only messages that are commands, replies or sent in a private chat are read. Nothing is stored: handled messages are confirmed to Telegram and dropped.
 - **Turn it off:** in Settings -> Secrets and variables -> Actions -> **Variables**, add a variable named `DISABLE_COMMANDS` with the value `true`. Quiz posting and scoring are never affected by this feature: a problem in the command handling is only logged.
 - Messages sent before this feature was switched on are not delivered; Telegram keeps unanswered messages for about 24 hours.
+
+## Messages after the quizzes
+
+After the last quiz of a run, the bot posts two more messages in the group:
+
+1. **Tomorrow's Quiz Schedule**: the quizzes in `schedule.json` for the next day (IST), with a note to contact the owner for changes.
+2. **All Quizzes**: every stored quiz with its number of questions (the same list as `/quizlists`), with a note to contact the owner for more quizzes.
+
+The words "the owner" are a link to `https://t.me/OWNER_USERNAME` (set `OWNER_USERNAME` as a secret or as a variable; a secret wins if both exist). Without a valid username the note says "the owner" with no link. The owner's numeric ID is never written into a message. Nothing is posted when no quiz went out in that run, and manual or test-chat runs never post these. To switch them off, set `POST_NEXT_DAY_SCHEDULE = False` and/or `POST_QUIZ_LIST = False` at the top of `quiz_bot.py`.
+
+## Ranks on the boards
+
+The weekly board, the monthly board and each quiz's Final Result show 🥇🥈🥉 for the top three and "4.", "5." ... for the rest. People with the same score and time share a rank.
 
 ## Safety nets: alerts, late quizzes, renaming, test chat
 
