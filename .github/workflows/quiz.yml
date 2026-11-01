@@ -57,7 +57,7 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
           OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
-          OWNER_USERNAME: ${{ vars.OWNER_USERNAME }}
+          OWNER_USERNAME: ${{ secrets.OWNER_USERNAME || vars.OWNER_USERNAME }}
           DISABLE_COMMANDS: ${{ vars.DISABLE_COMMANDS }}
           TEST_CHAT_ID: ${{ secrets.TEST_CHAT_ID }}
           SCORES_SALT: ${{ secrets.SCORES_SALT }}
