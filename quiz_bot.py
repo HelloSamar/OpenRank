@@ -125,6 +125,9 @@ BASE_DIR = Path(__file__).resolve().parent
 QUIZ_DIR = BASE_DIR / "quizzes"
 SCHEDULE_FILE = BASE_DIR / "schedule.json"
 SENT_FILE = BASE_DIR / "sent.json"
+# Only the newest quizzes in sent.json keep their question list; older records keep just the
+# "already posted" facts (key, posted_at, sent, failed, skipped). Nothing reads the lists back.
+SENT_QUESTION_LISTS_TO_KEEP = 14
 SCORES_FILE = BASE_DIR / "scores.json"
 STATS_FILE = BASE_DIR / "stats.json"
 UPDATES_OFFSET_FILE = BASE_DIR / ".updates_offset"
@@ -615,6 +618,23 @@ def load_schedule() -> List[ScheduleEntry]:
 
     entries.sort(key=lambda entry: entry.when)
     return entries
+
+
+def trim_sent_questions(sent_record: Dict[str, Any],
+                        keep: int = SENT_QUESTION_LISTS_TO_KEEP) -> int:
+    """Drop the question list from all but the `keep` newest records that have one.
+
+    The record itself (and so the "already posted" check) is never removed. Returns how many
+    lists were dropped.
+    """
+    with_lists = [(str(value.get("posted_at", "")), key) for key, value in sent_record.items()
+                  if isinstance(value, dict) and value.get("questions")]
+    with_lists.sort()
+    dropped = 0
+    for _posted_at, key in with_lists[:max(0, len(with_lists) - keep)]:
+        del sent_record[key]["questions"]
+        dropped += 1
+    return dropped
 
 
 def load_sent() -> Dict[str, Any]:
@@ -1305,13 +1325,16 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
         f"{format_local(start)} to {format_local(end)} {LOCAL_TZ_NAME}",
         "",
     ]
-    for entry in rows[:max_rows]:
+    # Ties share a rank (and a medal), using the same key the rows are sorted by.
+    for rank, entry in ranked(rows[:max_rows],
+                              lambda e: (number_of(e, "points"), round(number_of(e, "seconds")))):
         correct = count_of(entry, "correct")
         wrong = count_of(entry, "wrong")
         skipped = count_of(entry, "skipped")
         max_score = format_marks((correct + wrong + skipped) * MARKS_CORRECT)
+        medal = f"{MEDALS[rank]} " if rank in MEDALS else ""
         lines.append(
-            f"{entry.get('name', 'Unknown')} - "
+            f"{medal}{entry.get('name', 'Unknown')} - "
             f"{format_marks(number_of(entry, 'points'))}/{max_score}, "
             f"\u2705 {correct}, \u274C {wrong}, "
             f"\u23ED {skipped}, \u23F1 {format_duration(number_of(entry, 'seconds'))}"
@@ -1791,6 +1814,7 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
                 "skipped": outcome.skipped,
                 "questions": [{"id": qid, "q": text[:60]} for qid, text in outcome.asked],
             }
+            trim_sent_questions(sent_record)
             if not save_data(SENT_FILE, sent_record,
                              "Stopping to avoid duplicate posts.", logging.CRITICAL):
                 owner_alert(token, "records-not-saved",
