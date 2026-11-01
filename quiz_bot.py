@@ -998,8 +998,9 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
             max_score = format_marks(total * MARKS_CORRECT)
             for rank, card in ranked(board[:RESULTS_MAX_ROWS],
                                      lambda c: (c.score, round(c.seconds))):
+                medal = f"{MEDALS[rank]} " if rank in MEDALS else ""
                 lines.append(
-                    f"{card.name} - {format_marks(card.score)}/{max_score}, "
+                    f"{medal}{card.name} - {format_marks(card.score)}/{max_score}, "
                     f"\u2705 {card.correct}, \u274C {card.wrong}, "
                     f"\u23ED {card.skipped}, \u23F1 {format_duration(card.seconds)}"
                 )
