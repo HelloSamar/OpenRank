@@ -6,7 +6,7 @@
 
 Questions live in `quizzes/<id>.json`. `schedule.json` says which quiz goes out and when. A GitHub Actions workflow wakes every 15 minutes, posts every quiz that is due and records it in `sent.json`.
 
-Each question is a poll with a countdown; the next poll appears when the previous one closes, so the gap between polls equals the seconds of the question (plus about 1 second of network time). After the last poll the bot posts the result, adds the marks to the weekly total, and every Sunday at 7:00 PM IST posts the weekly leaderboard.
+Each question is a poll with a countdown; the next poll appears when the previous one closes, so the gap between polls equals the seconds of the question (plus about 1 second of network time). After the last poll the bot posts the result, adds the marks to the weekly and monthly totals, every Sunday at 7:00 PM IST posts the weekly leaderboard, and on the last day of every month at 7:00 PM IST posts the monthly leaderboard.
 
 ## Files
 
@@ -18,7 +18,7 @@ Each question is a poll with a countdown; the next poll appears when the previou
 | `responder.py` | Answers the bot's commands (`/start`, `/quizlists`, `/contact`) |
 | `sent.json` | What was posted, with the question list of each quiz (automatic) |
 | `stats.json` | How each question did and when it was last asked (automatic) |
-| `scores.json` | Weekly totals per person, under an anonymous key (automatic) |
+| `scores.json` | Weekly and monthly totals per person, under an anonymous key (automatic) |
 | `alerts.json` | When each problem was last reported to you, so you are not told every 15 minutes (automatic) |
 | `.github/workflows/quiz.yml` | Checks every 15 minutes (at :07, :22, :37 and :52) and posts what is due, or posts a quiz manually |
 | `.github/workflows/rename-quiz.yml` | The safe way to rename a quiz (button in the Actions tab) |
@@ -37,6 +37,7 @@ Fields of each entry: `quiz` (file name without `.json`), `at` (e.g. `"2026-10-1
 | Run a quiz again | Add a new line with a new time |
 | Run a quiz right now | Actions -> Quiz Scheduler -> Run workflow -> type the quiz name. This posts the whole quiz and records nothing. |
 | See the current weekly standings | Same, but type `weekly` |
+| See the current monthly standings | Same, but type `monthly` |
 
 Every edit is checked by `validate.yml`: a green tick means fine, a red cross means something is wrong (a missing comma, a bad value, a missing quiz file). Open the failed run to see the exact line. The same check lists the speed, question count and repeat rule of every entry, and any quiz file that is not in the schedule yet.
 
@@ -81,9 +82,16 @@ Only settings that are not in `schedule.json`. To change one: open `quiz_bot.py`
 | `SCHEDULE_WARN_DAYS` | 14 | You are alerted when fewer days of quizzes are scheduled |
 | `ALERT_REPEAT_HOURS` | 6 | A problem that is still there is repeated this often |
 | `PIN_WEEKLY_LEADERBOARD` | False | Pin the weekly leaderboard (the bot needs the pin right) |
+| `POST_MONTHLY` | True | Post the monthly leaderboard |
+| `MONTH_RESET_HOUR/MINUTE` | 20:00 | When monthly scores reset, on the last day of the month (India time) |
+| `MONTHLY_POST_HOURS_BEFORE_RESET` | 1 | The monthly leaderboard is posted this many hours before the reset |
+| `MONTHLY_CATCHUP_HOURS` | 12 | A late run may still post the monthly leaderboard within this many hours |
+| `MONTHLY_MAX_ROWS` | 20 | Most people shown on the monthly leaderboard |
+| `MONTHS_TO_KEEP` | 12 | How many months of totals stay in `scores.json` |
+| `PIN_MONTHLY_LEADERBOARD` | False | Pin the monthly leaderboard (the bot needs the pin right) |
 | `SYNC_COMMANDS` | True | At every check, repair the bot's command menu if it is missing or wrong |
 
-## Results and the weekly leaderboard
+## Results and the weekly and monthly leaderboards
 
 ```
 🏆 OWS001 - Final Result
@@ -96,7 +104,10 @@ Only settings that are not in `schedule.json`. To change one: open `quiz_bot.py`
 - Names and scores need **polls that show names, which Telegram allows in groups but not in channels**. Telegram never tells a bot who voted in an anonymous poll. In a channel the bot switches to anonymous polls automatically (a warning appears in the log) and the end message shows the answer key instead.
 - Weekly marks are added up from **Sunday 8:00 PM IST to the next Sunday 8:00 PM IST**. The leaderboard is posted on Sunday at 7:00 PM IST, and after 8:00 PM everyone starts again from zero. A late GitHub run still posts it within 12 hours.
 - A quiz belongs to the week of its **scheduled time**, so avoid scheduling one between 7:00 and 8:00 PM on Sunday: it counts for the old week after that week's leaderboard is out.
-- Manual runs do not count towards weekly totals.
+- Monthly marks are added up from **8:00 PM IST on the last day of the previous month to 8:00 PM IST on the last day of this month**. The monthly leaderboard is posted on the last day of the month at 7:00 PM IST, and after 8:00 PM everyone starts the new month from zero. A late GitHub run still posts it within 12 hours.
+- A quiz belongs to the month of its **scheduled time**, so a quiz at 12:00 PM on the last day counts for the month that is ending. Avoid scheduling one between 7:00 and 8:00 PM on the last day of a month.
+- Every scheduled quiz result ends with the line *"These scores will be added to the weekly and monthly leaderboards."*
+- Manual runs do not count towards weekly or monthly totals, and their result does not show that line.
 
 ## What is remembered, and where
 
@@ -106,7 +117,7 @@ Nothing expires, except `scores.json`:
 |---|---|---|
 | `sent.json` | Each scheduled quiz: when it was posted and **its question list** in posted order (id plus the first 60 characters) | Forever |
 | `stats.json` | Each question: times asked, right, wrong, skipped, and when it was last asked | Forever |
-| `scores.json` | Weekly totals per person: Telegram name and an anonymous key (a keyed hash; the Telegram ID is not stored) | Last 8 weeks |
+| `scores.json` | Weekly and monthly totals per person: Telegram name and an anonymous key (a keyed hash; the Telegram ID is not stored) | Last 8 weeks and last 12 months |
 
 - A quiz in `sent.json` is found by its ID and time, for example `Idioms_idm@2026-10-20T09:00Z`.
 - Both grow slowly, roughly 1 KB per 10 questions asked. Manual runs are not recorded.
@@ -140,7 +151,7 @@ contact - Request a quiz or chat with the owner directly
 
 ## Safety nets: alerts, late quizzes, renaming, test chat
 
-**Alerts.** The bot sends you a Telegram message (to `OWNER_CHAT_ID`; you must have pressed START on the bot) when something needs you: a due quiz cannot be loaded (for example a name in `schedule.json` does not match a file) or nothing could be posted; a quiz was only partly posted; the weekly leaderboard failed; `schedule.json` is broken; fewer than 14 days of quizzes are left (once a day, `SCHEDULE_WARN_DAYS`); the record of posted quizzes could not be saved; or late quizzes were skipped. A problem that is still there is repeated at most every 6 hours (`ALERT_REPEAT_HOURS`). `alerts.json` remembers what was sent. If a name only differs from a file name by letter case or a look-alike dash, the message tells you which file it found.
+**Alerts.** The bot sends you a Telegram message (to `OWNER_CHAT_ID`; you must have pressed START on the bot) when something needs you: a due quiz cannot be loaded (for example a name in `schedule.json` does not match a file) or nothing could be posted; a quiz was only partly posted; the weekly or monthly leaderboard failed; `schedule.json` is broken; fewer than 14 days of quizzes are left (once a day, `SCHEDULE_WARN_DAYS`); the record of posted quizzes could not be saved; or late quizzes were skipped. A problem that is still there is repeated at most every 6 hours (`ALERT_REPEAT_HOURS`). `alerts.json` remembers what was sent. If a name only differs from a file name by letter case or a look-alike dash, the message tells you which file it found.
 
 **Late quizzes.** A quiz that is more than 12 hours late (`MAX_LATE_HOURS`) is skipped, not posted, and you are told. This stops a burst of old quizzes after an outage or a rename mistake. It is recorded in `sent.json` with `"late": true`, so it does not come back. To post one anyway: Actions -> Quiz Scheduler -> Run workflow, and type its name. Set `MAX_LATE_HOURS = 0` to switch the limit off.
 
@@ -150,7 +161,7 @@ contact - Request a quiz or chat with the owner directly
 
 **Anonymous scores.** `scores.json` no longer stores Telegram IDs. Each person is stored under a keyed hash; names stay (they are visible in the group anyway). Old entries are converted at the first run. Add a secret `SCORES_SALT` (any long random text) and never change it; without it the bot token is used, and a new token would start everyone on a fresh row. Note: older versions of `scores.json` remain in the repository history. If the repository is public, anyone can still read its contents; removing them entirely means making the repository private or recreating it.
 
-**Weekly pin.** `PIN_WEEKLY_LEADERBOARD = True` pins the weekly leaderboard after it is posted. The bot needs the *Pin messages* right in the group. It is off by default; a refused pin is only logged.
+**Weekly and monthly pin.** `PIN_WEEKLY_LEADERBOARD = True` pins the weekly leaderboard after it is posted, and `PIN_MONTHLY_LEADERBOARD = True` does the same for the monthly one. The bot needs the *Pin messages* right in the group. It is off by default; a refused pin is only logged.
 
 **What the validation check looks for:** missing or invalid quiz files, quiz files whose names differ only by upper/lower case (a problem), look-alike characters in names such as a non-breaking hyphen (a note), entries that would be skipped as late, and how many days the schedule still covers.
 

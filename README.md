@@ -12,7 +12,7 @@ Practice daily, sharpen your instincts, and stay ahead with quick-fire quizzes c
 
 - ⚡ **Speed-first learning** with short, timed questions (10–60 seconds depending on the section)
 - 🎯 **Exam-like scoring**: +2 for correct, -0.5 for wrong
-- 🏆 **Results after every quiz and a weekly leaderboard** to compete with friends
+- 🏆 **Results after every quiz, plus weekly and monthly leaderboards** to compete with friends
 - 💡 **Instant feedback** after every question
 - 📈 **Daily practice streak** that keeps you consistent
 - 🧠 **Multi-subject prep** for a complete exam strategy

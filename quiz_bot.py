@@ -100,6 +100,18 @@ WEEKLY_CATCHUP_HOURS = 12
 WEEKLY_MAX_ROWS = 20
 WEEKS_TO_KEEP = 8
 
+# Monthly leaderboard: a month runs from 8:00 PM IST on the last day of the previous month to
+# 8:00 PM IST on the last day of this month (the same idea as the weekly reset).
+POST_MONTHLY = True
+MONTH_RESET_HOUR = 20
+MONTH_RESET_MINUTE = 0
+MONTHLY_POST_HOURS_BEFORE_RESET = 1
+MONTHLY_CATCHUP_HOURS = 12
+MONTHLY_MAX_ROWS = 20
+MONTHS_TO_KEEP = 12
+PIN_MONTHLY_LEADERBOARD = False  # True: pin the monthly leaderboard (the bot needs the "pin" right)
+LEADERBOARD_NOTE = "\u2705 These scores will be added to the weekly and monthly leaderboards."
+
 MAX_QUESTION_LENGTH = 300
 MAX_OPTION_LENGTH = 100
 MAX_EXPLANATION_LENGTH = 200
@@ -957,7 +969,8 @@ def build_scoreboard(polls: List[SentPoll],
 
 
 def build_results_message(title: str, polls: List[SentPoll], board: List[Scorecard],
-                          scores_available: bool, reason: str) -> str:
+                          scores_available: bool, reason: str,
+                          counts_toward_leaderboards: bool = False) -> str:
     total = len(polls)
     if scores_available:
         lines = [f"\U0001F3C6 {title} - Final Result", ""]
@@ -972,6 +985,8 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
                 )
             if len(board) > RESULTS_MAX_ROWS:
                 lines += ["", f"...and {len(board) - RESULTS_MAX_ROWS} more"]
+            if counts_toward_leaderboards:
+                lines += ["", LEADERBOARD_NOTE]
         else:
             lines += ["Nobody answered this time."]
     else:
@@ -984,7 +999,8 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
 
 def post_results(session: requests.Session, token: str, chat_id: str, title: str,
                  polls: List[SentPoll], collector: AnswerCollector,
-                 anonymous: bool, timer: Optional[int] = None) -> Tuple[bool, List[Scorecard]]:
+                 anonymous: bool, timer: Optional[int] = None,
+                 counts_toward_leaderboards: bool = False) -> Tuple[bool, List[Scorecard]]:
     if anonymous:
         scores_available = False
         reason = "Scores are not shown because these polls are anonymous."
@@ -999,7 +1015,8 @@ def post_results(session: requests.Session, token: str, chat_id: str, title: str
     if scores_available:
         logger.info("Collected answers from %d participant(s).", len(board))
 
-    text = build_results_message(title, polls, board, scores_available, reason)
+    text = build_results_message(title, polls, board, scores_available, reason,
+                                 counts_toward_leaderboards)
     posted = send_text(token, chat_id, text, session)
     if posted:
         logger.info("SUCCESS: result message posted.")
@@ -1044,6 +1061,8 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
     board: List[Scorecard] = []
     question_stats: Dict[str, QuestionResult] = {}
     anonymous = ANONYMOUS_POLLS
+    # Scheduled quizzes are added to the weekly and monthly totals; manual runs are not.
+    counts_toward_leaderboards = entry is not None and not entry.key.endswith("@manual")
 
     with requests.Session() as session:
         collector = AnswerCollector(session, token, enabled=POST_RESULTS and not anonymous,
@@ -1114,7 +1133,8 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                 collector.wait(wait_seconds)
                 try:
                     _posted, board = post_results(session, token, chat_id, title,
-                                                  sent_polls, collector, anonymous, timer)
+                                                  sent_polls, collector, anonymous, timer,
+                                                  counts_toward_leaderboards)
                     results_posted = True
                 except Exception as exc:
                     logger.error("Could not post the result: %s", redact(exc, token))
@@ -1131,7 +1151,8 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                     collector.wait(short_wait)
                     try:
                         _posted, board = post_results(session, token, chat_id, title,
-                                                      sent_polls, collector, anonymous, timer)
+                                                      sent_polls, collector, anonymous, timer,
+                                                      counts_toward_leaderboards)
                     except Exception as exc:
                         logger.error("Could not post partial results: %s", redact(exc, token))
                 except Exception:
@@ -1144,7 +1165,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                        asked=[(poll.qid, poll.question) for poll in sent_polls])
 
 # --------------------------------------------------------------------------- #
-# Weekly leaderboard
+# Weekly and monthly leaderboards
 # --------------------------------------------------------------------------- #
 
 def format_local(moment: datetime) -> str:
@@ -1168,11 +1189,46 @@ def week_key(start: datetime) -> str:
     return stamp(start)
 
 
+def _last_day_reset(year: int, month: int) -> datetime:
+    """The reset moment of a month: the month's last day at MONTH_RESET_HOUR:MINUTE local time."""
+    first_of_next = datetime(year + (month == 12), month % 12 + 1, 1, tzinfo=LOCAL_TZ)
+    last_day = first_of_next - timedelta(days=1)
+    return last_day.replace(hour=MONTH_RESET_HOUR, minute=MONTH_RESET_MINUTE,
+                            second=0, microsecond=0)
+
+
+def month_period_for(moment: datetime) -> Tuple[datetime, datetime]:
+    """(start, end) in UTC of the monthly period that contains `moment`.
+
+    A month runs from the last day of the previous month at 8:00 PM local time to the last day
+    of this month at 8:00 PM local time. After that moment the next month has begun.
+    """
+    local = moment.astimezone(LOCAL_TZ)
+    end = _last_day_reset(local.year, local.month)
+    if local >= end:
+        start = end
+        end = _last_day_reset(local.year + (local.month == 12), local.month % 12 + 1)
+    else:
+        start = _last_day_reset(local.year - (local.month == 1), (local.month - 2) % 12 + 1)
+    return start.astimezone(timezone.utc), end.astimezone(timezone.utc)
+
+
+def month_start_for(moment: datetime) -> datetime:
+    return month_period_for(moment)[0]
+
+
+def month_key(start: datetime) -> str:
+    return stamp(start)
+
+
 def load_scores() -> Dict[str, Any]:
     data = read_json_object(SCORES_FILE, "scores.json") or {}
     weeks, posted = data.get("weeks"), data.get("weekly_posted")
+    months, month_posted = data.get("months"), data.get("monthly_posted")
     return {"weeks": weeks if isinstance(weeks, dict) else {},
-            "weekly_posted": posted if isinstance(posted, list) else []}
+            "weekly_posted": posted if isinstance(posted, list) else [],
+            "months": months if isinstance(months, dict) else {},
+            "monthly_posted": month_posted if isinstance(month_posted, list) else []}
 
 
 def user_key(user_id: int) -> str:
@@ -1212,9 +1268,7 @@ def anonymise_scores(scores: Dict[str, Any]) -> bool:
     return changed
 
 
-def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime) -> None:
-    key = week_key(week_start_for(when))
-    users = scores["weeks"].setdefault(key, {}).setdefault("users", {})
+def _add_board(users: Dict[str, Any], board: List[Scorecard]) -> None:
     for card in board:
         entry = users.setdefault(user_key(card.user_id), {})
         entry["name"] = card.name
@@ -1224,22 +1278,34 @@ def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime
         entry["skipped"] = count_of(entry, "skipped") + card.skipped
         entry["seconds"] = round(number_of(entry, "seconds") + card.seconds, 1)
         entry["quizzes"] = count_of(entry, "quizzes") + 1
+
+
+def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime) -> None:
+    """Add one quiz's results to both the weekly and the monthly totals."""
+    scores.setdefault("months", {})
+    scores.setdefault("monthly_posted", [])
+    _add_board(scores["weeks"].setdefault(week_key(week_start_for(when)), {})
+               .setdefault("users", {}), board)
+    _add_board(scores["months"].setdefault(month_key(month_start_for(when)), {})
+               .setdefault("users", {}), board)
     for old_key in sorted(scores["weeks"])[:-WEEKS_TO_KEEP]:
         del scores["weeks"][old_key]
+    for old_key in sorted(scores["months"])[:-MONTHS_TO_KEEP]:
+        del scores["months"][old_key]
 
 
-def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datetime) -> str:
-    week_end = week_start + timedelta(days=7)
+def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str, Any],
+                   now: datetime, max_rows: int, new_period_text: str) -> str:
     rows = [entry for entry in users.values() if isinstance(entry, dict)]
     rows.sort(key=lambda e: (-number_of(e, "points"), round(number_of(e, "seconds")),
                               str(e.get("name", "")).lower()))
 
     lines = [
-        "\U0001F3C6 Weekly Leaderboard",
-        f"{format_local(week_start)} to {format_local(week_end)} {LOCAL_TZ_NAME}",
+        heading,
+        f"{format_local(start)} to {format_local(end)} {LOCAL_TZ_NAME}",
         "",
     ]
-    for entry in rows[:WEEKLY_MAX_ROWS]:
+    for entry in rows[:max_rows]:
         correct = count_of(entry, "correct")
         wrong = count_of(entry, "wrong")
         skipped = count_of(entry, "skipped")
@@ -1250,15 +1316,28 @@ def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datet
             f"\u2705 {correct}, \u274C {wrong}, "
             f"\u23ED {skipped}, \u23F1 {format_duration(number_of(entry, 'seconds'))}"
         )
-    if len(rows) > WEEKLY_MAX_ROWS:
-        lines += ["", f"...and {len(rows) - WEEKLY_MAX_ROWS} more"]
+    if len(rows) > max_rows:
+        lines += ["", f"...and {len(rows) - max_rows} more"]
 
     lines.append("")
-    if now < week_end:
-        lines.append(f"Scores reset on {format_local(week_end)} {LOCAL_TZ_NAME}.")
+    if now < end:
+        lines.append(f"Scores reset on {format_local(end)} {LOCAL_TZ_NAME}.")
     else:
-        lines.append("A new week has started.")
+        lines.append(new_period_text)
     return join_message(lines)
+
+
+def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datetime) -> str:
+    return _board_message("\U0001F3C6 Weekly Leaderboard", week_start,
+                          week_start + timedelta(days=7), users, now, WEEKLY_MAX_ROWS,
+                          "A new week has started.")
+
+
+def build_monthly_message(month_start: datetime, users: Dict[str, Any], now: datetime) -> str:
+    month_end = month_period_for(month_start)[1]
+    return _board_message("\U0001F4C5 Monthly Leaderboard", month_start, month_end, users, now,
+                          MONTHLY_MAX_ROWS, "A new month has started.")
+
 
 def week_users(scores: Dict[str, Any], start: datetime) -> Dict[str, Any]:
     """The per-user totals stored for the week starting at `start` (may be empty)."""
@@ -1305,6 +1384,60 @@ def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
             pin_message(token, chat_id, posted)
 
         scores["weekly_posted"] = [*scores["weekly_posted"], key][-WEEKS_TO_KEEP:]
+        return save_data(SCORES_FILE, scores, "The leaderboard may be posted again.",
+                         logging.CRITICAL)
+    return True
+
+def month_users(scores: Dict[str, Any], start: datetime) -> Dict[str, Any]:
+    """The per-user totals stored for the month starting at `start` (may be empty)."""
+    month = scores.get("months", {}).get(month_key(start))
+    users = month.get("users") if isinstance(month, dict) else None
+    return users if isinstance(users, dict) else {}
+
+
+def post_monthly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
+                        now: datetime) -> bool:
+    """Post the monthly leaderboard when its time has come (once per month).
+
+    It is posted MONTHLY_POST_HOURS_BEFORE_RESET hours before the month ends, that is on the
+    last day of the month, and a late run still posts it within MONTHLY_CATCHUP_HOURS.
+
+    Returns:
+        False only if posting was attempted and failed.
+    """
+    if not POST_MONTHLY:
+        return True
+
+    scores.setdefault("months", {})
+    scores.setdefault("monthly_posted", [])
+    current_start = month_start_for(now)
+    for start in (current_start, month_start_for(current_start - timedelta(seconds=1))):
+        key = month_key(start)
+        month_end = month_period_for(start)[1]
+        post_time = month_end - timedelta(hours=MONTHLY_POST_HOURS_BEFORE_RESET)
+        if post_time > now or now - post_time > timedelta(hours=MONTHLY_CATCHUP_HOURS):
+            continue
+        if key in scores["monthly_posted"]:
+            return True
+        users = month_users(scores, start)
+        if not users:
+            logger.info("The monthly leaderboard is due but nobody has scored this month.")
+            return True
+
+        logger.info("=== Posting the monthly leaderboard ===")
+        posted = send_message(token, chat_id, build_monthly_message(start, users, now))
+        if not posted.ok:
+            logger.error("The monthly leaderboard could not be posted; it will be "
+                         "retried on the next run.")
+            owner_alert(token, f"monthly:{key}",
+                        "The monthly leaderboard could not be posted. It will be retried at "
+                        "the next check.")
+            return False
+        logger.info("SUCCESS: monthly leaderboard posted.")
+        if PIN_MONTHLY_LEADERBOARD:
+            pin_message(token, chat_id, posted)
+
+        scores["monthly_posted"] = [*scores["monthly_posted"], key][-MONTHS_TO_KEEP:]
         return save_data(SCORES_FILE, scores, "The leaderboard may be posted again.",
                          logging.CRITICAL)
     return True
@@ -1526,6 +1659,14 @@ def dry_run_report(schedule: List[ScheduleEntry], sent_record: Dict[str, Any],
                     LOCAL_TZ_NAME, len(week_users(scores, start)))
         post_time = start + timedelta(days=7) - timedelta(hours=WEEKLY_POST_HOURS_BEFORE_RESET)
         logger.info("The leaderboard is posted on %s %s.", format_local(post_time), LOCAL_TZ_NAME)
+        logger.info("--- Monthly leaderboard ---")
+        m_start, m_end = month_period_for(now)
+        logger.info("Current month: %s to %s %s; %d participant(s) so far.",
+                    format_local(m_start), format_local(m_end), LOCAL_TZ_NAME,
+                    len(month_users(scores, m_start)))
+        logger.info("The leaderboard is posted on %s %s.",
+                    format_local(m_end - timedelta(hours=MONTHLY_POST_HOURS_BEFORE_RESET)),
+                    LOCAL_TZ_NAME)
 
     logger.info("--- Question statistics ---")
     if stats is None:
@@ -1660,7 +1801,7 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
             if scores is not None and outcome.board:
                 add_to_scores(scores, outcome.board, entry.when)
                 if not save_data(SCORES_FILE, scores,
-                                 "This quiz was not added to the weekly totals."):
+                                 "This quiz was not added to the weekly and monthly totals."):
                     exit_code = 1
 
             if stats is not None and outcome.stats:
@@ -1675,6 +1816,8 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
             shutdown_event.wait(DELAY_BETWEEN_POLLS)
 
     if scores is not None and not post_weekly_if_due(token, chat_id, scores, current_time()):
+        exit_code = 1
+    if scores is not None and not post_monthly_if_due(token, chat_id, scores, current_time()):
         exit_code = 1
 
     if due or COMMAND_INBOX:
@@ -2130,10 +2273,37 @@ def run_weekly_preview(token: str, chat_id: str, dry_run: bool) -> int:
     return 1
 
 
+def run_monthly_preview(token: str, chat_id: str, dry_run: bool) -> int:
+    try:
+        scores = load_scores()
+    except RuntimeError as exc:
+        logger.error("%s", exc)
+        return 2
+
+    now = datetime.now(timezone.utc)
+    start = month_start_for(now)
+    users = month_users(scores, start)
+    if not users:
+        logger.info("Nobody has scored yet this month; nothing to post.")
+        return 0
+
+    text = build_monthly_message(start, users, now)
+    if dry_run:
+        logger.info("Monthly leaderboard preview:\n%s", text)
+        return 0
+    if send_text(token, chat_id, text):
+        logger.info("SUCCESS: this month's standings were posted.")
+        return 0
+    logger.error("The standings could not be posted.")
+    return 1
+
+
 def run_manual(quiz_id: str, token: str, chat_id: str, dry_run: bool, intro: Optional[str]) -> int:
     quiz_id = quiz_id.strip()
     if quiz_id.lower() == "weekly":
         return run_weekly_preview(token, chat_id, dry_run)
+    if quiz_id.lower() == "monthly":
+        return run_monthly_preview(token, chat_id, dry_run)
 
     try:
         questions = load_quiz(quiz_id)
