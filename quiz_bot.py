@@ -960,32 +960,27 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
                           scores_available: bool, reason: str) -> str:
     total = len(polls)
     if scores_available:
-        lines = [f"\U0001F3C6 {title} - Final Result"]
+        lines = [f"\U0001F3C6 {title} - Final Result", ""]
         if board:
             max_score = format_marks(total * MARKS_CORRECT)
             for rank, card in ranked(board[:RESULTS_MAX_ROWS],
                                      lambda c: (c.score, round(c.seconds))):
-                gained = card.correct * MARKS_CORRECT
-                lost = card.wrong * MARKS_WRONG
-                lines += [
-                    "",
-                    f"{rank_marker(rank)} {card.name}",
-                    f"   \u2705 Correct: {card.correct} (+{format_marks(gained)})",
-                    f"   \u274C Incorrect: {card.wrong} (-{format_marks(lost)})",
-                    f"   \u23ED Skipped: {card.skipped}",
-                    f"   \U0001F3AF Score: {format_marks(card.score)}/{max_score}",
-                    f"   \u23F1 Time: {format_duration(card.seconds)}",
-                ]
+                lines.append(
+                    f"{card.name} - {format_marks(card.score)}/{max_score}, "
+                    f"\u2705 {card.correct}, \u274C {card.wrong}, "
+                    f"\u23ED {card.skipped}, \u23F1 {format_duration(card.seconds)}"
+                )
             if len(board) > RESULTS_MAX_ROWS:
                 lines += ["", f"...and {len(board) - RESULTS_MAX_ROWS} more"]
         else:
-            lines += ["", "Nobody answered this time."]
+            lines += ["Nobody answered this time."]
     else:
         lines = [f"\U0001F3C6 {title} - Quiz complete", "", reason]
     if SHOW_ANSWER_KEY or not scores_available:
         lines += ["", "Answer key"]
         lines += [f"Q{number}: {poll.correct_text}" for number, poll in enumerate(polls, start=1)]
     return join_message(lines)
+
 
 def post_results(session: requests.Session, token: str, chat_id: str, title: str,
                  polls: List[SentPoll], collector: AnswerCollector,
