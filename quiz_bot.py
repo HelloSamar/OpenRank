@@ -1237,17 +1237,19 @@ def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datet
     lines = [
         "\U0001F3C6 Weekly Leaderboard",
         f"{format_local(week_start)} to {format_local(week_end)} {LOCAL_TZ_NAME}",
+        "",
     ]
-    for rank, entry in ranked(rows[:WEEKLY_MAX_ROWS],
-                              lambda e: (number_of(e, "points"), round(number_of(e, "seconds")))):
-        lines += [
-            "",
-            f"{rank_marker(rank)} {entry.get('name', 'Unknown')}: "
-            f"{format_marks(number_of(entry, 'points'))} pts",
-            stat_line(count_of(entry, "correct"), count_of(entry, "wrong"),
-                      count_of(entry, "skipped"), number_of(entry, "seconds"),
-                      count_of(entry, "quizzes")),
-        ]
+    for entry in rows[:WEEKLY_MAX_ROWS]:
+        correct = count_of(entry, "correct")
+        wrong = count_of(entry, "wrong")
+        skipped = count_of(entry, "skipped")
+        max_score = format_marks((correct + wrong + skipped) * MARKS_CORRECT)
+        lines.append(
+            f"{entry.get('name', 'Unknown')} - "
+            f"{format_marks(number_of(entry, 'points'))}/{max_score}, "
+            f"\u2705 {correct}, \u274C {wrong}, "
+            f"\u23ED {skipped}, \u23F1 {format_duration(number_of(entry, 'seconds'))}"
+        )
     if len(rows) > WEEKLY_MAX_ROWS:
         lines += ["", f"...and {len(rows) - WEEKLY_MAX_ROWS} more"]
 
