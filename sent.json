@@ -1679,6 +1679,14 @@
     "sent": 100,
     "skipped": 0
   },
+  "Idioms_idm@2026-11-01T06:31Z": {
+    "failed": 0,
+    "late": true,
+    "posted_at": "2026-11-01T18:48:38Z",
+    "questions": [],
+    "sent": 0,
+    "skipped": 0
+  },
   "One‑Word Substitutions_ows@2026-10-17T17:00Z": {
     "failed": 0,
     "posted_at": "2026-10-17T20:17:46Z",
@@ -6187,6 +6195,14 @@
       }
     ],
     "sent": 100,
+    "skipped": 0
+  },
+  "One‑Word Substitutions_ows@2026-11-01T06:30Z": {
+    "failed": 0,
+    "late": true,
+    "posted_at": "2026-11-01T18:48:38Z",
+    "questions": [],
+    "sent": 0,
     "skipped": 0
   },
   "idm001@2026-10-17T17:30Z": {
