@@ -90,5 +90,34 @@ class AfterQuizPostTests(ts.SafetyCase):
         self.assertIn("All Quizzes", joined)
 
 
+class PostInfoRunTests(ts.SafetyCase):
+    def run_main(self, args):
+        env = {"BOT_TOKEN": "tok", "CHAT_ID": "-100", "TEST_CHAT_ID": "-200"}
+        with mock.patch.dict(os.environ, env), mock.patch.object(qb.signal, "signal"):
+            return qb.main(args)
+
+    def kinds(self, chat):
+        return sorted("schedule" if "Quiz Schedule" in t else "list"
+                      for t in self.fake.texts(chat)
+                      if "Quiz Schedule" in t or "All Quizzes" in t)
+
+    def test_post_info_goes_to_the_group_and_records_nothing(self):
+        self.schedule()
+        self.assertEqual(self.run_main(["--post-info"]), 0)
+        self.assertEqual(self.kinds("-100"), ["list", "schedule"])
+        self.assertFalse((self.tmp / "sent.json").exists())
+
+    def test_post_info_with_test_chat_goes_only_to_the_test_chat(self):
+        self.schedule()
+        self.assertEqual(self.run_main(["--post-info", "--test-chat"]), 0)
+        self.assertEqual(self.kinds("-200"), ["list", "schedule"])
+        self.assertEqual(self.kinds("-100"), [])
+
+    def test_post_info_dry_run_sends_nothing(self):
+        self.schedule()
+        self.assertEqual(self.run_main(["--post-info", "--dry-run"]), 0)
+        self.assertEqual(self.fake.sent, [])
+
+
 if __name__ == "__main__":
     unittest.main()
