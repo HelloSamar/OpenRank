@@ -1,1 +1,42 @@
-{}
+{
+  "monthly_posted": [],
+  "months": {
+    "2026-10-31T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 1,
+          "name": "samar",
+          "points": 1.5,
+          "quizzes": 1,
+          "seconds": 987.5,
+          "skipped": 98,
+          "wrong": 1
+        }
+      }
+    }
+  },
+  "reminded": {},
+  "streaks": {
+    "u23bf7a33a96f43dc": {
+      "best": 1,
+      "count": 1,
+      "last": "2026-11-02"
+    }
+  },
+  "weekly_posted": [],
+  "weeks": {
+    "2026-11-01T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 1,
+          "name": "samar",
+          "points": 1.5,
+          "quizzes": 1,
+          "seconds": 987.5,
+          "skipped": 98,
+          "wrong": 1
+        }
+      }
+    }
+  }
+}
