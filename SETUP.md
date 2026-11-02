@@ -156,11 +156,20 @@ After the last quiz of a run, the bot posts two more messages in the group:
 1. **Tomorrow's Quiz Schedule**: the quizzes in `schedule.json` for the next day (IST), with a note to contact the owner for changes.
 2. **All Quizzes**: every stored quiz with its number of questions (the same list as `/quizlists`), with a note to contact the owner for more quizzes.
 
-The words "the owner" are a link to `https://t.me/OWNER_USERNAME` (set `OWNER_USERNAME` as a secret or as a variable; a secret wins if both exist). Without a valid username the note says "the owner" with no link. The owner's numeric ID is never written into a message. Nothing is posted when no quiz went out in that run, and manual or test-chat runs never post these. To switch them off, set `POST_NEXT_DAY_SCHEDULE = False` and/or `POST_QUIZ_LIST = False` at the top of `quiz_bot.py`.
+The words "the owner" are a link to `https://t.me/OWNER_USERNAME` (set `OWNER_USERNAME` as a secret or as a variable; a secret wins if both exist). Without a valid username the note says "the owner" with no link. The owner's numeric ID is never written into a message. Nothing is posted when no quiz went out in that run, and manual or test-chat runs never post these. To try them without waiting for a quiz: Actions -> Quiz Scheduler -> Run workflow, tick *info_only* (and *test_chat* to send them to the test chat instead of the group). Locally, `python quiz_bot.py --post-info --dry-run` prints them. To switch them off, set `POST_NEXT_DAY_SCHEDULE = False` and/or `POST_QUIZ_LIST = False` at the top of `quiz_bot.py`.
 
 ## Ranks on the boards
 
 The weekly board, the monthly board and each quiz's Final Result show 🥇🥈🥉 for the top three and "4.", "5." ... for the rest. People with the same score and time share a rank.
+
+## Engagement features
+
+- **Reminder post.** About 30 minutes before a quiz the bot posts "Quiz Reminder" with the start time(s). Each quiz is reminded once (remembered in `scores.json`, key `reminded`). Change or switch off with `REMINDER_MINUTES_BEFORE` (0 = off) at the top of `quiz_bot.py`.
+- **Streaks.** A 🔥 and the number of days appears next to a name on the boards and the Final Result once someone has played 2 or more days in a row (IST days; one quiz a day is enough). Missing a whole day resets it. Stored without Telegram IDs in `scores.json` (key `streaks`); people who stop playing are forgotten after 60 days.
+- **Awards.** The weekly and monthly boards add *Best accuracy* and *Fastest* (needs 20 answers; Fastest needs at least 50% right so guessing doesn't win), and the weekly board adds *Most improved* (accuracy up at least 5 points on the previous week). No awards are shown for a single player.
+- **Invite line.** Add the secret or variable `GROUP_LINK` (your group's invite link, for example `https://t.me/+AbCd...`) and "Invite a friend: <link>" is added to the Final Result, both boards and the reminder. Without it nothing is added.
+- **Evening quick quiz.** `schedule.json` has a 20-question quiz at 8:00 PM IST every day (Computer Awareness and Homonyms in turn). Delete those lines, or change the time in `"at"`, to change this. Tomorrow's schedule and the quiz list are posted after the last quiz of the day, so they now come after the evening quiz.
+- **Explanations.** Already supported: the fourth item of a question is shown after someone answers. All current quiz files have one for every question except the 3-question sample.
 
 ## Safety nets: alerts, late quizzes, renaming, test chat
 

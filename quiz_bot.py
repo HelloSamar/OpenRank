@@ -95,6 +95,14 @@ SYNC_COMMANDS = True            # keep the bot's command menu equal to COMMANDS 
 POST_NEXT_DAY_SCHEDULE = True
 POST_QUIZ_LIST = True
 
+# Engagement extras
+REMINDER_MINUTES_BEFORE = 30     # reminder post this long before a quiz (0 = no reminders)
+STREAK_MIN_SHOW = 2              # show a streak (fire + days) from this many days in a row
+STREAK_KEEP_DAYS = 60            # forget people who have not played for this long
+AWARD_MIN_ANSWERS = 20           # answers needed before someone can win an award
+AWARD_MIN_ACCURACY = 0.5         # "Fastest" only counts people who got at least this share right
+IMPROVED_MIN_GAIN = 0.05         # "Most improved" needs at least +5 percentage points accuracy
+
 POST_WEEKLY = True
 LOCAL_TZ_NAME = "IST"
 LOCAL_TZ = timezone(timedelta(hours=5, minutes=30))
@@ -1002,7 +1010,8 @@ def build_scoreboard(polls: List[SentPoll],
 
 def build_results_message(title: str, polls: List[SentPoll], board: List[Scorecard],
                           scores_available: bool, reason: str,
-                          counts_toward_leaderboards: bool = False) -> str:
+                          counts_toward_leaderboards: bool = False,
+                          streak_of: Optional[Callable[[Scorecard], int]] = None) -> str:
     total = len(polls)
     if scores_available:
         lines = [f"\U0001F3C6 {title} - Final Result", ""]
@@ -1011,8 +1020,9 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
             for rank, card in ranked(board[:RESULTS_MAX_ROWS],
                                      lambda c: (c.score, round(c.seconds))):
                 marker = rank_marker(rank)
+                streak = streak_text(streak_of(card)) if streak_of else ""
                 lines.append(
-                    f"{marker} {card.name} - {format_marks(card.score)}/{max_score}, "
+                    f"{marker} {card.name}{streak} - {format_marks(card.score)}/{max_score}, "
                     f"\u2705 {card.correct}, \u274C {card.wrong}, "
                     f"\u23ED {card.skipped}, \u23F1 {format_duration(card.seconds)}"
                 )
@@ -1020,6 +1030,9 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
                 lines += ["", f"...and {len(board) - RESULTS_MAX_ROWS} more"]
             if counts_toward_leaderboards:
                 lines += ["", LEADERBOARD_NOTE]
+            invite = invite_line()
+            if invite:
+                lines += ["", invite]
         else:
             lines += ["Nobody answered this time."]
     else:
@@ -1033,7 +1046,9 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
 def post_results(session: requests.Session, token: str, chat_id: str, title: str,
                  polls: List[SentPoll], collector: AnswerCollector,
                  anonymous: bool, timer: Optional[int] = None,
-                 counts_toward_leaderboards: bool = False) -> Tuple[bool, List[Scorecard]]:
+                 counts_toward_leaderboards: bool = False,
+                 streak_of: Optional[Callable[[Scorecard], int]] = None
+                 ) -> Tuple[bool, List[Scorecard]]:
     if anonymous:
         scores_available = False
         reason = "Scores are not shown because these polls are anonymous."
@@ -1049,7 +1064,7 @@ def post_results(session: requests.Session, token: str, chat_id: str, title: str
         logger.info("Collected answers from %d participant(s).", len(board))
 
     text = build_results_message(title, polls, board, scores_available, reason,
-                                 counts_toward_leaderboards)
+                                 counts_toward_leaderboards, streak_of)
     posted = send_text(token, chat_id, text, session)
     if posted:
         logger.info("SUCCESS: result message posted.")
@@ -1062,7 +1077,8 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
              entry: Optional[ScheduleEntry] = None,
              stats: Optional[Dict[str, Any]] = None,
              now: Optional[datetime] = None,
-             manual_intro: Optional[str] = None) -> QuizOutcome:
+             manual_intro: Optional[str] = None,
+             scores: Optional[Dict[str, Any]] = None) -> QuizOutcome:
     title = quiz_title(quiz_id)
     timer = quiz_timer(quiz_id, entry.timer if entry else None)
     valid, skipped = filter_valid(questions)
@@ -1096,6 +1112,11 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
     anonymous = ANONYMOUS_POLLS
     # Scheduled quizzes are added to the weekly and monthly totals; manual runs are not.
     counts_toward_leaderboards = entry is not None and not entry.key.endswith("@manual")
+    streak_of: Optional[Callable[[Scorecard], int]] = None
+    if counts_toward_leaderboards and scores is not None and entry is not None:
+        quiz_day = _day(entry.when)
+        streak_of = lambda card: projected_streak(                       # noqa: E731
+            _streak_record(scores.get("streaks"), user_key(card.user_id)), quiz_day)
 
     with requests.Session() as session:
         collector = AnswerCollector(session, token, enabled=POST_RESULTS and not anonymous,
@@ -1167,7 +1188,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                 try:
                     _posted, board = post_results(session, token, chat_id, title,
                                                   sent_polls, collector, anonymous, timer,
-                                                  counts_toward_leaderboards)
+                                                  counts_toward_leaderboards, streak_of)
                     results_posted = True
                 except Exception as exc:
                     logger.error("Could not post the result: %s", redact(exc, token))
@@ -1185,7 +1206,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                     try:
                         _posted, board = post_results(session, token, chat_id, title,
                                                       sent_polls, collector, anonymous, timer,
-                                                      counts_toward_leaderboards)
+                                                      counts_toward_leaderboards, streak_of)
                     except Exception as exc:
                         logger.error("Could not post partial results: %s", redact(exc, token))
                 except Exception:
@@ -1245,9 +1266,64 @@ def build_quiz_list_message() -> str:
     ])
 
 
+def build_reminder_message(entries: List[ScheduleEntry]) -> str:
+    """'Quiz starts soon' post for the entries about to start."""
+    lines = ["\U0001F514 Quiz Reminder", "", "Get ready, starting soon:"]
+    for entry in sorted(entries, key=lambda e: e.when):
+        count = f" \u2013 {entry.pick} questions" if entry.pick and entry.pick != 1 else ""
+        lines.append(f"\u23F0 {format_clock(entry.when)} {LOCAL_TZ_NAME} \u2013 "
+                     f"{quiz_display_name(entry.quiz_id)}{count}")
+    invite = invite_line()
+    if invite:
+        lines += ["", invite]
+    return join_message(lines)
+
+
+def post_reminders(token: str, chat_id: str, schedule: List[ScheduleEntry],
+                   sent_record: Dict[str, Any], scores: Optional[Dict[str, Any]],
+                   now: datetime) -> bool:
+    """Post one reminder for the quizzes starting within REMINDER_MINUTES_BEFORE.
+
+    Each quiz is reminded once; that is remembered in scores.json ("reminded"). A failure is only
+    logged and never stops the quiz run. Returns False only if posting was tried and failed.
+    """
+    if REMINDER_MINUTES_BEFORE <= 0 or scores is None:
+        return True
+    try:
+        reminded = scores.setdefault("reminded", {})
+        window = timedelta(minutes=REMINDER_MINUTES_BEFORE)
+        soon = [e for e in schedule if now < e.when <= now + window
+                and e.key not in sent_record and e.key not in reminded]
+        if not soon:
+            return True
+        if not send_text(token, chat_id, build_reminder_message(soon)):
+            logger.warning("The quiz reminder could not be posted.")
+            return False
+        logger.info("SUCCESS: quiz reminder posted for %s.", ", ".join(e.quiz_id for e in soon))
+        for entry in soon:
+            reminded[entry.key] = stamp(now, seconds=True)
+        cutoff = now - timedelta(days=3)
+        for key in [k for k, v in reminded.items() if (parse_stamp(v) or now) < cutoff]:
+            del reminded[key]
+        save_data(SCORES_FILE, scores, "The reminder may be posted again.")
+        return True
+    except Exception as exc:  # noqa: BLE001 - a reminder must never stop the quiz run
+        logger.warning("The quiz reminder could not be posted: %s", exc)
+        return False
+
+
+def quizzes_left_today(schedule: List[ScheduleEntry], sent_record: Dict[str, Any],
+                       now: datetime) -> bool:
+    return any(_day(e.when) == _day(now) and e.key not in sent_record for e in schedule)
+
+
 def post_after_quiz_messages(token: str, chat_id: str, schedule: List[ScheduleEntry],
-                             now: datetime) -> None:
-    """Post tomorrow's schedule and the quiz list. A failure is only logged; never raises."""
+                             now: datetime) -> bool:
+    """Post tomorrow's schedule and the quiz list. A failure is only logged; never raises.
+
+    Returns True when every enabled message was posted.
+    """
+    all_posted = True
     posts = []
     if POST_NEXT_DAY_SCHEDULE:
         posts.append(("tomorrow's schedule", lambda: build_next_day_message(schedule, now)))
@@ -1259,8 +1335,11 @@ def post_after_quiz_messages(token: str, chat_id: str, schedule: List[ScheduleEn
                 logger.info("SUCCESS: %s posted.", label)
             else:
                 logger.warning("The %s could not be posted.", label)
+                all_posted = False
         except Exception as exc:  # noqa: BLE001 - this extra must never stop the quiz run
             logger.warning("The %s could not be posted: %s", label, exc)
+            all_posted = False
+    return all_posted
 
 
 # --------------------------------------------------------------------------- #
@@ -1324,10 +1403,13 @@ def load_scores() -> Dict[str, Any]:
     data = read_json_object(SCORES_FILE, "scores.json") or {}
     weeks, posted = data.get("weeks"), data.get("weekly_posted")
     months, month_posted = data.get("months"), data.get("monthly_posted")
+    streaks, reminded = data.get("streaks"), data.get("reminded")
     return {"weeks": weeks if isinstance(weeks, dict) else {},
             "weekly_posted": posted if isinstance(posted, list) else [],
             "months": months if isinstance(months, dict) else {},
-            "monthly_posted": month_posted if isinstance(month_posted, list) else []}
+            "monthly_posted": month_posted if isinstance(month_posted, list) else [],
+            "streaks": streaks if isinstance(streaks, dict) else {},
+            "reminded": reminded if isinstance(reminded, dict) else {}}
 
 
 def user_key(user_id: int) -> str:
@@ -1393,11 +1475,126 @@ def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime
         del scores["months"][old_key]
 
 
+def invite_line() -> str:
+    """'Invite a friend' line from GROUP_LINK (secret or variable); empty when not set/valid."""
+    link = os.environ.get("GROUP_LINK", "").strip()
+    if re.fullmatch(r"https://(?:t|telegram)\.me/\S+", link):
+        return f"\U0001F465 Invite a friend: {link}"
+    return ""
+
+
+def _day(moment: datetime) -> Any:
+    return moment.astimezone(LOCAL_TZ).date()
+
+
+def _streak_record(scores_streaks: Optional[Dict[str, Any]], key: str) -> Dict[str, Any]:
+    record = (scores_streaks or {}).get(key)
+    return record if isinstance(record, dict) else {}
+
+
+def _record_day(record: Dict[str, Any]) -> Any:
+    try:
+        return datetime.strptime(str(record.get("last", "")), "%Y-%m-%d").date()
+    except ValueError:
+        return None
+
+
+def projected_streak(record: Dict[str, Any], day: Any) -> int:
+    """The streak a person has once they play on `day` (days in a row, local time)."""
+    last, count = _record_day(record), count_of(record, "count")
+    if last == day:
+        return max(count, 1)
+    if last is not None and last == day - timedelta(days=1):
+        return count + 1
+    return 1
+
+
+def current_streak(record: Dict[str, Any], today: Any) -> int:
+    """The streak still alive on `today`: played today or yesterday, otherwise 0."""
+    last = _record_day(record)
+    if last is None or last < today - timedelta(days=1):
+        return 0
+    return count_of(record, "count")
+
+
+def update_streaks(scores: Dict[str, Any], board: List[Scorecard], when: datetime) -> None:
+    """Count this quiz's day for everyone on the board (once per person per day)."""
+    streaks = scores.setdefault("streaks", {})
+    day = _day(when)
+    for card in board:
+        key = user_key(card.user_id)
+        record = _streak_record(streaks, key)
+        count = projected_streak(record, day)
+        last = _record_day(record)
+        if last is not None and last > day:          # an older quiz re-run: leave it alone
+            continue
+        streaks[key] = {"last": day.isoformat(), "count": count,
+                        "best": max(count_of(record, "best"), count)}
+    cutoff = day - timedelta(days=STREAK_KEEP_DAYS)
+    for key in [k for k, v in streaks.items()
+                if not isinstance(v, dict) or (_record_day(v) or cutoff) < cutoff]:
+        del streaks[key]
+
+
+def streak_text(days: int) -> str:
+    return f" \U0001F525{days}" if days >= STREAK_MIN_SHOW else ""
+
+
+def _accuracy(entry: Dict[str, Any]) -> Tuple[int, float]:
+    answered = count_of(entry, "correct") + count_of(entry, "wrong")
+    return answered, (count_of(entry, "correct") / answered if answered else 0.0)
+
+
+def build_awards(users: Dict[str, Any], previous: Optional[Dict[str, Any]] = None) -> List[str]:
+    """Extra awards below a leaderboard: best accuracy, fastest and (weekly) most improved."""
+    people = [(k, e) for k, e in users.items() if isinstance(e, dict)]
+    if len(people) < 2:
+        return []
+    eligible = [(k, e) for k, e in people if _accuracy(e)[0] >= AWARD_MIN_ANSWERS]
+    lines: List[str] = []
+
+    def name(entry: Dict[str, Any]) -> str:
+        return str(entry.get("name") or "Unknown")
+
+    if len(eligible) >= 2:
+        _k, best = max(eligible, key=lambda ke: (_accuracy(ke[1])[1], _accuracy(ke[1])[0],
+                                                  number_of(ke[1], "points")))
+        lines.append(f"\U0001F3AF Best accuracy: {name(best)} ({_accuracy(best)[1] * 100:.0f}%)")
+        quick = [(k, e) for k, e in eligible if _accuracy(e)[1] >= AWARD_MIN_ACCURACY]
+        if quick:
+            _k, fast = min(quick, key=lambda ke: (number_of(ke[1], "seconds") / _accuracy(ke[1])[0],
+                                                  str(ke[1].get("name", "")).lower()))
+            per_answer = number_of(fast, "seconds") / _accuracy(fast)[0]
+            lines.append(f"\u26A1 Fastest: {name(fast)} ({per_answer:.1f}s per answer)")
+
+    if previous:
+        gains = []
+        for key, entry in people:
+            old = previous.get(key)
+            if not isinstance(old, dict):
+                continue
+            now_answered, now_acc = _accuracy(entry)
+            old_answered, old_acc = _accuracy(old)
+            if (now_answered >= AWARD_MIN_ANSWERS and old_answered >= AWARD_MIN_ANSWERS
+                    and now_acc - old_acc >= IMPROVED_MIN_GAIN):
+                gains.append((now_acc - old_acc, entry, old_acc, now_acc))
+        if gains:
+            _gain, entry, old_acc, now_acc = max(gains, key=lambda g: g[0])
+            lines.append(f"\U0001F4C8 Most improved: {name(entry)} "
+                         f"({old_acc * 100:.0f}% \u2192 {now_acc * 100:.0f}%)")
+    return ["\U0001F3C5 Awards"] + lines if lines else []
+
+
 def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str, Any],
-                   now: datetime, max_rows: int, new_period_text: str) -> str:
-    rows = [entry for entry in users.values() if isinstance(entry, dict)]
-    rows.sort(key=lambda e: (-number_of(e, "points"), round(number_of(e, "seconds")),
-                              str(e.get("name", "")).lower()))
+                   now: datetime, max_rows: int, new_period_text: str,
+                   streaks: Optional[Dict[str, Any]] = None,
+                   awards: Optional[List[str]] = None) -> str:
+    keyed = [(key, entry) for key, entry in users.items() if isinstance(entry, dict)]
+    keyed.sort(key=lambda ke: (-number_of(ke[1], "points"), round(number_of(ke[1], "seconds")),
+                               str(ke[1].get("name", "")).lower()))
+    rows = [entry for _key, entry in keyed]
+    keys = {id(entry): key for key, entry in keyed}
+    today = _day(now)
 
     lines = [
         heading,
@@ -1412,8 +1609,9 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
         skipped = count_of(entry, "skipped")
         max_score = format_marks((correct + wrong + skipped) * MARKS_CORRECT)
         marker = rank_marker(rank)
+        streak = streak_text(current_streak(_streak_record(streaks, keys[id(entry)]), today))
         lines.append(
-            f"{marker} {entry.get('name', 'Unknown')} - "
+            f"{marker} {entry.get('name', 'Unknown')}{streak} - "
             f"{format_marks(number_of(entry, 'points'))}/{max_score}, "
             f"\u2705 {correct}, \u274C {wrong}, "
             f"\u23ED {skipped}, \u23F1 {format_duration(number_of(entry, 'seconds'))}"
@@ -1421,24 +1619,33 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
     if len(rows) > max_rows:
         lines += ["", f"...and {len(rows) - max_rows} more"]
 
+    if awards:
+        lines += [""] + awards
     lines.append("")
     if now < end:
         lines.append(f"Scores reset on {format_local(end)} {LOCAL_TZ_NAME}.")
     else:
         lines.append(new_period_text)
+    invite = invite_line()
+    if invite:
+        lines += ["", invite]
     return join_message(lines)
 
 
-def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datetime) -> str:
+def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datetime,
+                         streaks: Optional[Dict[str, Any]] = None,
+                         previous_users: Optional[Dict[str, Any]] = None) -> str:
     return _board_message("\U0001F3C6 Weekly Leaderboard", week_start,
                           week_start + timedelta(days=7), users, now, WEEKLY_MAX_ROWS,
-                          "A new week has started.")
+                          "A new week has started.", streaks, build_awards(users, previous_users))
 
 
-def build_monthly_message(month_start: datetime, users: Dict[str, Any], now: datetime) -> str:
+def build_monthly_message(month_start: datetime, users: Dict[str, Any], now: datetime,
+                          streaks: Optional[Dict[str, Any]] = None) -> str:
     month_end = month_period_for(month_start)[1]
     return _board_message("\U0001F4C5 Monthly Leaderboard", month_start, month_end, users, now,
-                          MONTHLY_MAX_ROWS, "A new month has started.")
+                          MONTHLY_MAX_ROWS, "A new month has started.", streaks,
+                          build_awards(users))
 
 
 def week_users(scores: Dict[str, Any], start: datetime) -> Dict[str, Any]:
@@ -1473,7 +1680,9 @@ def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
             return True
 
         logger.info("=== Posting the weekly leaderboard ===")
-        posted = send_message(token, chat_id, build_weekly_message(start, users, now))
+        posted = send_message(token, chat_id, build_weekly_message(
+            start, users, now, scores.get("streaks"),
+            week_users(scores, start - timedelta(days=7))))
         if not posted.ok:
             logger.error("The weekly leaderboard could not be posted; it will be "
                          "retried on the next run.")
@@ -1527,7 +1736,8 @@ def post_monthly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
             return True
 
         logger.info("=== Posting the monthly leaderboard ===")
-        posted = send_message(token, chat_id, build_monthly_message(start, users, now))
+        posted = send_message(token, chat_id, build_monthly_message(
+            start, users, now, scores.get("streaks")))
         if not posted.ok:
             logger.error("The monthly leaderboard could not be posted; it will be "
                          "retried on the next run.")
@@ -1836,6 +2046,7 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
             due = [e for e in due if e not in late]
             skip_late_entries(token, late, sent_record, start_time)
     check_schedule_end(token, schedule, start_time)
+    post_reminders(token, chat_id, schedule, sent_record, scores, start_time)
     if not due:
         upcoming = [e for e in schedule if e.when > start_time and e.key not in sent_record]
         if upcoming:
@@ -1866,7 +2077,7 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
             continue
 
         outcome = run_quiz(questions, token, chat_id, entry.quiz_id, entry=entry,
-                           stats=stats, now=current_time())
+                           stats=stats, now=current_time(), scores=scores)
         log_outcome(entry.quiz_id, outcome)
 
         if outcome.sent == 0:
@@ -1905,6 +2116,7 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
 
             if scores is not None and outcome.board:
                 add_to_scores(scores, outcome.board, entry.when)
+                update_streaks(scores, outcome.board, entry.when)
                 if not save_data(SCORES_FILE, scores,
                                  "This quiz was not added to the weekly and monthly totals."):
                     exit_code = 1
@@ -1920,7 +2132,8 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
                         DELAY_BETWEEN_POLLS)
             shutdown_event.wait(DELAY_BETWEEN_POLLS)
 
-    if quizzes_posted and not shutdown_event.is_set():
+    if (quizzes_posted and not shutdown_event.is_set()
+            and not quizzes_left_today(schedule, sent_record, current_time())):
         post_after_quiz_messages(token, chat_id, schedule, current_time())
 
     if scores is not None and not post_weekly_if_due(token, chat_id, scores, current_time()):
@@ -2370,7 +2583,8 @@ def run_weekly_preview(token: str, chat_id: str, dry_run: bool) -> int:
         logger.info("Nobody has scored yet this week; nothing to post.")
         return 0
 
-    text = build_weekly_message(start, users, now)
+    text = build_weekly_message(start, users, now, scores.get("streaks"),
+                                week_users(scores, start - timedelta(days=7)))
     if dry_run:
         logger.info("Weekly leaderboard preview:\n%s", text)
         return 0
@@ -2395,7 +2609,7 @@ def run_monthly_preview(token: str, chat_id: str, dry_run: bool) -> int:
         logger.info("Nobody has scored yet this month; nothing to post.")
         return 0
 
-    text = build_monthly_message(start, users, now)
+    text = build_monthly_message(start, users, now, scores.get("streaks"))
     if dry_run:
         logger.info("Monthly leaderboard preview:\n%s", text)
         return 0
@@ -2494,6 +2708,22 @@ def run_webhook_server() -> HTTPServer:
 # Entry point
 # --------------------------------------------------------------------------- #
 
+def run_post_info(token: str, chat_id: str, dry_run: bool) -> int:
+    """Manual run: post (or with --dry-run, print) tomorrow's schedule and the quiz list."""
+    try:
+        schedule = load_schedule()
+    except RuntimeError as exc:
+        logger.error("%s", exc)
+        return 2
+    now = datetime.now(timezone.utc)
+    if dry_run:
+        print(build_next_day_message(schedule, now))
+        print()
+        print(build_quiz_list_message())
+        return 0
+    return 0 if post_after_quiz_messages(token, chat_id, schedule, now) else 1
+
+
 def parse_args(argv: Any = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Post scheduled Telegram Quiz Polls."
@@ -2507,8 +2737,12 @@ def parse_args(argv: Any = None) -> argparse.Namespace:
     parser.add_argument("--rename", nargs=2, metavar=("OLD", "NEW"),
                         help="rename a quiz everywhere (file, schedule.json, sent.json, "
                              "stats.json); with --dry-run only show what would change")
+    parser.add_argument("--post-info", action="store_true",
+                        help="post only tomorrow's schedule and the quiz list now (no quiz); "
+                             "with --dry-run just print them")
     parser.add_argument("--test-chat", action="store_true",
-                        help="with --quiz: post to the chat in TEST_CHAT_ID instead of the group")
+                        help="with --quiz or --post-info: post to the chat in TEST_CHAT_ID "
+                             "instead of the group")
     parser.add_argument("--intro", metavar="TEXT",
                         help="show this intro when running a manual quiz")
     return parser.parse_args(argv)
@@ -2533,6 +2767,8 @@ def main(argv: Any = None) -> int:
 
     if args.list:
         return run_list()
+    if args.post_info and args.dry_run:
+        return run_post_info("", "", True)
     if args.rename:
         return run_rename(args.rename[0], args.rename[1], args.dry_run)
 
@@ -2544,8 +2780,8 @@ def main(argv: Any = None) -> int:
             logger.error("%s", exc)
             return 2
     if args.test_chat:
-        if not args.quiz:
-            logger.error("--test-chat only works together with --quiz (a manual run).")
+        if not args.quiz and not args.post_info:
+            logger.error("--test-chat only works together with --quiz or --post-info.")
             return 2
         raw_test_chat = os.environ.get("TEST_CHAT_ID", "").strip()
         if not raw_test_chat:
@@ -2564,6 +2800,8 @@ def main(argv: Any = None) -> int:
         webhook_server = run_webhook_server()
 
     try:
+        if args.post_info:
+            return run_post_info(token, chat_id, False)
         if args.quiz:
             return run_manual(args.quiz, token, chat_id, args.dry_run, args.intro)
         return run_scheduled(token, chat_id, args.dry_run)
