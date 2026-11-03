@@ -27,6 +27,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "030e681ce24e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "The toner or ink in a Laser printer is________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
+      "wrong": 0
+    },
     "0493dcc2fd75": {
       "asked": 1,
       "correct": 0,
@@ -51,6 +60,15 @@
       "last_asked": "2026-11-02T06:31:00Z",
       "q": "To challenge somebody.",
       "quiz": "Idioms_idm",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "064f71a0bff3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Which of the following is used as principal flight control in the cockpit of man",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 1,
       "wrong": 0
     },
@@ -162,6 +180,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0e632fd26887": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "The method of accessing the I/O devices by repeatedly checking the status flags ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
+      "wrong": 0
+    },
     "0f1a5641dfe5": {
       "asked": 1,
       "correct": 0,
@@ -206,6 +233,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "119b79dfd88e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Under virtual storage ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 1
     },
     "1292df4176d1": {
       "asked": 1,
@@ -277,6 +313,15 @@
       "q": "A rough or approximate financial estimate.",
       "quiz": "Idioms_idm",
       "skipped": 0,
+      "wrong": 0
+    },
+    "15b2c08f994a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "A bus that transfer data from one component to another or between computers is c",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
       "wrong": 0
     },
     "161b15d16347": {
@@ -702,6 +747,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "34878ed58630": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Interrupts which are initiated by an I/O drive are ___________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
+      "wrong": 0
+    },
     "3545212c25b3": {
       "asked": 1,
       "correct": 0,
@@ -754,6 +808,15 @@
       "q": "Study of snakes",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "3a1f016647cb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Which of the following is an example for Character printer?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
       "wrong": 0
     },
     "3c0432a0b2a1": {
@@ -882,6 +945,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "42a14def3c2a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "_______ is a high-performance video RAM that is dual ported.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
+      "wrong": 0
+    },
     "431f8282e86c": {
       "asked": 1,
       "correct": 0,
@@ -961,6 +1033,15 @@
       "q": "A very famous or successful person",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "49db2fa86a1d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Which of the following is mandatory for every disk?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
       "wrong": 0
     },
     "49f07113dcc2": {
@@ -1494,6 +1575,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "73b2d246a8e7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Many Dot Matrix printers are ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
+      "wrong": 0
+    },
     "748e375e5b0d": {
       "asked": 1,
       "correct": 0,
@@ -1610,6 +1700,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "7b151a07b0df": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Instructions and data can be stored in the memory of Computer for automatically ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 1
     },
     "7b63d9f173de": {
       "asked": 1,
@@ -1761,6 +1860,15 @@
       "last_asked": "2026-11-02T06:31:00Z",
       "q": "One's basic means of livelihood.",
       "quiz": "Idioms_idm",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "829436a3ad32": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Which is a general term for all forms of solid state memory that do not need to ",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 1,
       "wrong": 0
     },
@@ -1944,6 +2052,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "8f26d7db68b1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "__________ is a content distribution protocol enables efficient software distrib",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
+      "wrong": 0
+    },
     "8fa4e99fa50c": {
       "asked": 1,
       "correct": 0,
@@ -1996,6 +2113,15 @@
       "q": "A complicated or controversial issue.",
       "quiz": "Idioms_idm",
       "skipped": 0,
+      "wrong": 0
+    },
+    "92068b7472be": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "________ is the ability of a device to ‘jump’ directly to the requested data",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
       "wrong": 0
     },
     "9209f4d0afd0": {
@@ -2448,6 +2574,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "ae98a278514b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "__________ are devices that convert electrical energy into light.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 1
+    },
     "aeadfe936fee": {
       "asked": 1,
       "correct": 0,
@@ -2581,6 +2716,15 @@
       "q": "A person who dampens enthusiasm or enjoyment.",
       "quiz": "Idioms_idm",
       "skipped": 0,
+      "wrong": 0
+    },
+    "b7e3ca600bad": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Which of the following is an example for line printer?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
       "wrong": 0
     },
     "b8593fe57949": {
@@ -2733,6 +2877,15 @@
       "last_asked": "2026-11-02T06:31:00Z",
       "q": "More important or interesting matters to attend to.",
       "quiz": "Idioms_idm",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "c2303007df98": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Storage device where time to retrieve stored information is independent of addre",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 1,
       "wrong": 0
     },
@@ -3078,6 +3231,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "dbc069f5f3cd": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Which refers to any program that is not copy righted?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
+      "wrong": 0
+    },
     "dbe85253ba72": {
       "asked": 1,
       "correct": 0,
@@ -3085,6 +3247,15 @@
       "q": "Events involving destruction or damage on a catastrophic scale",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "dc576533c03f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Interrupts that are initiated by an instruction are_______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 1,
       "wrong": 0
     },
     "dc5f948a5a6b": {
@@ -3111,6 +3282,15 @@
       "last_asked": "2026-11-02T06:31:00Z",
       "q": "To go out of business; to close down.",
       "quiz": "Idioms_idm",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "de57391950b6": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-03T14:30:00Z",
+      "q": "Which of the following activity can be termed as Software Piracy?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 1,
       "wrong": 0
     },

@@ -6,11 +6,11 @@
         "u23bf7a33a96f43dc": {
           "correct": 1,
           "name": "samar",
-          "points": 1.5,
-          "quizzes": 1,
-          "seconds": 987.5,
-          "skipped": 98,
-          "wrong": 1
+          "points": 0.0,
+          "quizzes": 2,
+          "seconds": 1168.1,
+          "skipped": 115,
+          "wrong": 4
         }
       }
     }
@@ -18,9 +18,9 @@
   "reminded": {},
   "streaks": {
     "u23bf7a33a96f43dc": {
-      "best": 1,
-      "count": 1,
-      "last": "2026-11-02"
+      "best": 2,
+      "count": 2,
+      "last": "2026-11-03"
     }
   },
   "weekly_posted": [],
@@ -30,11 +30,11 @@
         "u23bf7a33a96f43dc": {
           "correct": 1,
           "name": "samar",
-          "points": 1.5,
-          "quizzes": 1,
-          "seconds": 987.5,
-          "skipped": 98,
-          "wrong": 1
+          "points": 0.0,
+          "quizzes": 2,
+          "seconds": 1168.1,
+          "skipped": 115,
+          "wrong": 4
         }
       }
     }
