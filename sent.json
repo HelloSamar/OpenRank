@@ -87,6 +87,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-04T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-04T17:32:25Z",
+    "questions": [
+      {
+        "id": "c9683b27adc1",
+        "q": "A ___ was biting the dog."
+      },
+      {
+        "id": "2bf40c4f6587",
+        "q": "There are seven days in a ___."
+      },
+      {
+        "id": "18a09a1e339e",
+        "q": "He ___ the ball to the bowler."
+      },
+      {
+        "id": "70fdb5d076df",
+        "q": "The ___ commanded the regiment."
+      },
+      {
+        "id": "3a10a99aa547",
+        "q": "Please ___ your hand if you know the answer."
+      },
+      {
+        "id": "bb5b86caf870",
+        "q": "First wash your hands, ___ eat."
+      },
+      {
+        "id": "59dfdb1af381",
+        "q": "You must ___ one option."
+      },
+      {
+        "id": "a2d64d09c01b",
+        "q": "A ___ was grazing in the forest."
+      },
+      {
+        "id": "c0b7ea3baa9d",
+        "q": "Marriage is a sacred ___."
+      },
+      {
+        "id": "8a0e9e31f125",
+        "q": "The ___ went down the shaft at dawn."
+      },
+      {
+        "id": "fa16ac72127e",
+        "q": "The ___ of the statue is made of marble."
+      },
+      {
+        "id": "eedca02910c7",
+        "q": "The Army Medical ___ helped the injured."
+      },
+      {
+        "id": "14d34448419d",
+        "q": "The audience listened with ___ attention."
+      },
+      {
+        "id": "94e8f48c092f",
+        "q": "Please close the ___ behind you."
+      },
+      {
+        "id": "14baf1c32a9b",
+        "q": "She wore a red ___ dress at the wedding."
+      },
+      {
+        "id": "1b9508d2ef61",
+        "q": "She is ___ the load by giving away some luggage."
+      },
+      {
+        "id": "9bcaa2d99b34",
+        "q": "He ___ the line and obeyed orders."
+      },
+      {
+        "id": "0d0e9ca1dd79",
+        "q": "The ball began to ___ down the slope."
+      },
+      {
+        "id": "469b386e16ea",
+        "q": "She enrolled in a computer ___."
+      },
+      {
+        "id": "71fc9a469f89",
+        "q": "He spoke in a polite ___."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -96,408 +184,6 @@
   "Idioms_idm@2026-10-28T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-28T08:10:46Z",
-    "questions": [
-      {
-        "id": "ad0eee479d0b",
-        "q": "Focus closely on."
-      },
-      {
-        "id": "1766c3b9dd2f",
-        "q": "To make money quickly or to win a big prize."
-      },
-      {
-        "id": "0262eea2ca59",
-        "q": "Mutual dislike between two people or groups."
-      },
-      {
-        "id": "f38b9129599e",
-        "q": "A broadly accurate guide or principle."
-      },
-      {
-        "id": "66846a2795e6",
-        "q": "A policy of reward and punishment."
-      },
-      {
-        "id": "9971581700c2",
-        "q": "To suffer a defeat or to die."
-      },
-      {
-        "id": "9e7ea819abb3",
-        "q": "To be in a state of uncertainty or confusion about what to d"
-      },
-      {
-        "id": "4dd536866237",
-        "q": "A memorable or important day."
-      },
-      {
-        "id": "c19cc0300063",
-        "q": "To be ultimately successful after earlier setbacks."
-      },
-      {
-        "id": "2920d9ef1c53",
-        "q": "To fit perfectly."
-      },
-      {
-        "id": "b328c76a0a39",
-        "q": "To be ignored; to fail to get attention."
-      },
-      {
-        "id": "9f5fa30951a8",
-        "q": "Said when someone appears just as you were talking about the"
-      },
-      {
-        "id": "85f53da5bb48",
-        "q": "An extremely boring activity."
-      },
-      {
-        "id": "0375d6e05aa4",
-        "q": "To sense weakness in an opponent and prepare to exploit it."
-      },
-      {
-        "id": "a7233384a3e0",
-        "q": "To isolate an area by surrounding it with police or barriers"
-      },
-      {
-        "id": "0a526c20975e",
-        "q": "By any means, whether honest or dishonest."
-      },
-      {
-        "id": "bce5206e6b50",
-        "q": "To make a poor impression."
-      },
-      {
-        "id": "7d15ebc35db6",
-        "q": "To have a drink."
-      },
-      {
-        "id": "7c721effd78d",
-        "q": "Make a wrong assumption about something."
-      },
-      {
-        "id": "ebac4f776120",
-        "q": "To continue doing something; to go around."
-      },
-      {
-        "id": "2bc0e4784b6c",
-        "q": "To train someone in a new job or activity."
-      },
-      {
-        "id": "5e29947d523a",
-        "q": "To pay promptly and without delay."
-      },
-      {
-        "id": "f137cc227b1f",
-        "q": "To suspend or delay something."
-      },
-      {
-        "id": "1b818a6dea2a",
-        "q": "An intuitive power of perception beyond the normal senses."
-      },
-      {
-        "id": "8d24d6a4384f",
-        "q": "When you rush and don't do things carefully, you're likely t"
-      },
-      {
-        "id": "f670fc28517f",
-        "q": "A very handsome man."
-      },
-      {
-        "id": "22bb3879a160",
-        "q": "Start a project or task quickly and energetically."
-      },
-      {
-        "id": "9ccb88ec9e79",
-        "q": "Give a false alarm or exaggerate a situation."
-      },
-      {
-        "id": "f6eb6280ffbb",
-        "q": "Take advantage of an opportunity while it's available."
-      },
-      {
-        "id": "2fd32fc326cf",
-        "q": "To anticipate something with pleasure."
-      },
-      {
-        "id": "0b0e1f9b623a",
-        "q": "To consider something when making a decision."
-      },
-      {
-        "id": "75f7bf3963da",
-        "q": "A state of happiness based on false hopes or illusions."
-      },
-      {
-        "id": "60ff0b17e2cf",
-        "q": "To falsify or manipulate financial records."
-      },
-      {
-        "id": "113489c4fe8a",
-        "q": "Something that is bought without examining properly."
-      },
-      {
-        "id": "53413cd86aa7",
-        "q": "To criticize someone severely."
-      },
-      {
-        "id": "959c58932234",
-        "q": "To stop something permanently."
-      },
-      {
-        "id": "d5be349fc738",
-        "q": "Having no manners or moral sense at all."
-      },
-      {
-        "id": "6d56aa74cb10",
-        "q": "To have no idea about something."
-      },
-      {
-        "id": "5677f2f4a56c",
-        "q": "Jealousy or envy."
-      },
-      {
-        "id": "a3754cd5b144",
-        "q": "To delay; to rob at gunpoint."
-      },
-      {
-        "id": "2a25594c1d33",
-        "q": "To have no hesitation about something."
-      },
-      {
-        "id": "c7e873b37a13",
-        "q": "To encourage someone to do something, especially something r"
-      },
-      {
-        "id": "23b3a343f770",
-        "q": "To stop doing something; to be done with it."
-      },
-      {
-        "id": "7c67832a7b3b",
-        "q": "A special quality or factor that sets someone or something a"
-      },
-      {
-        "id": "5f184253e475",
-        "q": "To develop a special position or area of expertise for onese"
-      },
-      {
-        "id": "28d164eb97b3",
-        "q": "To be suffering from an illness."
-      },
-      {
-        "id": "6e5ef7565207",
-        "q": "Words and communication have greater power than violence."
-      },
-      {
-        "id": "1ba28096d77d",
-        "q": "A futile or hopeless search."
-      },
-      {
-        "id": "6ec4c1c99218",
-        "q": "Very easy."
-      },
-      {
-        "id": "92413102dd32",
-        "q": "To turn pale; to show signs of fear or embarrassment."
-      },
-      {
-        "id": "3ffc8cf69018",
-        "q": "To suddenly become very angry."
-      },
-      {
-        "id": "58c739842321",
-        "q": "To hear rumors or unofficial news."
-      },
-      {
-        "id": "eb5bb1d5bbd2",
-        "q": "To attempt something impossible."
-      },
-      {
-        "id": "13c3f851ae28",
-        "q": "Unfair or illegal action; cheating."
-      },
-      {
-        "id": "4fd4b0c19b86",
-        "q": "A difficult task or situation to deal with."
-      },
-      {
-        "id": "4d1e81281142",
-        "q": "Enough freedom of action to get into trouble."
-      },
-      {
-        "id": "46e2e32b41b0",
-        "q": "To fail to reach a required standard or expectation."
-      },
-      {
-        "id": "fb4299e8ea4e",
-        "q": "What someone does is more meaningful than what they say."
-      },
-      {
-        "id": "5c328e490a5d",
-        "q": "To keep to oneself and not mix with others."
-      },
-      {
-        "id": "b9aa3469e6e4",
-        "q": "A matter causing disagreement or dispute."
-      },
-      {
-        "id": "c2675e89c378",
-        "q": "To criticise someone or something."
-      },
-      {
-        "id": "fbe7d1efb12f",
-        "q": "A life full of quarrels and fighting."
-      },
-      {
-        "id": "51e98b288363",
-        "q": "A very close and intimate friend."
-      },
-      {
-        "id": "b1867db36e55",
-        "q": "To help with something."
-      },
-      {
-        "id": "0756539b27d9",
-        "q": "To stay away from or avoid someone or something."
-      },
-      {
-        "id": "551ed0354df5",
-        "q": "Keep something away."
-      },
-      {
-        "id": "d89e367135b6",
-        "q": "A little; a small amount."
-      },
-      {
-        "id": "180e1bcae4aa",
-        "q": "People who share the same character or interests."
-      },
-      {
-        "id": "c2a27d6a093a",
-        "q": "To bribe someone."
-      },
-      {
-        "id": "bbc453d620c7",
-        "q": "A natural talent for gardening or growing plants."
-      },
-      {
-        "id": "d281cee28071",
-        "q": "To die."
-      },
-      {
-        "id": "b23eae51b3ea",
-        "q": "To become discouraged or despondent."
-      },
-      {
-        "id": "b2ad79738037",
-        "q": "In a depressed or weak state."
-      },
-      {
-        "id": "7ffd4248b8dd",
-        "q": "An insecure or fragile scheme or plan."
-      },
-      {
-        "id": "a7b3899167ff",
-        "q": "A point in the distance where something disappears from view"
-      },
-      {
-        "id": "94cceb45d9d8",
-        "q": "To take a subordinate or secondary role."
-      },
-      {
-        "id": "bc290f3871c4",
-        "q": "To meet someone by chance."
-      },
-      {
-        "id": "0392d68712fc",
-        "q": "One who does the same thing in the same way."
-      },
-      {
-        "id": "9c280fd2af0f",
-        "q": "An attempt to guess something without enough information."
-      },
-      {
-        "id": "aefd10931ae9",
-        "q": "To be sold very quickly and in large numbers."
-      },
-      {
-        "id": "9d3dbd8dd689",
-        "q": "To hide or ignore a problem rather than dealing with it."
-      },
-      {
-        "id": "aea567506197",
-        "q": "Permanently; forever."
-      },
-      {
-        "id": "4a0160d75db6",
-        "q": "To rain heavily."
-      },
-      {
-        "id": "ba4e60c60741",
-        "q": "To follow rules or orders; to conform to expected behaviour."
-      },
-      {
-        "id": "0f72070dfc97",
-        "q": "Face a difficult or unpleasant situation with courage."
-      },
-      {
-        "id": "f25c94e825f2",
-        "q": "An easy and agreeable choice."
-      },
-      {
-        "id": "1fbcbefadc50",
-        "q": "To stop working and finish for the day."
-      },
-      {
-        "id": "8f13ef690327",
-        "q": "A complete change of opinion or direction."
-      },
-      {
-        "id": "a5f111309afd",
-        "q": "Excessive; going beyond what is appropriate."
-      },
-      {
-        "id": "a880328cd9f5",
-        "q": "A blissful, happy, rural and simple life."
-      },
-      {
-        "id": "ae3ce682b3b1",
-        "q": "To emphasise a point strongly."
-      },
-      {
-        "id": "74514f0e43ac",
-        "q": "Excessive worry or anxiety can be harmful."
-      },
-      {
-        "id": "a868f7d0d876",
-        "q": "Do everything possible to find a solution or get information"
-      },
-      {
-        "id": "77ecb91a2a9e",
-        "q": "Feeling uncomfortable or out of place."
-      },
-      {
-        "id": "52358c9f70bb",
-        "q": "A very small or insignificant amount compared to what is nee"
-      },
-      {
-        "id": "5d4ef5403ab7",
-        "q": "Everyone will have a period of success or good luck at some "
-      },
-      {
-        "id": "7de5cb75b487",
-        "q": "To have no influence or effect."
-      },
-      {
-        "id": "944a9fbbfe5a",
-        "q": "With full force and effort."
-      },
-      {
-        "id": "274585936e11",
-        "q": "Both people involved in a situation are equally responsible "
-      },
-      {
-        "id": "a44dd243d5e8",
-        "q": "In a manipulative and unfair way."
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
