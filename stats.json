@@ -117,6 +117,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0512c6451f50": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "A hybrid computer is the one having combined properties of ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "058585ac4ec0": {
       "asked": 1,
       "correct": 0,
@@ -376,6 +385,15 @@
       "q": "The method of accessing the I/O devices by repeatedly checking the status flags ",
       "quiz": "Computer Awareness_cmp",
       "skipped": 1,
+      "wrong": 0
+    },
+    "0e785f8a0fba": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "____________ distributed as freeware, but it requires the user to view advertise",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "0ed5589feeb7": {
@@ -711,6 +729,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "17c1102f26db": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "Which involves photo scanning of the text character by character, analysis of th",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "180ad36020ff": {
       "asked": 1,
       "correct": 0,
@@ -1035,6 +1062,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "241832a06114": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "Which of the following bus structure is usually used to connect I/O devices?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "245d0603b4e1": {
       "asked": 1,
       "correct": 0,
@@ -1267,6 +1303,15 @@
       "q": "In a respectful and humble manner.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "2cc5763299af": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "Which of the following is fourth generation computer?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "2d1132fc2391": {
@@ -1689,6 +1734,15 @@
       "last_asked": "2026-11-03T06:30:00Z",
       "q": "The state of living unmarried",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "3d06ab31a123": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "Second Generation computers were based on _______",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -3105,6 +3159,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "6f066a4dc28b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "A removable magnetic disk that holds information is __________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "6f608b54ea98": {
       "asked": 1,
       "correct": 0,
@@ -4095,6 +4158,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "8a78f2c10ba7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "EULA is a legal agreement between a software producer and a user. What does EULA",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "8afd1e1a6ced": {
       "asked": 1,
       "correct": 0,
@@ -4671,6 +4743,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "99e14df868d1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "__________ is a handheld electro-optical pointing device. It is also called mous",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "99e95e998840": {
       "asked": 1,
       "correct": 0,
@@ -4795,6 +4876,15 @@
       "q": "An insult disguised in the form of a compliment.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "9cdc649596e7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "Which of the following is/are hard disk performance parameter?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "9cf3c9d60adc": {
@@ -4995,6 +5085,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "a2b34ed8455e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "A _________ helps in converting programming languages to machine language.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "a2d64d09c01b": {
       "asked": 1,
       "correct": 0,
@@ -5092,6 +5191,15 @@
       "q": "Feelings that someone or something gives you",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "a4a9be38e099": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "Which of the following is clock-synchronized RAM that is used for video memory?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "a4dfc49984a6": {
@@ -5760,6 +5868,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "bc94136e528b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "Which language is directly understood by the computer without translation progra",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "bcd82a1e57ae": {
       "asked": 1,
       "correct": 0,
@@ -5767,6 +5884,15 @@
       "q": "Paying full attention; listening carefully.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "bd1f5d5b9fb0": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "A communication system that transfers data between the components inside a compu",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "bda613b61084": {
@@ -6216,6 +6342,15 @@
       "last_asked": "2026-11-02T06:30:00Z",
       "q": "One who lives on fish",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "cba9497ca77a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "A parallel port is most often used by ________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -7155,6 +7290,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "f12250fbdbc4": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "_________ is a data area shared by hardware devices or program processes that op",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "f137cc227b1f": {
       "asked": 1,
       "correct": 0,
@@ -7207,6 +7351,15 @@
       "q": "The customary code of polite behaviour in society",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "f3019f21d04b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "The computer or system peripherals that receives data from processing unit are c",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "f35dcf12a3b7": {
@@ -7344,6 +7497,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "f79fa06f4040": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "Special I/O devices such as, Joy stick, Data Glove are involved in _____________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "f7e4b327a34e": {
       "asked": 1,
       "correct": 0,
@@ -7443,6 +7605,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "fb3e16ad2e70": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "GIGO stands for______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "fbbf3dc5c285": {
       "asked": 1,
       "correct": 0,
@@ -7531,6 +7702,15 @@
       "q": "Best or most important part of something; the point of greatest success or achie",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "fe43bf3ebebf": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-05T14:30:00Z",
+      "q": "_________is a form of non-volatile storage that operates by changing the resista",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "fedf4ed8ddd0": {

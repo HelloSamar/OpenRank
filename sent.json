@@ -87,6 +87,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-05T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-05T18:25:16Z",
+    "questions": [
+      {
+        "id": "0e785f8a0fba",
+        "q": "____________ distributed as freeware, but it requires the us"
+      },
+      {
+        "id": "99e14df868d1",
+        "q": "__________ is a handheld electro-optical pointing device. It"
+      },
+      {
+        "id": "17c1102f26db",
+        "q": "Which involves photo scanning of the text character by chara"
+      },
+      {
+        "id": "a4a9be38e099",
+        "q": "Which of the following is clock-synchronized RAM that is use"
+      },
+      {
+        "id": "fb3e16ad2e70",
+        "q": "GIGO stands for______"
+      },
+      {
+        "id": "8a78f2c10ba7",
+        "q": "EULA is a legal agreement between a software producer and a "
+      },
+      {
+        "id": "0512c6451f50",
+        "q": "A hybrid computer is the one having combined properties of _"
+      },
+      {
+        "id": "bd1f5d5b9fb0",
+        "q": "A communication system that transfers data between the compo"
+      },
+      {
+        "id": "fe43bf3ebebf",
+        "q": "_________is a form of non-volatile storage that operates by "
+      },
+      {
+        "id": "f12250fbdbc4",
+        "q": "_________ is a data area shared by hardware devices or progr"
+      },
+      {
+        "id": "bc94136e528b",
+        "q": "Which language is directly understood by the computer withou"
+      },
+      {
+        "id": "cba9497ca77a",
+        "q": "A parallel port is most often used by ________"
+      },
+      {
+        "id": "241832a06114",
+        "q": "Which of the following bus structure is usually used to conn"
+      },
+      {
+        "id": "a2b34ed8455e",
+        "q": "A _________ helps in converting programming languages to mac"
+      },
+      {
+        "id": "3d06ab31a123",
+        "q": "Second Generation computers were based on _______"
+      },
+      {
+        "id": "6f066a4dc28b",
+        "q": "A removable magnetic disk that holds information is ________"
+      },
+      {
+        "id": "f79fa06f4040",
+        "q": "Special I/O devices such as, Joy stick, Data Glove are invol"
+      },
+      {
+        "id": "2cc5763299af",
+        "q": "Which of the following is fourth generation computer?"
+      },
+      {
+        "id": "f3019f21d04b",
+        "q": "The computer or system peripherals that receives data from p"
+      },
+      {
+        "id": "9cdc649596e7",
+        "q": "Which of the following is/are hard disk performance paramete"
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2728,408 +2816,6 @@
   "One‑Word Substitutions_ows@2026-10-30T06:30Z": {
     "failed": 0,
     "posted_at": "2026-10-30T07:37:43Z",
-    "questions": [
-      {
-        "id": "f0c8b146b4a9",
-        "q": "A person who can speak two languages"
-      },
-      {
-        "id": "2a1675aaac87",
-        "q": "Limited to a small number of people"
-      },
-      {
-        "id": "f73132807653",
-        "q": "A person who is new to a profession without training or expe"
-      },
-      {
-        "id": "e7faa20d5f86",
-        "q": "A strong blast of wind"
-      },
-      {
-        "id": "615ebebd7c91",
-        "q": "A series of stars"
-      },
-      {
-        "id": "5fb76a4269d8",
-        "q": "The treatment to improve the appearance and health of the fe"
-      },
-      {
-        "id": "8d873646ff35",
-        "q": "Groups of members of the public who listen to the facts of a"
-      },
-      {
-        "id": "e443d8cd13c1",
-        "q": "Actor or actress"
-      },
-      {
-        "id": "71eefbded7f1",
-        "q": "The act or habit of talking in one's sleep"
-      },
-      {
-        "id": "c06038799dbc",
-        "q": "Jargon or slang of a particular group or class"
-      },
-      {
-        "id": "3fe77a43504c",
-        "q": "A solemn promise or undertaking"
-      },
-      {
-        "id": "bc519c1f8b13",
-        "q": "Particular subjects or issues that are discussed often or re"
-      },
-      {
-        "id": "48db943c43e6",
-        "q": "Place for collection of dried plant specimens"
-      },
-      {
-        "id": "b549d660a60b",
-        "q": "Conformity to facts"
-      },
-      {
-        "id": "721249d3d037",
-        "q": "A wooden object used for connecting animals that are pulling"
-      },
-      {
-        "id": "97bc5b7fb905",
-        "q": "High sounding pompous speech or writing"
-      },
-      {
-        "id": "699655493db3",
-        "q": "Expressing severe disapproval of (someone or something), esp"
-      },
-      {
-        "id": "796386acc098",
-        "q": "A story full of exciting action, mystery, adventure, or susp"
-      },
-      {
-        "id": "34557addca07",
-        "q": "Two children born at the same birth"
-      },
-      {
-        "id": "bb9f65df8d7c",
-        "q": "Song which is sung in a church by a group of singers"
-      },
-      {
-        "id": "8821efb7b3a3",
-        "q": "Dangers or problems that are hidden or not obvious at first"
-      },
-      {
-        "id": "6658c22cfbb0",
-        "q": "An instrument to measure atmospheric pressure"
-      },
-      {
-        "id": "beb5929667f5",
-        "q": "Station at the end of a route"
-      },
-      {
-        "id": "d53639aa37e6",
-        "q": "Showing no feeling or no interest"
-      },
-      {
-        "id": "4e6a74b20ee3",
-        "q": "Informal, less grammatically rigid language"
-      },
-      {
-        "id": "eb8c86f60495",
-        "q": "A Christian community of nuns living together under monastic"
-      },
-      {
-        "id": "dca2507835fe",
-        "q": "A critical judge of any art and craft"
-      },
-      {
-        "id": "b1f236624bd0",
-        "q": "Groups or organisation of nations or people united for a pur"
-      },
-      {
-        "id": "a119e851a67f",
-        "q": "Meals consisting of several dishes from which guests serve t"
-      },
-      {
-        "id": "7daf46b7ffcf",
-        "q": "That which lasts for a short time"
-      },
-      {
-        "id": "809856b37b6e",
-        "q": "Groups of military ships commanded by the same person"
-      },
-      {
-        "id": "ce8a78b20e07",
-        "q": "A set of twenty"
-      },
-      {
-        "id": "114c68307fa9",
-        "q": "An act of printing a statement about somebody that is not tr"
-      },
-      {
-        "id": "f39ae28dcefe",
-        "q": "Reasons or explanations for something"
-      },
-      {
-        "id": "dcb95476e040",
-        "q": "Dictionary of the special terms in a particular field or job"
-      },
-      {
-        "id": "3024b6c73d38",
-        "q": "An amount of money that must be paid and that is collected b"
-      },
-      {
-        "id": "26bb05e30ad5",
-        "q": "Fragments from an exploded artillery shell, mine, or bomb"
-      },
-      {
-        "id": "788053d38f66",
-        "q": "To boil food briefly to cook it slightly"
-      },
-      {
-        "id": "c5b020c73a1a",
-        "q": "One who works very hard"
-      },
-      {
-        "id": "ceede9586184",
-        "q": "An area of soft, wet ground; situation that is hard to deal "
-      },
-      {
-        "id": "2ac130fb8379",
-        "q": "To separate husk from the grain"
-      },
-      {
-        "id": "0e11eea5fd42",
-        "q": "The speed of something in a particular direction"
-      },
-      {
-        "id": "2e54c5ae8fb7",
-        "q": "Wild and drunken celebrations"
-      },
-      {
-        "id": "36c6d00ddd76",
-        "q": "Feelings of like or dislike for someone or something especia"
-      },
-      {
-        "id": "1ca0b341498f",
-        "q": "Humorous rhyming poem of five lines"
-      },
-      {
-        "id": "300717f492ba",
-        "q": "Something that is difficult to understand"
-      },
-      {
-        "id": "7c7e331f854d",
-        "q": "A festival or festive celebration"
-      },
-      {
-        "id": "5be0684afb18",
-        "q": "A quality that makes one person or thing different from anot"
-      },
-      {
-        "id": "e97ff379623f",
-        "q": "A book of names and addresses"
-      },
-      {
-        "id": "3f2c9df12430",
-        "q": "A person who shows people their seats"
-      },
-      {
-        "id": "a7eb9a798584",
-        "q": "Inscriptions on a building, statue, or coin"
-      },
-      {
-        "id": "4af60289523e",
-        "q": "Confused struggles or fights involving many people"
-      },
-      {
-        "id": "60959412632c",
-        "q": "Government by the populace"
-      },
-      {
-        "id": "8d6e3cd03f74",
-        "q": "Level of respect that people have for a successful person, o"
-      },
-      {
-        "id": "77f4a61fae8b",
-        "q": "Using high-sounding, pompous language"
-      },
-      {
-        "id": "ff89e5e69600",
-        "q": "Objects, activities, or ideas that are used as symbols of so"
-      },
-      {
-        "id": "bed76b849309",
-        "q": "A person or thing that brings bad luck"
-      },
-      {
-        "id": "d757eede2cae",
-        "q": "Continual increase in the price of goods and services"
-      },
-      {
-        "id": "cb6256a3e54a",
-        "q": "One who lives on fish"
-      },
-      {
-        "id": "5b6c71abc288",
-        "q": "Events that may or may not happen"
-      },
-      {
-        "id": "b11ace3b8a65",
-        "q": "Making marks that cannot be removed"
-      },
-      {
-        "id": "aeddbd11ce5a",
-        "q": "Cause (things or people) to separate and go in different dir"
-      },
-      {
-        "id": "b5f953c65789",
-        "q": "Having the qualities or appearance considered to be typical "
-      },
-      {
-        "id": "bd8379d78ea2",
-        "q": "Very different, strange, or unusual"
-      },
-      {
-        "id": "032578cd31ce",
-        "q": "A large cage, building, or enclosure to keep birds"
-      },
-      {
-        "id": "449f140c2440",
-        "q": "Working-class people regarded collectively"
-      },
-      {
-        "id": "468ccc64bef9",
-        "q": "Loud and confused noises, strongly expressed protest or dema"
-      },
-      {
-        "id": "ae5564686262",
-        "q": "An amount of something that is produced by a person or thing"
-      },
-      {
-        "id": "4d4d3fdcae35",
-        "q": "To throw an event into confusion or disorder"
-      },
-      {
-        "id": "27e699f22ebd",
-        "q": "A situation where no progress is possible"
-      },
-      {
-        "id": "19700dd074d3",
-        "q": "Feelings or beliefs that bad things will happen in the futur"
-      },
-      {
-        "id": "c212a1cc575a",
-        "q": "Brief written messages or reports from one person or departm"
-      },
-      {
-        "id": "af742caafb04",
-        "q": "Amusing and very strange"
-      },
-      {
-        "id": "aaacd3cb8aa9",
-        "q": "Member of a band of robbers"
-      },
-      {
-        "id": "02fad4f00371",
-        "q": "Beautiful woman; the most beautiful woman in a particular pl"
-      },
-      {
-        "id": "e6f6c6a61175",
-        "q": "A person who has changed his faith"
-      },
-      {
-        "id": "6631692d45d5",
-        "q": "Periods of time during which someone does not work at his or"
-      },
-      {
-        "id": "adba760f13d3",
-        "q": "Benefits which one enjoys or is entitled to on account of on"
-      },
-      {
-        "id": "98e548a33a06",
-        "q": "Handwriting which is difficult or impossible to read"
-      },
-      {
-        "id": "545f02eceb42",
-        "q": "An act of going or travelling to a place along a way that is"
-      },
-      {
-        "id": "4aa8932608eb",
-        "q": "Marks or qualities that show what something is or what it co"
-      },
-      {
-        "id": "8aa8bc11141d",
-        "q": "Sailors who attacked ships at sea and stole from them"
-      },
-      {
-        "id": "7c39b373b137",
-        "q": "Impossible to harm, damage, or defeat"
-      },
-      {
-        "id": "ca6c7d44c309",
-        "q": "Move or lift something so that it is no longer smooth or nea"
-      },
-      {
-        "id": "fcc7beb9e97d",
-        "q": "An illegal business; a loud, unpleasant noise"
-      },
-      {
-        "id": "46075bc84184",
-        "q": "One who believes that gaining pleasure is the most important"
-      },
-      {
-        "id": "373ba65d4a43",
-        "q": "A form of government in which power is held by the nobility"
-      },
-      {
-        "id": "52583c261196",
-        "q": "The sound of monkeys"
-      },
-      {
-        "id": "4364e77549f0",
-        "q": "The sound of horses"
-      },
-      {
-        "id": "59834490d7c2",
-        "q": "The art of cleaning and preserving animal skins"
-      },
-      {
-        "id": "90279a142976",
-        "q": "Be deprived of a close relation or friend through their deat"
-      },
-      {
-        "id": "8fc2e2394c22",
-        "q": "The forming of a theory or conjecture without firm evidence"
-      },
-      {
-        "id": "f008765da0ff",
-        "q": "Concern for one's own area or region at the expense of natio"
-      },
-      {
-        "id": "5e65a6d4b5f4",
-        "q": "Doctor who deals with bone problems"
-      },
-      {
-        "id": "45d98e1af1bf",
-        "q": "Restore something to better condition"
-      },
-      {
-        "id": "2170d2ed2f2b",
-        "q": "Something that is poisonous or unhealthy"
-      },
-      {
-        "id": "b31f46ea01a4",
-        "q": "To spend winter in a dormant state"
-      },
-      {
-        "id": "b7cd677e52ec",
-        "q": "Central character in a story or play"
-      },
-      {
-        "id": "221d8881b102",
-        "q": "Operations in which police or other forces surround a buildi"
-      },
-      {
-        "id": "2202adf31378",
-        "q": "A sheath for the blade of a sword"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
