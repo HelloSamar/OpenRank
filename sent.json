@@ -263,6 +263,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-06T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-06T18:35:59Z",
+    "questions": [
+      {
+        "id": "36b5c6d19e82",
+        "q": "He took a ___ through the keyhole."
+      },
+      {
+        "id": "a9a6aeb75986",
+        "q": "A ___ can be seen only under a microscope."
+      },
+      {
+        "id": "7ce4e218c460",
+        "q": "The ___ rode on a broomstick."
+      },
+      {
+        "id": "72c6f4a148f9",
+        "q": "A deep ___ surrounded the fort."
+      },
+      {
+        "id": "942ecb906c90",
+        "q": "He is trying to lose ___."
+      },
+      {
+        "id": "bfdb712c6074",
+        "q": "Karate is a ___ art."
+      },
+      {
+        "id": "452e734cfb11",
+        "q": "Do not sit ___ when there is work to do."
+      },
+      {
+        "id": "3f4438a65d45",
+        "q": "His face turned ___ with fear."
+      },
+      {
+        "id": "5ffab56f13bd",
+        "q": "Stop trying to ___ about small things."
+      },
+      {
+        "id": "ef43d15ad751",
+        "q": "The ___ came in and covered the beach."
+      },
+      {
+        "id": "f55616fefe27",
+        "q": "The grandmother told us a ___."
+      },
+      {
+        "id": "81f877a20ab2",
+        "q": "A ___ grew by the pond."
+      },
+      {
+        "id": "44704b20435b",
+        "q": "The ___ of the story was a brave girl."
+      },
+      {
+        "id": "9425a93923ba",
+        "q": "Please come ___ and sit by me."
+      },
+      {
+        "id": "6ee2a3dc925b",
+        "q": "Please ___ the gift in colourful paper."
+      },
+      {
+        "id": "f95a53a3bde1",
+        "q": "He was busy ___ the envelope with wax."
+      },
+      {
+        "id": "048d3332a0d3",
+        "q": "The President gave his ___ to the bill."
+      },
+      {
+        "id": "95378fbdd77f",
+        "q": "The students forgot ___ books."
+      },
+      {
+        "id": "ca443bbbeb04",
+        "q": "Apply a little ___ to the wheels."
+      },
+      {
+        "id": "05cbe6447466",
+        "q": "Please ___ the apples before eating them."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -290,408 +378,6 @@
   "Idioms_idm@2026-10-31T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-31T09:25:24Z",
-    "questions": [
-      {
-        "id": "10056ada10a7",
-        "q": "To deceive or mislead someone."
-      },
-      {
-        "id": "892d3e200174",
-        "q": "To reconsider a previous decision."
-      },
-      {
-        "id": "ceb7817ac252",
-        "q": "To pretend that something is true."
-      },
-      {
-        "id": "161b15d16347",
-        "q": "In a situation where you must choose between two equally unp"
-      },
-      {
-        "id": "d21bad6e46eb",
-        "q": "To admire or respect someone very much."
-      },
-      {
-        "id": "01e5ba09a856",
-        "q": "Indulging in irresponsible pleasures during youth."
-      },
-      {
-        "id": "a66f1a0d6d80",
-        "q": "One positive event does not mean that everything will be fin"
-      },
-      {
-        "id": "62eff5483a41",
-        "q": "Completely surprised, confused or defeated."
-      },
-      {
-        "id": "e6b1f77d0c34",
-        "q": "Having no more patience or resources left."
-      },
-      {
-        "id": "cc101345ab71",
-        "q": "To be deeply affected or upset by something."
-      },
-      {
-        "id": "cfbcf039e376",
-        "q": "To behave in an arrogant or superior manner."
-      },
-      {
-        "id": "14cff6c740db",
-        "q": "No decision has been reached yet; the outcome is still uncer"
-      },
-      {
-        "id": "98ffc4272011",
-        "q": "To recover remarkably after a disaster or destruction."
-      },
-      {
-        "id": "b0b48871b2ae",
-        "q": "Things are not always as attractive or valuable as they firs"
-      },
-      {
-        "id": "0b82ba2a6181",
-        "q": "Spoil a plan."
-      },
-      {
-        "id": "beb4a7ad1127",
-        "q": "To share the cost of something equally."
-      },
-      {
-        "id": "13350aa0c14b",
-        "q": "Excessive official procedures and bureaucracy that causes de"
-      },
-      {
-        "id": "8d90fad8fa98",
-        "q": "To shift responsibility to someone else."
-      },
-      {
-        "id": "1a85c61b101e",
-        "q": "To choose to be less important or active in a role."
-      },
-      {
-        "id": "39383850a708",
-        "q": "People will be severely punished or dismissed."
-      },
-      {
-        "id": "21c78938aa4e",
-        "q": "If wishing could make things happen, even the poorest would "
-      },
-      {
-        "id": "932c16d14e5f",
-        "q": "Feeling extreme happiness or joy."
-      },
-      {
-        "id": "508270decfab",
-        "q": "Outside the limits of acceptable behaviour or standards."
-      },
-      {
-        "id": "9acf825a66d4",
-        "q": "In trouble or facing difficulties."
-      },
-      {
-        "id": "81f91e59780d",
-        "q": "The feeling of success or accomplishment."
-      },
-      {
-        "id": "9964c8605d12",
-        "q": "To begin working hard; to make a serious effort."
-      },
-      {
-        "id": "6ba3cdfbc230",
-        "q": "It is up to you to make the next move."
-      },
-      {
-        "id": "b1cdc8b9fe00",
-        "q": "To become suddenly and extremely angry."
-      },
-      {
-        "id": "61830e8ce17c",
-        "q": "To convey a great deal of meaning without using words."
-      },
-      {
-        "id": "ae8536f5789f",
-        "q": "Repeatedly; on many occasions."
-      },
-      {
-        "id": "9ca02af3268c",
-        "q": "In trouble or in disfavour with someone."
-      },
-      {
-        "id": "f61243dc53d3",
-        "q": "To be absent without permission."
-      },
-      {
-        "id": "60ea8f33aa06",
-        "q": "To come from a particular place."
-      },
-      {
-        "id": "0255c2b16a23",
-        "q": "Very rarely."
-      },
-      {
-        "id": "0d4f4e69d07f",
-        "q": "Permanently; for always."
-      },
-      {
-        "id": "39c596e65eda",
-        "q": "Consider something to be not completely true or right."
-      },
-      {
-        "id": "0f2bb354b8cf",
-        "q": "To find out what someone is thinking or feeling about someth"
-      },
-      {
-        "id": "4520a5484d20",
-        "q": "Remain cheerful and optimistic in difficult times."
-      },
-      {
-        "id": "ea34f453ab25",
-        "q": "To detect; to realise the true nature of something or someon"
-      },
-      {
-        "id": "f96f042bdb36",
-        "q": "Doing or saying something risky."
-      },
-      {
-        "id": "a4726ad0833a",
-        "q": "Keep quiet."
-      },
-      {
-        "id": "722a33309549",
-        "q": "Not to take something too seriously."
-      },
-      {
-        "id": "cf7a6d1142c2",
-        "q": "A decisive test to determine the truth or quality of somethi"
-      },
-      {
-        "id": "98bf3649b264",
-        "q": "To eat a very large amount of food."
-      },
-      {
-        "id": "6a8da13311a8",
-        "q": "To fail; to not be completed."
-      },
-      {
-        "id": "b396b88d7f58",
-        "q": "To watch or monitor something closely."
-      },
-      {
-        "id": "d1aee2c4a578",
-        "q": "An unexpected or unknown winner or competitor."
-      },
-      {
-        "id": "b198beea4ae9",
-        "q": "To remain calm and not get angry."
-      },
-      {
-        "id": "0868087cdb22",
-        "q": "To ensure that income and expenditure are equal."
-      },
-      {
-        "id": "8e78f1b2921a",
-        "q": "To rush directly towards something."
-      },
-      {
-        "id": "0020ebe1213f",
-        "q": "The final problem in a series that causes someone to lose pa"
-      },
-      {
-        "id": "56e64ff1214a",
-        "q": "Irregularly; not in a steady or consistent manner."
-      },
-      {
-        "id": "eaf7f34f0d7c",
-        "q": "To confront a difficult situation directly and with courage."
-      },
-      {
-        "id": "831cae23ec21",
-        "q": "An important or influential person."
-      },
-      {
-        "id": "7eb8547b38bd",
-        "q": "To be useful or of good service to someone."
-      },
-      {
-        "id": "160d47633b75",
-        "q": "If too many people work on something, it will be done poorly"
-      },
-      {
-        "id": "d4fb356b85b3",
-        "q": "To collapse; to yield under pressure."
-      },
-      {
-        "id": "1fd0cc1db325",
-        "q": "To avoid someone or something."
-      },
-      {
-        "id": "3d97d8a42798",
-        "q": "A learned or intellectual woman."
-      },
-      {
-        "id": "e450f2af63bb",
-        "q": "Uncertain; about to happen but not yet confirmed."
-      },
-      {
-        "id": "a7aae4974c0d",
-        "q": "To be wasted or lost forever."
-      },
-      {
-        "id": "464080b22055",
-        "q": "To apologize and accept humiliation."
-      },
-      {
-        "id": "aac48d7a1944",
-        "q": "To ask for something impossible."
-      },
-      {
-        "id": "6559a765a742",
-        "q": "To communicate ideas or feelings successfully."
-      },
-      {
-        "id": "7baf1001d445",
-        "q": "Important things take a long time to achieve."
-      },
-      {
-        "id": "3ae3020475b1",
-        "q": "Partially deaf; unable to hear well."
-      },
-      {
-        "id": "7c5bd9434dbf",
-        "q": "Used to indicate that something is advisable or necessary."
-      },
-      {
-        "id": "0fb548bf647d",
-        "q": "Regardless of the weather conditions."
-      },
-      {
-        "id": "4f9001004d5f",
-        "q": "Overwhelmed by what is happening in the moment."
-      },
-      {
-        "id": "4aa35047fdd8",
-        "q": "To have a secret plan or advantage in reserve."
-      },
-      {
-        "id": "3c040e6c12be",
-        "q": "To experience the same unpleasant treatment one has given to"
-      },
-      {
-        "id": "a40842b7a0c7",
-        "q": "To stop talking; to keep quiet."
-      },
-      {
-        "id": "6e03c6415d7b",
-        "q": "To act in a reckless or unreliable manner."
-      },
-      {
-        "id": "b70cfcc3fd1b",
-        "q": "In a state of suspense and anxiety."
-      },
-      {
-        "id": "3da73a26fca8",
-        "q": "Fixed and unable to be changed."
-      },
-      {
-        "id": "dc99fb8210cd",
-        "q": "A skeptical person who does not believe something easily."
-      },
-      {
-        "id": "87ada0b0c250",
-        "q": "To tremble with fear."
-      },
-      {
-        "id": "788b02ae641b",
-        "q": "Extremely silly or foolish."
-      },
-      {
-        "id": "8418fb019f1e",
-        "q": "To receive great applause from an audience."
-      },
-      {
-        "id": "2389fdf4a197",
-        "q": "To be very expensive."
-      },
-      {
-        "id": "8c330ee14576",
-        "q": "To concentrate hard in order to understand something."
-      },
-      {
-        "id": "22b611c09b4b",
-        "q": "A severe scolding."
-      },
-      {
-        "id": "41cbfcf738aa",
-        "q": "Available for anyone to take or win."
-      },
-      {
-        "id": "e8a26ea8e6bd",
-        "q": "To do something with great energy and enthusiasm."
-      },
-      {
-        "id": "546d92c705d4",
-        "q": "Finding faults or flaws in something."
-      },
-      {
-        "id": "f19d13a722f5",
-        "q": "To show no surprise or emotion."
-      },
-      {
-        "id": "0814f4ca30c9",
-        "q": "To be completely and arrogantly certain."
-      },
-      {
-        "id": "697d6e5672ad",
-        "q": "Rare; not occurring very often."
-      },
-      {
-        "id": "406cd685339c",
-        "q": "To listen very carefully and attentively to someone."
-      },
-      {
-        "id": "c686131cde6d",
-        "q": "To act at the most opportune moment."
-      },
-      {
-        "id": "7124e00cfefb",
-        "q": "To surrender or admit defeat."
-      },
-      {
-        "id": "0502434e587e",
-        "q": "To do something carelessly or cheaply to save time or money."
-      },
-      {
-        "id": "6ae798b3fdfc",
-        "q": "Very common and easy to find."
-      },
-      {
-        "id": "9797ba2bdfb9",
-        "q": "To abandon someone in a difficult situation."
-      },
-      {
-        "id": "5be88d57cd01",
-        "q": "In good health."
-      },
-      {
-        "id": "7a4f80d0bf51",
-        "q": "Being in a situation where there are no good options."
-      },
-      {
-        "id": "3a6abe1e5072",
-        "q": "All day and night; continuously."
-      },
-      {
-        "id": "1966b70ec219",
-        "q": "To become known; to be revealed."
-      },
-      {
-        "id": "01afde21dbcb",
-        "q": "To make oneself rich by improper means."
-      },
-      {
-        "id": "949d05b8936e",
-        "q": "A constant source of irritation or trouble."
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
