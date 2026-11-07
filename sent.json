@@ -175,6 +175,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-07T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-07T16:40:35Z",
+    "questions": [
+      {
+        "id": "92b65623a62d",
+        "q": "Which is an interactive device that facilitates touch sensat"
+      },
+      {
+        "id": "3a6c9cedd7d2",
+        "q": "Content of the program counter is added to the address part "
+      },
+      {
+        "id": "5f46b0d4a481",
+        "q": "A neural network in which the signal passes in only one dire"
+      },
+      {
+        "id": "ad9e1e7ebf43",
+        "q": "A joystick is primarily used to/for ________"
+      },
+      {
+        "id": "b6b28e8c0828",
+        "q": "Which of the following is/are application(s) of Neural Netwo"
+      },
+      {
+        "id": "c718b722f5a1",
+        "q": "A disk’s content that is recorded at the time of manufacture"
+      },
+      {
+        "id": "85b041f7fa7b",
+        "q": "The higher the resolution of a monitor, the _________"
+      },
+      {
+        "id": "7e04d7097dfe",
+        "q": "A memory in CPU that holds program instructions, input data,"
+      },
+      {
+        "id": "56b83a170ea6",
+        "q": "The primary device that a computer uses to store information"
+      },
+      {
+        "id": "176d3332ba46",
+        "q": "________ printers are the printers that print one character "
+      },
+      {
+        "id": "18302acb87ad",
+        "q": "Which device typically attachable to computer keyboard that "
+      },
+      {
+        "id": "36a276bc1441",
+        "q": "“Stored Program” concept was developed by ______"
+      },
+      {
+        "id": "61bd3b96f6e8",
+        "q": "__________ is a special type of optical scanner used to reco"
+      },
+      {
+        "id": "5ae63b3bf1aa",
+        "q": "LED stands for _________"
+      },
+      {
+        "id": "330d877102da",
+        "q": "Which of the following is/are example(s) of an Operating Sys"
+      },
+      {
+        "id": "b2998fe59cdb",
+        "q": "_________ is a protocol designed for recording and playing b"
+      },
+      {
+        "id": "54be7d45404e",
+        "q": "TFT stands for ________"
+      },
+      {
+        "id": "9b7d537afd16",
+        "q": "________ is a printer language that uses English phrases and"
+      },
+      {
+        "id": "f48d11e807cb",
+        "q": "The term ‘giga byte’ equals to ________"
+      },
+      {
+        "id": "83d2dd027b8e",
+        "q": "_________ is the transfer of computer data from a temporary "
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2540,408 +2628,6 @@
   "One‑Word Substitutions_ows@2026-11-03T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-03T08:31:06Z",
-    "questions": [
-      {
-        "id": "e83c166e4bc5",
-        "q": "One who is easily deceived"
-      },
-      {
-        "id": "5e721ed0e6a4",
-        "q": "Study of living things"
-      },
-      {
-        "id": "99d1a953b999",
-        "q": "Collection of historical documents or records providing info"
-      },
-      {
-        "id": "9c953c1225a3",
-        "q": "A person who has broken the law, especially one who remains "
-      },
-      {
-        "id": "24af23e7a698",
-        "q": "Something that is to your advantage but happened by chance"
-      },
-      {
-        "id": "8a5d786d5826",
-        "q": "A previous case that might serve as an example or guide in s"
-      },
-      {
-        "id": "39a07ee6ce0a",
-        "q": "One who receives something"
-      },
-      {
-        "id": "f3b6ad861c6c",
-        "q": "A disease that is prevalent in a particular area and is diff"
-      },
-      {
-        "id": "3c2e33a7f7e6",
-        "q": "The state of living unmarried"
-      },
-      {
-        "id": "788053d38f66",
-        "q": "To boil food briefly to cook it slightly"
-      },
-      {
-        "id": "9339e0a4c6e2",
-        "q": "An imaginary ideal society free of poverty and suffering"
-      },
-      {
-        "id": "22e5f61e9411",
-        "q": "To supply land with water by artificial means"
-      },
-      {
-        "id": "db8212e99aed",
-        "q": "Impossible to overcome"
-      },
-      {
-        "id": "00c303f33fa4",
-        "q": "A funeral procession"
-      },
-      {
-        "id": "ef8c47acda93",
-        "q": "A place where bodies are kept for identification"
-      },
-      {
-        "id": "9e7e5dc318c3",
-        "q": "Declare someone not guilty or free from blame"
-      },
-      {
-        "id": "57e0428e8adb",
-        "q": "Chief commander of an army"
-      },
-      {
-        "id": "6cbe7789e7a2",
-        "q": "Make someone less angry or hostile"
-      },
-      {
-        "id": "73336f8e25c9",
-        "q": "A person between the ages of 70 and 79"
-      },
-      {
-        "id": "0e0e8a6d619d",
-        "q": "A statement or proposition on which an abstractly defined st"
-      },
-      {
-        "id": "16ff2ce65b8f",
-        "q": "Cry very loudly and noisily"
-      },
-      {
-        "id": "b9151cf4d95b",
-        "q": "Giving somebody a signal using your finger or hand, especial"
-      },
-      {
-        "id": "7260147927f4",
-        "q": "Great number of things or people"
-      },
-      {
-        "id": "7f399bab1ee2",
-        "q": "The beginning of puberty"
-      },
-      {
-        "id": "cca3d51f2299",
-        "q": "Like a weak old woman; senile"
-      },
-      {
-        "id": "221a19b24bbd",
-        "q": "History of the family members in a person's or animal's past"
-      },
-      {
-        "id": "fa875a558cfe",
-        "q": "An act of committing a serious crime such as murder or rape"
-      },
-      {
-        "id": "af742caafb04",
-        "q": "Amusing and very strange"
-      },
-      {
-        "id": "364c6ab20245",
-        "q": "A cinema show held in the afternoon"
-      },
-      {
-        "id": "377c090f42b2",
-        "q": "Husband's (or wife's) provision for a spouse after separatio"
-      },
-      {
-        "id": "d7eccf506c8a",
-        "q": "Best or most important thing owned or produced by a particul"
-      },
-      {
-        "id": "431f8282e86c",
-        "q": "Easy to shape in any desired form"
-      },
-      {
-        "id": "7c9a2e08a1a0",
-        "q": "Official agreements that are made between two or more countr"
-      },
-      {
-        "id": "9a60c0aded1e",
-        "q": "A person who physically attacks another"
-      },
-      {
-        "id": "7d9514c884da",
-        "q": "Large number of something, such as questions that are direct"
-      },
-      {
-        "id": "5e37c5f86b6c",
-        "q": "Rights to vote in an election"
-      },
-      {
-        "id": "1addf98eb3f4",
-        "q": "One who believes that god is union of all forces of the univ"
-      },
-      {
-        "id": "a8d5edfaf8ea",
-        "q": "Expressive in the use of words"
-      },
-      {
-        "id": "47e32500e3e3",
-        "q": "Ideas suggested by a word in addition to its main meaning"
-      },
-      {
-        "id": "b8593fe57949",
-        "q": "The act of stealing something in small quantities"
-      },
-      {
-        "id": "effa6e7978f0",
-        "q": "Metals made by combining two or more metallic elements"
-      },
-      {
-        "id": "39b2cb3e9373",
-        "q": "Study of snakes"
-      },
-      {
-        "id": "7e8a293dc2e9",
-        "q": "Cause (someone or something) to receive or take in a large a"
-      },
-      {
-        "id": "84fc2c399cf4",
-        "q": "Lists that show who must do a certain job"
-      },
-      {
-        "id": "dc5f948a5a6b",
-        "q": "Underground place for storing wine or other provision"
-      },
-      {
-        "id": "a188bc844c64",
-        "q": "A person regarded as arrogant and annoying"
-      },
-      {
-        "id": "674964965d12",
-        "q": "Figures shaped like a human body that is used for making or "
-      },
-      {
-        "id": "9bca1abf793c",
-        "q": "Feelings of strong dislike or disapproval of someone or some"
-      },
-      {
-        "id": "528832e7e0f5",
-        "q": "A change in the form or nature of something"
-      },
-      {
-        "id": "da3cc1b37566",
-        "q": "Willingness not to punish somebody so severely"
-      },
-      {
-        "id": "ab06ff75a2c1",
-        "q": "Indelible mark on the skin made by inserting pigment into th"
-      },
-      {
-        "id": "414de3dd5ddd",
-        "q": "A line that has a series of short, sharp turns or angles"
-      },
-      {
-        "id": "6e9563bf92e9",
-        "q": "The thing that existed before or logically precedes another"
-      },
-      {
-        "id": "091b76045eed",
-        "q": "Consisting of or using both letters and numerals"
-      },
-      {
-        "id": "27af5e01216a",
-        "q": "Scale used for measuring the strength of an earthquake"
-      },
-      {
-        "id": "49f07113dcc2",
-        "q": "Fear of telling lies"
-      },
-      {
-        "id": "fcac53698a42",
-        "q": "Deriving pleasure from inflicting pain"
-      },
-      {
-        "id": "4f9c649ee63a",
-        "q": "Study of handwriting"
-      },
-      {
-        "id": "99e95e998840",
-        "q": "Changing an earlier statement, opinion or promise because of"
-      },
-      {
-        "id": "845d7cddb342",
-        "q": "An ability to make good judgements and take quick decisions"
-      },
-      {
-        "id": "7cce21dc794c",
-        "q": "A large burial ground, especially one not in a churchyard"
-      },
-      {
-        "id": "f2d8d950c7cf",
-        "q": "A person having no hair on his head"
-      },
-      {
-        "id": "10a34aaac46e",
-        "q": "That which can not be called back"
-      },
-      {
-        "id": "3c0432a0b2a1",
-        "q": "Make impure by adding inferior substances"
-      },
-      {
-        "id": "75cd67adb2d9",
-        "q": "An institution for the care of people who are mentally ill"
-      },
-      {
-        "id": "c9816dc7f0e5",
-        "q": "Continuing for a long time"
-      },
-      {
-        "id": "2daa0cd88f96",
-        "q": "Cause (a material) to be filled or soaked with something"
-      },
-      {
-        "id": "d5ce5d4c087d",
-        "q": "One who studies the occult meanings of numbers and their sup"
-      },
-      {
-        "id": "c34e5f5d0c5a",
-        "q": "Curved paths followed by a planet or an object as it moves a"
-      },
-      {
-        "id": "9217457588d8",
-        "q": "A place where wild animals live"
-      },
-      {
-        "id": "5cfc2cff0cfc",
-        "q": "Changing the direction of one's path suddenly"
-      },
-      {
-        "id": "668dce1832aa",
-        "q": "Fleet of warships"
-      },
-      {
-        "id": "2bb4fb8dde7b",
-        "q": "Person or thing that represents an idea"
-      },
-      {
-        "id": "7cb1b4c8ddea",
-        "q": "Regular, repeated patterns of sounds or movements"
-      },
-      {
-        "id": "8fa4e99fa50c",
-        "q": "Beginning or origin of something"
-      },
-      {
-        "id": "3545212c25b3",
-        "q": "The study of the human mind"
-      },
-      {
-        "id": "a7ab1c1b401b",
-        "q": "Hopeful or romantic in a way that is not practical"
-      },
-      {
-        "id": "92ab10e5d730",
-        "q": "A person who insists on adherence to formal rules and litera"
-      },
-      {
-        "id": "3413bd59f4e7",
-        "q": "Having a good or helpful result, especially after something "
-      },
-      {
-        "id": "abcf35fe5d50",
-        "q": "Having an obstinately uncooperative attitude towards authori"
-      },
-      {
-        "id": "a9ee356fadf4",
-        "q": "Break or fall apart into small fragments in the process of d"
-      },
-      {
-        "id": "010134c009ea",
-        "q": "Stop something from burning"
-      },
-      {
-        "id": "60969874c6f2",
-        "q": "Natural likings for and understanding of someone or somethin"
-      },
-      {
-        "id": "1aa35c505606",
-        "q": "Which can easily be bent without breaking"
-      },
-      {
-        "id": "f810d9d389c7",
-        "q": "Affecting or relating to cows"
-      },
-      {
-        "id": "71e21ae1b5a1",
-        "q": "A group of cattle or sheep or other domestic mammals"
-      },
-      {
-        "id": "aeadfe936fee",
-        "q": "Shaking movement of the ground"
-      },
-      {
-        "id": "d44d6cb33c7a",
-        "q": "Love for mankind"
-      },
-      {
-        "id": "732b5a64d77d",
-        "q": "An act or fact of having a romantic or sexual relationship w"
-      },
-      {
-        "id": "c3f4b6d5886b",
-        "q": "A small growth of trees without underbrush"
-      },
-      {
-        "id": "47c2c87dbad4",
-        "q": "Hitting (someone) on the buttocks with one's hand as a form "
-      },
-      {
-        "id": "b2795105d68c",
-        "q": "A large bundle bound for storage or transport"
-      },
-      {
-        "id": "2ecb614e0aec",
-        "q": "A person who dishonestly pretends to be somebody else"
-      },
-      {
-        "id": "1e3d7e525689",
-        "q": "A strong feeling of unhappiness because of something bad, hu"
-      },
-      {
-        "id": "b10e3eeb6b28",
-        "q": "Opponents or enemies that are very difficult to defeat"
-      },
-      {
-        "id": "5e0b50dc4dfc",
-        "q": "Fear of riding in a car"
-      },
-      {
-        "id": "a233752cea19",
-        "q": "Stated in a way that is general and not specific"
-      },
-      {
-        "id": "eaff674624fb",
-        "q": "The sound of penguins"
-      },
-      {
-        "id": "b309c5620040",
-        "q": "Controlling or influencing a situation in a skilful but some"
-      },
-      {
-        "id": "9c546bab20f0",
-        "q": "A delay permitted in the suffering of a penalty or the disch"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },

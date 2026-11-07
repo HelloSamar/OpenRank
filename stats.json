@@ -1071,6 +1071,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "176d3332ba46": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "________ printers are the printers that print one character at a time.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "17a442ad9156": {
       "asked": 1,
       "correct": 0,
@@ -1096,6 +1105,15 @@
       "q": "Changing moods quickly and often",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "18302acb87ad": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "Which device typically attachable to computer keyboard that allows a blind peopl",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "187d3dc4ef19": {
@@ -2205,6 +2223,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "330d877102da": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "Which of the following is/are example(s) of an Operating System?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "332ea6d10c8b": {
       "asked": 1,
       "correct": 0,
@@ -2385,6 +2412,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "36a276bc1441": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "“Stored Program” concept was developed by ______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "36b5c6d19e82": {
       "asked": 1,
       "correct": 0,
@@ -2536,6 +2572,15 @@
       "q": "All day and night; continuously.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "3a6c9cedd7d2": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "Content of the program counter is added to the address part of the instruction i",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "3aa27e39f328": {
@@ -3672,6 +3717,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "54be7d45404e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "TFT stands for ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "54fdf71f22a3": {
       "asked": 1,
       "correct": 0,
@@ -3705,6 +3759,15 @@
       "last_asked": "2026-11-06T06:30:00Z",
       "q": "A person who strongly believes that people should have the freedom to do and thi",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "56b83a170ea6": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "The primary device that a computer uses to store information is _______",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -3859,6 +3922,15 @@
       "q": "Providing precise and detailed information.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "5ae63b3bf1aa": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "LED stands for _________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "5af2dac624ef": {
@@ -4086,6 +4158,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "5f46b0d4a481": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "A neural network in which the signal passes in only one direction is called ____",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "5f75bb232f28": {
       "asked": 1,
       "correct": 0,
@@ -4201,6 +4282,15 @@
       "q": "The act of setting free from bondage of any kind",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "61bd3b96f6e8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "__________ is a special type of optical scanner used to recognize the type of ma",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "62867d472323": {
@@ -5688,6 +5778,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "7e04d7097dfe": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "A memory in CPU that holds program instructions, input data, intermediate result",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "7e216215761f": {
       "asked": 1,
       "correct": 0,
@@ -5895,6 +5994,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "83d2dd027b8e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "_________ is the transfer of computer data from a temporary storage area to the ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "8418fb019f1e": {
       "asked": 1,
       "correct": 0,
@@ -5973,6 +6081,15 @@
       "last_asked": "2026-11-06T06:31:00Z",
       "q": "A short sleep.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "85b041f7fa7b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "The higher the resolution of a monitor, the _________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -6714,6 +6831,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "92b65623a62d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "Which is an interactive device that facilitates touch sensation and fine-motion ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "92bfadbb9227": {
       "asked": 1,
       "correct": 0,
@@ -7189,6 +7315,15 @@
       "q": "Wild and noisy celebrations",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "9b7d537afd16": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "________ is a printer language that uses English phrases and programmatic constr",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "9b8d2128e08e": {
@@ -8118,6 +8253,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "ad9e1e7ebf43": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "A joystick is primarily used to/for ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "ad9ec7e38253": {
       "asked": 1,
       "correct": 0,
@@ -8433,6 +8577,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "b2998fe59cdb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "_________ is a protocol designed for recording and playing back music on digital",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "b309c5620040": {
       "asked": 1,
       "correct": 0,
@@ -8548,6 +8701,15 @@
       "q": "An act of breaking or failing to observe a law",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "b6b28e8c0828": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "Which of the following is/are application(s) of Neural Network?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "b6dbac728735": {
@@ -9232,6 +9394,15 @@
       "q": "A group of followers hired to applaud at a performance",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "c718b722f5a1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "A disk’s content that is recorded at the time of manufacture and that cannot be ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "c71df2ac5391": {
@@ -11014,6 +11185,15 @@
       "q": "A person who works against his country",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "f48d11e807cb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T14:30:00Z",
+      "q": "The term ‘giga byte’ equals to ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "f4b8c5eedf71": {
