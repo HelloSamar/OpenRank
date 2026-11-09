@@ -1710,6 +1710,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "1c30dfe5028a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Thermal transfer printer can be divided into ______ types.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1c4770bf1bb9": {
       "asked": 1,
       "correct": 0,
@@ -1818,6 +1827,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "1f01eb71b13f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "__________ transmits one bit of data through a single wire.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1f260a3ca632": {
       "asked": 1,
       "correct": 0,
@@ -1851,6 +1869,15 @@
       "last_asked": "2026-11-06T06:30:00Z",
       "q": "Money that is owed and should have been paid earlier",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "1f95b24f672d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Which of the following is/are example(s) of Spreadsheets?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -3348,6 +3375,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "39e8613b0cce": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Which of the following is non-emissive display?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "39eae63b5add": {
       "asked": 1,
       "correct": 0,
@@ -3528,6 +3564,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "3d3a922814e6": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "An interface that provides I/O transfer of data directly to and form the memory ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "3d666f599ad6": {
       "asked": 1,
       "correct": 0,
@@ -3598,6 +3643,15 @@
       "q": "To leave no means of retreat; to commit fully.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "3ef09e4ea536": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "The wheel located between the two standard buttons on a mouse is used to _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "3f2512360f61": {
@@ -3978,6 +4032,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "4495916385f7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "The load instruction is mostly used to designate a transfer from memory to a pro",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "449f140c2440": {
       "asked": 1,
       "correct": 0,
@@ -4327,6 +4390,15 @@
       "q": "A back in which the spine is curved abnormally; a person with such a back",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "4a30118c759d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Which addressing mode is most suitable to change the normal sequence of executio",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "4a3099091321": {
@@ -5337,6 +5409,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "5b318acc0272": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Which of the following is used at Point of Sales to input product information?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "5b38d68b23e7": {
       "asked": 1,
       "correct": 0,
@@ -5616,6 +5697,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "5f7068358585": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "The OCR recognises the _______ of the characters with the help of light source.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "5f75bb232f28": {
       "asked": 1,
       "correct": 0,
@@ -5837,6 +5927,15 @@
       "correct": 0,
       "last_asked": "2026-11-07T14:30:00Z",
       "q": "__________ is a special type of optical scanner used to recognize the type of ma",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "61d2825df18b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "A thin plate or board that contains electronic components is called ___________",
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
@@ -6147,6 +6246,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "683487f9b57e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "A ___________ is used to create a digital representation of a printed document o",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "6840ebe8137f": {
       "asked": 1,
       "correct": 0,
@@ -6253,6 +6361,15 @@
       "q": "To fail; to not be completed.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "6aa15657bbe5": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Faulty inputs lead to faulty results. It is known as _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "6ae798b3fdfc": {
@@ -8199,6 +8316,15 @@
       "skipped": 0,
       "wrong": 1
     },
+    "86ffe371b3a3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "The primary aim of computer process is to convert the data into ______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "8701e750f813": {
       "asked": 1,
       "correct": 0,
@@ -9018,6 +9144,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "9266c298ad81": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "The refresh rate of monitor is measured in _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "92ab10e5d730": {
       "asked": 1,
       "correct": 0,
@@ -9702,6 +9837,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "9c7e962103d7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Which of the following input device is used in Banks to read magnetised characte",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "9c8de681fdb1": {
       "asked": 1,
       "correct": 0,
@@ -9736,6 +9880,15 @@
       "q": "An insult disguised in the form of a compliment.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "9cc3d4c5fc81": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Which analyses and executes the source code in line-by-line manner, without look",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "9cdc649596e7": {
@@ -9907,6 +10060,15 @@
       "q": "An instruction that is added later to a will, usually to change a part of it",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "9f2b7764f654": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Technique to implement virtual memory where memory is divided into units of fixe",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "9f5886db6020": {
@@ -12060,6 +12222,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "c0e22b300752": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Adware is some times called ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "c1151a0efdbc": {
       "asked": 1,
       "correct": 0,
@@ -14155,6 +14326,15 @@
       "q": "So small or unimportant as to be not worth considering",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "e9099d7b8b4d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-09T14:30:00Z",
+      "q": "Which of the following is/are example(s) of Word Processors?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "e91279c649dc": {

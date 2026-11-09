@@ -181,6 +181,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-09T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-09T20:16:39Z",
+    "questions": [
+      {
+        "id": "3ef09e4ea536",
+        "q": "The wheel located between the two standard buttons on a mous"
+      },
+      {
+        "id": "5f7068358585",
+        "q": "The OCR recognises the _______ of the characters with the he"
+      },
+      {
+        "id": "4495916385f7",
+        "q": "The load instruction is mostly used to designate a transfer "
+      },
+      {
+        "id": "86ffe371b3a3",
+        "q": "The primary aim of computer process is to convert the data i"
+      },
+      {
+        "id": "9f2b7764f654",
+        "q": "Technique to implement virtual memory where memory is divide"
+      },
+      {
+        "id": "1f01eb71b13f",
+        "q": "__________ transmits one bit of data through a single wire."
+      },
+      {
+        "id": "1c30dfe5028a",
+        "q": "Thermal transfer printer can be divided into ______ types."
+      },
+      {
+        "id": "4a30118c759d",
+        "q": "Which addressing mode is most suitable to change the normal "
+      },
+      {
+        "id": "39e8613b0cce",
+        "q": "Which of the following is non-emissive display?"
+      },
+      {
+        "id": "61d2825df18b",
+        "q": "A thin plate or board that contains electronic components is"
+      },
+      {
+        "id": "3d3a922814e6",
+        "q": "An interface that provides I/O transfer of data directly to "
+      },
+      {
+        "id": "c0e22b300752",
+        "q": "Adware is some times called ________"
+      },
+      {
+        "id": "1f95b24f672d",
+        "q": "Which of the following is/are example(s) of Spreadsheets?"
+      },
+      {
+        "id": "9266c298ad81",
+        "q": "The refresh rate of monitor is measured in _______"
+      },
+      {
+        "id": "9c7e962103d7",
+        "q": "Which of the following input device is used in Banks to read"
+      },
+      {
+        "id": "5b318acc0272",
+        "q": "Which of the following is used at Point of Sales to input pr"
+      },
+      {
+        "id": "e9099d7b8b4d",
+        "q": "Which of the following is/are example(s) of Word Processors?"
+      },
+      {
+        "id": "6aa15657bbe5",
+        "q": "Faulty inputs lead to faulty results. It is known as _______"
+      },
+      {
+        "id": "9cc3d4c5fc81",
+        "q": "Which analyses and executes the source code in line-by-line "
+      },
+      {
+        "id": "683487f9b57e",
+        "q": "A ___________ is used to create a digital representation of "
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2576,408 +2664,6 @@
   "One‑Word Substitutions_ows@2026-11-05T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-05T11:03:10Z",
-    "questions": [
-      {
-        "id": "09c48097cacc",
-        "q": "Beginning to develop or exist"
-      },
-      {
-        "id": "a49a259264b7",
-        "q": "Feelings that someone or something gives you"
-      },
-      {
-        "id": "eeee9b57a829",
-        "q": "Postponing or remitting punishment"
-      },
-      {
-        "id": "5fdefdda5e05",
-        "q": "People in the future"
-      },
-      {
-        "id": "867f6ca49c19",
-        "q": "A self-governing country or region"
-      },
-      {
-        "id": "f9cfcca227c3",
-        "q": "One for whom money is the most important thing"
-      },
-      {
-        "id": "7d110c16faa3",
-        "q": "Killing of birds"
-      },
-      {
-        "id": "209dea947467",
-        "q": "Heavy automatic guns that fire shells from an aircraft or ta"
-      },
-      {
-        "id": "7557ceb026f3",
-        "q": "An angry woman who often complains about and criticises othe"
-      },
-      {
-        "id": "1c98642814b6",
-        "q": "Funny plays or movies about ridiculous situations"
-      },
-      {
-        "id": "f476f0654195",
-        "q": "A person who works against his country"
-      },
-      {
-        "id": "8ec126b6febf",
-        "q": "Made to look like an exact copy of something in order to tri"
-      },
-      {
-        "id": "0585eb4b9263",
-        "q": "To shorten a piece of writing without losing the sense"
-      },
-      {
-        "id": "a0be1949c15a",
-        "q": "Books, articles, etc., that discuss a subject carefully and "
-      },
-      {
-        "id": "29ffb163f7a4",
-        "q": "A simultaneous discharge of bullets, arrows, or other missil"
-      },
-      {
-        "id": "b7baebb57a24",
-        "q": "Subject (someone) to a continuous flow of questions, critici"
-      },
-      {
-        "id": "4a1567d9f072",
-        "q": "A back in which the spine is curved abnormally; a person wit"
-      },
-      {
-        "id": "df262a1fdf39",
-        "q": "Give and receive mutually"
-      },
-      {
-        "id": "2bfef8813860",
-        "q": "Someone not fit to be chosen"
-      },
-      {
-        "id": "bebb0597a169",
-        "q": "Genuine, real or legal; not false"
-      },
-      {
-        "id": "ad9ec7e38253",
-        "q": "Reasons that you give to hide your real reason for doing som"
-      },
-      {
-        "id": "586d6ce35044",
-        "q": "Condition in which someone is not able to think normally bec"
-      },
-      {
-        "id": "79e6ef62c592",
-        "q": "Certain to die"
-      },
-      {
-        "id": "19954c9f4226",
-        "q": "A person or thing that came before another in a job, positio"
-      },
-      {
-        "id": "96d7d62527d2",
-        "q": "Extreme self-confidence or audacity (usually used approvingl"
-      },
-      {
-        "id": "bf435726e881",
-        "q": "An activity that more and more people are becoming involved "
-      },
-      {
-        "id": "11188098b52c",
-        "q": "Dogmatic in one's opinions"
-      },
-      {
-        "id": "70d2825b31f7",
-        "q": "Used in reference to luxurious accommodations"
-      },
-      {
-        "id": "480cf66285b5",
-        "q": "A perception without objective reality"
-      },
-      {
-        "id": "2eedb3e21845",
-        "q": "Make pale by excluding light"
-      },
-      {
-        "id": "47078c3047c8",
-        "q": "Stick with a thick end used in a mortar for pounding"
-      },
-      {
-        "id": "a07dfdc09eb9",
-        "q": "A scolding, nagging, bad-tempered woman"
-      },
-      {
-        "id": "c95a5b9680f0",
-        "q": "Morbid compulsion to steal books"
-      },
-      {
-        "id": "7e216215761f",
-        "q": "Rules about the proper and polite way to communicate with ot"
-      },
-      {
-        "id": "7b094039be21",
-        "q": "A person who loves eating and often eats too much"
-      },
-      {
-        "id": "cb2f8931f403",
-        "q": "One who hates reason, argument, or enlightenment"
-      },
-      {
-        "id": "fdc37202446b",
-        "q": "Made up of different things"
-      },
-      {
-        "id": "f616a761f994",
-        "q": "The last day, hour, or minute by which something will be acc"
-      },
-      {
-        "id": "c815a1cb11d5",
-        "q": "Persons or things that do not go or move as quickly as other"
-      },
-      {
-        "id": "222b45dcfbfb",
-        "q": "Study of celestial bodies"
-      },
-      {
-        "id": "5cbb4679b7b5",
-        "q": "Light that is placed somewhere to guide vehicles and warn th"
-      },
-      {
-        "id": "ece45ddde9f7",
-        "q": "Famous persons, especially in entertainment or sport"
-      },
-      {
-        "id": "545f02eceb42",
-        "q": "An act of going or travelling to a place along a way that is"
-      },
-      {
-        "id": "e3b726d0f09a",
-        "q": "That can be felt or touched"
-      },
-      {
-        "id": "fbbf3dc5c285",
-        "q": "Lots of energy and style"
-      },
-      {
-        "id": "95699239d90e",
-        "q": "Consisting of many things or parts"
-      },
-      {
-        "id": "64d2e8f1848c",
-        "q": "An act of ending the employment of a worker or group of work"
-      },
-      {
-        "id": "4cc43592cf4a",
-        "q": "Honest and direct"
-      },
-      {
-        "id": "b4950181e594",
-        "q": "Searching through waste, junk, etc., for something that can "
-      },
-      {
-        "id": "4f001191d93c",
-        "q": "One who runs away from justice"
-      },
-      {
-        "id": "c6d56a200e4e",
-        "q": "A group of followers hired to applaud at a performance"
-      },
-      {
-        "id": "24bcfbdac162",
-        "q": "A legislative body having two chambers"
-      },
-      {
-        "id": "bf579905fbdb",
-        "q": "Difference especially between things that should be the same"
-      },
-      {
-        "id": "25b6f50b1861",
-        "q": "Major changes or a period of change that causes a lot of con"
-      },
-      {
-        "id": "1c4770bf1bb9",
-        "q": "Sexually attracted to people of the same sex"
-      },
-      {
-        "id": "4b0d799ed098",
-        "q": "Somebody that foretells the coming of something"
-      },
-      {
-        "id": "6f6754ada510",
-        "q": "To destroy completely"
-      },
-      {
-        "id": "31a4473e5f56",
-        "q": "Better than all others"
-      },
-      {
-        "id": "616cd381b67e",
-        "q": "A narrow stretch of land connecting two large bodies of land"
-      },
-      {
-        "id": "7c59bc1e0228",
-        "q": "Continuing without stopping"
-      },
-      {
-        "id": "a4dfc49984a6",
-        "q": "Complete freedom to act as one wishes"
-      },
-      {
-        "id": "71eefbded7f1",
-        "q": "The act or habit of talking in one's sleep"
-      },
-      {
-        "id": "6f608b54ea98",
-        "q": "A person who deliberately sets fire to a building"
-      },
-      {
-        "id": "4868da761afe",
-        "q": "To banish or turn out of society and fellowship"
-      },
-      {
-        "id": "f6b1c002d6f4",
-        "q": "Causing no harm"
-      },
-      {
-        "id": "316069672d90",
-        "q": "Not able to communicate with other people"
-      },
-      {
-        "id": "685077b12188",
-        "q": "Quantities of work that should have been done already, but h"
-      },
-      {
-        "id": "57cc58997659",
-        "q": "The sound of crows"
-      },
-      {
-        "id": "a24509e77d48",
-        "q": "Very determined or loyal"
-      },
-      {
-        "id": "ccd9d7bf0bf1",
-        "q": "Permanent administrative offices department"
-      },
-      {
-        "id": "8701e750f813",
-        "q": "Changing from one state or condition to another"
-      },
-      {
-        "id": "61b563f69112",
-        "q": "The act of setting free from bondage of any kind"
-      },
-      {
-        "id": "a2ed31eb7769",
-        "q": "An adversary"
-      },
-      {
-        "id": "6a2df6239764",
-        "q": "Pictures given in a book for the purpose of explaining thing"
-      },
-      {
-        "id": "fb2e8fbd9e47",
-        "q": "Extremely good and deserving to be admired and copied"
-      },
-      {
-        "id": "fc3b63419ce9",
-        "q": "An indirect inference"
-      },
-      {
-        "id": "81da50ea37fa",
-        "q": "An invigilator at a university or college examination"
-      },
-      {
-        "id": "769dd35cf16d",
-        "q": "Someone in love with himself"
-      },
-      {
-        "id": "e91279c649dc",
-        "q": "Destruction or abortion of a foetus"
-      },
-      {
-        "id": "4aa8932608eb",
-        "q": "Marks or qualities that show what something is or what it co"
-      },
-      {
-        "id": "11618a673d77",
-        "q": "Something like an opening, particularly one in the body such"
-      },
-      {
-        "id": "b62300210917",
-        "q": "An act of breaking or failing to observe a law"
-      },
-      {
-        "id": "5a421f86be31",
-        "q": "Behaviour in which somebody pretends to have moral standards"
-      },
-      {
-        "id": "dc6ba0d6e8f2",
-        "q": "Insulting remarks made in public"
-      },
-      {
-        "id": "12681d446fc9",
-        "q": "Dry, heavily eroded terrain with little vegetation"
-      },
-      {
-        "id": "7b4c92bcdd99",
-        "q": "A thing that is kept as a reminder of a person, place, or ev"
-      },
-      {
-        "id": "8fc72cc94b1d",
-        "q": "To look at someone in an angry or threatening way"
-      },
-      {
-        "id": "542afc644560",
-        "q": "Friendly remarks and jokes"
-      },
-      {
-        "id": "e77591f5386e",
-        "q": "That can burn or catches fire easily"
-      },
-      {
-        "id": "e234faa31da2",
-        "q": "The highest point"
-      },
-      {
-        "id": "9cf3c9d60adc",
-        "q": "Ways of protecting oneself against the loss of something"
-      },
-      {
-        "id": "e8dcd5416f3b",
-        "q": "So small or unimportant as to be not worth considering"
-      },
-      {
-        "id": "355639379906",
-        "q": "Having several husbands"
-      },
-      {
-        "id": "f35dcf12a3b7",
-        "q": "Feeling of not being interested in or enthusiastic"
-      },
-      {
-        "id": "524134813fb0",
-        "q": "First time an actor, musician, athlete, etc., does something"
-      },
-      {
-        "id": "7c2448ca77b7",
-        "q": "Accepting and closely following the traditional beliefs and "
-      },
-      {
-        "id": "d1d61a33c2a0",
-        "q": "The sound a bear makes"
-      },
-      {
-        "id": "ae5564686262",
-        "q": "An amount of something that is produced by a person or thing"
-      },
-      {
-        "id": "47d54c35a0e1",
-        "q": "Any drink other than water"
-      },
-      {
-        "id": "f151e160df14",
-        "q": "The study of the earth's physical features, climate and popu"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
