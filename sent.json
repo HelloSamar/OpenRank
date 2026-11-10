@@ -8,88 +8,6 @@
   "Computer Awareness_cmp@2026-11-05T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-05T18:25:16Z",
-    "questions": [
-      {
-        "id": "0e785f8a0fba",
-        "q": "____________ distributed as freeware, but it requires the us"
-      },
-      {
-        "id": "99e14df868d1",
-        "q": "__________ is a handheld electro-optical pointing device. It"
-      },
-      {
-        "id": "17c1102f26db",
-        "q": "Which involves photo scanning of the text character by chara"
-      },
-      {
-        "id": "a4a9be38e099",
-        "q": "Which of the following is clock-synchronized RAM that is use"
-      },
-      {
-        "id": "fb3e16ad2e70",
-        "q": "GIGO stands for______"
-      },
-      {
-        "id": "8a78f2c10ba7",
-        "q": "EULA is a legal agreement between a software producer and a "
-      },
-      {
-        "id": "0512c6451f50",
-        "q": "A hybrid computer is the one having combined properties of _"
-      },
-      {
-        "id": "bd1f5d5b9fb0",
-        "q": "A communication system that transfers data between the compo"
-      },
-      {
-        "id": "fe43bf3ebebf",
-        "q": "_________is a form of non-volatile storage that operates by "
-      },
-      {
-        "id": "f12250fbdbc4",
-        "q": "_________ is a data area shared by hardware devices or progr"
-      },
-      {
-        "id": "bc94136e528b",
-        "q": "Which language is directly understood by the computer withou"
-      },
-      {
-        "id": "cba9497ca77a",
-        "q": "A parallel port is most often used by ________"
-      },
-      {
-        "id": "241832a06114",
-        "q": "Which of the following bus structure is usually used to conn"
-      },
-      {
-        "id": "a2b34ed8455e",
-        "q": "A _________ helps in converting programming languages to mac"
-      },
-      {
-        "id": "3d06ab31a123",
-        "q": "Second Generation computers were based on _______"
-      },
-      {
-        "id": "6f066a4dc28b",
-        "q": "A removable magnetic disk that holds information is ________"
-      },
-      {
-        "id": "f79fa06f4040",
-        "q": "Special I/O devices such as, Joy stick, Data Glove are invol"
-      },
-      {
-        "id": "2cc5763299af",
-        "q": "Which of the following is fourth generation computer?"
-      },
-      {
-        "id": "f3019f21d04b",
-        "q": "The computer or system peripherals that receives data from p"
-      },
-      {
-        "id": "9cdc649596e7",
-        "q": "Which of the following is/are hard disk performance paramete"
-      }
-    ],
     "sent": 20,
     "skipped": 0
   },
@@ -510,408 +428,6 @@
   "Idioms_idm@2026-11-05T06:31Z": {
     "failed": 0,
     "posted_at": "2026-11-05T11:21:47Z",
-    "questions": [
-      {
-        "id": "0b82ba2a6181",
-        "q": "Spoil a plan."
-      },
-      {
-        "id": "9ab080ea0c42",
-        "q": "In debt or losing money."
-      },
-      {
-        "id": "fd60c0edb33f",
-        "q": "To distribute something; to reveal unintentionally."
-      },
-      {
-        "id": "54a8abf6aa0b",
-        "q": "To try to calm a dispute or difficult situation."
-      },
-      {
-        "id": "78724c4807ab",
-        "q": "To think in a similar way; to have the same understanding."
-      },
-      {
-        "id": "bbf6fda77798",
-        "q": "To do something innovative or pioneering."
-      },
-      {
-        "id": "8eaeef342841",
-        "q": "Preoccupied or obsessed with an idea."
-      },
-      {
-        "id": "653363dd29e4",
-        "q": "A very frank and sincere conversation."
-      },
-      {
-        "id": "f6eb6280ffbb",
-        "q": "Take advantage of an opportunity while it's available."
-      },
-      {
-        "id": "245d0603b4e1",
-        "q": "Puzzled or in a state of confusion."
-      },
-      {
-        "id": "8d90fad8fa98",
-        "q": "To shift responsibility to someone else."
-      },
-      {
-        "id": "439b28a672aa",
-        "q": "To move quickly and in a determined or threatening way towar"
-      },
-      {
-        "id": "bda613b61084",
-        "q": "Very quiet."
-      },
-      {
-        "id": "314b251b988f",
-        "q": "To gain experience in something for the first time."
-      },
-      {
-        "id": "2a8adb5b19fd",
-        "q": "Full of bruises; badly beaten."
-      },
-      {
-        "id": "77ecb91a2a9e",
-        "q": "Feeling uncomfortable or out of place."
-      },
-      {
-        "id": "00591f51cc14",
-        "q": "To suffer as a result of acting rashly."
-      },
-      {
-        "id": "ad0eee479d0b",
-        "q": "Focus closely on."
-      },
-      {
-        "id": "89dab29b8e2e",
-        "q": "A state of deep thought or daydreaming."
-      },
-      {
-        "id": "ec0daa09f579",
-        "q": "To keep something secret."
-      },
-      {
-        "id": "63eebab92cf1",
-        "q": "To be overwhelmed with work."
-      },
-      {
-        "id": "496808423498",
-        "q": "To get to the point without wasting time."
-      },
-      {
-        "id": "12b9a5e94680",
-        "q": "To have a very enjoyable time."
-      },
-      {
-        "id": "55e3cf00ecac",
-        "q": "To get married."
-      },
-      {
-        "id": "637739801594",
-        "q": "To avoid something because of nervousness or reluctance."
-      },
-      {
-        "id": "959c58932234",
-        "q": "To stop something permanently."
-      },
-      {
-        "id": "9d29dc8e2e7d",
-        "q": "Complete nonsense; something superficial or fanciful."
-      },
-      {
-        "id": "92413102dd32",
-        "q": "To turn pale; to show signs of fear or embarrassment."
-      },
-      {
-        "id": "3c040e6c12be",
-        "q": "To experience the same unpleasant treatment one has given to"
-      },
-      {
-        "id": "9862e9288807",
-        "q": "To restrict someone's freedom or power."
-      },
-      {
-        "id": "5f75bb232f28",
-        "q": "Without someone's knowledge; secretly."
-      },
-      {
-        "id": "2b0a65991365",
-        "q": "To earn great prestige or distinction."
-      },
-      {
-        "id": "e64295ddf9df",
-        "q": "To praise one's own abilities or achievements."
-      },
-      {
-        "id": "7162c0c9a5ea",
-        "q": "To fail to produce the intended effect; to be unsuccessful."
-      },
-      {
-        "id": "8418fb019f1e",
-        "q": "To receive great applause from an audience."
-      },
-      {
-        "id": "4e403a544276",
-        "q": "To be extremely angry."
-      },
-      {
-        "id": "6aff8a718afb",
-        "q": "An obvious problem that people avoid discussing."
-      },
-      {
-        "id": "2cac7d2099e6",
-        "q": "In a respectful and humble manner."
-      },
-      {
-        "id": "9ca02af3268c",
-        "q": "In trouble or in disfavour with someone."
-      },
-      {
-        "id": "c37290f59396",
-        "q": "A very busy place full of activity."
-      },
-      {
-        "id": "b328c76a0a39",
-        "q": "To be ignored; to fail to get attention."
-      },
-      {
-        "id": "0fb548bf647d",
-        "q": "Regardless of the weather conditions."
-      },
-      {
-        "id": "833a3e232dbc",
-        "q": "To become very angry."
-      },
-      {
-        "id": "67a85c077e84",
-        "q": "To go out of control; to stop working properly."
-      },
-      {
-        "id": "57d8d15fcc1a",
-        "q": "You are not good enough at something to do it professionally"
-      },
-      {
-        "id": "85f53da5bb48",
-        "q": "An extremely boring activity."
-      },
-      {
-        "id": "cdee5fcc82e1",
-        "q": "To be independent; to support oneself."
-      },
-      {
-        "id": "6d2c3c20040c",
-        "q": "To permanently damage a relationship or opportunity."
-      },
-      {
-        "id": "059ea532484b",
-        "q": "To avoid the main topic."
-      },
-      {
-        "id": "938a2b271324",
-        "q": "An extra benefit added to something already good."
-      },
-      {
-        "id": "a8c80d73dea8",
-        "q": "To pay a visit to someone."
-      },
-      {
-        "id": "0375d6e05aa4",
-        "q": "To sense weakness in an opponent and prepare to exploit it."
-      },
-      {
-        "id": "9c280fd2af0f",
-        "q": "An attempt to guess something without enough information."
-      },
-      {
-        "id": "996266e855b8",
-        "q": "A decisive or critical test of quality or value."
-      },
-      {
-        "id": "31a00c88fe6b",
-        "q": "To be someone's guest; to benefit from another's hospitality"
-      },
-      {
-        "id": "c1b9cdf38339",
-        "q": "Hope for good luck or success."
-      },
-      {
-        "id": "7a8f1228ed45",
-        "q": "To act recklessly without regard for consequences."
-      },
-      {
-        "id": "21ff92b4960d",
-        "q": "To ignore or treat someone with indifference."
-      },
-      {
-        "id": "1fbcbefadc50",
-        "q": "To stop working and finish for the day."
-      },
-      {
-        "id": "c4071c50e26f",
-        "q": "To laugh very heartily."
-      },
-      {
-        "id": "92f5744f3ba7",
-        "q": "The exact time when an event is scheduled to begin."
-      },
-      {
-        "id": "1449641df93f",
-        "q": "To oppose something strongly."
-      },
-      {
-        "id": "6ae798b3fdfc",
-        "q": "Very common and easy to find."
-      },
-      {
-        "id": "0926ea3aeb95",
-        "q": "Facing a distressing situation."
-      },
-      {
-        "id": "b0e397a7d496",
-        "q": "To be very easily frightened; extremely timid."
-      },
-      {
-        "id": "d63447795469",
-        "q": "To be much inferior to someone or something."
-      },
-      {
-        "id": "2d1132fc2391",
-        "q": "Ruin someone's plans or mood."
-      },
-      {
-        "id": "db68173970f0",
-        "q": "A period of youth, inexperience or carefree happiness."
-      },
-      {
-        "id": "8b806df742e1",
-        "q": "To avoid or give up bad company."
-      },
-      {
-        "id": "8976092fef05",
-        "q": "To accept or take on a responsibility."
-      },
-      {
-        "id": "8cc5c7f8f4f4",
-        "q": "Someone who takes a position for the sake of argument."
-      },
-      {
-        "id": "25a6db2ace08",
-        "q": "At the very last possible moment."
-      },
-      {
-        "id": "98cf3937d0ab",
-        "q": "To begin a journey; to leave."
-      },
-      {
-        "id": "6e5e42c8677c",
-        "q": "To move from a bad situation to an even worse one."
-      },
-      {
-        "id": "c2a27d6a093a",
-        "q": "To bribe someone."
-      },
-      {
-        "id": "61830e8ce17c",
-        "q": "To convey a great deal of meaning without using words."
-      },
-      {
-        "id": "88e6f0d08054",
-        "q": "Postpone something for later."
-      },
-      {
-        "id": "b4798b27f972",
-        "q": "Continuously; without a break."
-      },
-      {
-        "id": "9964c8605d12",
-        "q": "To begin working hard; to make a serious effort."
-      },
-      {
-        "id": "b86b003dbadc",
-        "q": "Someone who is competent in many things but doesn't excel in"
-      },
-      {
-        "id": "e7783cab25ef",
-        "q": "To look sad, unhappy or disappointed."
-      },
-      {
-        "id": "2330706e9814",
-        "q": "To treat people with severity and strictness."
-      },
-      {
-        "id": "a0d225fe4f92",
-        "q": "To interrupt someone; to criticise."
-      },
-      {
-        "id": "05eef38807ed",
-        "q": "Very rapidly or at a fast pace."
-      },
-      {
-        "id": "779e2d311444",
-        "q": "A difficult or awkward situation."
-      },
-      {
-        "id": "87ada0b0c250",
-        "q": "To tremble with fear."
-      },
-      {
-        "id": "beb4a7ad1127",
-        "q": "To share the cost of something equally."
-      },
-      {
-        "id": "9797ba2bdfb9",
-        "q": "To abandon someone in a difficult situation."
-      },
-      {
-        "id": "662849e6ea54",
-        "q": "To speak frankly without holding anything back."
-      },
-      {
-        "id": "ba61491c11d9",
-        "q": "To earn money in a legitimate and honest way."
-      },
-      {
-        "id": "5ac42c36569a",
-        "q": "Providing precise and detailed information."
-      },
-      {
-        "id": "2a25594c1d33",
-        "q": "To have no hesitation about something."
-      },
-      {
-        "id": "d2746988b8ef",
-        "q": "To seek only the pleasures and enjoyments of life."
-      },
-      {
-        "id": "e659454ae140",
-        "q": "In the same difficult situation as others."
-      },
-      {
-        "id": "5992f85f83c0",
-        "q": "Unexpectedly."
-      },
-      {
-        "id": "f670fc28517f",
-        "q": "A very handsome man."
-      },
-      {
-        "id": "64e980947d30",
-        "q": "The situation is becoming more complex or mysterious."
-      },
-      {
-        "id": "508270decfab",
-        "q": "Outside the limits of acceptable behaviour or standards."
-      },
-      {
-        "id": "6e03c6415d7b",
-        "q": "To act in a reckless or unreliable manner."
-      },
-      {
-        "id": "9d79a6f79dcd",
-        "q": "Strange or crazy actions that appear meaningless but in the "
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
@@ -2542,6 +2058,414 @@
       {
         "id": "07a4322cb5c5",
         "q": "A narrow failure is still a failure."
+      }
+    ],
+    "sent": 100,
+    "skipped": 0
+  },
+  "Idioms_idm@2026-11-10T06:31Z": {
+    "failed": 0,
+    "posted_at": "2026-11-10T11:07:43Z",
+    "questions": [
+      {
+        "id": "3abd981d62dc",
+        "q": "To speak very directly or frankly."
+      },
+      {
+        "id": "42417ab54bdc",
+        "q": "To listen attentively to every word spoken."
+      },
+      {
+        "id": "341022f98d80",
+        "q": "To compensate for a loss or wrongdoing."
+      },
+      {
+        "id": "083d718f105e",
+        "q": "To work cooperatively and harmoniously."
+      },
+      {
+        "id": "b366505a5851",
+        "q": "A strong instinct based on emotion rather than logic."
+      },
+      {
+        "id": "921ca0a082c6",
+        "q": "To have a great time."
+      },
+      {
+        "id": "9c40831ec33d",
+        "q": "To start an activity or process."
+      },
+      {
+        "id": "36ca77957a6e",
+        "q": "Something that gives encouragement or renewed energy."
+      },
+      {
+        "id": "98ffc4272011",
+        "q": "To recover remarkably after a disaster or destruction."
+      },
+      {
+        "id": "d0f276f72e06",
+        "q": "A great chance or opportunity."
+      },
+      {
+        "id": "180e1bcae4aa",
+        "q": "People who share the same character or interests."
+      },
+      {
+        "id": "8c330ee14576",
+        "q": "To concentrate hard in order to understand something."
+      },
+      {
+        "id": "697d6e5672ad",
+        "q": "Rare; not occurring very often."
+      },
+      {
+        "id": "f775060040ad",
+        "q": "To accept defeat or to challenge someone."
+      },
+      {
+        "id": "1301e88bdc04",
+        "q": "To make a hasty judgment without full information."
+      },
+      {
+        "id": "86564fe73747",
+        "q": "Angry and looking for a confrontation."
+      },
+      {
+        "id": "a1217f78c006",
+        "q": "A lively, energetic and dynamic person."
+      },
+      {
+        "id": "062ab45833a9",
+        "q": "To challenge somebody."
+      },
+      {
+        "id": "188926d148b5",
+        "q": "Instead of; in place of."
+      },
+      {
+        "id": "274585936e11",
+        "q": "Both people involved in a situation are equally responsible "
+      },
+      {
+        "id": "d17b84b67f49",
+        "q": "To forgive past mistakes and move on."
+      },
+      {
+        "id": "0bfa26af444f",
+        "q": "The cause of animosity or conflict."
+      },
+      {
+        "id": "2a908d8f0b6f",
+        "q": "To be kept waiting for a long time."
+      },
+      {
+        "id": "4187387e1e44",
+        "q": "To keep talking about the same topic repeatedly."
+      },
+      {
+        "id": "256bd34a9464",
+        "q": "To reach the required level or standard."
+      },
+      {
+        "id": "27fa18451dcb",
+        "q": "To panic; to lose self-control."
+      },
+      {
+        "id": "614cf694a9c2",
+        "q": "An expression used to wake someone up energetically."
+      },
+      {
+        "id": "6559a765a742",
+        "q": "To communicate ideas or feelings successfully."
+      },
+      {
+        "id": "2acb79b52e2c",
+        "q": "To complain about a loss in the past."
+      },
+      {
+        "id": "2db8e265e32e",
+        "q": "To daydream; to make plans that are unlikely to happen."
+      },
+      {
+        "id": "eeac8310a1ae",
+        "q": "To negotiate and reach a deal."
+      },
+      {
+        "id": "e610f4f82c44",
+        "q": "To regard with contempt or hatred; to despise."
+      },
+      {
+        "id": "ea3d5e2bd66d",
+        "q": "To spread very quickly."
+      },
+      {
+        "id": "9971581700c2",
+        "q": "To suffer a defeat or to die."
+      },
+      {
+        "id": "b9aa3469e6e4",
+        "q": "A matter causing disagreement or dispute."
+      },
+      {
+        "id": "102dec4c71b1",
+        "q": "On credit; without immediate payment."
+      },
+      {
+        "id": "2648c6fbd507",
+        "q": "Feeling uncomfortable or out of place in a particular situat"
+      },
+      {
+        "id": "8d24d6a4384f",
+        "q": "When you rush and don't do things carefully, you're likely t"
+      },
+      {
+        "id": "b8a433b9c13d",
+        "q": "Someone who has had a bad experience is very cautious about "
+      },
+      {
+        "id": "cb597f594c09",
+        "q": "In very good health; feeling excellent."
+      },
+      {
+        "id": "7124e00cfefb",
+        "q": "To surrender or admit defeat."
+      },
+      {
+        "id": "74e44dfe06dc",
+        "q": "Make more effort than is expected of you."
+      },
+      {
+        "id": "94cceb45d9d8",
+        "q": "To take a subordinate or secondary role."
+      },
+      {
+        "id": "9ccb88ec9e79",
+        "q": "Give a false alarm or exaggerate a situation."
+      },
+      {
+        "id": "f61243dc53d3",
+        "q": "To be absent without permission."
+      },
+      {
+        "id": "9671c27023df",
+        "q": "To try to gain more than one has already achieved, risking l"
+      },
+      {
+        "id": "81f91e59780d",
+        "q": "The feeling of success or accomplishment."
+      },
+      {
+        "id": "20c2e8c4f556",
+        "q": "Having a friendly relationship with someone."
+      },
+      {
+        "id": "ddab6f4b96da",
+        "q": "To be shocked or surprised by something."
+      },
+      {
+        "id": "11087d3efcee",
+        "q": "To prepare for a difficult or dangerous situation."
+      },
+      {
+        "id": "71b8f93d114c",
+        "q": "To benefit or suffer as a direct result of past actions."
+      },
+      {
+        "id": "6b05717a47c4",
+        "q": "A sensible middle course between two extremes."
+      },
+      {
+        "id": "309395041e18",
+        "q": "To show disapproval by leaving or not participating."
+      },
+      {
+        "id": "ef41af22593b",
+        "q": "To attract or please someone; to become interested in someon"
+      },
+      {
+        "id": "bc290f3871c4",
+        "q": "To meet someone by chance."
+      },
+      {
+        "id": "90039d14a45a",
+        "q": "An uninvited guest who attends an event without being invite"
+      },
+      {
+        "id": "754296be6b68",
+        "q": "An endless or never-finishing task."
+      },
+      {
+        "id": "ab8293b0cfba",
+        "q": "To behave as if superior to others; to act arrogantly."
+      },
+      {
+        "id": "2a5f4f9f8c7c",
+        "q": "A persistent feeling of resentment or inferiority."
+      },
+      {
+        "id": "4020cc6c6de9",
+        "q": "Advantages and disadvantages."
+      },
+      {
+        "id": "f19d13a722f5",
+        "q": "To show no surprise or emotion."
+      },
+      {
+        "id": "aeec3c73b94d",
+        "q": "In a difficult situation."
+      },
+      {
+        "id": "7c67832a7b3b",
+        "q": "A special quality or factor that sets someone or something a"
+      },
+      {
+        "id": "d7ac53245e96",
+        "q": "To seize an opportunity before it passes."
+      },
+      {
+        "id": "2a6642aeb40b",
+        "q": "To leave quietly without notice."
+      },
+      {
+        "id": "3719f9b04f6b",
+        "q": "Caused great destruction or disorder."
+      },
+      {
+        "id": "1fe6982ae543",
+        "q": "A period of misfortune or hardship."
+      },
+      {
+        "id": "07197e4b5031",
+        "q": "Die."
+      },
+      {
+        "id": "10418cb9a71e",
+        "q": "To marry someone."
+      },
+      {
+        "id": "8369cc5ff08a",
+        "q": "The full details of something; all aspects."
+      },
+      {
+        "id": "9bbbbd8948b7",
+        "q": "Tell something briefly."
+      },
+      {
+        "id": "9acf825a66d4",
+        "q": "In trouble or facing difficulties."
+      },
+      {
+        "id": "b0b48871b2ae",
+        "q": "Things are not always as attractive or valuable as they firs"
+      },
+      {
+        "id": "fcd10bcfd5ac",
+        "q": "Someone cherished above all others."
+      },
+      {
+        "id": "0814f4ca30c9",
+        "q": "To be completely and arrogantly certain."
+      },
+      {
+        "id": "40706f752045",
+        "q": "To make a special effort to do something."
+      },
+      {
+        "id": "9312f51265c6",
+        "q": "Useless; producing no results."
+      },
+      {
+        "id": "73790f4189b3",
+        "q": "In private; away from public view."
+      },
+      {
+        "id": "da9eedcfea30",
+        "q": "To use resources carefully and economically."
+      },
+      {
+        "id": "1966b70ec219",
+        "q": "To become known; to be revealed."
+      },
+      {
+        "id": "ed5cbb8e810e",
+        "q": "On the brink of; about to happen."
+      },
+      {
+        "id": "33d927d18f15",
+        "q": "Neat and clean; tidy."
+      },
+      {
+        "id": "38671801d4de",
+        "q": "Greatly confused or frightened."
+      },
+      {
+        "id": "67f2f81455cc",
+        "q": "To release something that was previously under control."
+      },
+      {
+        "id": "ac89b920be13",
+        "q": "To become very frightened."
+      },
+      {
+        "id": "a0439ca6cdd0",
+        "q": "Honest and sincere."
+      },
+      {
+        "id": "4dd536866237",
+        "q": "A memorable or important day."
+      },
+      {
+        "id": "9f4caff26301",
+        "q": "To react very angrily to something someone says."
+      },
+      {
+        "id": "ea73db3eca68",
+        "q": "Start studying seriously."
+      },
+      {
+        "id": "aaf6c2b15b91",
+        "q": "To take a final decision."
+      },
+      {
+        "id": "5342e77f8496",
+        "q": "To appear; to arrive."
+      },
+      {
+        "id": "6a16ca562f12",
+        "q": "On the verge or point of something."
+      },
+      {
+        "id": "68cac28c829e",
+        "q": "To think deeply or ponder over something."
+      },
+      {
+        "id": "863750115aec",
+        "q": "Unwilling to change old habits, beliefs or practices."
+      },
+      {
+        "id": "fc696dc899ed",
+        "q": "To attack unfairly or in an unsportsmanlike way."
+      },
+      {
+        "id": "8c01633fe793",
+        "q": "To change one's behavior for the better."
+      },
+      {
+        "id": "e27721410a79",
+        "q": "Feeling cheerless and depressed."
+      },
+      {
+        "id": "69fcbd0e2132",
+        "q": "To be back to where one started with no progress made."
+      },
+      {
+        "id": "3ffc8cf69018",
+        "q": "To suddenly become very angry."
+      },
+      {
+        "id": "905e844c310a",
+        "q": "Feeling slightly unwell or upset."
       }
     ],
     "sent": 100,
@@ -4294,6 +4218,414 @@
       {
         "id": "2f4d2ea0aacb",
         "q": "Easily annoyed or angered and likely to argue"
+      }
+    ],
+    "sent": 100,
+    "skipped": 0
+  },
+  "One‑Word Substitutions_ows@2026-11-10T06:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-10T10:49:31Z",
+    "questions": [
+      {
+        "id": "2aabb3501ace",
+        "q": "A person who cannot read or write"
+      },
+      {
+        "id": "c3b18b66661e",
+        "q": "The sound of pigs"
+      },
+      {
+        "id": "7d8fc35405f1",
+        "q": "A confused or messy condition"
+      },
+      {
+        "id": "3fc6b756616e",
+        "q": "A young child who is just learning to walk"
+      },
+      {
+        "id": "f73c98af7ddc",
+        "q": "Mixed up or distorted so as to be unclear"
+      },
+      {
+        "id": "9a153b26a5f3",
+        "q": "Happening or popular at a particular time"
+      },
+      {
+        "id": "98672fabd48a",
+        "q": "Relationship between father and child that continues in a fa"
+      },
+      {
+        "id": "a614ae2384fa",
+        "q": "Bending down or over; doing something that is not honest, fa"
+      },
+      {
+        "id": "121649d26104",
+        "q": "A poem in short stanzas narrating a popular story"
+      },
+      {
+        "id": "f1b121e370df",
+        "q": "Business of making fashionable and expensive clothes for wom"
+      },
+      {
+        "id": "ba6018c96815",
+        "q": "Study or practice of flying aeroplanes"
+      },
+      {
+        "id": "6b4cc768034c",
+        "q": "Excessive official rules and formalities"
+      },
+      {
+        "id": "8c17c7b4c76b",
+        "q": "A room in a public building where outdoor clothes or luggage"
+      },
+      {
+        "id": "2cad5f45ddfd",
+        "q": "To officially take something away from somebody"
+      },
+      {
+        "id": "99f50c3ce166",
+        "q": "One who can think about the future with imagination and wisd"
+      },
+      {
+        "id": "1dad0db2e57e",
+        "q": "Anger caused by something that is unfair or wrong"
+      },
+      {
+        "id": "b59cdb19b709",
+        "q": "A person who works in a bar, serving drinks"
+      },
+      {
+        "id": "4e6a74b20ee3",
+        "q": "Informal, less grammatically rigid language"
+      },
+      {
+        "id": "4ba137dc2298",
+        "q": "A military or political group that rules a country after tak"
+      },
+      {
+        "id": "3e3fea65fc6c",
+        "q": "The thing that is added or attached to something larger or m"
+      },
+      {
+        "id": "d5dc566587a2",
+        "q": "An unexpected piece of good fortune"
+      },
+      {
+        "id": "795118bacf06",
+        "q": "People employed in an organisation or the armed forces"
+      },
+      {
+        "id": "e1db5e6f33cd",
+        "q": "Science of the constitution of the whole universe"
+      },
+      {
+        "id": "24e34ce593ab",
+        "q": "A transcendent state in which there is neither suffering, de"
+      },
+      {
+        "id": "e92dfeb83fe9",
+        "q": "Lasting for a very short time"
+      },
+      {
+        "id": "fa19c51c7758",
+        "q": "Mutual trust and friendship among people who spend a lot of "
+      },
+      {
+        "id": "4815c3591ff8",
+        "q": "Something that is hidden"
+      },
+      {
+        "id": "2541f7e6b705",
+        "q": "Regard with great respect"
+      },
+      {
+        "id": "e75b6035a0fa",
+        "q": "The sound of mosquitoes"
+      },
+      {
+        "id": "ebb0f9e4fa41",
+        "q": "A new word coined by an author"
+      },
+      {
+        "id": "04a1cb70a5f0",
+        "q": "Long poems that tell the story of a hero's adventures"
+      },
+      {
+        "id": "f64864a2f0b0",
+        "q": "The thing added to something else as a supplementary rather "
+      },
+      {
+        "id": "c6aeeca475cd",
+        "q": "Full and wide view of something"
+      },
+      {
+        "id": "45d98e1af1bf",
+        "q": "Restore something to better condition"
+      },
+      {
+        "id": "177372be107d",
+        "q": "A loud, confusing mixture of noises that lasts for a long ti"
+      },
+      {
+        "id": "96209139c159",
+        "q": "Having or showing a desire to hurt someone who has hurt or c"
+      },
+      {
+        "id": "0880761203a7",
+        "q": "The killing of a whole race"
+      },
+      {
+        "id": "e50bdbf205ef",
+        "q": "Belonging to the middle class"
+      },
+      {
+        "id": "4b4973acfedd",
+        "q": "Developing friendlier relations between countries or groups "
+      },
+      {
+        "id": "87cfdec72ae1",
+        "q": "Causing annoyance and resentment"
+      },
+      {
+        "id": "e6f83a06a4aa",
+        "q": "A person who gains pleasure from watching others in their pr"
+      },
+      {
+        "id": "6b61e99aaafc",
+        "q": "An area of sea water that is separated from the ocean by a r"
+      },
+      {
+        "id": "a3a9800e0680",
+        "q": "A young person who is unusually talented in some way"
+      },
+      {
+        "id": "15a4e58a890b",
+        "q": "Asking for or demanding and taking (something) for one's use"
+      },
+      {
+        "id": "b1e5d2235692",
+        "q": "A system of government by a king or queen"
+      },
+      {
+        "id": "20bbdc523b94",
+        "q": "Be deprived of a property or a right"
+      },
+      {
+        "id": "befbec04cc06",
+        "q": "Elaborate or glib speeches or stories, typically those used "
+      },
+      {
+        "id": "6e3ec52c7a9d",
+        "q": "The main body of an aircraft"
+      },
+      {
+        "id": "b06eb7715bc8",
+        "q": "An apparatus for reducing or increasing the voltage of an al"
+      },
+      {
+        "id": "2c28622e0f14",
+        "q": "Used to express excitement or joy"
+      },
+      {
+        "id": "10041a144129",
+        "q": "A person who advocates complete political or social change"
+      },
+      {
+        "id": "a038b2f9dc21",
+        "q": "Wild and noisy disorder"
+      },
+      {
+        "id": "eb86ee357502",
+        "q": "The condition of being unable to sleep over a period of time"
+      },
+      {
+        "id": "a1edfd623c04",
+        "q": "Persons or things that are the direct opposite of someone or"
+      },
+      {
+        "id": "9d50c3ffa308",
+        "q": "Ending an organisation or group (such as a club)"
+      },
+      {
+        "id": "a70c9ab68fc5",
+        "q": "Feeling nervous because the ending is not known until the fi"
+      },
+      {
+        "id": "73313612c63e",
+        "q": "Describing (someone or something) as unimportant, weak, bad,"
+      },
+      {
+        "id": "2fe406c9e133",
+        "q": "Dry weather with no rainfall"
+      },
+      {
+        "id": "8be866f0c03a",
+        "q": "An optical device for projecting various celestial images an"
+      },
+      {
+        "id": "1958c16f9817",
+        "q": "To develop gradually"
+      },
+      {
+        "id": "f54b4ff51633",
+        "q": "The date on which an event happened in some previous year"
+      },
+      {
+        "id": "ff89e5e69600",
+        "q": "Objects, activities, or ideas that are used as symbols of so"
+      },
+      {
+        "id": "114c68307fa9",
+        "q": "An act of printing a statement about somebody that is not tr"
+      },
+      {
+        "id": "a668ed8dd9dc",
+        "q": "An entrance hall in a building used by the public, especiall"
+      },
+      {
+        "id": "8229bc58d7eb",
+        "q": "One who leads an austere life"
+      },
+      {
+        "id": "0bcb73492fb6",
+        "q": "To deny that you know about or are involved in (something)"
+      },
+      {
+        "id": "751e2c10cdd3",
+        "q": "The first design of something from which other forms are cop"
+      },
+      {
+        "id": "018cc418300d",
+        "q": "Not very easy to see or notice"
+      },
+      {
+        "id": "b1ee1beeaec7",
+        "q": "An urgent need or demand"
+      },
+      {
+        "id": "dab7764f0eaa",
+        "q": "A complex or constricting situation; a network"
+      },
+      {
+        "id": "05d86938400e",
+        "q": "The branch of physics concerned with the properties of sound"
+      },
+      {
+        "id": "341a3ea193e9",
+        "q": "A trick or device intended to attract attention, publicity, "
+      },
+      {
+        "id": "e48b868361d9",
+        "q": "Persons who are kept in a prison or mental hospital"
+      },
+      {
+        "id": "2407512b00df",
+        "q": "The killing of a father"
+      },
+      {
+        "id": "b8741d69a0ae",
+        "q": "Use of machines to do work that was previously done by peopl"
+      },
+      {
+        "id": "5aed2c0bf31f",
+        "q": "An official pardon"
+      },
+      {
+        "id": "c5c213c29647",
+        "q": "A company or person who makes or sells sweets or chocolate"
+      },
+      {
+        "id": "053e6c9e13d0",
+        "q": "An instrument for measuring temperature"
+      },
+      {
+        "id": "b4b9289220d0",
+        "q": "Extra vote given by a chairperson to decide an issue when th"
+      },
+      {
+        "id": "997fa9cfa843",
+        "q": "A strong and fast-moving stream of water or other liquid"
+      },
+      {
+        "id": "6b24b3445b63",
+        "q": "Related to the moon"
+      },
+      {
+        "id": "49f6db8f4599",
+        "q": "One who intervenes between two or more parties to settle a d"
+      },
+      {
+        "id": "38a55fbedd59",
+        "q": "An act or means of sealing off a place to prevent goods or p"
+      },
+      {
+        "id": "0536c015554c",
+        "q": "Having an affinity for colour; readily absorbing colour or s"
+      },
+      {
+        "id": "535f14e956ec",
+        "q": "To give (something, such as power, control, or possession) t"
+      },
+      {
+        "id": "4a49f2e22f95",
+        "q": "Ways of life, an attitude, an idea, etc. that has become ver"
+      },
+      {
+        "id": "b9b96dddc1b9",
+        "q": "Indirect and usually bad results of an action or event that "
+      },
+      {
+        "id": "5fb76a4269d8",
+        "q": "The treatment to improve the appearance and health of the fe"
+      },
+      {
+        "id": "dab1c292a873",
+        "q": "Prohibited by law or treaty from being imported or exported"
+      },
+      {
+        "id": "a7c5538d96ec",
+        "q": "Satisfied, with no desire to change or improve"
+      },
+      {
+        "id": "615ebebd7c91",
+        "q": "A series of stars"
+      },
+      {
+        "id": "7013ed65c994",
+        "q": "Used to express excitement when a discovery has been made"
+      },
+      {
+        "id": "dafa8b86f532",
+        "q": "Noisy and overexcited reactions or responses to something"
+      },
+      {
+        "id": "f33c724f32da",
+        "q": "Valuable stolen goods, especially those seized in war"
+      },
+      {
+        "id": "8e43daec90d0",
+        "q": "A person who never takes alcoholic drinks"
+      },
+      {
+        "id": "1abc3842efe8",
+        "q": "The sound of geese"
+      },
+      {
+        "id": "623a82a56e8e",
+        "q": "A body of a human that has been preserved by treating it wit"
+      },
+      {
+        "id": "a829a3ac98d7",
+        "q": "Moving quickly to one side in order to avoid being hit by (s"
+      },
+      {
+        "id": "79235a1e4529",
+        "q": "Lack of civic mindedness or patriotism"
+      },
+      {
+        "id": "55b252779c4f",
+        "q": "To come to an end"
       }
     ],
     "sent": 100,
