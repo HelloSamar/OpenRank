@@ -369,6 +369,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-10T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-10T18:16:09Z",
+    "questions": [
+      {
+        "id": "16a060703fdb",
+        "q": "Drops of ___ shone on the grass."
+      },
+      {
+        "id": "be3d287f5b7b",
+        "q": "I ___ cockroaches."
+      },
+      {
+        "id": "a152a63f8699",
+        "q": "The grocer ___ the rice carefully."
+      },
+      {
+        "id": "c9354465f58d",
+        "q": "I cannot ___ this heat any longer."
+      },
+      {
+        "id": "d75da7627ef1",
+        "q": "A rat made a ___ in the wall."
+      },
+      {
+        "id": "20eee9f74051",
+        "q": "The actor wore a white ___ around his neck."
+      },
+      {
+        "id": "f964e8effc87",
+        "q": "The lion pounced on its ___."
+      },
+      {
+        "id": "7243a0259344",
+        "q": "His shirt is too ___ for him."
+      },
+      {
+        "id": "e0914fa93c1f",
+        "q": "The ___ of a baby brings joy to the family."
+      },
+      {
+        "id": "0a9045ae08bb",
+        "q": "The ___ of the sun warmed the room."
+      },
+      {
+        "id": "e37012a31c38",
+        "q": "The bell has ___ twice."
+      },
+      {
+        "id": "f390a9814347",
+        "q": "The broken car was ___ to the garage."
+      },
+      {
+        "id": "382d629e0b0c",
+        "q": "The poor ___ had no home."
+      },
+      {
+        "id": "95dc6dbd29cd",
+        "q": "I ___ a strange noise last night."
+      },
+      {
+        "id": "1c24ee04e0ce",
+        "q": "The sun ___ at six o'clock."
+      },
+      {
+        "id": "fe5427fe8c20",
+        "q": "Farmers ___ wheat in winter."
+      },
+      {
+        "id": "39edc08fb4cc",
+        "q": "She wore a ruby ___ on her ring."
+      },
+      {
+        "id": "c0de7ec7e2e2",
+        "q": "The court granted him ___ on a surety bond."
+      },
+      {
+        "id": "6d8c8403f2a8",
+        "q": "We walked along the ___ at the seaside."
+      },
+      {
+        "id": "4c9c14bdf6df",
+        "q": "They ___ the boat across the lake."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2594,408 +2682,6 @@
   "One‑Word Substitutions_ows@2026-11-06T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-06T11:56:39Z",
-    "questions": [
-      {
-        "id": "a1ee0a58c688",
-        "q": "Covered with a material or substance in order to stop heat o"
-      },
-      {
-        "id": "23f643ba18bf",
-        "q": "Governments formed by two or more political parties working "
-      },
-      {
-        "id": "2206abb89626",
-        "q": "Very ancient"
-      },
-      {
-        "id": "5cbe4b5dcc9d",
-        "q": "The two hundredth anniversary of a significant event"
-      },
-      {
-        "id": "8f789f77be63",
-        "q": "Acceptable according to the law, fair or reasonable"
-      },
-      {
-        "id": "de0184582ccc",
-        "q": "One who is much concerned about details and accuracy"
-      },
-      {
-        "id": "35f089d32f85",
-        "q": "Belonging to the basic nature of someone or something"
-      },
-      {
-        "id": "c3aca5486e32",
-        "q": "Using or containing more words than are needed"
-      },
-      {
-        "id": "c3cb881cd693",
-        "q": "The state of being in short supply"
-      },
-      {
-        "id": "9de06d7dcf8e",
-        "q": "Deep sorrow or regret for one's sins or wrongdoing"
-      },
-      {
-        "id": "7f9387d1864a",
-        "q": "Something that serves as a reminder"
-      },
-      {
-        "id": "776cd2ecc345",
-        "q": "Travelling from place to place, especially to find work"
-      },
-      {
-        "id": "650491f6cfd1",
-        "q": "Beginning to exist and evolve"
-      },
-      {
-        "id": "07f4fa9e1979",
-        "q": "The most important reason or purpose for someone or somethin"
-      },
-      {
-        "id": "65eec79a3c63",
-        "q": "Bringing about a gentle and painless death for someone with "
-      },
-      {
-        "id": "dca2507835fe",
-        "q": "A critical judge of any art and craft"
-      },
-      {
-        "id": "1dafda9dbbec",
-        "q": "Not intended or planned"
-      },
-      {
-        "id": "34557addca07",
-        "q": "Two children born at the same birth"
-      },
-      {
-        "id": "7c39b373b137",
-        "q": "Impossible to harm, damage, or defeat"
-      },
-      {
-        "id": "031e30b698d9",
-        "q": "A person without a settled home or regular work who wanders "
-      },
-      {
-        "id": "25b194fe5026",
-        "q": "The time that something of quality was produced"
-      },
-      {
-        "id": "22b67dfcaa06",
-        "q": "To become less valuable over a period of time"
-      },
-      {
-        "id": "111cb78795d6",
-        "q": "Effective from a particular date in the past"
-      },
-      {
-        "id": "cdf13babd987",
-        "q": "Looking at someone in an unpleasantly sexual way"
-      },
-      {
-        "id": "c7dec6883527",
-        "q": "A government official who represents his or her country in a"
-      },
-      {
-        "id": "26c4f479c41d",
-        "q": "One who studies the elections and trends in voting"
-      },
-      {
-        "id": "eb8c86f60495",
-        "q": "A Christian community of nuns living together under monastic"
-      },
-      {
-        "id": "39577a34eb05",
-        "q": "Large parties or celebrations"
-      },
-      {
-        "id": "8fc2e2394c22",
-        "q": "The forming of a theory or conjecture without firm evidence"
-      },
-      {
-        "id": "e725551b02d6",
-        "q": "Conferred as an honour"
-      },
-      {
-        "id": "2f1d7dea8ed0",
-        "q": "Brief and direct in a way that may seem rude or unfriendly"
-      },
-      {
-        "id": "312e8897b9cd",
-        "q": "Feeling or showing a lack of courage or confidence"
-      },
-      {
-        "id": "c1195da6f37f",
-        "q": "People who are famous, wealthy, and attractive"
-      },
-      {
-        "id": "91a2d0adef73",
-        "q": "Climb or move with difficulty or a lot of effort, using one'"
-      },
-      {
-        "id": "0df3680557db",
-        "q": "Lack of respect or dislike for someone or something"
-      },
-      {
-        "id": "b91dc61c6812",
-        "q": "Someone who leaves one country to settle in another"
-      },
-      {
-        "id": "525b740cc6a6",
-        "q": "Someone who violates a law or command"
-      },
-      {
-        "id": "d48b784788ea",
-        "q": "A situation in which many people leave a place at the same t"
-      },
-      {
-        "id": "e2cbb6c23a4f",
-        "q": "One who believes in the presence of god"
-      },
-      {
-        "id": "111bdc41cca1",
-        "q": "To cross streets on foot carelessly"
-      },
-      {
-        "id": "484f28a94b88",
-        "q": "Care or maintenance of buildings, equipment, etc"
-      },
-      {
-        "id": "1267538e7dae",
-        "q": "A group of lions"
-      },
-      {
-        "id": "9c4b9e695d88",
-        "q": "Power of reading the thoughts of others"
-      },
-      {
-        "id": "748524324681",
-        "q": "Suggesting that something unpleasant is likely to happen"
-      },
-      {
-        "id": "362a41d7a417",
-        "q": "A person who is examined"
-      },
-      {
-        "id": "762967bf4d22",
-        "q": "That will be successful"
-      },
-      {
-        "id": "f50f6b2e212f",
-        "q": "To give up one's throne"
-      },
-      {
-        "id": "231a2c92ff4a",
-        "q": "Decayed with usually a very bad or disgusting smell"
-      },
-      {
-        "id": "0ccf36e663c0",
-        "q": "Performing adroitly and without effort"
-      },
-      {
-        "id": "c4060df0992f",
-        "q": "A young woman who is not married"
-      },
-      {
-        "id": "086c59b19a0c",
-        "q": "One who helps people by giving them money or other aid"
-      },
-      {
-        "id": "ffa51d06a055",
-        "q": "An act that is part of a usually religious ceremony"
-      },
-      {
-        "id": "d8d384f5ac19",
-        "q": "A person who is blindly devoted to an idea displaying aggres"
-      },
-      {
-        "id": "a2a1fabe0940",
-        "q": "Lists of the foods that may be ordered at a restaurant"
-      },
-      {
-        "id": "ffd2e3c8ec5c",
-        "q": "The loudest point of a period of continuous noise"
-      },
-      {
-        "id": "4f669d534849",
-        "q": "A person who loves food and finds pleasure in eating and dri"
-      },
-      {
-        "id": "00201b0d8e8e",
-        "q": "Relating to soldiers or war"
-      },
-      {
-        "id": "0cc536bd3088",
-        "q": "Government by the wealthy"
-      },
-      {
-        "id": "6840ebe8137f",
-        "q": "A person who introduces the performers or contestants in a v"
-      },
-      {
-        "id": "39eae63b5add",
-        "q": "Groups of people or businesses that work together"
-      },
-      {
-        "id": "6f36cf129f63",
-        "q": "The statistical study of populations"
-      },
-      {
-        "id": "98ccc11bd4c9",
-        "q": "Beliefs that particular events happen in a way that cannot b"
-      },
-      {
-        "id": "908ebb9b3784",
-        "q": "Border or line that separates two things, such as types of w"
-      },
-      {
-        "id": "65d614bf7a55",
-        "q": "Anything tending to move away from centre"
-      },
-      {
-        "id": "108fdcee8c5d",
-        "q": "Study of the relation between organisms and their environmen"
-      },
-      {
-        "id": "fd5dbe6aa964",
-        "q": "Newspapers that print a lot of shocking stories about people"
-      },
-      {
-        "id": "ce94c68b15f8",
-        "q": "A harmless inactive substance given like a real treatment"
-      },
-      {
-        "id": "1944e2286908",
-        "q": "Fixed sum of money paid to someone each year, typically for "
-      },
-      {
-        "id": "e76405108e25",
-        "q": "Difficult to handle, control, or deal with because of being "
-      },
-      {
-        "id": "33b72502735e",
-        "q": "A substance used for killing pests"
-      },
-      {
-        "id": "986b814e6edc",
-        "q": "Close-knit group of interrelated families, large family, or "
-      },
-      {
-        "id": "4dc2b2564fb2",
-        "q": "Very complicated and difficult to understand"
-      },
-      {
-        "id": "1f260a3ca632",
-        "q": "Parts of the earth's surface that are directly above the pla"
-      },
-      {
-        "id": "9469b894e5d2",
-        "q": "Based on random choices or personal whims, rather than any r"
-      },
-      {
-        "id": "3f2512360f61",
-        "q": "One who studies god and religion"
-      },
-      {
-        "id": "46cb434b65ce",
-        "q": "Continuous rattling sound as of hard objects falling or stri"
-      },
-      {
-        "id": "195bea364f79",
-        "q": "The quality of being particularly noticeable"
-      },
-      {
-        "id": "2861da984e6a",
-        "q": "End or failure of an institution, an idea, a company"
-      },
-      {
-        "id": "8790e4b31c9a",
-        "q": "Consisting of things or people that are all the same or all "
-      },
-      {
-        "id": "32284438e047",
-        "q": "Having too much pride in yourself and what you do"
-      },
-      {
-        "id": "538bc78a27fb",
-        "q": "An act of refusing to obey the orders of somebody in authori"
-      },
-      {
-        "id": "c84f04c198a8",
-        "q": "Regard something as being due to a cause"
-      },
-      {
-        "id": "5671e6cee586",
-        "q": "A person who strongly believes that people should have the f"
-      },
-      {
-        "id": "aeb00879f3de",
-        "q": "A temporary police force"
-      },
-      {
-        "id": "9121a54a24a4",
-        "q": "Made to be useful rather than to be decorative or comfortabl"
-      },
-      {
-        "id": "4e56714f079a",
-        "q": "Long term security yielding a fixed rate of debenture intere"
-      },
-      {
-        "id": "4a5445addb34",
-        "q": "Having no useful purpose"
-      },
-      {
-        "id": "d37f2f3f26fc",
-        "q": "Building or chamber above or below the ground in which a dea"
-      },
-      {
-        "id": "7a667c09a881",
-        "q": "Done or given because one wants to and not because one is fo"
-      },
-      {
-        "id": "a3c88d31be3a",
-        "q": "The philosophical study of moral values and rules"
-      },
-      {
-        "id": "3d666f599ad6",
-        "q": "Government by two agencies"
-      },
-      {
-        "id": "7341527cf616",
-        "q": "A person's last performance"
-      },
-      {
-        "id": "3936500f325b",
-        "q": "One who values practicality"
-      },
-      {
-        "id": "f1d19251739c",
-        "q": "Feelings of guilt or regret"
-      },
-      {
-        "id": "f55c91733943",
-        "q": "Covered with decoration"
-      },
-      {
-        "id": "1f4b81e67409",
-        "q": "Money that is owed and should have been paid earlier"
-      },
-      {
-        "id": "1f2fc99a1d61",
-        "q": "The study of and classification of sounds"
-      },
-      {
-        "id": "6b7040e9a439",
-        "q": "Not giving enough thought to other people's feelings or need"
-      },
-      {
-        "id": "7510aa145aee",
-        "q": "Art of designing or writing on wax"
-      },
-      {
-        "id": "2fa87e786d6e",
-        "q": "Persons who lack experience and knowledge"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
