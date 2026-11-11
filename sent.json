@@ -187,6 +187,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-11T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-11T18:13:19Z",
+    "questions": [
+      {
+        "id": "1a6529a75177",
+        "q": "Which neural network allows feedback signal?"
+      },
+      {
+        "id": "1f6de9f834e9",
+        "q": "___________ is a software used to compose, format, edit, and"
+      },
+      {
+        "id": "226893758987",
+        "q": "Graphical terminals are divided into two types. They are ___"
+      },
+      {
+        "id": "977c2db62e2d",
+        "q": "EDODRAM stands for _________"
+      },
+      {
+        "id": "6690efa8a1a3",
+        "q": "Which of the following is/are an example(s) of System Softwa"
+      },
+      {
+        "id": "7eac5a252eb8",
+        "q": "The work done by a computer operator is displayed in which p"
+      },
+      {
+        "id": "f1bcff161a20",
+        "q": "FLOPS stands for______"
+      },
+      {
+        "id": "a0eb5b286f94",
+        "q": "Bar-code readers use light to read ______"
+      },
+      {
+        "id": "a75a6081696d",
+        "q": "Which of the following is also known as reflective scanner?"
+      },
+      {
+        "id": "d99ec22a6834",
+        "q": "ULSI stands for______"
+      },
+      {
+        "id": "3189e6b0404b",
+        "q": "A computer does not suffer from tiredness and lack of concen"
+      },
+      {
+        "id": "37fcb2811964",
+        "q": "Which printers produce output by mechanical contact between "
+      },
+      {
+        "id": "254108d75987",
+        "q": "A marker on the computer screen used to show the current pos"
+      },
+      {
+        "id": "12bc6754c31d",
+        "q": "Which bus connects all the internal components of a computer"
+      },
+      {
+        "id": "2165172ae23c",
+        "q": "________ printer is also called pin printer."
+      },
+      {
+        "id": "7c0c34c6ef04",
+        "q": "This type of software works with end users, application soft"
+      },
+      {
+        "id": "74818ffd659f",
+        "q": "In which addressing mode the operand is given explicitly in "
+      },
+      {
+        "id": "abe377bd9214",
+        "q": "The instructions for starting the computer are house on ____"
+      },
+      {
+        "id": "63304706e973",
+        "q": "________ is an input device that accepts input when the user"
+      },
+      {
+        "id": "6b9cf7c77605",
+        "q": "______ are system programs, which are responsible for proper"
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2612,408 +2700,6 @@
   "One‑Word Substitutions_ows@2026-11-07T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-07T10:46:23Z",
-    "questions": [
-      {
-        "id": "66fa21c9c14a",
-        "q": "Feeling or showing great sadness because someone has died"
-      },
-      {
-        "id": "332ea6d10c8b",
-        "q": "Agreed to by everyone"
-      },
-      {
-        "id": "c2106a075137",
-        "q": "An extremely easy task"
-      },
-      {
-        "id": "5a632daa68bc",
-        "q": "Full of bitter, harsh and angry criticism"
-      },
-      {
-        "id": "1f4777eedee7",
-        "q": "Government by military class"
-      },
-      {
-        "id": "087ceba9e69d",
-        "q": "A decision that is made by a jury in court"
-      },
-      {
-        "id": "d744da635d25",
-        "q": "Complicated and confusing system of connected passages"
-      },
-      {
-        "id": "359be8a67cfa",
-        "q": "Living together of a man and woman without being married to "
-      },
-      {
-        "id": "df945c99fe09",
-        "q": "Someone taken prisoner to force others to meet demands"
-      },
-      {
-        "id": "76aa805f23e3",
-        "q": "Careful and persistent work or effort"
-      },
-      {
-        "id": "f2dfa5d040a1",
-        "q": "The ancient search for a universal panacea, and of the philo"
-      },
-      {
-        "id": "8664451fe271",
-        "q": "The scientific study of the structure and diseases of teeth"
-      },
-      {
-        "id": "3ccb7a9b1d15",
-        "q": "One who studies the evolution of mankind"
-      },
-      {
-        "id": "2170d2ed2f2b",
-        "q": "Something that is poisonous or unhealthy"
-      },
-      {
-        "id": "3827cd429fe1",
-        "q": "Dead bodies of animals"
-      },
-      {
-        "id": "1e642545b05c",
-        "q": "Use of tricks especially to hide, avoid, or get something"
-      },
-      {
-        "id": "6edf84d765cf",
-        "q": "Displaying wealth, knowledge, etc., in a way that is meant t"
-      },
-      {
-        "id": "8d9e6fc80c94",
-        "q": "Persons or things that one particularly dislikes"
-      },
-      {
-        "id": "2465350f0257",
-        "q": "Large amount of things that come at the same time"
-      },
-      {
-        "id": "a14947d89a44",
-        "q": "The art of effective or persuasive speaking or writing"
-      },
-      {
-        "id": "6f5640d2875d",
-        "q": "An animal that eats meat"
-      },
-      {
-        "id": "b2473fd174b6",
-        "q": "Open opposition toward a person or group in authority"
-      },
-      {
-        "id": "af17ce54d129",
-        "q": "Not easily excited or upset"
-      },
-      {
-        "id": "96db544deaee",
-        "q": "Charging an important public figure with a serious crime"
-      },
-      {
-        "id": "8c1c9df5798c",
-        "q": "Periods of time that are very important in history"
-      },
-      {
-        "id": "1375ba536349",
-        "q": "An act when people vote in order to make a decision about a "
-      },
-      {
-        "id": "9f175bf2f3e4",
-        "q": "An instruction that is added later to a will, usually to cha"
-      },
-      {
-        "id": "5c291472a127",
-        "q": "An area around or near a particular place"
-      },
-      {
-        "id": "b1b886217cd6",
-        "q": "Move with urgent haste"
-      },
-      {
-        "id": "66c2555ca18c",
-        "q": "Barely sufficient or adequate"
-      },
-      {
-        "id": "c14a9fc2ac41",
-        "q": "Distance of a place north or south of the equator"
-      },
-      {
-        "id": "c6706cf346cf",
-        "q": "An arrangement to meet somebody at a particular time and pla"
-      },
-      {
-        "id": "08a7829dbe61",
-        "q": "A small piece of burning or glowing coal or wood in a dying "
-      },
-      {
-        "id": "1ee8985d9090",
-        "q": "A lover of mankind"
-      },
-      {
-        "id": "8e068d552582",
-        "q": "Comfort someone at a time of grief or disappointment"
-      },
-      {
-        "id": "dc40015ea9b0",
-        "q": "An agreement between enemies or opponents to stop fighting, "
-      },
-      {
-        "id": "7c5f0ae8b3c3",
-        "q": "A jocular person who is full of amusing anecdotes"
-      },
-      {
-        "id": "803c1adbbf3e",
-        "q": "Branch of medicine concerned with children and their illness"
-      },
-      {
-        "id": "8fcf6f7cf337",
-        "q": "Doctor's opinion about how someone will recover from an illn"
-      },
-      {
-        "id": "aeebde754acf",
-        "q": "The area of medicine that treats illnesses of bones"
-      },
-      {
-        "id": "7732888be9c4",
-        "q": "Place that is quiet and private"
-      },
-      {
-        "id": "75b9d121e504",
-        "q": "Having no legal power"
-      },
-      {
-        "id": "e7c31b44e825",
-        "q": "In preparation or progress happening or beginning to happen"
-      },
-      {
-        "id": "e074d85a13c8",
-        "q": "An ability to see what will or might happen in the future"
-      },
-      {
-        "id": "18afb9442123",
-        "q": "Idea or a set of principles or religious beliefs"
-      },
-      {
-        "id": "4bad1891795d",
-        "q": "Worthy of high praise"
-      },
-      {
-        "id": "f0d5708a0f84",
-        "q": "A boat or ship for conveying passengers and goods"
-      },
-      {
-        "id": "4364e77549f0",
-        "q": "The sound of horses"
-      },
-      {
-        "id": "5e65a6d4b5f4",
-        "q": "Doctor who deals with bone problems"
-      },
-      {
-        "id": "ca0d0b39be18",
-        "q": "A computer printout sent out by a bank regarding debits and "
-      },
-      {
-        "id": "ae5c2146d507",
-        "q": "An amount of money that a company or the government pays to "
-      },
-      {
-        "id": "87f83ac20aaf",
-        "q": "The state of being alone, especially when you find this plea"
-      },
-      {
-        "id": "d5a38c93f200",
-        "q": "Impossible to defeat or overcome"
-      },
-      {
-        "id": "eb5229a0ac90",
-        "q": "Interrupt with derisive or aggressive comments"
-      },
-      {
-        "id": "9f7e8b1fa5ae",
-        "q": "Dishonest or immoral persons"
-      },
-      {
-        "id": "41d0952f4745",
-        "q": "Used to indicate that a named person is also known or more f"
-      },
-      {
-        "id": "27b4b0a6a2ff",
-        "q": "Something which is considered to be very important"
-      },
-      {
-        "id": "514fae76b9e9",
-        "q": "A large, tall cupboard in which clothes may be hung or store"
-      },
-      {
-        "id": "b1bf2c890b15",
-        "q": "Laws or regulations made by a government"
-      },
-      {
-        "id": "d1d9436bf740",
-        "q": "Safe to drink"
-      },
-      {
-        "id": "36d756760022",
-        "q": "A person who gambles, places a bet, or makes a risky investm"
-      },
-      {
-        "id": "8821efb7b3a3",
-        "q": "Dangers or problems that are hidden or not obvious at first"
-      },
-      {
-        "id": "2fc5f4f9672d",
-        "q": "One who loves his country"
-      },
-      {
-        "id": "9b4e455ea495",
-        "q": "Wild and noisy celebrations"
-      },
-      {
-        "id": "6f532549c57d",
-        "q": "Imitate someone's action or words in order to entertain or r"
-      },
-      {
-        "id": "fad859d9eafe",
-        "q": "An area of land that has a particular quality or appearance"
-      },
-      {
-        "id": "ae3003377b2f",
-        "q": "Dance or musical performance"
-      },
-      {
-        "id": "be1bd841e968",
-        "q": "Reduce something in size by gradual series of steps"
-      },
-      {
-        "id": "bb68b18a678e",
-        "q": "A public room or building where gambling games are played"
-      },
-      {
-        "id": "8ddb9f6b1911",
-        "q": "A disease causing a person to fall unconscious involuntarily"
-      },
-      {
-        "id": "0c3ff1d348e1",
-        "q": "The part of your mind that tells you whether your actions ar"
-      },
-      {
-        "id": "6eb059584d62",
-        "q": "Persons or things that are extremely important or large in s"
-      },
-      {
-        "id": "cc709bbbaf43",
-        "q": "Very excited or upset"
-      },
-      {
-        "id": "d77375043b32",
-        "q": "Fear or dislike of foreigners"
-      },
-      {
-        "id": "dcb95476e040",
-        "q": "Dictionary of the special terms in a particular field or job"
-      },
-      {
-        "id": "9f9b1579fdc6",
-        "q": "Having a very eager appetite; greedy"
-      },
-      {
-        "id": "83148bb331ed",
-        "q": "A person having more than one wife at the same time"
-      },
-      {
-        "id": "cbdfc277cb6c",
-        "q": "Not suitable for eating"
-      },
-      {
-        "id": "50a422ba2f7d",
-        "q": "A large mass of land projecting into a body of water"
-      },
-      {
-        "id": "a90bb5a3666a",
-        "q": "Most important and basic facts or details about something"
-      },
-      {
-        "id": "1888332bfb72",
-        "q": "A man who has casual love affairs with women"
-      },
-      {
-        "id": "f5c4f62e8e54",
-        "q": "Be harmonious or consistent with"
-      },
-      {
-        "id": "cb35142ac995",
-        "q": "Large and very unpleasant amount of dirt"
-      },
-      {
-        "id": "fc0b792159f6",
-        "q": "Living in trees"
-      },
-      {
-        "id": "74266952c523",
-        "q": "A medicine that softens the bowels"
-      },
-      {
-        "id": "4db9c87d772f",
-        "q": "To cut something into two pieces"
-      },
-      {
-        "id": "a66a659a3d96",
-        "q": "The scientific study of birds"
-      },
-      {
-        "id": "2202adf31378",
-        "q": "A sheath for the blade of a sword"
-      },
-      {
-        "id": "2098f70eed07",
-        "q": "That which is unlawful"
-      },
-      {
-        "id": "04ab7fbdeeed",
-        "q": "Extremely happy, peaceful, or picturesque"
-      },
-      {
-        "id": "fa729b8ea17c",
-        "q": "Making a loud and confused noise"
-      },
-      {
-        "id": "46075bc84184",
-        "q": "One who believes that gaining pleasure is the most important"
-      },
-      {
-        "id": "5c95aac050b5",
-        "q": "The practice of worshipping statues as gods"
-      },
-      {
-        "id": "0ab92476d71f",
-        "q": "Happening or being done at exactly the same time"
-      },
-      {
-        "id": "8d6e3cd03f74",
-        "q": "Level of respect that people have for a successful person, o"
-      },
-      {
-        "id": "aa18b047baf4",
-        "q": "Loving and admiring oneself and especially one's own appeara"
-      },
-      {
-        "id": "7584dd7ad574",
-        "q": "Showing a dislike of anything improper"
-      },
-      {
-        "id": "f6678cef9051",
-        "q": "Japanese form of self defence and martial art"
-      },
-      {
-        "id": "bdf2f6c72245",
-        "q": "Impartial advisers to a court of law in a particular case"
-      },
-      {
-        "id": "4a3099091321",
-        "q": "Imagined, not real"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
