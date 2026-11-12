@@ -381,6 +381,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-12T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-12T16:49:18Z",
+    "questions": [
+      {
+        "id": "04bed7a061ab",
+        "q": "She ___ a cake for her sister."
+      },
+      {
+        "id": "0b47018d92ed",
+        "q": "He ___ the answer correctly."
+      },
+      {
+        "id": "0459d26dadcf",
+        "q": "The magician amazed us with his ___ of hand."
+      },
+      {
+        "id": "0def9da512f2",
+        "q": "Don't ___ hope in difficult times."
+      },
+      {
+        "id": "b05da2b0923f",
+        "q": "Please move ___ and take your seat."
+      },
+      {
+        "id": "c844bc25287f",
+        "q": "The ship passed through the ___ of Malacca."
+      },
+      {
+        "id": "2745ee7b45e2",
+        "q": "The soldier rode a white ___."
+      },
+      {
+        "id": "e02f9699f80e",
+        "q": "The medicine had an immediate ___ on the patient."
+      },
+      {
+        "id": "162119bc3608",
+        "q": "A ___ of cows crossed the road."
+      },
+      {
+        "id": "54cef4204627",
+        "q": "His shoes were ___ out."
+      },
+      {
+        "id": "4082f4a79219",
+        "q": "There are ___ students in the room."
+      },
+      {
+        "id": "3ddd15df62b0",
+        "q": "She ___ the wet clothes before drying them."
+      },
+      {
+        "id": "2d3b2008ae88",
+        "q": "She ___ a letter to her friend yesterday."
+      },
+      {
+        "id": "86d281b63109",
+        "q": "It is wrong to ___ others' belongings."
+      },
+      {
+        "id": "2fe33b3e3506",
+        "q": "The film was ___ interesting."
+      },
+      {
+        "id": "0738d79ae3b1",
+        "q": "Time can ___ every wound."
+      },
+      {
+        "id": "583c426f9929",
+        "q": "The rivers ___ with fish in the rainy season."
+      },
+      {
+        "id": "160f0132303d",
+        "q": "The actor waited for his ___ to enter."
+      },
+      {
+        "id": "00691c33184d",
+        "q": "The nation was in ___ after the leader's death."
+      },
+      {
+        "id": "db4a6ab75d94",
+        "q": "He walked around in a ___ after the accident."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2630,408 +2718,6 @@
   "One‑Word Substitutions_ows@2026-11-08T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-08T13:32:43Z",
-    "questions": [
-      {
-        "id": "5710b01ad2b4",
-        "q": "Eager to own and collect things"
-      },
-      {
-        "id": "a0cf00be2f1a",
-        "q": "Opinions or beliefs of the majority"
-      },
-      {
-        "id": "aefb7402c0f3",
-        "q": "Expressing opinions or criticism in a very forceful and ofte"
-      },
-      {
-        "id": "2d8ad85dc7bb",
-        "q": "An act of violence to take control of a plane"
-      },
-      {
-        "id": "20155d88304c",
-        "q": "Occurring between members of the same country, group, or org"
-      },
-      {
-        "id": "102888a156c9",
-        "q": "Rub a part of the body to restore warmth or sensation"
-      },
-      {
-        "id": "ceede9586184",
-        "q": "An area of soft, wet ground; situation that is hard to deal "
-      },
-      {
-        "id": "0ea92db02d06",
-        "q": "Soft, inner part of a nut or fruit-stone"
-      },
-      {
-        "id": "b6703662745f",
-        "q": "An opinion or conclusion formed on the basis of incomplete i"
-      },
-      {
-        "id": "8104246d2f75",
-        "q": "A study of the human body"
-      },
-      {
-        "id": "92efe7eab645",
-        "q": "Names that are wrong or not proper or appropriate"
-      },
-      {
-        "id": "ef3f05d77142",
-        "q": "Control or affect (something, such as a game or election) in"
-      },
-      {
-        "id": "457ebc55dc8e",
-        "q": "To remove an objectionable part from a book"
-      },
-      {
-        "id": "560d2fa15769",
-        "q": "The practice of magic"
-      },
-      {
-        "id": "2f72b0fd7869",
-        "q": "An alcoholic liquor especially when it is cheap or made ille"
-      },
-      {
-        "id": "72abf4691813",
-        "q": "Seeking to harm someone in return for perceived injury"
-      },
-      {
-        "id": "976fe150ac80",
-        "q": "A stand having three legs"
-      },
-      {
-        "id": "a5621ffed5cb",
-        "q": "An abandoned child of unknown parents found by others"
-      },
-      {
-        "id": "d4cc5dd4b820",
-        "q": "Bad or immoral behaviour or habits"
-      },
-      {
-        "id": "8d873646ff35",
-        "q": "Groups of members of the public who listen to the facts of a"
-      },
-      {
-        "id": "1591c613e301",
-        "q": "The first public performance of a musical or theatrical work"
-      },
-      {
-        "id": "449f140c2440",
-        "q": "Working-class people regarded collectively"
-      },
-      {
-        "id": "bc5069664d20",
-        "q": "Families of rulers who rule over a country for a long period"
-      },
-      {
-        "id": "a3b42590a16b",
-        "q": "Behaviour that shows low morals and a great love of pleasure"
-      },
-      {
-        "id": "5cbf8fb2dbcd",
-        "q": "A person who practices one spouse at a time"
-      },
-      {
-        "id": "dc9604287e08",
-        "q": "A particular form of a language which is peculiar to a speci"
-      },
-      {
-        "id": "5689a60c5015",
-        "q": "One who studies and cares about the environment"
-      },
-      {
-        "id": "a9486d7db53f",
-        "q": "Lack of seriousness"
-      },
-      {
-        "id": "82ee87edb376",
-        "q": "In a way that is clear or obvious to the eye or mind"
-      },
-      {
-        "id": "e9f00a7a042a",
-        "q": "A building and the land it stands on; a statement or idea ac"
-      },
-      {
-        "id": "4e75d09d879e",
-        "q": "An area of land that is controlled by a ruler"
-      },
-      {
-        "id": "ee7eaea7834b",
-        "q": "Morbid delusion of power, importance or godliness"
-      },
-      {
-        "id": "568e8215e1c9",
-        "q": "A collection of slaves"
-      },
-      {
-        "id": "fc01b46c1f27",
-        "q": "That is possible and likely to be achieved"
-      },
-      {
-        "id": "b5f953c65789",
-        "q": "Having the qualities or appearance considered to be typical "
-      },
-      {
-        "id": "8eb1dd8f1334",
-        "q": "A person who knows several foreign languages well"
-      },
-      {
-        "id": "833c154e4307",
-        "q": "Influence or power, especially in politics or business"
-      },
-      {
-        "id": "6137f371b4aa",
-        "q": "Brief and usually unplanned fight during a war"
-      },
-      {
-        "id": "248f4820140d",
-        "q": "Complete lists of items, typically one in alphabetical or ot"
-      },
-      {
-        "id": "23251796aabf",
-        "q": "Science regarding principles of classification"
-      },
-      {
-        "id": "0c81dad90ebc",
-        "q": "Likely to have or produce good results"
-      },
-      {
-        "id": "68258040be7f",
-        "q": "A drawing that shows only the shape of an object"
-      },
-      {
-        "id": "8283b8bd3177",
-        "q": "Causing or ending in a death"
-      },
-      {
-        "id": "5213c09b6a50",
-        "q": "Compelling attractiveness or charm that can inspire devotion"
-      },
-      {
-        "id": "15b67e0b5efc",
-        "q": "A large crowd of people, especially one that may become viol"
-      },
-      {
-        "id": "db475efe6456",
-        "q": "Decayed mixture of plants (such as leaves and grass) that is"
-      },
-      {
-        "id": "97bc5b7fb905",
-        "q": "High sounding pompous speech or writing"
-      },
-      {
-        "id": "34c8c9844f90",
-        "q": "The killing of a king"
-      },
-      {
-        "id": "42bc64170943",
-        "q": "Existing only in the mind"
-      },
-      {
-        "id": "3f49d74cb515",
-        "q": "A group of officials led by an ambassador who represent thei"
-      },
-      {
-        "id": "4fe868c7370f",
-        "q": "Groups within a larger group that have different ideas and o"
-      },
-      {
-        "id": "d79e53342cb4",
-        "q": "Making one feel very sad"
-      },
-      {
-        "id": "eca779f883b1",
-        "q": "Carry out a task clumsily or incompetently"
-      },
-      {
-        "id": "538a3d5d4a3f",
-        "q": "That which is no longer useful"
-      },
-      {
-        "id": "0d3c4f00f981",
-        "q": "A group of things that have been hidden in a secret place"
-      },
-      {
-        "id": "708f688577ab",
-        "q": "Items of additional material added at the end of a book or o"
-      },
-      {
-        "id": "206bba9567a1",
-        "q": "Not able to be corrected or changed"
-      },
-      {
-        "id": "d51e2024a744",
-        "q": "A brief account of a subject"
-      },
-      {
-        "id": "646f9516a07a",
-        "q": "Unusual ways in which a particular person behaves or thinks"
-      },
-      {
-        "id": "bb19f8e3e735",
-        "q": "Someone who obtains pleasure from receiving punishment"
-      },
-      {
-        "id": "3f2c9df12430",
-        "q": "A person who shows people their seats"
-      },
-      {
-        "id": "a63904245185",
-        "q": "Freedom from being required to do something that others are "
-      },
-      {
-        "id": "8480efc77970",
-        "q": "A person who is good at telling stories in an interesting an"
-      },
-      {
-        "id": "dbf06878c013",
-        "q": "Government by elected representatives"
-      },
-      {
-        "id": "4453dfcef22d",
-        "q": "Having a limited or narrow outlook or scope"
-      },
-      {
-        "id": "0e17225031bb",
-        "q": "A minor mistake in grammar or social behaviour"
-      },
-      {
-        "id": "01ecce0058ea",
-        "q": "A deciding match or contest after a tie"
-      },
-      {
-        "id": "6aef86bebca2",
-        "q": "Writing of one's own life story"
-      },
-      {
-        "id": "f55e1bd5ced4",
-        "q": "A shop that sells women's clothes and jewellery"
-      },
-      {
-        "id": "adaa09c33143",
-        "q": "Persons or things that cause a change"
-      },
-      {
-        "id": "a4027668c537",
-        "q": "Impressive display or range of a particular type of thing"
-      },
-      {
-        "id": "c0dcb39b18dd",
-        "q": "An act of illegally copying someone's product or invention w"
-      },
-      {
-        "id": "4d91b6e689e3",
-        "q": "Being able to pay one's debt"
-      },
-      {
-        "id": "f06f3f5a0468",
-        "q": "A mode of behaviour or way of thought peculiar to an individ"
-      },
-      {
-        "id": "9d42da6ece69",
-        "q": "The act of spreading outward from a central source"
-      },
-      {
-        "id": "15500e4ef8ea",
-        "q": "A child whose parents are dead"
-      },
-      {
-        "id": "00c4afb8a56f",
-        "q": "Consequences or after effects of a significant and unpleasan"
-      },
-      {
-        "id": "e3213cea3bd6",
-        "q": "Not acceptable to talk about or do"
-      },
-      {
-        "id": "aef78a151a45",
-        "q": "Persons who are very enthusiastic about something"
-      },
-      {
-        "id": "905f50589247",
-        "q": "Having or showing a lot of courage or determination"
-      },
-      {
-        "id": "2be06e91c53e",
-        "q": "Noisy arguments or disagreements, especially in public"
-      },
-      {
-        "id": "7feade21628e",
-        "q": "Ethically good behaviour one has"
-      },
-      {
-        "id": "6e2152d4276a",
-        "q": "The remote regions of a country which are far away from the "
-      },
-      {
-        "id": "6c7a803234f0",
-        "q": "A doctor who studies and treats diseases of nerves"
-      },
-      {
-        "id": "c3a4cededf31",
-        "q": "Represent something as larger, better or worse than it reall"
-      },
-      {
-        "id": "5cbe15ff4c80",
-        "q": "Without a future date being arranged"
-      },
-      {
-        "id": "49557b53015b",
-        "q": "One who loses his temper very quickly"
-      },
-      {
-        "id": "2f84dd1fe125",
-        "q": "Eat or drink quickly and in large amounts"
-      },
-      {
-        "id": "526703adfb50",
-        "q": "Subject someone to hostility and ill-treatment, especially b"
-      },
-      {
-        "id": "d1572d3031dc",
-        "q": "Public disgrace arising from shameful conduct"
-      },
-      {
-        "id": "281edf25d1ea",
-        "q": "A short interesting and amazing story about a real person or"
-      },
-      {
-        "id": "a9dfa926693e",
-        "q": "One who collects coins as a hobby"
-      },
-      {
-        "id": "c9249a04bee8",
-        "q": "A squirrel's nest"
-      },
-      {
-        "id": "57f4fa642aff",
-        "q": "Parts of cheques, tickets, etc., that can be kept as a recor"
-      },
-      {
-        "id": "b988eaa24bfe",
-        "q": "A person who composes the sequence of steps and moves for a "
-      },
-      {
-        "id": "601df2ffd958",
-        "q": "Forced to do something or limited in what one can do"
-      },
-      {
-        "id": "cb36347508fe",
-        "q": "A strong interest in something or someone"
-      },
-      {
-        "id": "01cc473d3cae",
-        "q": "Those who eat mud or soil"
-      },
-      {
-        "id": "6665407f4001",
-        "q": "A doctor concerned with the study and treatment of disorders"
-      },
-      {
-        "id": "97a7c557cccc",
-        "q": "Not having made a will"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
