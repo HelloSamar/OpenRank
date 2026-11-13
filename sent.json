@@ -193,6 +193,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-13T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-13T18:23:39Z",
+    "questions": [
+      {
+        "id": "fe7c8b0d2037",
+        "q": "An interrupt can be temporarily ignored by the counter is ca"
+      },
+      {
+        "id": "67e288a6b6a2",
+        "q": "Which of the following is System Software?"
+      },
+      {
+        "id": "d3ec39ff24d8",
+        "q": "What does a light pen contain?"
+      },
+      {
+        "id": "64e93f993c08",
+        "q": "_________ is the time from the start of one storage device a"
+      },
+      {
+        "id": "1b43a4c74828",
+        "q": "__________ printers print the characters by striking them on"
+      },
+      {
+        "id": "404d25c97e18",
+        "q": "Software refers to ____"
+      },
+      {
+        "id": "3e69c86adcff",
+        "q": "A storage device or medium where the access time is dependen"
+      },
+      {
+        "id": "957248f1f8cb",
+        "q": "________ is the process of dividing the disk into tracks and"
+      },
+      {
+        "id": "f245282858ac",
+        "q": "The fastest and most expensive computers are______"
+      },
+      {
+        "id": "aeec52c7915f",
+        "q": "OCR is used for the preparation of _________"
+      },
+      {
+        "id": "fe128c45218b",
+        "q": "Which algorithm is used in layered Feed forward Neural Netwo"
+      },
+      {
+        "id": "43711f52070d",
+        "q": "Electronic Delay Storage Automatic Computer(EDSAC) was inven"
+      },
+      {
+        "id": "af0d78c5dfef",
+        "q": "Technique of placing software/programs in a ROM semiconducto"
+      },
+      {
+        "id": "5fd5559437ae",
+        "q": "Softloading is also called __________"
+      },
+      {
+        "id": "d36fc0373249",
+        "q": "____________ represents the majority of software purchased f"
+      },
+      {
+        "id": "56acb6610c82",
+        "q": "A displaying screen in which text is presented in one colour"
+      },
+      {
+        "id": "2c08dbf1af1c",
+        "q": "_________ printers print the characters without using ribbon"
+      },
+      {
+        "id": "49bcf9cff6bb",
+        "q": "A nibble is equal to _______"
+      },
+      {
+        "id": "7fcdfd42612a",
+        "q": "Which refers to the diagonal distance between two coloured p"
+      },
+      {
+        "id": "adb7f29f3ebb",
+        "q": "The term ________ refers to data storage systems that make i"
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2648,408 +2736,6 @@
   "One‑Word Substitutions_ows@2026-11-09T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-09T09:57:47Z",
-    "questions": [
-      {
-        "id": "e97aa0399dd5",
-        "q": "Feelings or expressing overwhelming happiness or joyful exci"
-      },
-      {
-        "id": "60ef4e02c1ea",
-        "q": "Organised search for a person and especially for a criminal"
-      },
-      {
-        "id": "f8077a15a132",
-        "q": "Things collected as souvenirs"
-      },
-      {
-        "id": "8dc34d86cce3",
-        "q": "Spoken or done without preparation"
-      },
-      {
-        "id": "d24474163048",
-        "q": "Not feeling comfortable around people, very careful about ac"
-      },
-      {
-        "id": "4287a6b5bb6b",
-        "q": "A feeling of intense longing for something"
-      },
-      {
-        "id": "81aec171a356",
-        "q": "A close-fitting cover for the blade of a knife or sword"
-      },
-      {
-        "id": "aabec4e47ea3",
-        "q": "A busy, main road for public use"
-      },
-      {
-        "id": "09fa45d49e3d",
-        "q": "Causing great fear or worry"
-      },
-      {
-        "id": "e179ac01e73e",
-        "q": "Shine with a bright but brief or irregular light"
-      },
-      {
-        "id": "59699d9eb87b",
-        "q": "A system of government in which only one political party is "
-      },
-      {
-        "id": "3c351539c1d9",
-        "q": "Centre of public attention"
-      },
-      {
-        "id": "8449df868987",
-        "q": "A small fleet of ships or boats"
-      },
-      {
-        "id": "e09c1ccf169d",
-        "q": "Portray in words"
-      },
-      {
-        "id": "0a2dff643231",
-        "q": "Complete range of different opinions, people, etc"
-      },
-      {
-        "id": "7c7e331f854d",
-        "q": "A festival or festive celebration"
-      },
-      {
-        "id": "17111ba21d3b",
-        "q": "Science of blood"
-      },
-      {
-        "id": "2bfebd6ff9fe",
-        "q": "Killing of a large number of people"
-      },
-      {
-        "id": "467622de8a71",
-        "q": "Crime of getting money from someone by the use of force or t"
-      },
-      {
-        "id": "53ed0600062d",
-        "q": "Humorous in a clever and often ironic way"
-      },
-      {
-        "id": "fdbcc893e40d",
-        "q": "Written by light"
-      },
-      {
-        "id": "d514d0a54f2e",
-        "q": "Something which lasts forever"
-      },
-      {
-        "id": "843eeb451331",
-        "q": "Relating to or involved in a crime"
-      },
-      {
-        "id": "a4515a456f30",
-        "q": "Feelings of pity and sorrow for someone else's misfortune"
-      },
-      {
-        "id": "510187e878a5",
-        "q": "Too extreme or unusual to be adequately described"
-      },
-      {
-        "id": "b32d7bbc9bb0",
-        "q": "A state or country run by the worst, least qualified, or mos"
-      },
-      {
-        "id": "52eb164965a2",
-        "q": "Giving a brief summary of something"
-      },
-      {
-        "id": "d9cdee7a76ea",
-        "q": "Fear of dead body"
-      },
-      {
-        "id": "02b6d6b2f8f3",
-        "q": "The sound of cattle"
-      },
-      {
-        "id": "4fc8a17cbbc5",
-        "q": "Many changes or problems that happen over time"
-      },
-      {
-        "id": "ddde3a3b0843",
-        "q": "A person or thing that is likely to cause harm"
-      },
-      {
-        "id": "41af5f51d56e",
-        "q": "Existing, but not yet very noticeable, active or well develo"
-      },
-      {
-        "id": "0bb5a4ce01ce",
-        "q": "Freedom to do something the way you want to do it"
-      },
-      {
-        "id": "9ded5b4d6b7b",
-        "q": "Enthusiastic and vocal supporters of someone or something"
-      },
-      {
-        "id": "1244fc540ae7",
-        "q": "One who is a centre of attraction"
-      },
-      {
-        "id": "bf85de79e520",
-        "q": "Repetition of an initial sound in two or more words in a lin"
-      },
-      {
-        "id": "9c597c93995a",
-        "q": "Belonging to a particular place rather than coming to it fro"
-      },
-      {
-        "id": "182529ffbee0",
-        "q": "Costing nothing"
-      },
-      {
-        "id": "bd407330f109",
-        "q": "A lively and confident person who enjoys being with other pe"
-      },
-      {
-        "id": "f4d65fbf933d",
-        "q": "A geometrical figure with eight sides"
-      },
-      {
-        "id": "3b7aa81f1a74",
-        "q": "Full of anger, arguments and bad feelings"
-      },
-      {
-        "id": "43e500e60462",
-        "q": "One who loves men"
-      },
-      {
-        "id": "b54268497cc0",
-        "q": "In a way that prevents other people from finding out who you"
-      },
-      {
-        "id": "0bf8f7aa8c0b",
-        "q": "A state of mental weariness from lack of occupation"
-      },
-      {
-        "id": "4748732520ca",
-        "q": "Large tents used for social or commercial functions"
-      },
-      {
-        "id": "b4bc7d0b00ef",
-        "q": "Having or showing an ability to understand difficult ideas a"
-      },
-      {
-        "id": "2307c9fe6f83",
-        "q": "Courtesy and considerate behaviour towards others"
-      },
-      {
-        "id": "9d0a1b0c7fe6",
-        "q": "Profound scholarly knowledge"
-      },
-      {
-        "id": "cdf5549444f3",
-        "q": "A written statement in which a group of people, especially a"
-      },
-      {
-        "id": "def125333335",
-        "q": "The state or ceremony of being married"
-      },
-      {
-        "id": "8d38f1e4eda1",
-        "q": "One who does not express himself freely"
-      },
-      {
-        "id": "5a5667eb39fc",
-        "q": "A heavy fall of rain that often starts suddenly"
-      },
-      {
-        "id": "36bfd4b39a80",
-        "q": "Lacking in variety and interest"
-      },
-      {
-        "id": "6e4eef54a67e",
-        "q": "An ability, talent, or special skill needed to do something"
-      },
-      {
-        "id": "aac0537d80e6",
-        "q": "The union of states, parties or persons"
-      },
-      {
-        "id": "8beb7c3536e4",
-        "q": "Not having or showing good judgment"
-      },
-      {
-        "id": "216081e9afd9",
-        "q": "Sudden involuntary muscular contraction"
-      },
-      {
-        "id": "8fcd03c9b03f",
-        "q": "Likely to arouse envy"
-      },
-      {
-        "id": "ce8a78b20e07",
-        "q": "A set of twenty"
-      },
-      {
-        "id": "4f31d5c47117",
-        "q": "Brief trips taken for pleasure"
-      },
-      {
-        "id": "7e9b3163f57a",
-        "q": "Scenes full of noise and confusion"
-      },
-      {
-        "id": "ffbbf9b32362",
-        "q": "Helping someone or something pay for the costs of (something"
-      },
-      {
-        "id": "76983671e634",
-        "q": "An edged, bladed weapon that is longer than a knife"
-      },
-      {
-        "id": "f8762e83d171",
-        "q": "The right to choose what should be done in a particular situ"
-      },
-      {
-        "id": "176b55229ec1",
-        "q": "The state of being subject to death"
-      },
-      {
-        "id": "e9659869d4af",
-        "q": "A secret or disguised way of writing"
-      },
-      {
-        "id": "46712b1f12c3",
-        "q": "The feeling of being upset or annoyed as a result of being u"
-      },
-      {
-        "id": "d016cf53a0e5",
-        "q": "A solemn promise, especially to tell the truth in court"
-      },
-      {
-        "id": "9f83ea8ffdf2",
-        "q": "Trouble and annoy continually"
-      },
-      {
-        "id": "bd8379d78ea2",
-        "q": "Very different, strange, or unusual"
-      },
-      {
-        "id": "cbc4ba5dcaeb",
-        "q": "A person who is fanatical and uncompromising in pursuit of r"
-      },
-      {
-        "id": "6fb6a3bf90ed",
-        "q": "Imaginary sea creatures that have a woman's head and body an"
-      },
-      {
-        "id": "42ad02b514dc",
-        "q": "Freedom from punishment, harm, or loss"
-      },
-      {
-        "id": "8083716df480",
-        "q": "One who studies antique things"
-      },
-      {
-        "id": "ead1b36eea74",
-        "q": "The art of effective speaking"
-      },
-      {
-        "id": "a0b3ac123811",
-        "q": "An award given as a token of victory"
-      },
-      {
-        "id": "b8c63897e6fa",
-        "q": "Narrow passageways between or behind buildings"
-      },
-      {
-        "id": "bdc5b449d1b8",
-        "q": "A specialist in diseases of the nose"
-      },
-      {
-        "id": "5f92a0589406",
-        "q": "Expel someone from a property, especially with the support o"
-      },
-      {
-        "id": "8d6e3a7c8d83",
-        "q": "A person's attitude or set of opinions about something"
-      },
-      {
-        "id": "b08970310155",
-        "q": "An act of treating a holy place or object in a way that does"
-      },
-      {
-        "id": "cf52fc4aba61",
-        "q": "An amount of money given to a retiring soldier or employee"
-      },
-      {
-        "id": "ae94ce6d8b71",
-        "q": "An accidental good fortune"
-      },
-      {
-        "id": "42b7ebea6053",
-        "q": "Expressing feelings or opinions in a very loud or forceful w"
-      },
-      {
-        "id": "b3f0a2713cd0",
-        "q": "The greatest achievement of an artist, or a writer"
-      },
-      {
-        "id": "7af8bb494d8f",
-        "q": "The formal act or process of placing someone into a new job,"
-      },
-      {
-        "id": "3df347a431f1",
-        "q": "The superior of a monastery"
-      },
-      {
-        "id": "5108ba54de6b",
-        "q": "The act of being saved from sin, error, or evil; moral or sp"
-      },
-      {
-        "id": "d78d334c96c3",
-        "q": "An instrument used for measuring the pressure of liquids and"
-      },
-      {
-        "id": "bf80e9f5ef18",
-        "q": "Lines on a weather map that join places that have the same a"
-      },
-      {
-        "id": "30811c8f6240",
-        "q": "Language used for a particular activity or by a particular g"
-      },
-      {
-        "id": "ef4cfb8fcc6a",
-        "q": "Marriage with self"
-      },
-      {
-        "id": "9ebea72673fc",
-        "q": "Pleasant-sounding"
-      },
-      {
-        "id": "2ad820014401",
-        "q": "In a confused and careless way"
-      },
-      {
-        "id": "9b68cfb394f3",
-        "q": "Morally corrupt"
-      },
-      {
-        "id": "ea6ffc134909",
-        "q": "A scientist trained in psychology"
-      },
-      {
-        "id": "a5da890122c0",
-        "q": "A person who has been converted to another religious or poli"
-      },
-      {
-        "id": "0ef3672e4d96",
-        "q": "Fortresses, typically one on high ground above a city"
-      },
-      {
-        "id": "b134df7c5a61",
-        "q": "A high degree of skill"
-      },
-      {
-        "id": "2f4d2ea0aacb",
-        "q": "Easily annoyed or angered and likely to argue"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
