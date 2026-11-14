@@ -393,6 +393,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-14T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-14T17:03:48Z",
+    "questions": [
+      {
+        "id": "54a8cb009167",
+        "q": "The smell of food will ___ your appetite."
+      },
+      {
+        "id": "980d95e55bb8",
+        "q": "I ___ the answer already."
+      },
+      {
+        "id": "36171a8865ea",
+        "q": "The bus ___ has gone up by two rupees."
+      },
+      {
+        "id": "4520c607ddb5",
+        "q": "This goes against the ___ of the church."
+      },
+      {
+        "id": "7b07964c4d10",
+        "q": "She was ___ in a small village in Bihar."
+      },
+      {
+        "id": "5c4d8f324e1b",
+        "q": "The cake was full of raisins and ___."
+      },
+      {
+        "id": "e8eeca76e3c2",
+        "q": "A ___ of dust floated in the sunbeam."
+      },
+      {
+        "id": "ad5fc54a98bc",
+        "q": "A ___ jumped out of the pond."
+      },
+      {
+        "id": "5862fc061406",
+        "q": "The horse gave a loud ___."
+      },
+      {
+        "id": "9510cd2151f4",
+        "q": "The floor was ___ after the rain."
+      },
+      {
+        "id": "195a6fbc01cb",
+        "q": "It was not just a request: it was an order, ___ a threat."
+      },
+      {
+        "id": "87fd78f3ad08",
+        "q": "The bullocks were tied to a wooden ___."
+      },
+      {
+        "id": "c9cb38e0fc29",
+        "q": "The guitarist played a beautiful ___."
+      },
+      {
+        "id": "c70d7b05f6d4",
+        "q": "The ___ addressed the students at the assembly."
+      },
+      {
+        "id": "24ddf0e78438",
+        "q": "They ___ cloth on a loom."
+      },
+      {
+        "id": "a30441b7cd0d",
+        "q": "What is the ___ of twelve and fifteen?"
+      },
+      {
+        "id": "779d24953245",
+        "q": "He does not eat ___."
+      },
+      {
+        "id": "f032261c394c",
+        "q": "The government decided to ___ the illegal buildings."
+      },
+      {
+        "id": "0e28df62addf",
+        "q": "The teacher asked him to read the passage ___."
+      },
+      {
+        "id": "87cdadb75af3",
+        "q": "The guide ___ us to the temple."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2666,408 +2754,6 @@
   "One‑Word Substitutions_ows@2026-11-10T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-10T10:49:31Z",
-    "questions": [
-      {
-        "id": "2aabb3501ace",
-        "q": "A person who cannot read or write"
-      },
-      {
-        "id": "c3b18b66661e",
-        "q": "The sound of pigs"
-      },
-      {
-        "id": "7d8fc35405f1",
-        "q": "A confused or messy condition"
-      },
-      {
-        "id": "3fc6b756616e",
-        "q": "A young child who is just learning to walk"
-      },
-      {
-        "id": "f73c98af7ddc",
-        "q": "Mixed up or distorted so as to be unclear"
-      },
-      {
-        "id": "9a153b26a5f3",
-        "q": "Happening or popular at a particular time"
-      },
-      {
-        "id": "98672fabd48a",
-        "q": "Relationship between father and child that continues in a fa"
-      },
-      {
-        "id": "a614ae2384fa",
-        "q": "Bending down or over; doing something that is not honest, fa"
-      },
-      {
-        "id": "121649d26104",
-        "q": "A poem in short stanzas narrating a popular story"
-      },
-      {
-        "id": "f1b121e370df",
-        "q": "Business of making fashionable and expensive clothes for wom"
-      },
-      {
-        "id": "ba6018c96815",
-        "q": "Study or practice of flying aeroplanes"
-      },
-      {
-        "id": "6b4cc768034c",
-        "q": "Excessive official rules and formalities"
-      },
-      {
-        "id": "8c17c7b4c76b",
-        "q": "A room in a public building where outdoor clothes or luggage"
-      },
-      {
-        "id": "2cad5f45ddfd",
-        "q": "To officially take something away from somebody"
-      },
-      {
-        "id": "99f50c3ce166",
-        "q": "One who can think about the future with imagination and wisd"
-      },
-      {
-        "id": "1dad0db2e57e",
-        "q": "Anger caused by something that is unfair or wrong"
-      },
-      {
-        "id": "b59cdb19b709",
-        "q": "A person who works in a bar, serving drinks"
-      },
-      {
-        "id": "4e6a74b20ee3",
-        "q": "Informal, less grammatically rigid language"
-      },
-      {
-        "id": "4ba137dc2298",
-        "q": "A military or political group that rules a country after tak"
-      },
-      {
-        "id": "3e3fea65fc6c",
-        "q": "The thing that is added or attached to something larger or m"
-      },
-      {
-        "id": "d5dc566587a2",
-        "q": "An unexpected piece of good fortune"
-      },
-      {
-        "id": "795118bacf06",
-        "q": "People employed in an organisation or the armed forces"
-      },
-      {
-        "id": "e1db5e6f33cd",
-        "q": "Science of the constitution of the whole universe"
-      },
-      {
-        "id": "24e34ce593ab",
-        "q": "A transcendent state in which there is neither suffering, de"
-      },
-      {
-        "id": "e92dfeb83fe9",
-        "q": "Lasting for a very short time"
-      },
-      {
-        "id": "fa19c51c7758",
-        "q": "Mutual trust and friendship among people who spend a lot of "
-      },
-      {
-        "id": "4815c3591ff8",
-        "q": "Something that is hidden"
-      },
-      {
-        "id": "2541f7e6b705",
-        "q": "Regard with great respect"
-      },
-      {
-        "id": "e75b6035a0fa",
-        "q": "The sound of mosquitoes"
-      },
-      {
-        "id": "ebb0f9e4fa41",
-        "q": "A new word coined by an author"
-      },
-      {
-        "id": "04a1cb70a5f0",
-        "q": "Long poems that tell the story of a hero's adventures"
-      },
-      {
-        "id": "f64864a2f0b0",
-        "q": "The thing added to something else as a supplementary rather "
-      },
-      {
-        "id": "c6aeeca475cd",
-        "q": "Full and wide view of something"
-      },
-      {
-        "id": "45d98e1af1bf",
-        "q": "Restore something to better condition"
-      },
-      {
-        "id": "177372be107d",
-        "q": "A loud, confusing mixture of noises that lasts for a long ti"
-      },
-      {
-        "id": "96209139c159",
-        "q": "Having or showing a desire to hurt someone who has hurt or c"
-      },
-      {
-        "id": "0880761203a7",
-        "q": "The killing of a whole race"
-      },
-      {
-        "id": "e50bdbf205ef",
-        "q": "Belonging to the middle class"
-      },
-      {
-        "id": "4b4973acfedd",
-        "q": "Developing friendlier relations between countries or groups "
-      },
-      {
-        "id": "87cfdec72ae1",
-        "q": "Causing annoyance and resentment"
-      },
-      {
-        "id": "e6f83a06a4aa",
-        "q": "A person who gains pleasure from watching others in their pr"
-      },
-      {
-        "id": "6b61e99aaafc",
-        "q": "An area of sea water that is separated from the ocean by a r"
-      },
-      {
-        "id": "a3a9800e0680",
-        "q": "A young person who is unusually talented in some way"
-      },
-      {
-        "id": "15a4e58a890b",
-        "q": "Asking for or demanding and taking (something) for one's use"
-      },
-      {
-        "id": "b1e5d2235692",
-        "q": "A system of government by a king or queen"
-      },
-      {
-        "id": "20bbdc523b94",
-        "q": "Be deprived of a property or a right"
-      },
-      {
-        "id": "befbec04cc06",
-        "q": "Elaborate or glib speeches or stories, typically those used "
-      },
-      {
-        "id": "6e3ec52c7a9d",
-        "q": "The main body of an aircraft"
-      },
-      {
-        "id": "b06eb7715bc8",
-        "q": "An apparatus for reducing or increasing the voltage of an al"
-      },
-      {
-        "id": "2c28622e0f14",
-        "q": "Used to express excitement or joy"
-      },
-      {
-        "id": "10041a144129",
-        "q": "A person who advocates complete political or social change"
-      },
-      {
-        "id": "a038b2f9dc21",
-        "q": "Wild and noisy disorder"
-      },
-      {
-        "id": "eb86ee357502",
-        "q": "The condition of being unable to sleep over a period of time"
-      },
-      {
-        "id": "a1edfd623c04",
-        "q": "Persons or things that are the direct opposite of someone or"
-      },
-      {
-        "id": "9d50c3ffa308",
-        "q": "Ending an organisation or group (such as a club)"
-      },
-      {
-        "id": "a70c9ab68fc5",
-        "q": "Feeling nervous because the ending is not known until the fi"
-      },
-      {
-        "id": "73313612c63e",
-        "q": "Describing (someone or something) as unimportant, weak, bad,"
-      },
-      {
-        "id": "2fe406c9e133",
-        "q": "Dry weather with no rainfall"
-      },
-      {
-        "id": "8be866f0c03a",
-        "q": "An optical device for projecting various celestial images an"
-      },
-      {
-        "id": "1958c16f9817",
-        "q": "To develop gradually"
-      },
-      {
-        "id": "f54b4ff51633",
-        "q": "The date on which an event happened in some previous year"
-      },
-      {
-        "id": "ff89e5e69600",
-        "q": "Objects, activities, or ideas that are used as symbols of so"
-      },
-      {
-        "id": "114c68307fa9",
-        "q": "An act of printing a statement about somebody that is not tr"
-      },
-      {
-        "id": "a668ed8dd9dc",
-        "q": "An entrance hall in a building used by the public, especiall"
-      },
-      {
-        "id": "8229bc58d7eb",
-        "q": "One who leads an austere life"
-      },
-      {
-        "id": "0bcb73492fb6",
-        "q": "To deny that you know about or are involved in (something)"
-      },
-      {
-        "id": "751e2c10cdd3",
-        "q": "The first design of something from which other forms are cop"
-      },
-      {
-        "id": "018cc418300d",
-        "q": "Not very easy to see or notice"
-      },
-      {
-        "id": "b1ee1beeaec7",
-        "q": "An urgent need or demand"
-      },
-      {
-        "id": "dab7764f0eaa",
-        "q": "A complex or constricting situation; a network"
-      },
-      {
-        "id": "05d86938400e",
-        "q": "The branch of physics concerned with the properties of sound"
-      },
-      {
-        "id": "341a3ea193e9",
-        "q": "A trick or device intended to attract attention, publicity, "
-      },
-      {
-        "id": "e48b868361d9",
-        "q": "Persons who are kept in a prison or mental hospital"
-      },
-      {
-        "id": "2407512b00df",
-        "q": "The killing of a father"
-      },
-      {
-        "id": "b8741d69a0ae",
-        "q": "Use of machines to do work that was previously done by peopl"
-      },
-      {
-        "id": "5aed2c0bf31f",
-        "q": "An official pardon"
-      },
-      {
-        "id": "c5c213c29647",
-        "q": "A company or person who makes or sells sweets or chocolate"
-      },
-      {
-        "id": "053e6c9e13d0",
-        "q": "An instrument for measuring temperature"
-      },
-      {
-        "id": "b4b9289220d0",
-        "q": "Extra vote given by a chairperson to decide an issue when th"
-      },
-      {
-        "id": "997fa9cfa843",
-        "q": "A strong and fast-moving stream of water or other liquid"
-      },
-      {
-        "id": "6b24b3445b63",
-        "q": "Related to the moon"
-      },
-      {
-        "id": "49f6db8f4599",
-        "q": "One who intervenes between two or more parties to settle a d"
-      },
-      {
-        "id": "38a55fbedd59",
-        "q": "An act or means of sealing off a place to prevent goods or p"
-      },
-      {
-        "id": "0536c015554c",
-        "q": "Having an affinity for colour; readily absorbing colour or s"
-      },
-      {
-        "id": "535f14e956ec",
-        "q": "To give (something, such as power, control, or possession) t"
-      },
-      {
-        "id": "4a49f2e22f95",
-        "q": "Ways of life, an attitude, an idea, etc. that has become ver"
-      },
-      {
-        "id": "b9b96dddc1b9",
-        "q": "Indirect and usually bad results of an action or event that "
-      },
-      {
-        "id": "5fb76a4269d8",
-        "q": "The treatment to improve the appearance and health of the fe"
-      },
-      {
-        "id": "dab1c292a873",
-        "q": "Prohibited by law or treaty from being imported or exported"
-      },
-      {
-        "id": "a7c5538d96ec",
-        "q": "Satisfied, with no desire to change or improve"
-      },
-      {
-        "id": "615ebebd7c91",
-        "q": "A series of stars"
-      },
-      {
-        "id": "7013ed65c994",
-        "q": "Used to express excitement when a discovery has been made"
-      },
-      {
-        "id": "dafa8b86f532",
-        "q": "Noisy and overexcited reactions or responses to something"
-      },
-      {
-        "id": "f33c724f32da",
-        "q": "Valuable stolen goods, especially those seized in war"
-      },
-      {
-        "id": "8e43daec90d0",
-        "q": "A person who never takes alcoholic drinks"
-      },
-      {
-        "id": "1abc3842efe8",
-        "q": "The sound of geese"
-      },
-      {
-        "id": "623a82a56e8e",
-        "q": "A body of a human that has been preserved by treating it wit"
-      },
-      {
-        "id": "a829a3ac98d7",
-        "q": "Moving quickly to one side in order to avoid being hit by (s"
-      },
-      {
-        "id": "79235a1e4529",
-        "q": "Lack of civic mindedness or patriotism"
-      },
-      {
-        "id": "55b252779c4f",
-        "q": "To come to an end"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
