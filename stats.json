@@ -594,6 +594,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "0711990809ac": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "VDU stands for________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "07197e4b5031": {
       "asked": 1,
       "correct": 0,
@@ -1224,6 +1233,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0e24b44b2689": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "A bus that connects a computer to Peripheral devices is called _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "0e28df62addf": {
       "asked": 1,
       "correct": 0,
@@ -1728,6 +1746,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "12f78c04e479": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "The most famous Recurrent Neural Network is _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1301e88bdc04": {
       "asked": 2,
       "correct": 0,
@@ -1989,6 +2016,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "157abe2c4ffd": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "When necessary, the results are transferred from the CPU to main memory by _____",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1585af738e38": {
       "asked": 1,
       "correct": 0,
@@ -2031,6 +2067,15 @@
       "last_asked": "2026-11-09T06:31:00Z",
       "q": "Difficulties experienced in the early stages of something new.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "15ae21a06783": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "Which is an escape code language used to send commands to the printer for printi",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -2259,6 +2304,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "18530c94e80b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "Which of the following memory chip is faster?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "187493e4bad0": {
       "asked": 1,
       "correct": 0,
@@ -2419,6 +2473,15 @@
       "q": "Something unexpected and unpleasant.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "19b7cf867eb9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "A byte can represent any number between 0 and _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "19ed50587684": {
@@ -6912,6 +6975,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "4e1a12b80ef9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "Any data and instruction entered in the memory of a computer is__________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "4e36699345e4": {
       "asked": 1,
       "correct": 0,
@@ -7468,6 +7540,15 @@
       "q": "To do something before someone else does.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "5475b9b1924a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "It is the set of programs that enables your computers hardware device and applic",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "549bc052b2e9": {
@@ -9180,6 +9261,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "68a74c596c4f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "Which of the following device is used to enter the text and numerical data in a ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "68b2dbd93d88": {
       "asked": 2,
       "correct": 0,
@@ -9420,6 +9510,15 @@
       "last_asked": "2026-11-10T06:30:00Z",
       "q": "Related to the moon",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "6b4a262dab20": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "A thermal transfer printer is a ________ printer that uses heat to register an i",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -12042,6 +12141,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "87504a264abe": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "__________ is the software which comes with the permission for people to redistr",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "8756388b613b": {
       "asked": 1,
       "correct": 0,
@@ -14472,6 +14580,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "9ef15b9d8c31": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "Language Translators can be divided into three major categories.They are _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "9f175bf2f3e4": {
       "asked": 1,
       "correct": 0,
@@ -15705,6 +15822,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "ac6fa7dcf152": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "The first computer spreadsheet program was_________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "ac7e8e5467c0": {
       "asked": 1,
       "correct": 0,
@@ -15910,6 +16036,15 @@
       "q": "Slight or no comfort at all; inadequate consolation.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "ae26f1d737a5": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "The magnetic storage chips used to provide non-volatile direct access storage of",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "ae3003377b2f": {
@@ -16440,6 +16575,15 @@
       "last_asked": "2026-11-12T06:30:00Z",
       "q": "Groups or organisation of nations or people united for a purpose",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "b2009345e304": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "Which language was used to program Second Generation computers?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -18648,6 +18792,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "ce6fea0729cf": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "Which Unit is used to measure the speed of a printer?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "ce782e4da2e7": {
       "asked": 1,
       "correct": 0,
@@ -18952,6 +19105,15 @@
       "q": "Safe to drink",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "d1e7a9f3810f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "The main circuit-board of the system unit is _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "d21bad6e46eb": {
@@ -20049,6 +20211,15 @@
       "last_asked": "2026-11-09T06:30:00Z",
       "q": "Portray in words",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "e140b9a65617": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "Which of the following memory is capable of operating at electronics speed?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -21363,6 +21534,15 @@
       "last_asked": "2026-11-06T06:30:00Z",
       "q": "Feelings of guilt or regret",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f1d4df3a2062": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-15T14:30:00Z",
+      "q": "ISP stands for______",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },

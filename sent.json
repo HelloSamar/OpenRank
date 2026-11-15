@@ -199,6 +199,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-15T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-15T15:40:36Z",
+    "questions": [
+      {
+        "id": "e140b9a65617",
+        "q": "Which of the following memory is capable of operating at ele"
+      },
+      {
+        "id": "ae26f1d737a5",
+        "q": "The magnetic storage chips used to provide non-volatile dire"
+      },
+      {
+        "id": "0711990809ac",
+        "q": "VDU stands for________"
+      },
+      {
+        "id": "ac6fa7dcf152",
+        "q": "The first computer spreadsheet program was_________"
+      },
+      {
+        "id": "18530c94e80b",
+        "q": "Which of the following memory chip is faster?"
+      },
+      {
+        "id": "b2009345e304",
+        "q": "Which language was used to program Second Generation compute"
+      },
+      {
+        "id": "d1e7a9f3810f",
+        "q": "The main circuit-board of the system unit is _______"
+      },
+      {
+        "id": "0e24b44b2689",
+        "q": "A bus that connects a computer to Peripheral devices is call"
+      },
+      {
+        "id": "9ef15b9d8c31",
+        "q": "Language Translators can be divided into three major categor"
+      },
+      {
+        "id": "12f78c04e479",
+        "q": "The most famous Recurrent Neural Network is _______"
+      },
+      {
+        "id": "157abe2c4ffd",
+        "q": "When necessary, the results are transferred from the CPU to "
+      },
+      {
+        "id": "4e1a12b80ef9",
+        "q": "Any data and instruction entered in the memory of a computer"
+      },
+      {
+        "id": "ce6fea0729cf",
+        "q": "Which Unit is used to measure the speed of a printer?"
+      },
+      {
+        "id": "5475b9b1924a",
+        "q": "It is the set of programs that enables your computers hardwa"
+      },
+      {
+        "id": "f1d4df3a2062",
+        "q": "ISP stands for______"
+      },
+      {
+        "id": "87504a264abe",
+        "q": "__________ is the software which comes with the permission f"
+      },
+      {
+        "id": "15ae21a06783",
+        "q": "Which is an escape code language used to send commands to th"
+      },
+      {
+        "id": "68a74c596c4f",
+        "q": "Which of the following device is used to enter the text and "
+      },
+      {
+        "id": "6b4a262dab20",
+        "q": "A thermal transfer printer is a ________ printer that uses h"
+      },
+      {
+        "id": "19b7cf867eb9",
+        "q": "A byte can represent any number between 0 and _______"
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2684,408 +2772,6 @@
   "One‑Word Substitutions_ows@2026-11-11T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-11T11:04:08Z",
-    "questions": [
-      {
-        "id": "24b81ce8b3d1",
-        "q": "Of, belonging to, or seeming to come from an early time in t"
-      },
-      {
-        "id": "e66b879e738a",
-        "q": "Killing or wounding of people, typically on a large scale du"
-      },
-      {
-        "id": "0587eab6e315",
-        "q": "Speed greater than that of sound"
-      },
-      {
-        "id": "b238888d2581",
-        "q": "Unwilling to work or use energy"
-      },
-      {
-        "id": "47ddd9432640",
-        "q": "A person who accompanies and looks after another person or g"
-      },
-      {
-        "id": "ebbffe4cb607",
-        "q": "Language that is used among people who speak various differe"
-      },
-      {
-        "id": "3fd95cc8aba7",
-        "q": "All the plants that live in a particular area, time, period,"
-      },
-      {
-        "id": "deeb7b454473",
-        "q": "Something or someone makes you feel deep sadness or pity"
-      },
-      {
-        "id": "97e3ca056a29",
-        "q": "That cannot be captured or grasped"
-      },
-      {
-        "id": "13a8a4ed1353",
-        "q": "Formations of clear and distinct sounds in speech"
-      },
-      {
-        "id": "ca19a6ee87af",
-        "q": "A doctor for heart diseases"
-      },
-      {
-        "id": "341eb75ded28",
-        "q": "One who is recovering health after illness"
-      },
-      {
-        "id": "07b1cc4c8481",
-        "q": "A large deep pot used both in oven and as serving vessel"
-      },
-      {
-        "id": "5574e6961147",
-        "q": "Desire to cause harm to another person"
-      },
-      {
-        "id": "2e33bc63f750",
-        "q": "The action of looking within or into one's own mind"
-      },
-      {
-        "id": "5b6c71abc288",
-        "q": "Events that may or may not happen"
-      },
-      {
-        "id": "8756388b613b",
-        "q": "Government departments that control public money"
-      },
-      {
-        "id": "270e543abcdc",
-        "q": "Examinations intended to qualify successful candidates for h"
-      },
-      {
-        "id": "1c24c13bd94a",
-        "q": "Words with the same meaning"
-      },
-      {
-        "id": "369bba6f05f1",
-        "q": "Range or series of related things"
-      },
-      {
-        "id": "59923f9da588",
-        "q": "Study of various aspects of ageing"
-      },
-      {
-        "id": "2becf60c2d97",
-        "q": "A type of magic in which spirits, especially evil ones, are "
-      },
-      {
-        "id": "9dc3b74a6137",
-        "q": "One who speaks on behalf of others"
-      },
-      {
-        "id": "e8f59fece716",
-        "q": "Willing to learn or be guided by another"
-      },
-      {
-        "id": "4257056dc9cc",
-        "q": "Treatment by means of exercise and massage"
-      },
-      {
-        "id": "510c9c218648",
-        "q": "A shortened form of a word or phrase"
-      },
-      {
-        "id": "2ab4ea0fd8c0",
-        "q": "The branch of science concerned with the origin, structure a"
-      },
-      {
-        "id": "44bd6424c73f",
-        "q": "Embarrassing social mistake"
-      },
-      {
-        "id": "69340e23417c",
-        "q": "Ideas or sets of beliefs that guide the actions of a person "
-      },
-      {
-        "id": "27228e7bd80c",
-        "q": "Groups of people who are doing something together"
-      },
-      {
-        "id": "8c0f6ef83df7",
-        "q": "A brief fight, usually not very serious"
-      },
-      {
-        "id": "dbb45a997fdb",
-        "q": "Marks that are left on one's skin after a wound heals"
-      },
-      {
-        "id": "bf4b84d3da2f",
-        "q": "Morbid compulsion to steal"
-      },
-      {
-        "id": "fe7abf0661dd",
-        "q": "A seat for a passenger on a motorcycle"
-      },
-      {
-        "id": "99c0767d73b7",
-        "q": "Feelings of enjoyment and enthusiasm"
-      },
-      {
-        "id": "c96346bbf715",
-        "q": "Person who gives written testimony for use in a law court"
-      },
-      {
-        "id": "22f3b3c0ccad",
-        "q": "Distorted representation of something"
-      },
-      {
-        "id": "7c516518b1d2",
-        "q": "Light rain falling in small drops"
-      },
-      {
-        "id": "b427d4bda62e",
-        "q": "To give one's authority to another"
-      },
-      {
-        "id": "69dfc709e8e9",
-        "q": "Sections or tables of subsidiary matter at the end of a book"
-      },
-      {
-        "id": "599957698828",
-        "q": "Friendly relationships"
-      },
-      {
-        "id": "d074147a10a6",
-        "q": "Make (an idea, belief, etc.) known to many people"
-      },
-      {
-        "id": "adba760f13d3",
-        "q": "Benefits which one enjoys or is entitled to on account of on"
-      },
-      {
-        "id": "bc15710349d4",
-        "q": "Two lengths of rope, bamboo or wood with rungs used for clim"
-      },
-      {
-        "id": "809856b37b6e",
-        "q": "Groups of military ships commanded by the same person"
-      },
-      {
-        "id": "98f773891f89",
-        "q": "The killing of a mother"
-      },
-      {
-        "id": "b5b37328c805",
-        "q": "Well known for being bad or with evil reputation"
-      },
-      {
-        "id": "110ca7ba30ae",
-        "q": "Cruel and unfair treatment by people with power over others"
-      },
-      {
-        "id": "164b3e8e783e",
-        "q": "One who possesses outstanding technical ability in a particu"
-      },
-      {
-        "id": "01b7d6e06564",
-        "q": "Quiet and polite, not showy or flashy"
-      },
-      {
-        "id": "59fca0facdf1",
-        "q": "One who loads and unloads ships"
-      },
-      {
-        "id": "26fbfc82eb0d",
-        "q": "Doing something in clumsy manner"
-      },
-      {
-        "id": "3129eb79f767",
-        "q": "Moving about quickly from side to side or up and down"
-      },
-      {
-        "id": "2a2c2d27caee",
-        "q": "Courage or bravery"
-      },
-      {
-        "id": "e8791bf45355",
-        "q": "Huge fire for celebration"
-      },
-      {
-        "id": "6927937350e6",
-        "q": "A protected place for birds and animals"
-      },
-      {
-        "id": "c86a5d11be8a",
-        "q": "Determined to achieve something"
-      },
-      {
-        "id": "8a11c3907a58",
-        "q": "An act of explaining something"
-      },
-      {
-        "id": "4e36699345e4",
-        "q": "Food that a person or animal usually eats"
-      },
-      {
-        "id": "ef75c3f37e90",
-        "q": "Forcing someone to go somewhere with you, often using threat"
-      },
-      {
-        "id": "c1b26103b389",
-        "q": "Rough or noisy"
-      },
-      {
-        "id": "d62c1f05e280",
-        "q": "A doctrine or policy of gradual reform rather than radical c"
-      },
-      {
-        "id": "fd511f686eb7",
-        "q": "One who changes sides"
-      },
-      {
-        "id": "bb837501ebb9",
-        "q": "One who lives in solitude"
-      },
-      {
-        "id": "a20e0bd7207e",
-        "q": "One who supervises in the examination hall"
-      },
-      {
-        "id": "a714981e5a69",
-        "q": "No longer existing or being used"
-      },
-      {
-        "id": "18487ff8e25e",
-        "q": "Selling (a business, property, etc.) especially to pay off d"
-      },
-      {
-        "id": "e3a4efd05edb",
-        "q": "A person who does not like, understand or enjoy the beauty o"
-      },
-      {
-        "id": "5ee5cf3df3bc",
-        "q": "Criticise in an abusive or angrily insulting manner"
-      },
-      {
-        "id": "2b16559902ca",
-        "q": "A small raised platform for a speaker, conductor or winner"
-      },
-      {
-        "id": "309467b4db01",
-        "q": "A doctor, who is a specialist in general medicine and not su"
-      },
-      {
-        "id": "899de303dc0d",
-        "q": "Roughly made model of a person that is made in order to be d"
-      },
-      {
-        "id": "b31f46ea01a4",
-        "q": "To spend winter in a dormant state"
-      },
-      {
-        "id": "adef6d1b5e88",
-        "q": "An art of growing ornamental, artificially dwarfed varieties"
-      },
-      {
-        "id": "c6d3dade33ff",
-        "q": "An examination of a dead body to determine the cause of deat"
-      },
-      {
-        "id": "05ae4ba4e7f1",
-        "q": "Fear of snakes"
-      },
-      {
-        "id": "6b56a2ec89ba",
-        "q": "Easily affected, influenced, or harmed by something"
-      },
-      {
-        "id": "20e7c8bf105f",
-        "q": "The same book or piece of writing as the one that has just b"
-      },
-      {
-        "id": "6441790467da",
-        "q": "To prevent or alter a result or course of events"
-      },
-      {
-        "id": "1fac6f57235f",
-        "q": "A person much below the usual height"
-      },
-      {
-        "id": "a5db16da0640",
-        "q": "Existing as a basic part of a person's nature or character"
-      },
-      {
-        "id": "83052673520e",
-        "q": "A careful examination or inquiry to discover facts"
-      },
-      {
-        "id": "776284119bdf",
-        "q": "A small mischievous fairy"
-      },
-      {
-        "id": "b33de239f082",
-        "q": "An ornamented staff carried by rulers on ceremonial occasion"
-      },
-      {
-        "id": "6197fd13148e",
-        "q": "Palm reading"
-      },
-      {
-        "id": "a3f471a78e03",
-        "q": "A poem of fourteen lines"
-      },
-      {
-        "id": "81d50ebecb78",
-        "q": "Food for farm animals"
-      },
-      {
-        "id": "20692fcaebc5",
-        "q": "Animals which suckle their young"
-      },
-      {
-        "id": "56ce59c10530",
-        "q": "Legal agreements in which a person borrows money to buy prop"
-      },
-      {
-        "id": "ced962c676be",
-        "q": "Having or relating to two sides affecting both sides, involv"
-      },
-      {
-        "id": "c5b020c73a1a",
-        "q": "One who works very hard"
-      },
-      {
-        "id": "7ea9cfff294c",
-        "q": "A policy that segregates people on the basis of race"
-      },
-      {
-        "id": "913d23752034",
-        "q": "One who listens secretly to a private conversation"
-      },
-      {
-        "id": "2bd0bb813a5e",
-        "q": "Best or most important person or thing"
-      },
-      {
-        "id": "032578cd31ce",
-        "q": "A large cage, building, or enclosure to keep birds"
-      },
-      {
-        "id": "207352981e74",
-        "q": "Incapable of making mistakes or being wrong"
-      },
-      {
-        "id": "f61febf49a3f",
-        "q": "Large number of things that appear or happen in a short peri"
-      },
-      {
-        "id": "f7d2cb271c2a",
-        "q": "Die because one is unable to breathe"
-      },
-      {
-        "id": "74a6266a6bcb",
-        "q": "Condition in which a part of one's body becomes red, swollen"
-      },
-      {
-        "id": "acadb563c196",
-        "q": "Morbid compulsion to keep on consuming alcohol"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
