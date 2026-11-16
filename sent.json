@@ -405,6 +405,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-16T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-16T17:00:42Z",
+    "questions": [
+      {
+        "id": "97534a06f934",
+        "q": "You must ___ the source of every quotation."
+      },
+      {
+        "id": "92c682621f2f",
+        "q": "It is rude to ___ at strangers."
+      },
+      {
+        "id": "3e423f0289b0",
+        "q": "Eye colour is passed on through ___."
+      },
+      {
+        "id": "9ee394732b36",
+        "q": "The farmer went to the market to ___ his vegetables."
+      },
+      {
+        "id": "01f8213ac310",
+        "q": "The climbers began their ___ of the peak at dawn."
+      },
+      {
+        "id": "b34542cf363e",
+        "q": "Thick fog began to ___ the hills."
+      },
+      {
+        "id": "0e7d8e914d90",
+        "q": "Rabbits love to eat a ___."
+      },
+      {
+        "id": "d6f81b4a2540",
+        "q": "The villagers had to ___ from the flood."
+      },
+      {
+        "id": "0ad75fa3ef54",
+        "q": "Ships sail across the ___."
+      },
+      {
+        "id": "1542f1be25a8",
+        "q": "I hope ___ win the match."
+      },
+      {
+        "id": "caef42c54695",
+        "q": "The ___ of roses filled the room."
+      },
+      {
+        "id": "4b124e5072bb",
+        "q": "She is very ___ to me."
+      },
+      {
+        "id": "77e30f0864bd",
+        "q": "The children got lost in the garden ___."
+      },
+      {
+        "id": "0586f029b1e6",
+        "q": "This medicine will ___ the pain."
+      },
+      {
+        "id": "b09bfb5fb3d3",
+        "q": "He ___ me two hundred rupees."
+      },
+      {
+        "id": "86e754c001d2",
+        "q": "I hope ___ feeling better."
+      },
+      {
+        "id": "8fe7553285c5",
+        "q": "He wore a blue shirt and black ___."
+      },
+      {
+        "id": "5ee9f1c43724",
+        "q": "She ___ her bags for the trip."
+      },
+      {
+        "id": "5336ffa16d43",
+        "q": "The usher led us down the ___ of the theatre."
+      },
+      {
+        "id": "a05038dad98c",
+        "q": "Be ___ about the matter and tell nobody."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2702,408 +2790,6 @@
   "One‑Word Substitutions_ows@2026-11-12T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-12T08:12:28Z",
-    "questions": [
-      {
-        "id": "733e08ebb80a",
-        "q": "Shiny quality of a surface that reflects light"
-      },
-      {
-        "id": "1504f14a9174",
-        "q": "Customs or a way of acting or doing things that is widely ac"
-      },
-      {
-        "id": "7fa886a48785",
-        "q": "Formally choosing (someone) as a candidate for a job, positi"
-      },
-      {
-        "id": "386e2e89abdc",
-        "q": "One who lends money at high interest rates"
-      },
-      {
-        "id": "e3675b384fdb",
-        "q": "Constitutional right to cast vote"
-      },
-      {
-        "id": "9b8d88da8f8c",
-        "q": "A large vase that usually has a pedestal or feet"
-      },
-      {
-        "id": "ecf695c4c658",
-        "q": "Having a speech problem that causes one to repeat the beginn"
-      },
-      {
-        "id": "b1f236624bd0",
-        "q": "Groups or organisation of nations or people united for a pur"
-      },
-      {
-        "id": "21079aa21445",
-        "q": "Restore (someone) to health or normal life after imprisonmen"
-      },
-      {
-        "id": "7fa74e2ad3aa",
-        "q": "An action of making amends for a wrong or injury"
-      },
-      {
-        "id": "60823d711192",
-        "q": "The upward force that a fluid exerts on a body floating on i"
-      },
-      {
-        "id": "e3680294faae",
-        "q": "Something which can be easily broken"
-      },
-      {
-        "id": "4af60289523e",
-        "q": "Confused struggles or fights involving many people"
-      },
-      {
-        "id": "09202845d00b",
-        "q": "Groups of musicians who play usually classical music togethe"
-      },
-      {
-        "id": "f513e3010a29",
-        "q": "A person who repairs broken window-glasses"
-      },
-      {
-        "id": "f06049ee968a",
-        "q": "Journeys especially by a group of people for a specific purp"
-      },
-      {
-        "id": "801e748fc61e",
-        "q": "People who belong to the same country"
-      },
-      {
-        "id": "4e11ab299e48",
-        "q": "Crime of trying to overthrow one's country's government or o"
-      },
-      {
-        "id": "d1b9231d8b6d",
-        "q": "Study of election trends"
-      },
-      {
-        "id": "d10e53485dd0",
-        "q": "Feeling or expressing pensive sadness"
-      },
-      {
-        "id": "f9a0d100a013",
-        "q": "The property that you receive from somebody when he dies"
-      },
-      {
-        "id": "fbc2e26e0c4e",
-        "q": "Confusing or difficult problem"
-      },
-      {
-        "id": "0871ecfc53b8",
-        "q": "Ask or beg for something earnestly or humbly"
-      },
-      {
-        "id": "4d7e47ab877d",
-        "q": "Dramatic works in which all or most of the words are sung to"
-      },
-      {
-        "id": "c741b86e2b4d",
-        "q": "Records of events year by year"
-      },
-      {
-        "id": "79dcff964ae8",
-        "q": "Having or expressing a lively, cheerful, and self-confident "
-      },
-      {
-        "id": "dae91339738d",
-        "q": "One who hates women"
-      },
-      {
-        "id": "647426816483",
-        "q": "The traditional knowledge, beliefs, and stories that relate "
-      },
-      {
-        "id": "6fef590d3773",
-        "q": "Newspapers with small pages (usually half the size of those "
-      },
-      {
-        "id": "13d2d43422d7",
-        "q": "Use of deception or subterfuge to achieve one's purpose"
-      },
-      {
-        "id": "3257cec75e38",
-        "q": "A large impressive house"
-      },
-      {
-        "id": "e92d970b00e4",
-        "q": "A female who flirts with a man"
-      },
-      {
-        "id": "7eaba5f98e98",
-        "q": "Something which can be copied"
-      },
-      {
-        "id": "6908d767fa53",
-        "q": "An ability to do several things at the same time"
-      },
-      {
-        "id": "b02358746092",
-        "q": "Extreme fear of dogs"
-      },
-      {
-        "id": "f8f8aa77d139",
-        "q": "A woman who entertains guests"
-      },
-      {
-        "id": "a74f2d3c5934",
-        "q": "Excessive sexual desire in a woman for men"
-      },
-      {
-        "id": "85b501f34411",
-        "q": "One who is sent on a secret official mission"
-      },
-      {
-        "id": "51ea07ae2408",
-        "q": "Argue loudly about things that are not important"
-      },
-      {
-        "id": "c6c977099455",
-        "q": "The quality that causes people to feel sympathy and sadness"
-      },
-      {
-        "id": "94547ac8c81f",
-        "q": "The soft hair covering the body of some animals"
-      },
-      {
-        "id": "854808c30702",
-        "q": "A person having a sophisticated charm"
-      },
-      {
-        "id": "dd17ec595701",
-        "q": "Sending (a person who has been accused of a crime) to anothe"
-      },
-      {
-        "id": "29cbfebb00d5",
-        "q": "Rude in a mean-spirited and surly way"
-      },
-      {
-        "id": "feab5607ef05",
-        "q": "Following, watching, and bothering (someone) constantly in a"
-      },
-      {
-        "id": "574c7c36c797",
-        "q": "A deceased holy person's remains or belongings kept for reve"
-      },
-      {
-        "id": "3dc038576ac6",
-        "q": "Something that happens or is done when nothing else has been"
-      },
-      {
-        "id": "e3c3fe153742",
-        "q": "That can be heard easily"
-      },
-      {
-        "id": "888fbbe2e63e",
-        "q": "Action of reviewing past events in one's life"
-      },
-      {
-        "id": "0b157c7a4324",
-        "q": "A small building used for Christian worship in a school, pri"
-      },
-      {
-        "id": "bfea266c97f7",
-        "q": "Journalists who are not on the regular staff of a newspaper "
-      },
-      {
-        "id": "8799b16e64d6",
-        "q": "Self-fertilisation especially in plants"
-      },
-      {
-        "id": "9cd815ff52be",
-        "q": "Dull or boring"
-      },
-      {
-        "id": "19700dd074d3",
-        "q": "Feelings or beliefs that bad things will happen in the futur"
-      },
-      {
-        "id": "695df876c43b",
-        "q": "One who is expelled from a religious community"
-      },
-      {
-        "id": "53b877fecfad",
-        "q": "Unusual or excessive concern about one's health"
-      },
-      {
-        "id": "c08d4af4fb81",
-        "q": "Growing or living in air"
-      },
-      {
-        "id": "cf786ecd396b",
-        "q": "A person who presents a radio or television programme"
-      },
-      {
-        "id": "a1faa837cf45",
-        "q": "Belief that war and violence are unjustified"
-      },
-      {
-        "id": "9d2bacf42403",
-        "q": "A place where bees are kept; a collection of beehives"
-      },
-      {
-        "id": "912253870668",
-        "q": "Be an expression of or give a tangible or visible form to an"
-      },
-      {
-        "id": "defe040140f0",
-        "q": "Recklessly extravagant or wasteful in the use of resources"
-      },
-      {
-        "id": "0af695d72d47",
-        "q": "Speak in a very low tone"
-      },
-      {
-        "id": "9a2b2bd35656",
-        "q": "An act of getting money back from people it has been paid to"
-      },
-      {
-        "id": "5c85f871b14d",
-        "q": "Causing shock or dismay"
-      },
-      {
-        "id": "fc01f01ab4a2",
-        "q": "Course of action leading nowhere"
-      },
-      {
-        "id": "91d97a2f478c",
-        "q": "Guided by a sense of duty"
-      },
-      {
-        "id": "05e742f0cc30",
-        "q": "An act of punishing or harming somebody in return for what t"
-      },
-      {
-        "id": "3641e45d5493",
-        "q": "Go back over the same route that one has just taken"
-      },
-      {
-        "id": "1e2df8d452ee",
-        "q": "Be a sign of (something that is beginning to happen or will "
-      },
-      {
-        "id": "bfa7fdcc16ae",
-        "q": "Published after someone's death"
-      },
-      {
-        "id": "a6fdb2671086",
-        "q": "The killing of one's sister"
-      },
-      {
-        "id": "ac92d39ac47e",
-        "q": "Revel in and make most of something"
-      },
-      {
-        "id": "7d4a46ed2c9c",
-        "q": "A place where animal hides are tanned"
-      },
-      {
-        "id": "55c5b9cd4025",
-        "q": "Killing (a person or animal) by squeezing the throat"
-      },
-      {
-        "id": "1095d17506be",
-        "q": "A shake or tremble in a person's voice"
-      },
-      {
-        "id": "6b692e469b5a",
-        "q": "Collection of different things"
-      },
-      {
-        "id": "bc072c610c6c",
-        "q": "Connected with young people who are not yet adults"
-      },
-      {
-        "id": "ba5cced4d815",
-        "q": "Lists of the books referred to in a scholarly work, typicall"
-      },
-      {
-        "id": "8d8c37b2d7a9",
-        "q": "A building where monks live as a community"
-      },
-      {
-        "id": "c75fbfcfeee0",
-        "q": "Involving death or violence in a way that is strange, fright"
-      },
-      {
-        "id": "37ee0aa41645",
-        "q": "Trees whose leaves fall every autumn"
-      },
-      {
-        "id": "fc2568bdd178",
-        "q": "Medical doctors who specialise in diagnosing diseases using "
-      },
-      {
-        "id": "6436a0f15cea",
-        "q": "Not completely clear or transparent but clear enough to allo"
-      },
-      {
-        "id": "2cbb9ba79b7e",
-        "q": "A storehouse for threshed grain"
-      },
-      {
-        "id": "9302fe20eda7",
-        "q": "A man whose wife is dead"
-      },
-      {
-        "id": "0652b449e8e0",
-        "q": "To run away secretly with a romantic partner"
-      },
-      {
-        "id": "cd7525b4c160",
-        "q": "An act of abdicating or renouncing the throne"
-      },
-      {
-        "id": "31081730bb73",
-        "q": "Responsible according to law"
-      },
-      {
-        "id": "1585af738e38",
-        "q": "A deep fissure in the earth's surface"
-      },
-      {
-        "id": "fba57c661241",
-        "q": "Moving or acting too slowly"
-      },
-      {
-        "id": "e4e5cf9bd53d",
-        "q": "Reduce or decrease in speed or intensity"
-      },
-      {
-        "id": "5a1683c1a6d0",
-        "q": "The signature of a famous person"
-      },
-      {
-        "id": "60fb3e96b00b",
-        "q": "Rules that say how people should behave"
-      },
-      {
-        "id": "2da6e95804cb",
-        "q": "A person who loves stars or astronomy"
-      },
-      {
-        "id": "ca0ee18c5b0d",
-        "q": "Strong bands of tissue that connect bones"
-      },
-      {
-        "id": "16035193bc10",
-        "q": "Criticise unfairly"
-      },
-      {
-        "id": "49b3426c16df",
-        "q": "Large amount of money that has been given to an institute an"
-      },
-      {
-        "id": "8d2e095781b5",
-        "q": "Expressions of strong anger or disapproval by many people"
-      },
-      {
-        "id": "86d5e477f465",
-        "q": "Happy and lively in a way that is attractive"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
