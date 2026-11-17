@@ -205,6 +205,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-17T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-17T17:55:59Z",
+    "questions": [
+      {
+        "id": "4f1291d2b286",
+        "q": "Which of the following is a type of RAM used specifically fo"
+      },
+      {
+        "id": "7e0e01cc2dce",
+        "q": "The first computer language developed was______"
+      },
+      {
+        "id": "389a02d8be04",
+        "q": "The display size of a monitor is measured _________"
+      },
+      {
+        "id": "a560d2f0a3f3",
+        "q": "The pattern of printed lines on most products are called ___"
+      },
+      {
+        "id": "b2bab298d412",
+        "q": "Which input device is used to read information on a credit c"
+      },
+      {
+        "id": "264c70a6c9d3",
+        "q": "If you borrow and copy a friend’s software in violation of t"
+      },
+      {
+        "id": "a21e3e954c60",
+        "q": "Which registers can interact with secondary memory?"
+      },
+      {
+        "id": "97aa8ddfce0c",
+        "q": "Linux is a type of ___________"
+      },
+      {
+        "id": "1b371d9c5dab",
+        "q": "A basic instruction that can be interpreted by computer gene"
+      },
+      {
+        "id": "0d7926ba5a53",
+        "q": "__________ an external bus standard used for transferring da"
+      },
+      {
+        "id": "7cc3a31d0654",
+        "q": "Which input device is used for inserting pin numbers for cre"
+      },
+      {
+        "id": "a768d71aab39",
+        "q": "Fourth Generation computers were based on _______"
+      },
+      {
+        "id": "278726751c01",
+        "q": "CISC stands for _________"
+      },
+      {
+        "id": "afdac5585735",
+        "q": "The control unit controls other units by generating control "
+      },
+      {
+        "id": "b906348a34e0",
+        "q": "Which language is used for Artificial Intelligence (AI)?"
+      },
+      {
+        "id": "dacc0ce0e6b8",
+        "q": "Memories in which any location can be reached in a fixed amo"
+      },
+      {
+        "id": "ccb83af4f1d9",
+        "q": "Kilobyte equals to how many bytes?"
+      },
+      {
+        "id": "b68e6fd0e956",
+        "q": "Non-Impact Printers use ________ technologies."
+      },
+      {
+        "id": "5dc2202723ab",
+        "q": "Which of the following was a small experimental machine base"
+      },
+      {
+        "id": "ab4dcaafb0f0",
+        "q": "Which of the following is used as an intermediate to extend "
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2720,408 +2808,6 @@
   "One‑Word Substitutions_ows@2026-11-13T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-13T11:09:38Z",
-    "questions": [
-      {
-        "id": "a9f338890e62",
-        "q": "Permission that is given to a prisoner to leave prison befor"
-      },
-      {
-        "id": "489dca9919dc",
-        "q": "The practice of marrying one person at a time"
-      },
-      {
-        "id": "eff943da9261",
-        "q": "A place for the sun to enter where one can sunbathe"
-      },
-      {
-        "id": "586d7ae08642",
-        "q": "Looking for private information about someone or something"
-      },
-      {
-        "id": "986f3dbd5f60",
-        "q": "A self-moving vehicle"
-      },
-      {
-        "id": "9aac0153b4d0",
-        "q": "An official examination of dead body in hospital"
-      },
-      {
-        "id": "22a87780c6e0",
-        "q": "A wall built to prevent the sea or a river from flooding an "
-      },
-      {
-        "id": "dbe595be408e",
-        "q": "One who is filled with excessive enthusiasm in religious mat"
-      },
-      {
-        "id": "d04e454b211f",
-        "q": "Persons or things that take the place or perform the duties "
-      },
-      {
-        "id": "10aa971c02b9",
-        "q": "A large natural or artificial lake used as a source of water"
-      },
-      {
-        "id": "3fe77a43504c",
-        "q": "A solemn promise or undertaking"
-      },
-      {
-        "id": "81de83de892a",
-        "q": "Letter or group of letters that is added at the beginning of"
-      },
-      {
-        "id": "f97a55cee57a",
-        "q": "Something that is extremely unpleasant"
-      },
-      {
-        "id": "da40b4a3f93d",
-        "q": "One who does something for the first time"
-      },
-      {
-        "id": "b99a31383d25",
-        "q": "A partner in crime"
-      },
-      {
-        "id": "dd52ecae6a70",
-        "q": "Return the same sort of attack"
-      },
-      {
-        "id": "43c63427f629",
-        "q": "Easily spread from one person to another"
-      },
-      {
-        "id": "ac993538add8",
-        "q": "To wrap something in order to prevent sound from escaping or"
-      },
-      {
-        "id": "1f72f637d08c",
-        "q": "A woman who is paid to care for a young child, usually in th"
-      },
-      {
-        "id": "2dbe72d36825",
-        "q": "Pay attention"
-      },
-      {
-        "id": "3fb139a33644",
-        "q": "One who is new to a profession"
-      },
-      {
-        "id": "a9ab43dc07c2",
-        "q": "A person who has had one or more limbs removed"
-      },
-      {
-        "id": "4876b1082080",
-        "q": "The sound of owls"
-      },
-      {
-        "id": "6ec75a744f1f",
-        "q": "An obviously true or hackneyed statement"
-      },
-      {
-        "id": "f01db396c5c5",
-        "q": "A group of guns or missile launchers operated together at on"
-      },
-      {
-        "id": "1a51a1dd67cd",
-        "q": "Close friend one has worked with, been in the military with,"
-      },
-      {
-        "id": "f7e68db38e8e",
-        "q": "A doctor who treats children's diseases"
-      },
-      {
-        "id": "f072b18618b9",
-        "q": "Pertaining to sheep"
-      },
-      {
-        "id": "b03dd9a6de19",
-        "q": "A brave, noble-minded or chivalrous man"
-      },
-      {
-        "id": "7ab588611b6f",
-        "q": "A vehicle for carrying sick or injured people to hospital"
-      },
-      {
-        "id": "2df68ff860d6",
-        "q": "Showing a skilful use of underhand tactics to achieve goals"
-      },
-      {
-        "id": "04a40b6c9d44",
-        "q": "A form of punishment or torture that involves caning the sol"
-      },
-      {
-        "id": "dc493bed69c9",
-        "q": "One who has fixed opinions and beliefs"
-      },
-      {
-        "id": "7b4538b31af8",
-        "q": "A list of words on a particular subject or in a language in "
-      },
-      {
-        "id": "6621c7bf2180",
-        "q": "Brief time when an action or activity stops"
-      },
-      {
-        "id": "9131f77eeb9d",
-        "q": "Large group of people"
-      },
-      {
-        "id": "0fe595918008",
-        "q": "Gold or silver in bulk before it is made into coins or objec"
-      },
-      {
-        "id": "469a867ecfc5",
-        "q": "Quick series of soft, light sounds caused when things (such "
-      },
-      {
-        "id": "d6af7b29856a",
-        "q": "An event or occurrence"
-      },
-      {
-        "id": "9cd80bbce880",
-        "q": "Someone who is satisfied with life in general"
-      },
-      {
-        "id": "80a41fb20fe9",
-        "q": "Magical liquid that can cure illness or extend life"
-      },
-      {
-        "id": "388d60e2d9b2",
-        "q": "Relating to the healing of diseases"
-      },
-      {
-        "id": "726c566b0349",
-        "q": "Full of twists and turns"
-      },
-      {
-        "id": "813e42f3ce25",
-        "q": "Persons or things that are connected with or related to anot"
-      },
-      {
-        "id": "d4f74dd3b9a7",
-        "q": "A short journey of pleasure"
-      },
-      {
-        "id": "6f4fcf02b1b8",
-        "q": "A plan of what is to be done and when"
-      },
-      {
-        "id": "465eb5e52ff7",
-        "q": "Something that is expressed in a confusing way"
-      },
-      {
-        "id": "1518fffbcef8",
-        "q": "Not having knowledge or experience of a particular subject o"
-      },
-      {
-        "id": "fc94adb1e987",
-        "q": "Made or done without preparation"
-      },
-      {
-        "id": "aaacd3cb8aa9",
-        "q": "Member of a band of robbers"
-      },
-      {
-        "id": "e7ee76a18b58",
-        "q": "Based on what is known or seen when something is first consi"
-      },
-      {
-        "id": "92a047f6db3b",
-        "q": "The practice of taking exorbitant or excessive interest on t"
-      },
-      {
-        "id": "3aff530d1b72",
-        "q": "An establishment for the treatment of the chronically ill"
-      },
-      {
-        "id": "ed67fe629c76",
-        "q": "Having unlimited understanding or knowledge"
-      },
-      {
-        "id": "7813dad4e607",
-        "q": "Full of hate or anger, extremely or excessively harsh or str"
-      },
-      {
-        "id": "2f7858704d07",
-        "q": "People who are extremely poor"
-      },
-      {
-        "id": "7f64852d1aed",
-        "q": "An animal that lives by killing and eating other animals"
-      },
-      {
-        "id": "808197aa10e2",
-        "q": "Protection of or authority over someone"
-      },
-      {
-        "id": "7f7806cbf1c0",
-        "q": "General or basic quality or meaning of something"
-      },
-      {
-        "id": "a511e8aa8a26",
-        "q": "A group of worshippers"
-      },
-      {
-        "id": "5afa6d7800d7",
-        "q": "Fondness towards women"
-      },
-      {
-        "id": "8a0c1ded8909",
-        "q": "That which is lawful"
-      },
-      {
-        "id": "005a9b67621f",
-        "q": "Heavy guns; large-calibre military weapons"
-      },
-      {
-        "id": "462c892e323d",
-        "q": "Morbid, uncontrollable sexual desire on the part of a woman"
-      },
-      {
-        "id": "2b279c044353",
-        "q": "Designed or intended to teach people something"
-      },
-      {
-        "id": "4e9b3a9893ed",
-        "q": "An arrangement of events or dates in the order of their occu"
-      },
-      {
-        "id": "d704125b8506",
-        "q": "The sound of dolphins"
-      },
-      {
-        "id": "699655493db3",
-        "q": "Expressing severe disapproval of (someone or something), esp"
-      },
-      {
-        "id": "6d5f0808c7ec",
-        "q": "A person who is unsure about god's existence"
-      },
-      {
-        "id": "f47ae916f4be",
-        "q": "A word that reads the same backwards as forwards"
-      },
-      {
-        "id": "468ccc64bef9",
-        "q": "Loud and confused noises, strongly expressed protest or dema"
-      },
-      {
-        "id": "a158e30d4d7a",
-        "q": "Giving orders in a manner that permits no refusal"
-      },
-      {
-        "id": "7b9c426370b3",
-        "q": "Fraudulent practices of sending emails purporting to be from"
-      },
-      {
-        "id": "a3484bb0ec15",
-        "q": "Controlled breeding and rearing of fish"
-      },
-      {
-        "id": "1413b989bfc7",
-        "q": "A violent windstorm"
-      },
-      {
-        "id": "8f3b7841b6a3",
-        "q": "Ceremony in which a crown is placed on the head of a new kin"
-      },
-      {
-        "id": "3798e5b6219d",
-        "q": "Not active or growing"
-      },
-      {
-        "id": "caacdf74cafc",
-        "q": "One who offers to do something of his or her own free will"
-      },
-      {
-        "id": "12d0efb37bad",
-        "q": "A person who works under an expert to learn a trade"
-      },
-      {
-        "id": "000dd6912a81",
-        "q": "Beat or whip (someone) severely"
-      },
-      {
-        "id": "28bf81c5dd1b",
-        "q": "An act of destroying or damaging something deliberately so t"
-      },
-      {
-        "id": "22d3de5acc07",
-        "q": "Arrival of a large number of people"
-      },
-      {
-        "id": "bcfcdfa4bea5",
-        "q": "A cluster of flowers on a branch"
-      },
-      {
-        "id": "32ead0b2d557",
-        "q": "Qualities of being very similar or equal"
-      },
-      {
-        "id": "20c8e3d09c6b",
-        "q": "Very bad or frightening experience or situation"
-      },
-      {
-        "id": "d36aed64cf32",
-        "q": "Too willing to obey other people"
-      },
-      {
-        "id": "83cf41c28ede",
-        "q": "Increased effectiveness that results when two or more people"
-      },
-      {
-        "id": "a478e0a9b0ea",
-        "q": "Person who portrays bad character roles in cinema"
-      },
-      {
-        "id": "d08f4ea02a9b",
-        "q": "A vertical passageway into a mine"
-      },
-      {
-        "id": "08272e479c0b",
-        "q": "An act of officially charging someone with a crime"
-      },
-      {
-        "id": "60ea1e52a611",
-        "q": "Ornaments or small pieces of jewellery thought to give prote"
-      },
-      {
-        "id": "d8eb122847d1",
-        "q": "Ideas or stories that are not true but that many people have"
-      },
-      {
-        "id": "09027d73d8d0",
-        "q": "Connected with the place where one was born; a person, anima"
-      },
-      {
-        "id": "efbdb9fc1f20",
-        "q": "Using few words; concise"
-      },
-      {
-        "id": "509257b081bd",
-        "q": "Body of remedial substances used in the practice of medicine"
-      },
-      {
-        "id": "01daf890c0d9",
-        "q": "Helping you to remember something"
-      },
-      {
-        "id": "5ccf28429457",
-        "q": "The state of being deprived of a right or privilege"
-      },
-      {
-        "id": "c7dc29320de0",
-        "q": "The belief that events are decided by fate and you can not c"
-      },
-      {
-        "id": "a987bc64bfb4",
-        "q": "Clothes, especially fine or formal ones"
-      },
-      {
-        "id": "d2432444b1dc",
-        "q": "Used to describe something that exists but that is not offic"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },

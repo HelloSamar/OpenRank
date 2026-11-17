@@ -1314,6 +1314,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0d7926ba5a53": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "__________ an external bus standard used for transferring data to and from digit",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "0def9da512f2": {
       "asked": 1,
       "correct": 0,
@@ -2781,6 +2790,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "1b371d9c5dab": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "A basic instruction that can be interpreted by computer generally has ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1b43a4c74828": {
       "asked": 1,
       "correct": 0,
@@ -3888,6 +3906,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "264c70a6c9d3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "If you borrow and copy a friend’s software in violation of the licensing agreeme",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "2652338b33b2": {
       "asked": 1,
       "correct": 0,
@@ -4002,6 +4029,15 @@
       "last_asked": "2026-11-16T06:30:00Z",
       "q": "Someone who makes charitable donations",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "278726751c01": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "CISC stands for _________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -5550,6 +5586,15 @@
       "last_asked": "2026-11-14T06:31:00Z",
       "q": "To amuse or entertain an audience greatly.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "389a02d8be04": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "The display size of a monitor is measured _________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -7677,6 +7722,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "4f1291d2b286": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Which of the following is a type of RAM used specifically for video adapters or ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "4f2e4142e872": {
       "asked": 1,
       "correct": 0,
@@ -9051,6 +9105,15 @@
       "last_asked": "2026-11-16T06:31:00Z",
       "q": "The ability to speak fluently and persuasively.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "5dc2202723ab": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Which of the following was a small experimental machine based on Neumann’s store",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -12240,6 +12303,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "7cc3a31d0654": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Which input device is used for inserting pin numbers for credit cards?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "7cce21dc794c": {
       "asked": 1,
       "correct": 0,
@@ -12335,6 +12407,15 @@
       "correct": 0,
       "last_asked": "2026-11-07T14:30:00Z",
       "q": "A memory in CPU that holds program instructions, input data, intermediate result",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "7e0e01cc2dce": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "The first computer language developed was______",
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
@@ -15030,6 +15111,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "97aa8ddfce0c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Linux is a type of ___________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "97bc5b7fb905": {
       "asked": 1,
       "correct": 0,
@@ -16236,6 +16326,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "a21e3e954c60": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Which registers can interact with secondary memory?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "a233752cea19": {
       "asked": 1,
       "correct": 0,
@@ -16578,6 +16677,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "a560d2f0a3f3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "The pattern of printed lines on most products are called ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "a5621ffed5cb": {
       "asked": 1,
       "correct": 0,
@@ -16772,6 +16880,15 @@
       "correct": 0,
       "last_asked": "2026-11-11T14:30:00Z",
       "q": "Which of the following is also known as reflective scanner?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "a768d71aab39": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Fourth Generation computers were based on _______",
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
@@ -17142,6 +17259,15 @@
       "last_asked": "2026-11-17T06:31:00Z",
       "q": "To go crazy; to lose one's sanity.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "ab4dcaafb0f0": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Which of the following is used as an intermediate to extend the processor BUS?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -17712,6 +17838,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "afdac5585735": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "The control unit controls other units by generating control and _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "afec0e4ea8a5": {
       "asked": 2,
       "correct": 0,
@@ -18117,6 +18252,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "b2bab298d412": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Which input device is used to read information on a credit card?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "b2e2cefa8e24": {
       "asked": 1,
       "correct": 0,
@@ -18486,6 +18630,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "b68e6fd0e956": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Non-Impact Printers use ________ technologies.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "b6b28e8c0828": {
       "asked": 1,
       "correct": 0,
@@ -18637,6 +18790,15 @@
       "q": "Have saliva dripping copiously from the mouth",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "b906348a34e0": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Which language is used for Artificial Intelligence (AI)?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "b9151cf4d95b": {
@@ -20322,6 +20484,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "ccb83af4f1d9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Kilobyte equals to how many bytes?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "ccd9d7bf0bf1": {
       "asked": 1,
       "correct": 0,
@@ -21444,6 +21615,15 @@
       "last_asked": "2026-11-10T06:30:00Z",
       "q": "A complex or constricting situation; a network",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "dacc0ce0e6b8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-17T14:30:00Z",
+      "q": "Memories in which any location can be reached in a fixed amount of time after sp",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
