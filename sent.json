@@ -417,6 +417,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-18T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-18T16:48:35Z",
+    "questions": [
+      {
+        "id": "5af4ebcb3ee1",
+        "q": "___ the dough well before baking."
+      },
+      {
+        "id": "85ea9ad44b47",
+        "q": "The injured man gave a ___ of pain."
+      },
+      {
+        "id": "703efb937493",
+        "q": "He is too ___ about his looks."
+      },
+      {
+        "id": "d05ee5180746",
+        "q": "The ___ of the apple is hard."
+      },
+      {
+        "id": "cd29b48cac15",
+        "q": "The children walked ___ foot on the sand."
+      },
+      {
+        "id": "0cab4d98a915",
+        "q": "___ do you live?"
+      },
+      {
+        "id": "5ba58aeb6e43",
+        "q": "He holds ___ citizenship of two countries."
+      },
+      {
+        "id": "2359c87f361b",
+        "q": "The drummer struck the ___ loudly."
+      },
+      {
+        "id": "75832362150b",
+        "q": "She ___ to God every evening."
+      },
+      {
+        "id": "9c00292e5b86",
+        "q": "The necklace was made of ___."
+      },
+      {
+        "id": "6168e7a7acd5",
+        "q": "The rider pulled the ___ to stop the horse."
+      },
+      {
+        "id": "58cf617fbe9b",
+        "q": "The police reached the ___ of the accident."
+      },
+      {
+        "id": "1f81ae766a90",
+        "q": "The students were ___ by the long speech."
+      },
+      {
+        "id": "cdc9bac306f9",
+        "q": "The ___ of an egg is yellow."
+      },
+      {
+        "id": "7a9c1c53b63f",
+        "q": "The shop is having a big ___ this week."
+      },
+      {
+        "id": "07e53d3ab2f2",
+        "q": "The law will ___ the sale of tobacco to minors."
+      },
+      {
+        "id": "352b372b6107",
+        "q": "I do ___ like bitter food."
+      },
+      {
+        "id": "fa6ed123920f",
+        "q": "She told us a fairy ___."
+      },
+      {
+        "id": "7e77205dc60f",
+        "q": "___ will finish the work today."
+      },
+      {
+        "id": "070d9245f975",
+        "q": "He never compromises on his ___."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2738,408 +2826,6 @@
   "One‑Word Substitutions_ows@2026-11-14T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-14T11:17:36Z",
-    "questions": [
-      {
-        "id": "b123222b562a",
-        "q": "Medicine that causes vomiting"
-      },
-      {
-        "id": "49c94cdf431d",
-        "q": "Optimistic in an apparently difficult situation"
-      },
-      {
-        "id": "1e3df822da1d",
-        "q": "An avid book reader"
-      },
-      {
-        "id": "2ab89b150142",
-        "q": "In a very bad condition because of age or lack of care"
-      },
-      {
-        "id": "7a7e9ff91279",
-        "q": "Sudden uncontrollable fear or anxiety, often causing wildly "
-      },
-      {
-        "id": "b3bb005a8ed0",
-        "q": "A keeper or custodian of a museum or other collection"
-      },
-      {
-        "id": "4e7700e98fed",
-        "q": "Keen interest or enthusiasm"
-      },
-      {
-        "id": "aa62a86c5e5f",
-        "q": "A piece of enclosed land planted with fruit trees"
-      },
-      {
-        "id": "8c45e045f1f4",
-        "q": "Distance of a place east or west of the Greenwich meridian, "
-      },
-      {
-        "id": "edca10587089",
-        "q": "Place where cows are sheltered"
-      },
-      {
-        "id": "6c2a0fa8b944",
-        "q": "Transfix or pierce with a sharp instrument"
-      },
-      {
-        "id": "8844ca6c8ac7",
-        "q": "Very brave or courageous"
-      },
-      {
-        "id": "31acd6c1ccfb",
-        "q": "Break off (a meeting, legal case, or game) with the intentio"
-      },
-      {
-        "id": "b4627c72a68c",
-        "q": "Brief trips that people take for fun usually as a group"
-      },
-      {
-        "id": "18ab89726fd7",
-        "q": "Art related to ornate, good handwriting"
-      },
-      {
-        "id": "47942cc8ca07",
-        "q": "An exclusive circle of people with a common purpose"
-      },
-      {
-        "id": "b202adcdd163",
-        "q": "An opponent that is easy to defeat"
-      },
-      {
-        "id": "67fa53b4967d",
-        "q": "That which cannot be moved"
-      },
-      {
-        "id": "fec2294e8dc5",
-        "q": "A tune that is played to wake soldiers in the morning"
-      },
-      {
-        "id": "96df85edd013",
-        "q": "The science of the races of mankind / the study of cultures"
-      },
-      {
-        "id": "51257010f255",
-        "q": "Difficult and unpleasant to do or deal with"
-      },
-      {
-        "id": "f68257423b13",
-        "q": "An act of causing two people or groups to become friendly ag"
-      },
-      {
-        "id": "7392a7b95b2b",
-        "q": "Deep in thought"
-      },
-      {
-        "id": "79be7dcdb4c1",
-        "q": "Including many different things"
-      },
-      {
-        "id": "9e5b0644e6ee",
-        "q": "By or for each person"
-      },
-      {
-        "id": "84c180f8bd70",
-        "q": "Owing money to someone"
-      },
-      {
-        "id": "098eecd53536",
-        "q": "Able to do many different things"
-      },
-      {
-        "id": "07fd6dd1bc25",
-        "q": "The study of plant life"
-      },
-      {
-        "id": "c092707b35e0",
-        "q": "A small room in a big house, hotel, ship etc. where glasses,"
-      },
-      {
-        "id": "d69abeb13eb4",
-        "q": "A person who compiles dictionaries"
-      },
-      {
-        "id": "579e44a074d0",
-        "q": "Not able to produce children"
-      },
-      {
-        "id": "d14b4d341b68",
-        "q": "An act of burying a dead person"
-      },
-      {
-        "id": "aeddbd11ce5a",
-        "q": "Cause (things or people) to separate and go in different dir"
-      },
-      {
-        "id": "9bb68f950fd7",
-        "q": "Pertaining to an individual from birth"
-      },
-      {
-        "id": "8d2c1712b5d0",
-        "q": "The state of having rejected your religious beliefs or your "
-      },
-      {
-        "id": "da9cf25f3024",
-        "q": "Qualities of being honest and fair"
-      },
-      {
-        "id": "25145f73ce17",
-        "q": "Force someone through fear to do or not do something"
-      },
-      {
-        "id": "0fcbc4aeb801",
-        "q": "The sound of frogs"
-      },
-      {
-        "id": "452e062aadf0",
-        "q": "To agree to a request"
-      },
-      {
-        "id": "92af10a88812",
-        "q": "Of or concerned with sense of touch"
-      },
-      {
-        "id": "e5cc87f3911c",
-        "q": "A system of naming things"
-      },
-      {
-        "id": "98e548a33a06",
-        "q": "Handwriting which is difficult or impossible to read"
-      },
-      {
-        "id": "44b2f21a864e",
-        "q": "Feeling of being sorry for doing something bad or wrong in t"
-      },
-      {
-        "id": "e760eb7ce1fa",
-        "q": "A female ballet dancer"
-      },
-      {
-        "id": "9da01b70f886",
-        "q": "Any one of the lines that go from the north pole to the sout"
-      },
-      {
-        "id": "6e4cc2456c9a",
-        "q": "Having a strong and unpleasant smell or taste from no longer"
-      },
-      {
-        "id": "233ae7ce907f",
-        "q": "Saying that something you said or wrote is not true or corre"
-      },
-      {
-        "id": "796386acc098",
-        "q": "A story full of exciting action, mystery, adventure, or susp"
-      },
-      {
-        "id": "203f3a0a265a",
-        "q": "A closed political meeting"
-      },
-      {
-        "id": "21056b72886b",
-        "q": "Having a dull, uninteresting appearance; not attractive or s"
-      },
-      {
-        "id": "1c5de4eb1243",
-        "q": "The sound of hens"
-      },
-      {
-        "id": "3090d7cab70a",
-        "q": "Entering or appearing somewhere suddenly and with a lot of f"
-      },
-      {
-        "id": "98da4c05d3c2",
-        "q": "A strong feeling that something is about to happen"
-      },
-      {
-        "id": "1a151c6f76d2",
-        "q": "A list of passengers and luggage"
-      },
-      {
-        "id": "374325bdfebe",
-        "q": "A mistake in a book"
-      },
-      {
-        "id": "5af8fe6eb8da",
-        "q": "The scientific study of skin diseases"
-      },
-      {
-        "id": "474eadd4b92a",
-        "q": "A person who takes care of cattle"
-      },
-      {
-        "id": "bb49e17460ee",
-        "q": "Groups of people who go with and assist an important person"
-      },
-      {
-        "id": "a4c9d32fbb26",
-        "q": "Sole right to make and sell some invention"
-      },
-      {
-        "id": "db55b809e05c",
-        "q": "An upright bar, post, or frame forming a support or barrier"
-      },
-      {
-        "id": "b732076aa89e",
-        "q": "Feelings of great happiness and excitement"
-      },
-      {
-        "id": "269edf7586ea",
-        "q": "To be more successful than someone"
-      },
-      {
-        "id": "17ddd25004e1",
-        "q": "Giving help or support to the main group of workers"
-      },
-      {
-        "id": "4856a256f077",
-        "q": "Continuing for a very long time"
-      },
-      {
-        "id": "a8197ba9bea3",
-        "q": "In an uncertain or undecided state or condition"
-      },
-      {
-        "id": "70aaf51b7223",
-        "q": "A vigorous campaign for political, social, or religious chan"
-      },
-      {
-        "id": "3f6f54463b2a",
-        "q": "Height of an object or point in relation to sea level or gro"
-      },
-      {
-        "id": "3bed7c27e6bc",
-        "q": "A short speech at the end of a play"
-      },
-      {
-        "id": "f4c8107314dd",
-        "q": "Morbid, uncontrollable sexual desire on the part of a man"
-      },
-      {
-        "id": "c2ca4433ac7c",
-        "q": "The arrangement or disposition of people or things in relati"
-      },
-      {
-        "id": "35c1dfc2d91d",
-        "q": "Moral fables, especially one with animals as characters"
-      },
-      {
-        "id": "42f1a63c3f89",
-        "q": "Lack of solidity or substance; thinness"
-      },
-      {
-        "id": "95737ce60c15",
-        "q": "To make evasive or misleading statements"
-      },
-      {
-        "id": "a639ffb5cd6f",
-        "q": "Chief of a group of workmen"
-      },
-      {
-        "id": "b1204a61720c",
-        "q": "An unexpected and unfortunate event that causes damage or in"
-      },
-      {
-        "id": "853bed69e5d4",
-        "q": "An introduction to a literary work"
-      },
-      {
-        "id": "840d2231e09c",
-        "q": "A person appointed by two parties to solve a dispute"
-      },
-      {
-        "id": "4f2e4142e872",
-        "q": "No longer used because something newer exists"
-      },
-      {
-        "id": "61467e1e5632",
-        "q": "The sound made by a snake"
-      },
-      {
-        "id": "e72eceb1ab41",
-        "q": "The broken parts of objects found in an ancient site"
-      },
-      {
-        "id": "042e95ff946b",
-        "q": "Large buildings or group of buildings for soldiers to live i"
-      },
-      {
-        "id": "55a95b34d68d",
-        "q": "A paradise with perfect bliss"
-      },
-      {
-        "id": "b3fcf3080741",
-        "q": "Informal ways of spreading information or rumours through co"
-      },
-      {
-        "id": "3a6a93acb74f",
-        "q": "A device for deciphering codes and ciphers"
-      },
-      {
-        "id": "7b254123c560",
-        "q": "One who studies the art of gardening"
-      },
-      {
-        "id": "13e2eff7eddf",
-        "q": "Paying money to get a publication or service regularly"
-      },
-      {
-        "id": "de5f880fe86a",
-        "q": "A steep descent of water from a stream or river"
-      },
-      {
-        "id": "e4efbcb25231",
-        "q": "A woman with dark brown hair"
-      },
-      {
-        "id": "0857ae700924",
-        "q": "Collection of things that have been gathered together and pr"
-      },
-      {
-        "id": "7aaa28a35f72",
-        "q": "Formally put an end to a system"
-      },
-      {
-        "id": "ba1beaabaee0",
-        "q": "Fear of home surroundings"
-      },
-      {
-        "id": "47c3471e9f9f",
-        "q": "The practice of having two spouses at the same time"
-      },
-      {
-        "id": "f9aa3a9d6ee0",
-        "q": "An arrangement of leaves, flowers, fruits, etc., in the shap"
-      },
-      {
-        "id": "b527bec72d67",
-        "q": "An involuntary action in response to a stimulus"
-      },
-      {
-        "id": "106a47bfdda3",
-        "q": "Quiet and peaceful"
-      },
-      {
-        "id": "3fe1c11cf0e0",
-        "q": "An annual calendar containing important dates and statistica"
-      },
-      {
-        "id": "56e9c03f5cf4",
-        "q": "A person who attends to diseases of the eye"
-      },
-      {
-        "id": "a80098b39641",
-        "q": "To reduce to nothing"
-      },
-      {
-        "id": "afede1c4ea74",
-        "q": "Looking at someone or something with suspicion or disapprova"
-      },
-      {
-        "id": "a6f86616ad24",
-        "q": "An old unmarried woman"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
