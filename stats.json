@@ -171,6 +171,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0194808b8975": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "The memory unit that communicates directly with the CPU is called ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "01afde21dbcb": {
       "asked": 2,
       "correct": 0,
@@ -1206,6 +1215,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0ada340c1ef7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "______ is RAM that combines the fast read and write access of Dynamic RAM",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "0af695d72d47": {
       "asked": 1,
       "correct": 0,
@@ -1512,6 +1530,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0e123a6635cf": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "Which of the following language is the closest to the machine code?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "0e17225031bb": {
       "asked": 1,
       "correct": 0,
@@ -1654,6 +1681,15 @@
       "q": "Not following any moral values",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "0f6de0d3c39d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "PCL stands for _________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "0f72070dfc97": {
@@ -7488,6 +7524,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "473ef5c2d905": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "Memory is made up of _________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "4748732520ca": {
       "asked": 1,
       "correct": 0,
@@ -8592,6 +8637,15 @@
       "last_asked": "2026-11-08T06:30:00Z",
       "q": "Compelling attractiveness or charm that can inspire devotion in others",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "52198fabc65f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "The word length of Micro computers lies in the range between ________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -13176,6 +13230,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "7b5fb3dc8327": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "A basic touch screen has three main components. It includes touch sensor, contro",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "7b618ea0aeb9": {
       "asked": 1,
       "correct": 0,
@@ -15372,6 +15435,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "8ed16db3bf3f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "CPU performs read/write operations at any point in time in _____",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "8f13ef690327": {
       "asked": 2,
       "correct": 0,
@@ -15396,6 +15468,15 @@
       "last_asked": "2026-11-13T06:30:00Z",
       "q": "Ceremony in which a crown is placed on the head of a new king or queen",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "8f49c1bb670e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "USB refers to a ______",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -16323,6 +16404,15 @@
       "last_asked": "2026-11-16T06:31:00Z",
       "q": "To continue fighting even though you are losing.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "974c798ddc56": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "The Command to access the memory or the I/O device is carried by ______",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -18078,6 +18168,15 @@
       "last_asked": "2026-11-15T06:30:00Z",
       "q": "People who can vote in an election",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "a547337c35f4": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "The average time required to reach a storage location in memory and obtain its c",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -20295,6 +20394,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "b9484534d9bd": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "Which of the following terms is the most closely related to main memory?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "b9576fc188d8": {
       "asked": 1,
       "correct": 0,
@@ -21042,6 +21150,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "c0c03552f7c1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "ALU and Control Unit have special purpose locations called _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "c0dcb39b18dd": {
       "asked": 1,
       "correct": 0,
@@ -21247,6 +21364,15 @@
       "q": "Never done or known before",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "c2f6427968ee": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "Which term is commonly used for copyrighted software given away free by its auth",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "c34cbefe103e": {
@@ -22065,6 +22191,15 @@
       "last_asked": "2026-11-11T06:31:00Z",
       "q": "To be deeply affected or upset by something.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "cc3f87c5b77b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "The ______ may also be called the screen or monitor.",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -23949,6 +24084,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "e09f4a4a1776": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "External devices such as printers, keyboards and modems are known as _________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "e140b9a65617": {
       "asked": 1,
       "correct": 0,
@@ -24198,6 +24342,15 @@
       "last_asked": "2026-11-17T06:30:00Z",
       "q": "Behaviour, in particular sexual or legally dubious behaviour; considered imprope",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "e42b87c09f27": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "_______ is an input device that converts analog information into digital form.",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -25062,6 +25215,15 @@
       "last_asked": "2026-11-11T06:30:00Z",
       "q": "Language that is used among people who speak various different languages",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "ebcb56fd6a95": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "______ is the first layer of software loaded into computer memory when it starts",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -26244,6 +26406,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "f8d31e22cb0a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "__________ is an interface for connecting eight or more data wires.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "f8f8aa77d139": {
       "asked": 1,
       "correct": 0,
@@ -26385,6 +26556,15 @@
       "last_asked": "2026-11-03T06:30:00Z",
       "q": "An act of committing a serious crime such as murder or rape",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "fa8d59de834b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-19T14:30:00Z",
+      "q": "Direct Thermal printer does not use _________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },

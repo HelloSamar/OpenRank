@@ -211,6 +211,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-19T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-19T21:50:36Z",
+    "questions": [
+      {
+        "id": "0f6de0d3c39d",
+        "q": "PCL stands for _________"
+      },
+      {
+        "id": "e42b87c09f27",
+        "q": "_______ is an input device that converts analog information "
+      },
+      {
+        "id": "c2f6427968ee",
+        "q": "Which term is commonly used for copyrighted software given a"
+      },
+      {
+        "id": "52198fabc65f",
+        "q": "The word length of Micro computers lies in the range between"
+      },
+      {
+        "id": "ebcb56fd6a95",
+        "q": "______ is the first layer of software loaded into computer m"
+      },
+      {
+        "id": "0ada340c1ef7",
+        "q": "______ is RAM that combines the fast read and write access o"
+      },
+      {
+        "id": "473ef5c2d905",
+        "q": "Memory is made up of _________"
+      },
+      {
+        "id": "0e123a6635cf",
+        "q": "Which of the following language is the closest to the machin"
+      },
+      {
+        "id": "e09f4a4a1776",
+        "q": "External devices such as printers, keyboards and modems are "
+      },
+      {
+        "id": "fa8d59de834b",
+        "q": "Direct Thermal printer does not use _________"
+      },
+      {
+        "id": "7b5fb3dc8327",
+        "q": "A basic touch screen has three main components. It includes "
+      },
+      {
+        "id": "b9484534d9bd",
+        "q": "Which of the following terms is the most closely related to "
+      },
+      {
+        "id": "8f49c1bb670e",
+        "q": "USB refers to a ______"
+      },
+      {
+        "id": "f8d31e22cb0a",
+        "q": "__________ is an interface for connecting eight or more data"
+      },
+      {
+        "id": "974c798ddc56",
+        "q": "The Command to access the memory or the I/O device is carrie"
+      },
+      {
+        "id": "cc3f87c5b77b",
+        "q": "The ______ may also be called the screen or monitor."
+      },
+      {
+        "id": "0194808b8975",
+        "q": "The memory unit that communicates directly with the CPU is c"
+      },
+      {
+        "id": "c0c03552f7c1",
+        "q": "ALU and Control Unit have special purpose locations called _"
+      },
+      {
+        "id": "a547337c35f4",
+        "q": "The average time required to reach a storage location in mem"
+      },
+      {
+        "id": "8ed16db3bf3f",
+        "q": "CPU performs read/write operations at any point in time in _"
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2756,408 +2844,6 @@
   "One‑Word Substitutions_ows@2026-11-15T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-15T08:14:52Z",
-    "questions": [
-      {
-        "id": "2a47583bd7e4",
-        "q": "A book giving meaning of various words"
-      },
-      {
-        "id": "187493e4bad0",
-        "q": "Events or situations in which many people are killed and man"
-      },
-      {
-        "id": "f823b3a503f4",
-        "q": "A house or part of a house in which the women of a Muslim ho"
-      },
-      {
-        "id": "148fd670e057",
-        "q": "A tax or levy"
-      },
-      {
-        "id": "b11ace3b8a65",
-        "q": "Making marks that cannot be removed"
-      },
-      {
-        "id": "d2c3ff546a3e",
-        "q": "To keep a great person or event in people's memory"
-      },
-      {
-        "id": "475e7bfe4b6a",
-        "q": "An amount of money paid for a service"
-      },
-      {
-        "id": "7fe077defee5",
-        "q": "Qualities of being faithful to one's husband, wife, or sexua"
-      },
-      {
-        "id": "eacc40f603c3",
-        "q": "An animal that has four feet"
-      },
-      {
-        "id": "342aad4a358e",
-        "q": "A person who is forgetful and unable to concentrate or think"
-      },
-      {
-        "id": "423b66ddb675",
-        "q": "Written law of a legislative body"
-      },
-      {
-        "id": "5f5266d61e3c",
-        "q": "Send back a criminal into custody for further investigation"
-      },
-      {
-        "id": "b8d15645d86f",
-        "q": "A transport vehicle for conveying the coffin at funeral"
-      },
-      {
-        "id": "88d9bb64e761",
-        "q": "Obsession with one particular thing"
-      },
-      {
-        "id": "01052d477d63",
-        "q": "Story told to illustrate a moral or spiritual truth"
-      },
-      {
-        "id": "beab816c5113",
-        "q": "Flat metal or porcelain plate fixed on a wall as an ornament"
-      },
-      {
-        "id": "3f94157f7a74",
-        "q": "The part of a theatre where people who are watching and list"
-      },
-      {
-        "id": "bdb1fd308fa7",
-        "q": "A person who loves dreams"
-      },
-      {
-        "id": "16bf9ed5e781",
-        "q": "Sad moods or feelings"
-      },
-      {
-        "id": "da8043b814f4",
-        "q": "Falsification of documents etc"
-      },
-      {
-        "id": "f686781be8a3",
-        "q": "Very close to being something without actually being it"
-      },
-      {
-        "id": "095d24942d98",
-        "q": "A place where coins, medals, or tokens are made"
-      },
-      {
-        "id": "ac160d961de4",
-        "q": "Being afraid of water or being near water"
-      },
-      {
-        "id": "8af2058a7e75",
-        "q": "Person who is the natural successor to ancestral property"
-      },
-      {
-        "id": "a695939cf15b",
-        "q": "The theory or philosophy of law"
-      },
-      {
-        "id": "c639d657e11b",
-        "q": "Having fair hair and a light complexion"
-      },
-      {
-        "id": "7edad3f45b91",
-        "q": "Large business that is made of different kinds of companies"
-      },
-      {
-        "id": "c39a99f5e6c9",
-        "q": "Become liquid during decomposition"
-      },
-      {
-        "id": "92933daa203b",
-        "q": "A strongbox or small chest for holding valuables"
-      },
-      {
-        "id": "a515eaec87d7",
-        "q": "People who can vote in an election"
-      },
-      {
-        "id": "55d0169d1cc3",
-        "q": "Objects of a particular kind"
-      },
-      {
-        "id": "9527b9b73f76",
-        "q": "A person who speaks more than one language"
-      },
-      {
-        "id": "b7bf422fe852",
-        "q": "Mania for travel"
-      },
-      {
-        "id": "1fb3f8104ba0",
-        "q": "Guide the course of a ship especially by using instruments o"
-      },
-      {
-        "id": "f39ae28dcefe",
-        "q": "Reasons or explanations for something"
-      },
-      {
-        "id": "e537d8ccf858",
-        "q": "Persons who are killed or who suffer greatly for a religion,"
-      },
-      {
-        "id": "ca4b47d6ffd3",
-        "q": "Not allowing fluid to pass through"
-      },
-      {
-        "id": "2569906285aa",
-        "q": "Fear of small things"
-      },
-      {
-        "id": "31831a43114d",
-        "q": "That which is morally dangerous"
-      },
-      {
-        "id": "67903ec4013d",
-        "q": "A person who betrays and deserts an organisation or country"
-      },
-      {
-        "id": "e630d72b5b97",
-        "q": "Very big and powerful companies or organisations"
-      },
-      {
-        "id": "3954bb8108e1",
-        "q": "An area with people who are different in some way from the p"
-      },
-      {
-        "id": "3d046b10e155",
-        "q": "Building that is used for Jewish religious services"
-      },
-      {
-        "id": "5592f4231c3e",
-        "q": "Meals to which everyone who is invited brings food to share"
-      },
-      {
-        "id": "069ab441f21b",
-        "q": "A statement which cannot be contradicted"
-      },
-      {
-        "id": "6256e2435525",
-        "q": "When something moves in a straight line"
-      },
-      {
-        "id": "9c9efea3de8f",
-        "q": "A person who collects or studies stamps"
-      },
-      {
-        "id": "bde5385f4c9e",
-        "q": "Official announcements about a usually very important piece "
-      },
-      {
-        "id": "2637c985a027",
-        "q": "One who believes in giving equal opportunity to women in all"
-      },
-      {
-        "id": "1555f0efa566",
-        "q": "Determined not to change one's opinion or attitude; difficul"
-      },
-      {
-        "id": "a914e08759bd",
-        "q": "Complex situation or a mix-up"
-      },
-      {
-        "id": "deabdf685113",
-        "q": "The practice of writing dictionaries"
-      },
-      {
-        "id": "c610192fac7b",
-        "q": "Bad or unfavourable; not good"
-      },
-      {
-        "id": "90279a142976",
-        "q": "Be deprived of a close relation or friend through their deat"
-      },
-      {
-        "id": "5c730dc73399",
-        "q": "Rub out writing"
-      },
-      {
-        "id": "e17fc3edb9a8",
-        "q": "Involving a chance that something bad or unpleasant could ha"
-      },
-      {
-        "id": "563ae6f5c9d4",
-        "q": "A doctor who studies and treats skin diseases"
-      },
-      {
-        "id": "d989aac3d44a",
-        "q": "Use of words to exchange thoughts and ideas"
-      },
-      {
-        "id": "4d8adb957470",
-        "q": "Writing of one's life story"
-      },
-      {
-        "id": "19ed50587684",
-        "q": "A person who is physically dependent on a substance or harmf"
-      },
-      {
-        "id": "36016e7acc5d",
-        "q": "Movement of people or animals from one area to another"
-      },
-      {
-        "id": "cd9e624d8dab",
-        "q": "A drug or other substance that induces sleep"
-      },
-      {
-        "id": "494b84e48b7f",
-        "q": "Correcting something that is unfair or wrong"
-      },
-      {
-        "id": "b2e2cefa8e24",
-        "q": "Insatiable desire for wealth"
-      },
-      {
-        "id": "4fb4ac02981c",
-        "q": "A group of wolves"
-      },
-      {
-        "id": "f376e75c1acf",
-        "q": "The art or process of drawing maps"
-      },
-      {
-        "id": "91615350d534",
-        "q": "The study of nerves"
-      },
-      {
-        "id": "9015d70e0458",
-        "q": "A drug or substance that produces sleep"
-      },
-      {
-        "id": "a3cabb4f9780",
-        "q": "Usage of an incorrect word in place of the one which is simi"
-      },
-      {
-        "id": "c49572a1b59f",
-        "q": "Having juicy or fleshy and thick tissues"
-      },
-      {
-        "id": "9ead429823f0",
-        "q": "Partial or total loss of memory"
-      },
-      {
-        "id": "8dfa577a6d12",
-        "q": "A standard by which anything is or can be judged"
-      },
-      {
-        "id": "59c34acf0781",
-        "q": "An extreme fear of darkness"
-      },
-      {
-        "id": "be173c7e73b3",
-        "q": "Something made impure by exposure to polluting substances"
-      },
-      {
-        "id": "cb8475b1096e",
-        "q": "A written statement about someone's character, usually provi"
-      },
-      {
-        "id": "b584d92399ac",
-        "q": "Become less intense or widespread"
-      },
-      {
-        "id": "0d2e291ab2f7",
-        "q": "A figure of speech by which a thing is spoken of as being th"
-      },
-      {
-        "id": "b549d660a60b",
-        "q": "Conformity to facts"
-      },
-      {
-        "id": "0a1c4d4eea7f",
-        "q": "Rearing of silk worms"
-      },
-      {
-        "id": "8ec0135b851d",
-        "q": "Enjoy something for an extended time"
-      },
-      {
-        "id": "a098099ae2e1",
-        "q": "The thing that hides or covers somebody"
-      },
-      {
-        "id": "643b3af9cdac",
-        "q": "Having a particular habit, activity, or interest that is lon"
-      },
-      {
-        "id": "ae05caf2b98b",
-        "q": "Groups of people who have the same job, interests, etc"
-      },
-      {
-        "id": "0fcb82153e52",
-        "q": "Outdoor meals or parties when food is cooked in this way"
-      },
-      {
-        "id": "b3f19deb8adf",
-        "q": "One who flatters powerful people to gain an advantage; a fla"
-      },
-      {
-        "id": "d0890d8eabcc",
-        "q": "Preserve a right, tradition, or idea in a form that ensures "
-      },
-      {
-        "id": "27089b3eb2bd",
-        "q": "Not having one obvious meaning"
-      },
-      {
-        "id": "93e7ad2cf264",
-        "q": "Inflammation of gums"
-      },
-      {
-        "id": "0ce8ea2dc7f5",
-        "q": "One who feeds on human flesh"
-      },
-      {
-        "id": "c7130500a37b",
-        "q": "To disobey a command or law"
-      },
-      {
-        "id": "e7aa0d338aed",
-        "q": "Secret agreements especially in order to do something dishon"
-      },
-      {
-        "id": "7c12e0279891",
-        "q": "Disease that spreads over a whole country or the whole world"
-      },
-      {
-        "id": "b476bc988c38",
-        "q": "Out of control with anger or excitement; wild or frenzied"
-      },
-      {
-        "id": "4252d25334c8",
-        "q": "A leader or orator who espouses the cause of the common peop"
-      },
-      {
-        "id": "07bc3e4f9905",
-        "q": "The profession of teaching or the approach or style of teach"
-      },
-      {
-        "id": "2e54c5ae8fb7",
-        "q": "Wild and drunken celebrations"
-      },
-      {
-        "id": "0f77a9ff036b",
-        "q": "One who interferes in the affairs of others, often for selfi"
-      },
-      {
-        "id": "bcf6e0e3c171",
-        "q": "Someone who loves collecting books"
-      },
-      {
-        "id": "d3f17c997f8f",
-        "q": "Denoting a sin that is not regarded as depriving the soul of"
-      },
-      {
-        "id": "6e0be5a2ced7",
-        "q": "A machine that functions by itself"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
