@@ -429,6 +429,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-20T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-20T18:56:23Z",
+    "questions": [
+      {
+        "id": "2b18a73d83bc",
+        "q": "A ___ cannot sign a contract."
+      },
+      {
+        "id": "2e731ece4c9d",
+        "q": "This gift is ___ you."
+      },
+      {
+        "id": "818f8dc188b9",
+        "q": "She wore a ___ white saree."
+      },
+      {
+        "id": "5acbf9f83977",
+        "q": "I think ___ come to the party tonight."
+      },
+      {
+        "id": "5f1634e46f95",
+        "q": "The plane began its ___ towards the airport."
+      },
+      {
+        "id": "16312b923c62",
+        "q": "The ashes were kept in an ___."
+      },
+      {
+        "id": "9ec98cf9d727",
+        "q": "I received an important ___ today."
+      },
+      {
+        "id": "250ad7c09f9a",
+        "q": "The judge must be ___ to everyone."
+      },
+      {
+        "id": "cec16e5dd15b",
+        "q": "A stone hurt his right ___."
+      },
+      {
+        "id": "21bd435ccf77",
+        "q": "The brave ___ saved the princess."
+      },
+      {
+        "id": "61c7f1220994",
+        "q": "The chief ___ lit the lamp."
+      },
+      {
+        "id": "829e65ca7459",
+        "q": "A huge ___ blocked the road."
+      },
+      {
+        "id": "e6b3a1c446ee",
+        "q": "He could not untie the ___ in the rope."
+      },
+      {
+        "id": "8a1f264d5083",
+        "q": "She ___ a horse in the competition."
+      },
+      {
+        "id": "281b1c486359",
+        "q": "She will ___ her white shirt blue."
+      },
+      {
+        "id": "9a07ee111ebf",
+        "q": "The king stamped the letter with his ___ ring."
+      },
+      {
+        "id": "c80a973a770c",
+        "q": "Choose the ___ answer."
+      },
+      {
+        "id": "5b1f06a889bc",
+        "q": "The chef grilled a juicy ___."
+      },
+      {
+        "id": "c3141e05dcd8",
+        "q": "Discrimination on the basis of ___ is illegal."
+      },
+      {
+        "id": "02124f55bc3e",
+        "q": "The rose is a beautiful ___."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2774,408 +2862,6 @@
   "One‑Word Substitutions_ows@2026-11-16T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-16T07:15:23Z",
-    "questions": [
-      {
-        "id": "12aaf2e0b0dd",
-        "q": "The practice of taking someone else's work or ideas and pass"
-      },
-      {
-        "id": "92ca4da8d775",
-        "q": "Be repeated several times as it is reflected off different s"
-      },
-      {
-        "id": "b530fafc9201",
-        "q": "A sentimental longing or wistful affection for a period in t"
-      },
-      {
-        "id": "803bf49557b7",
-        "q": "An act of deceiving somebody in order to make money"
-      },
-      {
-        "id": "27477114340b",
-        "q": "Someone who makes charitable donations"
-      },
-      {
-        "id": "fd889cc14d58",
-        "q": "Making (someone or something) weaker or less effective usual"
-      },
-      {
-        "id": "ca6c7d44c309",
-        "q": "Move or lift something so that it is no longer smooth or nea"
-      },
-      {
-        "id": "7bab868dcb33",
-        "q": "A small shelter for a dog"
-      },
-      {
-        "id": "2ac130fb8379",
-        "q": "To separate husk from the grain"
-      },
-      {
-        "id": "d43aec548b6c",
-        "q": "Not able or willing to believe something"
-      },
-      {
-        "id": "d0a75e968cee",
-        "q": "The scientific study of the behaviour, structure, physiology"
-      },
-      {
-        "id": "04056793075e",
-        "q": "Very comfortable and expensive"
-      },
-      {
-        "id": "642af826bd56",
-        "q": "The study and classification of human societies"
-      },
-      {
-        "id": "5ba1de35d74b",
-        "q": "Raised platforms in a large room or hall that people stand o"
-      },
-      {
-        "id": "ef010bbb8e05",
-        "q": "Friendly and welcoming to visitors"
-      },
-      {
-        "id": "43cd28fbc250",
-        "q": "Lasting for a very short time"
-      },
-      {
-        "id": "661fd0047dac",
-        "q": "Enjoying oneself or celebrating in a noisy or boisterous way"
-      },
-      {
-        "id": "f1b8a50ddb08",
-        "q": "Lacking foresight or intellectual insight"
-      },
-      {
-        "id": "a3f38c4f36fb",
-        "q": "Goods that are bought and sold"
-      },
-      {
-        "id": "5b86ba830279",
-        "q": "The thing that is inappropriate, especially a remark or expr"
-      },
-      {
-        "id": "708b39d965b1",
-        "q": "Corrupt behaviour in a position of trust, especially in publ"
-      },
-      {
-        "id": "1d9d46b53810",
-        "q": "Large parties or celebrations"
-      },
-      {
-        "id": "84a40683f749",
-        "q": "Extreme fear of water"
-      },
-      {
-        "id": "7aa924e5a19b",
-        "q": "The remains of something that has been badly damaged"
-      },
-      {
-        "id": "1dc81833e9bf",
-        "q": "Covered passages with arches along one or both sides"
-      },
-      {
-        "id": "25105056bb73",
-        "q": "A place where objects are exhibited"
-      },
-      {
-        "id": "76173410d102",
-        "q": "A person who studies birds"
-      },
-      {
-        "id": "03ca785abd05",
-        "q": "Disguising of military personnel, equipment, and installatio"
-      },
-      {
-        "id": "6430eac5c336",
-        "q": "General laws, rules, principles, or criteria by which someth"
-      },
-      {
-        "id": "b2ac2d3107a4",
-        "q": "Changing (something good) so that it is no longer what it wa"
-      },
-      {
-        "id": "1c2e6d9e21c3",
-        "q": "Appearing, happening, or arriving soon"
-      },
-      {
-        "id": "e53397f9e606",
-        "q": "The act of delaying things"
-      },
-      {
-        "id": "bb9f65df8d7c",
-        "q": "Song which is sung in a church by a group of singers"
-      },
-      {
-        "id": "19cd3be8fde2",
-        "q": "Unusual habits or way of behaving, something strange that ha"
-      },
-      {
-        "id": "54d979f596dc",
-        "q": "Substitution of a mild for a very blunt expression"
-      },
-      {
-        "id": "67c8431cbd3d",
-        "q": "That which can not be believed"
-      },
-      {
-        "id": "47938d854155",
-        "q": "Houses where men visit prostitutes"
-      },
-      {
-        "id": "6f3dda6a57ff",
-        "q": "Harsh or critical statements about someone"
-      },
-      {
-        "id": "383d56365997",
-        "q": "That can be believed or trusted"
-      },
-      {
-        "id": "b13c6b67f614",
-        "q": "A young person who is taught and helped by someone who has a"
-      },
-      {
-        "id": "f56a8460413a",
-        "q": "Likely to change in a very sudden or extreme way; likely to "
-      },
-      {
-        "id": "16d5bca130de",
-        "q": "An activity or art of copying the behaviour or speech of oth"
-      },
-      {
-        "id": "7f60807de3db",
-        "q": "A family of young animals"
-      },
-      {
-        "id": "7446531c141b",
-        "q": "Able to become strong, healthy, or successful again after so"
-      },
-      {
-        "id": "869b313cde9c",
-        "q": "Complete change of attitude or opinion"
-      },
-      {
-        "id": "e6f0ad0e3d25",
-        "q": "A dead person who leaves the grave at night to bite and suck"
-      },
-      {
-        "id": "9f48add3e3b7",
-        "q": "Passing out of use"
-      },
-      {
-        "id": "475be210ecce",
-        "q": "Happening as a result of something"
-      },
-      {
-        "id": "4634c03b3653",
-        "q": "A supreme ruler"
-      },
-      {
-        "id": "b960be1e8da1",
-        "q": "In a very bad condition and needing to be repaired"
-      },
-      {
-        "id": "1fa61d822694",
-        "q": "Stream flowing into another big river"
-      },
-      {
-        "id": "e3c211b8ee7a",
-        "q": "Very careful about behaving properly and doing things in a c"
-      },
-      {
-        "id": "b4436501e5ed",
-        "q": "One who spends money recklessly"
-      },
-      {
-        "id": "8a6d62710246",
-        "q": "The hard remains of a prehistoric animal or plant found insi"
-      },
-      {
-        "id": "a897afbe83ed",
-        "q": "The study of rocks and soil"
-      },
-      {
-        "id": "01272b71e481",
-        "q": "Hard but easily broken"
-      },
-      {
-        "id": "0741a3fca8df",
-        "q": "Advantages or gains secured as a result of corrupt practices"
-      },
-      {
-        "id": "4dc4ebd4bf6d",
-        "q": "A pioneer of a reform movement"
-      },
-      {
-        "id": "dc61ebc3561c",
-        "q": "Facts or the process of ending or being brought to an end"
-      },
-      {
-        "id": "5749d5590263",
-        "q": "A person who writes for newspapers and magazines"
-      },
-      {
-        "id": "a04195ce0921",
-        "q": "Behaviour that is accepted as socially or morally correct an"
-      },
-      {
-        "id": "20ad7c825061",
-        "q": "Grant use or occupation of property to another, usually in r"
-      },
-      {
-        "id": "f141155cbad6",
-        "q": "An ability to express oneself well in speech"
-      },
-      {
-        "id": "d3fd7950c882",
-        "q": "A period of time in the past that was idyllically happy and "
-      },
-      {
-        "id": "f1d61a1eae91",
-        "q": "Placing different things together to create an interesting e"
-      },
-      {
-        "id": "ae5ab3bb2417",
-        "q": "Passages between rows of seats in a building such as a churc"
-      },
-      {
-        "id": "94508e772068",
-        "q": "Add notes to (a text or diagram) giving explanation or comme"
-      },
-      {
-        "id": "efdfce7a3f3d",
-        "q": "Not having or showing good manners, good taste, or politenes"
-      },
-      {
-        "id": "440d8ae469c5",
-        "q": "Combination of events, state of affairs"
-      },
-      {
-        "id": "1b70a204089a",
-        "q": "Fear of flying"
-      },
-      {
-        "id": "4e3d716c7db7",
-        "q": "The range of what someone knows or understands"
-      },
-      {
-        "id": "b0140eb5dfc8",
-        "q": "An act of returning something that was lost or stolen to its"
-      },
-      {
-        "id": "9470454855aa",
-        "q": "Completely unwilling to change"
-      },
-      {
-        "id": "d757eede2cae",
-        "q": "Continual increase in the price of goods and services"
-      },
-      {
-        "id": "007338d3b98f",
-        "q": "A feather used as a pen"
-      },
-      {
-        "id": "6bcf8d6bf0e4",
-        "q": "Features (such as mountains and rivers) in an area of land"
-      },
-      {
-        "id": "17c0bffe6694",
-        "q": "One who can't speak"
-      },
-      {
-        "id": "e4118da4a90e",
-        "q": "The rejection of all religious and moral principles, in the "
-      },
-      {
-        "id": "77c374f2f376",
-        "q": "Having mixed feelings or contradictory ideas about something"
-      },
-      {
-        "id": "8110eee989d1",
-        "q": "One who damages public property"
-      },
-      {
-        "id": "675408d2b149",
-        "q": "A claim or piece of evidence that one was elsewhere when an "
-      },
-      {
-        "id": "c1319837fa44",
-        "q": "A collection of weapons and military equipment"
-      },
-      {
-        "id": "83c4141f9bfa",
-        "q": "Collecting or forming into a mass or group"
-      },
-      {
-        "id": "c8094da2238d",
-        "q": "The sound of nightingales"
-      },
-      {
-        "id": "2ec79da7080a",
-        "q": "Surface where offerings are made to a deity"
-      },
-      {
-        "id": "a73049a46e32",
-        "q": "Government instructions that limit trade in some way"
-      },
-      {
-        "id": "817adf0a6fc0",
-        "q": "A woman who controls a family, group, or government"
-      },
-      {
-        "id": "1a61dd074b6e",
-        "q": "To travel across or through an area"
-      },
-      {
-        "id": "d5b1d82061c0",
-        "q": "A community of people smaller than a village"
-      },
-      {
-        "id": "ca4cf439bb2f",
-        "q": "Extensive groups of islands"
-      },
-      {
-        "id": "d9726920a061",
-        "q": "Seeming like real life because it is very clear, bright, or "
-      },
-      {
-        "id": "472b0a7f380e",
-        "q": "Guiding beliefs of a person, group, or organisation"
-      },
-      {
-        "id": "3fb55a96ee3b",
-        "q": "Severe mental or physical pain or suffering"
-      },
-      {
-        "id": "3dd5de674ef3",
-        "q": "To hinder or obstruct the movement or progress of"
-      },
-      {
-        "id": "6ee8bea9e95c",
-        "q": "The art or practice of garden cultivation and management"
-      },
-      {
-        "id": "5b0186dbc098",
-        "q": "A leather strap put around a horse's head to control it"
-      },
-      {
-        "id": "70123376c56f",
-        "q": "Government by divine laws"
-      },
-      {
-        "id": "e84e659510a7",
-        "q": "Men who want to marry a particular woman"
-      },
-      {
-        "id": "7a4881aced66",
-        "q": "Kill someone by covering their nose and mouth so that they s"
-      },
-      {
-        "id": "889abddaaa24",
-        "q": "A traveller who moves from one region or country to another"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
