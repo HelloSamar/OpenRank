@@ -2898,6 +2898,24 @@
       "skipped": 0,
       "wrong": 0
     },
+    "1781ae45ff1b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "_________ is an artificial neural network with multiple hidden layers between th",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "17a12520ba83": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "__________ means sharing a program with someone who is not authorized by the lic",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "17a442ad9156": {
       "asked": 2,
       "correct": 0,
@@ -3454,6 +3472,15 @@
       "q": "Funny plays or movies about ridiculous situations",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "1c9a109a6e4a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "The addressing mode which makes use of in-direction pointers is ______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "1ca0b341498f": {
@@ -6030,6 +6057,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "339960c0222c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "___________ is a very high speed memory placed in between RAM and CPU.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "339ef8821e73": {
       "asked": 2,
       "correct": 0,
@@ -6738,6 +6774,15 @@
       "last_asked": "2026-11-17T06:31:00Z",
       "q": "Consider something to be not completely true or right.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "39d32d825d28": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "Electronic Discrete Variable Automatic Computer(EDVAC) was designed on _________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -7857,6 +7902,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "44ef8316e674": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "Which of the following is an example of optical disk?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "45135a1a4c1d": {
       "asked": 1,
       "correct": 0,
@@ -8791,6 +8845,15 @@
       "q": "To throw an event into confusion or disorder",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "4d4f72b15a9d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "Which of the following is not a hardware?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "4d5f55d90006": {
@@ -11394,6 +11457,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "63ce92907289": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "Virtual memory is _________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "63d374195220": {
       "asked": 1,
       "correct": 0,
@@ -13320,6 +13392,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "73c0fd1eb7ae": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "A register capable of shifting its binary information either to the right or the",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "73c5e65a8aa6": {
       "asked": 1,
       "correct": 0,
@@ -13362,6 +13443,15 @@
       "last_asked": "2026-11-16T06:30:00Z",
       "q": "Able to become strong, healthy, or successful again after something bad happens",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "744c0f397e53": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "RISC stands for________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -13569,6 +13659,15 @@
       "last_asked": "2026-11-06T06:30:00Z",
       "q": "That will be successful",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "7640c8551efb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "The chip used in computers, is made of ______",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -13839,6 +13938,15 @@
       "last_asked": "2026-11-14T06:31:00Z",
       "q": "Excessive or sudden enthusiasm and thankfulness.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "790040c3e8ea": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "Which Flip Flop is used to store data in registers?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -14488,6 +14596,15 @@
       "q": "To have a drink.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "7d370f1a447c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "Which memory does not use capacitor in its memory cell?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "7d4a46ed2c9c": {
@@ -15444,6 +15561,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "85e1cdf76a74": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "Information stored in RAM need to be ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "85e5cd48b4c6": {
       "asked": 3,
       "correct": 0,
@@ -16098,6 +16224,15 @@
       "last_asked": "2026-11-10T06:30:00Z",
       "q": "An optical device for projecting various celestial images and effects",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "8be95dce7a88": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "Plotter can be divided into _________ types.",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -17197,6 +17332,15 @@
       "q": "An extra benefit added to something already good.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "93dd6780166b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "A byte is a collection of _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "93e7ad2cf264": {
@@ -20142,6 +20286,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "ab268b5edc57": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "The rate at which scanning is repeated in a CRT is called ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "ab461e15c5b1": {
       "asked": 2,
       "correct": 0,
@@ -21381,6 +21534,15 @@
       "last_asked": "2026-11-11T06:30:00Z",
       "q": "To give one's authority to another",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "b4420b6ed97d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "First Generation computers used ______ for Circuitry and ________ for memory",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -28530,6 +28692,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "faf78cd06323": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "A hard copy would prepared on a _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "fafed2e23c73": {
       "asked": 2,
       "correct": 0,
@@ -29013,6 +29184,15 @@
       "last_asked": "2026-11-10T06:30:00Z",
       "q": "Objects, activities, or ideas that are used as symbols of something else",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "ff98cd64e43a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-21T14:30:00Z",
+      "q": "Which input device resembles an upside-down mouse?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },

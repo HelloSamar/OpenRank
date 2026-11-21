@@ -217,6 +217,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-21T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-21T15:44:07Z",
+    "questions": [
+      {
+        "id": "7d370f1a447c",
+        "q": "Which memory does not use capacitor in its memory cell?"
+      },
+      {
+        "id": "1781ae45ff1b",
+        "q": "_________ is an artificial neural network with multiple hidd"
+      },
+      {
+        "id": "17a12520ba83",
+        "q": "__________ means sharing a program with someone who is not a"
+      },
+      {
+        "id": "7640c8551efb",
+        "q": "The chip used in computers, is made of ______"
+      },
+      {
+        "id": "73c0fd1eb7ae",
+        "q": "A register capable of shifting its binary information either"
+      },
+      {
+        "id": "ff98cd64e43a",
+        "q": "Which input device resembles an upside-down mouse?"
+      },
+      {
+        "id": "faf78cd06323",
+        "q": "A hard copy would prepared on a _______"
+      },
+      {
+        "id": "744c0f397e53",
+        "q": "RISC stands for________"
+      },
+      {
+        "id": "790040c3e8ea",
+        "q": "Which Flip Flop is used to store data in registers?"
+      },
+      {
+        "id": "339960c0222c",
+        "q": "___________ is a very high speed memory placed in between RA"
+      },
+      {
+        "id": "93dd6780166b",
+        "q": "A byte is a collection of _______"
+      },
+      {
+        "id": "b4420b6ed97d",
+        "q": "First Generation computers used ______ for Circuitry and ___"
+      },
+      {
+        "id": "8be95dce7a88",
+        "q": "Plotter can be divided into _________ types."
+      },
+      {
+        "id": "1c9a109a6e4a",
+        "q": "The addressing mode which makes use of in-direction pointers"
+      },
+      {
+        "id": "85e1cdf76a74",
+        "q": "Information stored in RAM need to be ________"
+      },
+      {
+        "id": "ab268b5edc57",
+        "q": "The rate at which scanning is repeated in a CRT is called __"
+      },
+      {
+        "id": "39d32d825d28",
+        "q": "Electronic Discrete Variable Automatic Computer(EDVAC) was d"
+      },
+      {
+        "id": "4d4f72b15a9d",
+        "q": "Which of the following is not a hardware?"
+      },
+      {
+        "id": "63ce92907289",
+        "q": "Virtual memory is _________"
+      },
+      {
+        "id": "44ef8316e674",
+        "q": "Which of the following is an example of optical disk?"
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2792,408 +2880,6 @@
   "One‑Word Substitutions_ows@2026-11-17T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-17T08:52:43Z",
-    "questions": [
-      {
-        "id": "94818b2deade",
-        "q": "A strong dislike"
-      },
-      {
-        "id": "c212a1cc575a",
-        "q": "Brief written messages or reports from one person or departm"
-      },
-      {
-        "id": "31b7eece19fe",
-        "q": "Long and complicated series of events"
-      },
-      {
-        "id": "8cafc8a261a4",
-        "q": "The sound of elephants"
-      },
-      {
-        "id": "5e1b719506ca",
-        "q": "Exact or very close copy of something"
-      },
-      {
-        "id": "3c5f9f7d2ffe",
-        "q": "Object, pieces of evidence or some information that help the"
-      },
-      {
-        "id": "eddf0af7433a",
-        "q": "Groups of people who have gathered to watch or listen to som"
-      },
-      {
-        "id": "45963160f5eb",
-        "q": "A written message sent from a faraway place"
-      },
-      {
-        "id": "1db18bcc136d",
-        "q": "Various forms in which the atoms of a chemical element can o"
-      },
-      {
-        "id": "e172722c8d28",
-        "q": "An activity or excitement that is unusual and that often is "
-      },
-      {
-        "id": "0b37fd142302",
-        "q": "An act of no longer caring for, using, or doing something, f"
-      },
-      {
-        "id": "373ba65d4a43",
-        "q": "A form of government in which power is held by the nobility"
-      },
-      {
-        "id": "339efaaceb76",
-        "q": "A person who studies the structure of the earth"
-      },
-      {
-        "id": "c2833e0e18e5",
-        "q": "Cheerful friendliness; geniality"
-      },
-      {
-        "id": "4a992d2787b0",
-        "q": "Go or come after a person or thing proceeding ahead"
-      },
-      {
-        "id": "83bc5a4f2395",
-        "q": "Deprived of or lacking of something"
-      },
-      {
-        "id": "ea576b3b2f12",
-        "q": "One who makes an official examination of accounts"
-      },
-      {
-        "id": "c5a6f243f55d",
-        "q": "Conversations in which clever statements and replies are mad"
-      },
-      {
-        "id": "9b4cf3151e5a",
-        "q": "Feelings or belief that good things will happen in the futur"
-      },
-      {
-        "id": "23f7a289042c",
-        "q": "A person who wastes money on luxury"
-      },
-      {
-        "id": "b7bdb3d841f8",
-        "q": "Willing to accept advice or authority; obedient"
-      },
-      {
-        "id": "99d4ff6d1f04",
-        "q": "Beliefs or ideas that are very important to a group"
-      },
-      {
-        "id": "326576e2e0bc",
-        "q": "Without enough money to pay what you owe"
-      },
-      {
-        "id": "0a658b768212",
-        "q": "Particular types or categories of literature or art"
-      },
-      {
-        "id": "7a775e66feea",
-        "q": "Writing or drawing scribbled, scratched, or sprayed illicitl"
-      },
-      {
-        "id": "3e1251aa6425",
-        "q": "Sending away (some of a company's work) to be done by people"
-      },
-      {
-        "id": "63f3707905df",
-        "q": "An additional fact or piece of information about a story tha"
-      },
-      {
-        "id": "300717f492ba",
-        "q": "Something that is difficult to understand"
-      },
-      {
-        "id": "f76036ed7f6a",
-        "q": "A position requiring little or no work but giving the holder"
-      },
-      {
-        "id": "d97e00621c6a",
-        "q": "A place of shelter for ships"
-      },
-      {
-        "id": "5a0d653282ba",
-        "q": "The cultivation of grapes"
-      },
-      {
-        "id": "dd6350b6da56",
-        "q": "Guilty of the crime"
-      },
-      {
-        "id": "16982c028174",
-        "q": "A song or music in praise of god"
-      },
-      {
-        "id": "20004ee871e5",
-        "q": "Causing a strong dislike"
-      },
-      {
-        "id": "1e65d98808b3",
-        "q": "Lines in a newspaper naming the writer of an article"
-      },
-      {
-        "id": "7b618ea0aeb9",
-        "q": "A person who is intolerant toward those who hold different o"
-      },
-      {
-        "id": "3402e6c719aa",
-        "q": "Periods of 1,000 years"
-      },
-      {
-        "id": "60959412632c",
-        "q": "Government by the populace"
-      },
-      {
-        "id": "33e7263d6e9e",
-        "q": "Mentally identifying oneself with another person or a thing"
-      },
-      {
-        "id": "979867852b4f",
-        "q": "Having no distinctive or interesting features"
-      },
-      {
-        "id": "f1b3e11d835e",
-        "q": "Making (something) as good or as effective as possible"
-      },
-      {
-        "id": "673397ede4ec",
-        "q": "A part of a word that can be pronounced separately"
-      },
-      {
-        "id": "76c8f2f3199c",
-        "q": "Not important or serious"
-      },
-      {
-        "id": "b8282a74bb17",
-        "q": "Impossible to defeat or discourage"
-      },
-      {
-        "id": "ac3debe71a25",
-        "q": "Money or property that is given to you by somebody when they"
-      },
-      {
-        "id": "8c899c74a209",
-        "q": "Beyond or above the range of normal or physical human experi"
-      },
-      {
-        "id": "40a4660d18fe",
-        "q": "A lover of work"
-      },
-      {
-        "id": "a8f5c040f6c8",
-        "q": "A person sent by god to teach the people and give them messa"
-      },
-      {
-        "id": "09030612744b",
-        "q": "The study of cells"
-      },
-      {
-        "id": "61316d25bc34",
-        "q": "A child born after the death of its father"
-      },
-      {
-        "id": "f008765da0ff",
-        "q": "Concern for one's own area or region at the expense of natio"
-      },
-      {
-        "id": "0fcbe6931ffa",
-        "q": "Decrease or fade gradually before coming to an end"
-      },
-      {
-        "id": "70576ff8a70c",
-        "q": "Estimate a value between two known values"
-      },
-      {
-        "id": "3c53fb30a895",
-        "q": "Block of stone or wood that is used as the base for a pillar"
-      },
-      {
-        "id": "506e48a55b07",
-        "q": "To brighten up with light"
-      },
-      {
-        "id": "6424165d2ad3",
-        "q": "A person weak and disabled by illness"
-      },
-      {
-        "id": "4a9430968fdd",
-        "q": "A place or scene of activity, debate, or conflict"
-      },
-      {
-        "id": "ef02f2a743db",
-        "q": "Extracting money from (someone) by fine or taxation"
-      },
-      {
-        "id": "098bb26610a3",
-        "q": "Formal meetings in which representatives or experts discuss "
-      },
-      {
-        "id": "de80bc155dd3",
-        "q": "Not transparent; difficult to understand or explain"
-      },
-      {
-        "id": "dd4bde3c893b",
-        "q": "To touch or harass (someone) in a sexual and improper way"
-      },
-      {
-        "id": "7e8f59bd6711",
-        "q": "Saying or writing very harsh and critical things about (some"
-      },
-      {
-        "id": "d43f6e6adb86",
-        "q": "The science of surveying and charting bodies of water"
-      },
-      {
-        "id": "329e1a56f16a",
-        "q": "Having complete or unlimited power"
-      },
-      {
-        "id": "d7347ab500ba",
-        "q": "Ceremony held for a dead person"
-      },
-      {
-        "id": "1196fa49ea7b",
-        "q": "Dull and ordinary"
-      },
-      {
-        "id": "23e412efa8bb",
-        "q": "Showing a lack of skill"
-      },
-      {
-        "id": "7ec06a6f4520",
-        "q": "Bitter and violent attack in words"
-      },
-      {
-        "id": "eef077d93f0d",
-        "q": "Favouring social equality"
-      },
-      {
-        "id": "81ed7da6a89a",
-        "q": "A quick summary or report of a situation"
-      },
-      {
-        "id": "7acda74853eb",
-        "q": "Not limited by number"
-      },
-      {
-        "id": "06c2dd3c787b",
-        "q": "Highest point in the development of something; a climax or c"
-      },
-      {
-        "id": "ea65251047ac",
-        "q": "A group of voters in a specified area; electoral district"
-      },
-      {
-        "id": "f720ff6f97bc",
-        "q": "Very important or serious"
-      },
-      {
-        "id": "0f81a40436f9",
-        "q": "Loves being social and enjoys the company of others"
-      },
-      {
-        "id": "8b196f9ca07a",
-        "q": "Defeating and gaining control of (someone or something) by t"
-      },
-      {
-        "id": "e5848330ef9c",
-        "q": "Farmers in the past who owned a small amount of land"
-      },
-      {
-        "id": "78a692c47f72",
-        "q": "Someone who habitually doubts accepted beliefs or claims"
-      },
-      {
-        "id": "d0329af87e9d",
-        "q": "A prolonged feud, especially one involving revenge killings"
-      },
-      {
-        "id": "e7d75efd651a",
-        "q": "Series of changes"
-      },
-      {
-        "id": "860ab87ae4e0",
-        "q": "One who presents a radio programme"
-      },
-      {
-        "id": "a3726e9009b7",
-        "q": "A rough, violent, troublesome person"
-      },
-      {
-        "id": "d0855414d55c",
-        "q": "Bare minimum needed for survival"
-      },
-      {
-        "id": "7a99cab24bdc",
-        "q": "Person who files a suit"
-      },
-      {
-        "id": "a1f36016390e",
-        "q": "Unable to act"
-      },
-      {
-        "id": "5270fe774916",
-        "q": "Lasting for only a short time"
-      },
-      {
-        "id": "6aeac0bd3c50",
-        "q": "The scientific study of metals and their uses"
-      },
-      {
-        "id": "6be7025a1274",
-        "q": "An act of sending someone to another person or place for tre"
-      },
-      {
-        "id": "8ab9b65b2a83",
-        "q": "Going in a direction that is away from a group or from the p"
-      },
-      {
-        "id": "9d46bff81bf4",
-        "q": "Original copies of a play, book, piece of music, etc., befor"
-      },
-      {
-        "id": "40bded6de97a",
-        "q": "Love for dogs"
-      },
-      {
-        "id": "645bd69c62ad",
-        "q": "A routine task, especially a household one"
-      },
-      {
-        "id": "5d4fb98a766b",
-        "q": "Something that can be carried easily"
-      },
-      {
-        "id": "e41c632831a1",
-        "q": "Behaviour, in particular sexual or legally dubious behaviour"
-      },
-      {
-        "id": "a4f2ee17c1b9",
-        "q": "Having or seeming to have a hidden meaning"
-      },
-      {
-        "id": "9332a05c0453",
-        "q": "Not being what it purports to be"
-      },
-      {
-        "id": "ddd116dedb53",
-        "q": "Any one of the large parts that some countries are divided i"
-      },
-      {
-        "id": "6c35a6c87ad6",
-        "q": "An instrument used in scientific study for making very small"
-      },
-      {
-        "id": "da23943cac24",
-        "q": "An action of marrying a person of a superior caste or class"
-      },
-      {
-        "id": "e24830659fe1",
-        "q": "In great disorder or confusion"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
