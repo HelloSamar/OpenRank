@@ -441,6 +441,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-22T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-22T16:47:18Z",
+    "questions": [
+      {
+        "id": "32f65417a9ef",
+        "q": "What ___ does the train leave?"
+      },
+      {
+        "id": "7f2b4ab6e107",
+        "q": "He has ___ all the losses with patience."
+      },
+      {
+        "id": "238c6e878e3c",
+        "q": "She tied a belt around her ___."
+      },
+      {
+        "id": "e6f97071f18f",
+        "q": "The bridge is made of ___."
+      },
+      {
+        "id": "6b4eb4f7bd68",
+        "q": "He became ___ after shouting at the match."
+      },
+      {
+        "id": "d61ccc57d05f",
+        "q": "The ___ cleaned the house every morning."
+      },
+      {
+        "id": "c3643a0a0a9a",
+        "q": "The eagle ___ on small birds."
+      },
+      {
+        "id": "b599b99d6a64",
+        "q": "The ship docked at the ___."
+      },
+      {
+        "id": "5bcac07fbbbb",
+        "q": "Eagles ___ high above the mountains."
+      },
+      {
+        "id": "d790a22cc8e7",
+        "q": "She has ___ sisters."
+      },
+      {
+        "id": "8cd18f06a988",
+        "q": "The swimmer was swept away by the strong ___."
+      },
+      {
+        "id": "dc5b4587ec8d",
+        "q": "I go for a walk every ___."
+      },
+      {
+        "id": "a5e9f6883836",
+        "q": "He did not have even a ___ in his pocket."
+      },
+      {
+        "id": "872bfb882a1e",
+        "q": "The old man walked with a slow ___."
+      },
+      {
+        "id": "e7c3a48f7525",
+        "q": "She bought a ___ car."
+      },
+      {
+        "id": "559246edfdf9",
+        "q": "Blood flows through a ___."
+      },
+      {
+        "id": "ee2de7ad6fa7",
+        "q": "Draw a ___ line with a ruler."
+      },
+      {
+        "id": "fde9a1ed2a85",
+        "q": "There is ___ milk in the fridge."
+      },
+      {
+        "id": "66ff04771c7e",
+        "q": "A banana ___ is slippery."
+      },
+      {
+        "id": "cd34d852fa0e",
+        "q": "Smoke escaped through the ___ of the furnace."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2810,408 +2898,6 @@
   "One‑Word Substitutions_ows@2026-11-18T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-18T08:05:28Z",
-    "questions": [
-      {
-        "id": "fde836abc3f7",
-        "q": "Slow and careful movement or thought"
-      },
-      {
-        "id": "e8d5654ae351",
-        "q": "One who loves to speak"
-      },
-      {
-        "id": "c4cea0a291a7",
-        "q": "Showing poor taste and quality"
-      },
-      {
-        "id": "83dee3b43712",
-        "q": "Believe in or follow the practices of"
-      },
-      {
-        "id": "1775bc1a1794",
-        "q": "A person who is unduly anxious about his health"
-      },
-      {
-        "id": "ad6106e104aa",
-        "q": "A person who is trained to travel in a spacecraft"
-      },
-      {
-        "id": "cdb2d4464ac4",
-        "q": "To confirm with the help of evidence"
-      },
-      {
-        "id": "5419fa9f4145",
-        "q": "Giving undue favours to one's own kith and kin"
-      },
-      {
-        "id": "0c23f28451f8",
-        "q": "Enjoyment that someone gets from being violent or cruel or f"
-      },
-      {
-        "id": "d5cd2cc351d8",
-        "q": "One who is too careless to plan for the future"
-      },
-      {
-        "id": "379774906d15",
-        "q": "A quick and sudden movement"
-      },
-      {
-        "id": "8120779cb3f6",
-        "q": "A state of perfect balance"
-      },
-      {
-        "id": "68e805b21fb0",
-        "q": "A doctrine which identifies god with the universe"
-      },
-      {
-        "id": "9c2f5fffb5c5",
-        "q": "Error in the way a law, rule, or contract is written that ma"
-      },
-      {
-        "id": "095943b85205",
-        "q": "A person who gains as a result of something"
-      },
-      {
-        "id": "7489dd8eb54d",
-        "q": "Killing animals for food; killing many people in a very viol"
-      },
-      {
-        "id": "7a79469083e3",
-        "q": "A large gathering of people of a particular type"
-      },
-      {
-        "id": "901127d3b537",
-        "q": "The way that a person thinks about things"
-      },
-      {
-        "id": "68e255cd1156",
-        "q": "An act, activity, or process of finding the way to get to a "
-      },
-      {
-        "id": "bca962acdf0b",
-        "q": "Very dramatic"
-      },
-      {
-        "id": "985c63aa682d",
-        "q": "Feeling a strong desire or wish for something or to do somet"
-      },
-      {
-        "id": "407a2cb491c0",
-        "q": "Dark and underground prisons in castles"
-      },
-      {
-        "id": "4711b37081fa",
-        "q": "The most important part of something"
-      },
-      {
-        "id": "7432c0d529bc",
-        "q": "Attractively tall, graceful, and dignified (of a woman)"
-      },
-      {
-        "id": "e705a6120466",
-        "q": "To bite like a rat"
-      },
-      {
-        "id": "5654828269bb",
-        "q": "A large deep metal pot used for cooking over open fire"
-      },
-      {
-        "id": "bfc9e89eb90c",
-        "q": "Call upon god or any other power (like law) etc. for help or"
-      },
-      {
-        "id": "bd057fb12f7d",
-        "q": "An argument that is complicated and continues over a long pe"
-      },
-      {
-        "id": "36c6d00ddd76",
-        "q": "Feelings of like or dislike for someone or something especia"
-      },
-      {
-        "id": "3338a6296db2",
-        "q": "Groups of people, companies, etc., that agree to work togeth"
-      },
-      {
-        "id": "e5a771d2bff9",
-        "q": "Refresh and revive"
-      },
-      {
-        "id": "251285a287f5",
-        "q": "Great disaster or complete failure"
-      },
-      {
-        "id": "d196088db6cb",
-        "q": "A special fondness or liking for something"
-      },
-      {
-        "id": "73b56ea0281b",
-        "q": "An ability to stay calm in difficult or dangerous situations"
-      },
-      {
-        "id": "4e60c61da92c",
-        "q": "A large open area of land, water or sky"
-      },
-      {
-        "id": "3dcc4b068ef0",
-        "q": "The top of a mountain"
-      },
-      {
-        "id": "2a1675aaac87",
-        "q": "Limited to a small number of people"
-      },
-      {
-        "id": "8c9172bf8a01",
-        "q": "Not constant or steady"
-      },
-      {
-        "id": "c847f51a8536",
-        "q": "Unwelcome aspect of a situation"
-      },
-      {
-        "id": "049a4ad4488b",
-        "q": "One who is unable to pay his debts"
-      },
-      {
-        "id": "7be68b71d16b",
-        "q": "Lack of the usual social or ethical standards in an individu"
-      },
-      {
-        "id": "107328579ea0",
-        "q": "A spider's home"
-      },
-      {
-        "id": "9b437006744b",
-        "q": "A particular method of working"
-      },
-      {
-        "id": "55226a45f0e8",
-        "q": "Outlines or outer edges of something"
-      },
-      {
-        "id": "2772ba90153c",
-        "q": "Formal ceremonies or series of acts that are always performe"
-      },
-      {
-        "id": "dda4129fe3c1",
-        "q": "Quotations from or references to a book, paper, or author, e"
-      },
-      {
-        "id": "b9a9c422425b",
-        "q": "Move suddenly and powerfully forward or upward"
-      },
-      {
-        "id": "cdea2a8eb8e3",
-        "q": "Very eager or curious to hear or see something"
-      },
-      {
-        "id": "00e7eb6a9bd4",
-        "q": "Very dirty and unpleasant, immoral or dishonest"
-      },
-      {
-        "id": "ce3655afeb28",
-        "q": "An act of carefully watching someone or something especially"
-      },
-      {
-        "id": "6658c22cfbb0",
-        "q": "An instrument to measure atmospheric pressure"
-      },
-      {
-        "id": "0dfa2e3c9075",
-        "q": "Feeling sorrow or regret for (something)"
-      },
-      {
-        "id": "380bc8215e2f",
-        "q": "Periods of time when something (activities or programmes) ar"
-      },
-      {
-        "id": "ee2cd6ece168",
-        "q": "The part of a country's government responsible for its legal"
-      },
-      {
-        "id": "94c86b472893",
-        "q": "Blaming or insulting (someone) in strong or violent language"
-      },
-      {
-        "id": "1ec13f5079bf",
-        "q": "Killing of one's son or daughter"
-      },
-      {
-        "id": "a167904f5704",
-        "q": "A system of society or government in which men hold the powe"
-      },
-      {
-        "id": "1811ae9dc6ca",
-        "q": "A narrow or busy section of road where traffic often slows o"
-      },
-      {
-        "id": "829d5122a386",
-        "q": "A portable radio set"
-      },
-      {
-        "id": "55d0a21f67f5",
-        "q": "Fear of books"
-      },
-      {
-        "id": "5aa20436afd0",
-        "q": "Moving to a new place"
-      },
-      {
-        "id": "5813e5193370",
-        "q": "Character and atmosphere of a place"
-      },
-      {
-        "id": "4d0a345c159c",
-        "q": "A dabbler (not serious) in art, science and literature"
-      },
-      {
-        "id": "8be706efad00",
-        "q": "An animal or plant that lives in or on another animal or pla"
-      },
-      {
-        "id": "8d413ca1c7de",
-        "q": "Disappointing end to an exciting or impressive series of eve"
-      },
-      {
-        "id": "be0b552d8469",
-        "q": "One who copies from other writers"
-      },
-      {
-        "id": "1459bbeb56c6",
-        "q": "A person who suffers from imaginary illness"
-      },
-      {
-        "id": "3456f8d28632",
-        "q": "A hollow object used to contain something"
-      },
-      {
-        "id": "643e6658e02e",
-        "q": "A factory where beer is made"
-      },
-      {
-        "id": "d1e0b87bd29c",
-        "q": "The most perfect or typical example of a quality or class"
-      },
-      {
-        "id": "d22663fbe872",
-        "q": "To trick or deceive (someone) by telling lies"
-      },
-      {
-        "id": "63d374195220",
-        "q": "Groups of animals or plants that are similar and can produce"
-      },
-      {
-        "id": "6b34f62f7fbd",
-        "q": "Excessive love for one's country"
-      },
-      {
-        "id": "0f1da383a711",
-        "q": "Long and angry fights or quarrels between two people or two "
-      },
-      {
-        "id": "301111edb9a0",
-        "q": "An act of trying to impress someone by saying the names of w"
-      },
-      {
-        "id": "c3bd9d20d47a",
-        "q": "Study of religion"
-      },
-      {
-        "id": "14905b114017",
-        "q": "A stately or impressive building housing a tomb or group of "
-      },
-      {
-        "id": "b3982cf9add9",
-        "q": "Someone who attacks cherished ideas or traditional instituti"
-      },
-      {
-        "id": "beb5929667f5",
-        "q": "Station at the end of a route"
-      },
-      {
-        "id": "3ed6d9e4c662",
-        "q": "A plan of a journey, including the route and the places that"
-      },
-      {
-        "id": "93e8cbc210c0",
-        "q": "Having a very appealing taste or smell"
-      },
-      {
-        "id": "6d4f320d8e28",
-        "q": "A person in a court who has the authority to decide how crim"
-      },
-      {
-        "id": "cd27b0cefbe4",
-        "q": "Partial refunds to someone who has paid too much for tax, re"
-      },
-      {
-        "id": "7b1dd5ec4159",
-        "q": "Unable to be captured, entered, or overcome"
-      },
-      {
-        "id": "726202894893",
-        "q": "One who helps a person in need"
-      },
-      {
-        "id": "f95afb01886e",
-        "q": "Existing or happening in the same time period"
-      },
-      {
-        "id": "883e6b29e3fa",
-        "q": "An advice and future prediction based on the date of a perso"
-      },
-      {
-        "id": "ebafff666a37",
-        "q": "Breathe hard and with difficulty"
-      },
-      {
-        "id": "e443d8cd13c1",
-        "q": "Actor or actress"
-      },
-      {
-        "id": "598ee3dc5e68",
-        "q": "Ways that a room or the inside of a building is decorated"
-      },
-      {
-        "id": "b173c5aa3bc5",
-        "q": "A diplomatic representative in another country"
-      },
-      {
-        "id": "459de48c9e0c",
-        "q": "A building in which aircraft are housed"
-      },
-      {
-        "id": "765770713643",
-        "q": "Motive or incitement to action"
-      },
-      {
-        "id": "44946288a212",
-        "q": "A flat shape with at least three straight sides and three an"
-      },
-      {
-        "id": "51c377500a76",
-        "q": "A person who preserves the skins of animals"
-      },
-      {
-        "id": "b7ea41eb5b1d",
-        "q": "An action or offence of speaking sacrilegiously about god or"
-      },
-      {
-        "id": "a7eb9a798584",
-        "q": "Inscriptions on a building, statue, or coin"
-      },
-      {
-        "id": "486f79d6e182",
-        "q": "A box or cage, typically with a wire mesh front, for keeping"
-      },
-      {
-        "id": "fdb3600cb3a4",
-        "q": "Fear of animals"
-      },
-      {
-        "id": "5129f39995ab",
-        "q": "An unforeseen happening which creates some damage"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
