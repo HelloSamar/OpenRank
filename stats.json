@@ -72,6 +72,24 @@
       "skipped": 0,
       "wrong": 0
     },
+    "007f5ac75e40": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Ceremony held in a university or college when students receive their degrees",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "00bad3748477": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A division into two opposite groups",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "00c303f33fa4": {
       "asked": 1,
       "correct": 0,
@@ -154,9 +172,9 @@
       "wrong": 0
     },
     "0184b6097f04": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "In a risky or precarious situation.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -243,6 +261,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "01fae0e25ead": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Having or showing no moral principles",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "01fc07f5208e": {
       "asked": 2,
       "correct": 0,
@@ -311,6 +338,15 @@
       "correct": 0,
       "last_asked": "2026-11-09T06:30:00Z",
       "q": "The sound of cattle",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "02fad4f00371": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Beautiful woman; the most beautiful woman in a particular place",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -856,9 +892,9 @@
       "wrong": 0
     },
     "07cfc9185c4c": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-11T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A highly competitive and exhausting struggle for power or success.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -1018,9 +1054,9 @@
       "wrong": 0
     },
     "08d35c28feed": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-12T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To do or say something exactly right.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -1063,9 +1099,9 @@
       "wrong": 0
     },
     "09233310577b": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Caught between two equally dangerous or unpleasant situations.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -1166,6 +1202,15 @@
       "correct": 0,
       "last_asked": "2026-11-09T06:30:00Z",
       "q": "Causing great fear or worry",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "0a00d93c12ba": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Severe snowstorms with uncontrollable winds",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -1494,6 +1539,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0c95dc244066": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "One who repairs leaking water pipes",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "0ca7bde334dd": {
       "asked": 1,
       "correct": 0,
@@ -1634,6 +1688,15 @@
       "correct": 0,
       "last_asked": "2026-11-03T06:30:00Z",
       "q": "A statement or proposition on which an abstractly defined structure is based",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "0e11eea5fd42": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The speed of something in a particular direction",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -1792,9 +1855,9 @@
       "wrong": 0
     },
     "0f2bb354b8cf": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To find out what someone is thinking or feeling about something.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -1855,9 +1918,9 @@
       "wrong": 0
     },
     "0fbd492f8e76": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To be very careful and precise about every detail.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -1895,6 +1958,15 @@
       "correct": 0,
       "last_asked": "2026-11-17T06:30:00Z",
       "q": "Decrease or fade gradually before coming to an end",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "0fdf9de4da48": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Showing care and effort in your work",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -1972,9 +2044,9 @@
       "wrong": 0
     },
     "104d502df3a1": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To be ignored.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -2115,6 +2187,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "1156a4b9e8e8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A man who is controlled by his wife",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "11618a673d77": {
       "asked": 1,
       "correct": 0,
@@ -2141,6 +2222,15 @@
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 1
+    },
+    "11c6fd317631": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Contests, disputes, competitions, etc., in which neither side can gain an advant",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
     },
     "11db1ad9cd9d": {
       "asked": 2,
@@ -2188,9 +2278,9 @@
       "wrong": 0
     },
     "126cbdd85e71": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To disregard or ignore what someone is saying.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -2287,9 +2377,9 @@
       "wrong": 0
     },
     "1321c690f01b": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "You can't achieve anything without effort.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -2503,9 +2593,9 @@
       "wrong": 0
     },
     "14ab76ba84bd": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "No matter what happens; despite any difficulty.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -2854,9 +2944,9 @@
       "wrong": 0
     },
     "1766c3b9dd2f": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To make money quickly or to win a big prize.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -3097,9 +3187,9 @@
       "wrong": 0
     },
     "190e9a346179": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To act without restraint; to get out of control.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -3349,9 +3439,9 @@
       "wrong": 0
     },
     "1b818a6dea2a": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "An intuitive power of perception beyond the normal senses.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -3380,6 +3470,15 @@
       "correct": 0,
       "last_asked": "2026-11-20T06:30:00Z",
       "q": "Having a pleasantly sharp, spicy taste; interesting and exciting",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "1bdb9b73467d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Soldiers who fight on horse",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -3632,6 +3731,15 @@
       "correct": 0,
       "last_asked": "2026-11-14T06:30:00Z",
       "q": "An avid book reader",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "1e48235cb661": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Strong, deep dislike",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -4330,9 +4438,9 @@
       "wrong": 0
     },
     "23446cd5ec69": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Deal with a problem or situation at an early stage.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -4429,9 +4537,9 @@
       "wrong": 0
     },
     "245d0603b4e1": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Puzzled or in a state of confusion.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -4465,9 +4573,9 @@
       "wrong": 0
     },
     "249e728fcd37": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Kept informed and up-to-date.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -4708,11 +4816,20 @@
       "wrong": 0
     },
     "2678188951a8": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To remain calm and sensible in a difficult situation.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "267fa5259f60": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Collection of things, which may be similar or different",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -5059,9 +5176,9 @@
       "wrong": 0
     },
     "2a5f4f9f8c7c": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-10T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A persistent feeling of resentment or inferiority.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -5076,10 +5193,19 @@
       "skipped": 1,
       "wrong": 0
     },
-    "2a8adb5b19fd": {
-      "asked": 2,
+    "2a73cf19b5b2": {
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-11-12T06:31:00Z",
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "To decay (organic matter), producing a foul smell",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "2a8adb5b19fd": {
+      "asked": 3,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Full of bruises; badly beaten.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -5374,9 +5500,9 @@
       "wrong": 0
     },
     "2d1132fc2391": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Ruin someone's plans or mood.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -5481,6 +5607,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "2e433603dac8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The original inhabitants of a country",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "2e54c5ae8fb7": {
       "asked": 1,
       "correct": 0,
@@ -5572,9 +5707,9 @@
       "wrong": 0
     },
     "2f04f3bda163": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A state of complete destruction and neglect.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -5653,9 +5788,9 @@
       "wrong": 0
     },
     "2fd32fc326cf": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To anticipate something with pleasure.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -5770,18 +5905,18 @@
       "wrong": 0
     },
     "30a121a17d85": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To disturb or disrupt the normal working of something.",
       "quiz": "Idioms_idm",
       "skipped": 1,
       "wrong": 0
     },
     "30b75d16b1fc": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Risk everything by investing all in one plan.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -5842,9 +5977,9 @@
       "wrong": 0
     },
     "314b251b988f": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To gain experience in something for the first time.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -6012,6 +6147,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "33249810686f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Complete with regard to every detail",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "332ea6d10c8b": {
       "asked": 1,
       "correct": 0,
@@ -6121,9 +6265,9 @@
       "wrong": 0
     },
     "33e01326e999": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Special knowledge or skills used in a particular job or activity.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -6435,6 +6579,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "36ad63958a72": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A particular way of walking",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "36b5c6d19e82": {
       "asked": 1,
       "correct": 0,
@@ -6480,6 +6633,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "370b586fcaa0": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Willing to do dishonest things in return for money",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "3719f9b04f6b": {
       "asked": 2,
       "correct": 0,
@@ -6516,6 +6678,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "3760d039aec1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Failing to show proper respect and courtesy",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "376bbe1176af": {
       "asked": 2,
       "correct": 0,
@@ -6526,9 +6697,9 @@
       "wrong": 0
     },
     "376f1cf3998b": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To make peace; to stop arguing and become friends again.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -6613,6 +6784,15 @@
       "q": "Dead bodies of animals",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "382849fd78e3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "An amount of money that is paid at one time",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "382d629e0b0c": {
@@ -6913,9 +7093,9 @@
       "wrong": 0
     },
     "3b024acee0b6": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "By the narrowest of margins.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -7065,6 +7245,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "3d0e2de27c98": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "An act of remembering or telling about past experiences",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "3d3a922814e6": {
       "asked": 1,
       "correct": 0,
@@ -7084,9 +7273,9 @@
       "wrong": 0
     },
     "3d9134991985": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To stop working on something; to end an investigation.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -7102,9 +7291,9 @@
       "wrong": 0
     },
     "3da73a26fca8": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Fixed and unable to be changed.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -7155,6 +7344,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "3e022029bb3f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Deviation from the right course",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "3e1251aa6425": {
       "asked": 1,
       "correct": 0,
@@ -7201,9 +7399,9 @@
       "wrong": 0
     },
     "3e7dfdee8019": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To irritate or annoy someone.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -7371,6 +7569,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "3ffb1883081d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Conceal the nature or existence of (a feeling or situation)",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "3ffc8cf69018": {
       "asked": 3,
       "correct": 0,
@@ -7381,9 +7588,9 @@
       "wrong": 0
     },
     "4020cc6c6de9": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-10T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Advantages and disadvantages.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -7695,6 +7902,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "43066a517338": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A group of people, typically with vehicles or animals travelling together",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "431f8282e86c": {
       "asked": 1,
       "correct": 0,
@@ -7723,9 +7939,9 @@
       "wrong": 0
     },
     "436d241475a8": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-11T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A narrow escape from danger.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -7822,9 +8038,9 @@
       "wrong": 0
     },
     "4450a017c1c4": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To make something seem ridiculous or useless.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -8334,6 +8550,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "47e5f6465ede": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Not as important as something else",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "480cf66285b5": {
       "asked": 1,
       "correct": 0,
@@ -8631,6 +8856,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "4ab51ee791f9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A man with abnormal habits",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "4ab7d4aa4ea4": {
       "asked": 1,
       "correct": 0,
@@ -8686,9 +8920,9 @@
       "wrong": 0
     },
     "4b3ee7f5541b": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "In a difficult or problematic situation.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -8802,6 +9036,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "4cdd0c7ec02b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Well chosen or suited to the circumstances",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "4d003d85ffa8": {
       "asked": 1,
       "correct": 0,
@@ -8866,9 +9109,9 @@
       "wrong": 0
     },
     "4d5ff05e4baf": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To give someone a severe warning about their behavior.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -9023,6 +9266,15 @@
       "correct": 0,
       "last_asked": "2026-11-14T06:30:00Z",
       "q": "Keen interest or enthusiasm",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "4e88b3553715": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Complicated or unpleasant situation that is difficult to get out of or to move t",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -9190,9 +9442,9 @@
       "wrong": 0
     },
     "500e2ce29420": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To avoid taking a definite side in an argument.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -9213,6 +9465,15 @@
       "last_asked": "2026-11-13T06:31:00Z",
       "q": "Without any aim, plan or pattern.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "506884d02c0a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A drug which makes one see things that are not really there",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -9306,6 +9567,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "5123736b39d1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The animals living in an area or in a particular period of time",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "51257010f255": {
       "asked": 1,
       "correct": 0,
@@ -9361,9 +9631,9 @@
       "wrong": 0
     },
     "51e98b288363": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A very close and intimate friend.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -9469,9 +9739,9 @@
       "wrong": 0
     },
     "52ad40af2638": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Great things take time to achieve.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -9487,9 +9757,9 @@
       "wrong": 0
     },
     "52c6388a4014": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A hidden enemy or traitor.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -9532,9 +9802,9 @@
       "wrong": 0
     },
     "53413cd86aa7": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To criticize someone severely.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -9550,9 +9820,9 @@
       "wrong": 0
     },
     "535563841aa4": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A mild or token punishment.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -9622,9 +9892,9 @@
       "wrong": 0
     },
     "53ff6d812520": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To do something remarkable or sensational.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -9685,9 +9955,9 @@
       "wrong": 0
     },
     "549bc052b2e9": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A brief strike held as a warning of more serious action.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -10081,9 +10351,9 @@
       "wrong": 0
     },
     "57d8d15fcc1a": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "You are not good enough at something to do it professionally.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -10657,9 +10927,9 @@
       "wrong": 0
     },
     "5c8d70053499": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To pretend not to notice something.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -10769,6 +11039,15 @@
       "correct": 0,
       "last_asked": "2026-11-19T06:30:00Z",
       "q": "Cause of pain or harm",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "5d44e86bfe98": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Defeating (someone or something) easily and thoroughly",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -10917,6 +11196,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "5eccc5d85fe1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "An act of identifying a disease, illness, or problem by examining someone or som",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "5ee5cf3df3bc": {
       "asked": 1,
       "correct": 0,
@@ -10990,9 +11278,9 @@
       "wrong": 0
     },
     "5f75bb232f28": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Without someone's knowledge; secretly.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -11068,6 +11356,15 @@
       "q": "People in the future",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "5feff2f0889f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The killing of a newborn child",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "5ffab56f13bd": {
@@ -11152,18 +11449,18 @@
       "wrong": 0
     },
     "60ea8f33aa06": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To come from a particular place.",
       "quiz": "Idioms_idm",
       "skipped": 0,
       "wrong": 0
     },
     "60ec17243775": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Exaggerated or boastful stories.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -11628,6 +11925,24 @@
       "skipped": 0,
       "wrong": 0
     },
+    "64a89444f813": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Language or behaviour that is nonsense and is intended to hide the truth from pe",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "64a8ca724075": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A harsh sound made by old wood, doors, or floors",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "64d2e8f1848c": {
       "asked": 1,
       "correct": 0,
@@ -11638,9 +11953,9 @@
       "wrong": 0
     },
     "64dc15bcc0ff": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "The situation becomes serious or unpleasant.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -11674,9 +11989,9 @@
       "wrong": 0
     },
     "653363dd29e4": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A very frank and sincere conversation.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -11705,6 +12020,15 @@
       "correct": 0,
       "last_asked": "2026-11-21T06:30:00Z",
       "q": "Government not connected with religious or spiritual matters",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "658d3fa1a883": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Which can be rooted out",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -11790,6 +12114,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "665dbd8c7415": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A person skilled in cutting, dressing, and laying stone in buildings",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "6665407f4001": {
       "asked": 1,
       "correct": 0,
@@ -11844,6 +12177,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "66ebad43fb56": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Reasoning method involving two statements from which a conclusion is reached",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "66fa21c9c14a": {
       "asked": 1,
       "correct": 0,
@@ -11854,9 +12196,9 @@
       "wrong": 0
     },
     "672b4893d8a9": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Alert, competent, and efficient.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -11953,9 +12295,9 @@
       "wrong": 0
     },
     "67f2f81455cc": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-10T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To release something that was previously under control.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -12133,9 +12475,9 @@
       "wrong": 0
     },
     "696bcbf4cf8a": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To act against one's natural inclinations or common practice.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -12223,9 +12565,9 @@
       "wrong": 0
     },
     "6a8da13311a8": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To fail; to not be completed.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -12483,6 +12825,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "6c2c891b1fdb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A person without a home, a job or property",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "6c35a6c87ad6": {
       "asked": 1,
       "correct": 0,
@@ -12499,6 +12850,15 @@
       "q": "To secretly store more than what is allowed",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "6c72ed3e24cf": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Happy and enjoyable scenes or experience",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "6c7a803234f0": {
@@ -12636,6 +12996,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "6e161dd98a44": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "State of anxiety or dismay causing mental confusion",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "6e2152d4276a": {
       "asked": 1,
       "correct": 0,
@@ -12763,9 +13132,9 @@
       "wrong": 0
     },
     "6ec4c1c99218": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Very easy.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -12979,9 +13348,9 @@
       "wrong": 0
     },
     "7064181a6f8d": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Got into trouble or conflict with someone.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -13226,6 +13595,15 @@
       "correct": 0,
       "last_asked": "2026-11-13T06:30:00Z",
       "q": "Full of twists and turns",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "72a377f61cd7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Qualities of being very unwilling to spend money",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -13725,6 +14103,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "76abf3ea07d7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "One who loves and admires the British",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "76c8f2f3199c": {
       "asked": 1,
       "correct": 0,
@@ -13735,9 +14122,9 @@
       "wrong": 0
     },
     "76ee8b46ea19": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A very long time.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -13888,9 +14275,9 @@
       "wrong": 0
     },
     "786b10a67d97": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Showing no sympathy, kindness or fear; emotionally tough.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -14014,9 +14401,9 @@
       "wrong": 0
     },
     "796aecdc46e1": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To be guided or influenced by what someone else has done.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -14229,6 +14616,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "7ac7bf5467e4": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The sound of deer",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "7acda74853eb": {
       "asked": 1,
       "correct": 0,
@@ -14401,9 +14797,9 @@
       "wrong": 0
     },
     "7bc8103ff92f": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "In a difficult or awkward situation.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -14509,9 +14905,9 @@
       "wrong": 0
     },
     "7c721effd78d": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-11T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Make a wrong assumption about something.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -14949,6 +15345,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "8046f220732c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Happening every three years",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "804bcad69a6e": {
       "asked": 1,
       "correct": 0,
@@ -15049,11 +15454,20 @@
       "wrong": 0
     },
     "815d14dbdd7f": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "People of bad character; troublemakers.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "816a0e92d32f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Basic equipment and structures (such as roads and bridges) that are needed for a",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -15139,9 +15553,9 @@
       "wrong": 0
     },
     "81f91e59780d": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-10T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "The feeling of success or accomplishment.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -15296,6 +15710,15 @@
       "correct": 0,
       "last_asked": "2026-11-21T06:30:00Z",
       "q": "Not speaking frequently",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "83b85ffc2bda": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Conclusion or opinions that are formed because of known facts or evidence",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -15696,6 +16119,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "86d320d14208": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Seeming to be seen everywhere",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "86d5e477f465": {
       "asked": 1,
       "correct": 0,
@@ -15958,9 +16390,9 @@
       "wrong": 0
     },
     "8969ee9d832b": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "It's impossible to achieve anything significant without causing some harm.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -15976,9 +16408,9 @@
       "wrong": 0
     },
     "8976092fef05": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To accept or take on a responsibility.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -16106,6 +16538,15 @@
       "correct": 0,
       "last_asked": "2026-11-17T06:30:00Z",
       "q": "Going in a direction that is away from a group or from the place where one shoul",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "8abf322e2485": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The scientific study of diseases",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -16246,9 +16687,9 @@
       "wrong": 0
     },
     "8c01633fe793": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-10T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To change one's behavior for the better.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -16304,6 +16745,15 @@
       "correct": 0,
       "last_asked": "2026-11-14T06:30:00Z",
       "q": "Distance of a place east or west of the Greenwich meridian, measured in degrees",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "8c4f82d272b0": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A person who has recently started an activity",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -16506,6 +16956,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "8d81754da39e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A solution or remedy for all difficulties or diseases",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "8d873646ff35": {
       "asked": 1,
       "correct": 0,
@@ -16659,6 +17118,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "8eaf7041d5e3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Open resistance; refusal to obey",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "8eb1dd8f1334": {
       "asked": 1,
       "correct": 0,
@@ -16696,9 +17164,9 @@
       "wrong": 0
     },
     "8f13ef690327": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A complete change of opinion or direction.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -16938,6 +17406,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "910c97cf8e4b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Having or showing a lot of violence and blood",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "911deb0adae0": {
       "asked": 1,
       "correct": 0,
@@ -17141,6 +17618,15 @@
       "correct": 0,
       "last_asked": "2026-11-15T06:30:00Z",
       "q": "A strongbox or small chest for holding valuables",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "92957f8b421e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Number of people who are killed or injured in an accident, disaster, war",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -17578,12 +18064,21 @@
       "wrong": 1
     },
     "959c58932234": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-12T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To stop something permanently.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "95bb9a4578c8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Act of intentionally causing one's own death",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "95d9c46a0833": {
@@ -17910,6 +18405,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "987fb750d71e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Not deserving serious attention",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "98bf3649b264": {
       "asked": 2,
       "correct": 0,
@@ -18221,6 +18725,15 @@
       "correct": 0,
       "last_asked": "2026-11-19T06:30:00Z",
       "q": "Lack of agreements between people, ideas, etc",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "9b15d8b845bb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The study of ancient writing and scriptures",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -18567,6 +19080,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "9d0c8627e8da": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Bad or immoral behaviour that involves sex, drugs, alcohol, etc",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "9d1e6e225254": {
       "asked": 1,
       "correct": 0,
@@ -18703,9 +19225,9 @@
       "wrong": 0
     },
     "9e1a7f1a21c3": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Very calm and composed.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -18744,6 +19266,15 @@
       "last_asked": "2026-11-19T06:31:00Z",
       "q": "It is natural for people to make mistakes.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "9e7774a62fd5": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "An attack on the reputation and integrity of someone or something",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -19324,9 +19855,9 @@
       "wrong": 0
     },
     "a33cd94a39a2": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-11T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Something that seems bad at first but turns out to be good.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -19459,9 +19990,9 @@
       "wrong": 0
     },
     "a43aef9f10b3": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To ease pressure on something.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -19845,6 +20376,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "a757432bff72": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Connected with particular circumstances",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "a75a6081696d": {
       "asked": 1,
       "correct": 0,
@@ -19918,9 +20458,9 @@
       "wrong": 0
     },
     "a7e7bea83843": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Completely honest and straightforward.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -19958,6 +20498,15 @@
       "correct": 0,
       "last_asked": "2026-11-21T06:30:00Z",
       "q": "A collection of bees",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "a818ce97128a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Skilful with your hands",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -20052,6 +20601,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "a8d4dfb48aaa": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A person aged between 80 and 89",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "a8d5edfaf8ea": {
       "asked": 1,
       "correct": 0,
@@ -20086,6 +20644,15 @@
       "q": "Most important and basic facts or details about something",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "a90d4a1ff254": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Be appropriate or applicable",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "a914e08759bd": {
@@ -20265,6 +20832,15 @@
       "last_asked": "2026-11-19T06:31:00Z",
       "q": "To ask for something impossible.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "aaf2cf17866f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A student who idly or without excuse absents himself from school",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -20457,6 +21033,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "acb85f98a200": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Not fresh or clean",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "acf8c9ed9901": {
       "asked": 2,
       "correct": 0,
@@ -20467,9 +21052,9 @@
       "wrong": 0
     },
     "ad0eee479d0b": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-12T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Focus closely on.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -20764,9 +21349,9 @@
       "wrong": 0
     },
     "aed24ad0423d": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To take a risk without knowing the consequences.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -20859,6 +21444,15 @@
       "last_asked": "2026-11-13T14:30:00Z",
       "q": "Technique of placing software/programs in a ROM semiconductor chip is called ___",
       "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "af17bf01c0e9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "An internal or external framework of bones",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -21051,6 +21645,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "b10744752484": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The policy of extending a country's empire and influence",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "b10e3eeb6b28": {
       "asked": 1,
       "correct": 0,
@@ -21124,9 +21727,9 @@
       "wrong": 0
     },
     "b1661852a800": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A person who is proficient in literary arts; a scholar.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -21142,9 +21745,9 @@
       "wrong": 0
     },
     "b1747e2e35f1": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To imitate or follow someone's example.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -21439,9 +22042,9 @@
       "wrong": 0
     },
     "b366505a5851": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-10T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A strong instinct based on emotion rather than logic.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -21727,9 +22330,9 @@
       "wrong": 0
     },
     "b61fd2ae89ea": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To avoid drawing attention to oneself.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -22077,6 +22680,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "b9cb10afbafd": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Happening at the same time",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "b9ce800128be": {
       "asked": 1,
       "correct": 0,
@@ -22084,6 +22696,15 @@
       "q": "A person who eats too much",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "b9cf82dc594a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Not interesting, funny, etc., because of being used too often",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "b9d05754e206": {
@@ -22266,6 +22887,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "bbd32f683a99": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "An act that has disastrous consequences",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "bbf6fda77798": {
       "asked": 2,
       "correct": 0,
@@ -22357,9 +22987,9 @@
       "wrong": 0
     },
     "bcd82a1e57ae": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Paying full attention; listening carefully.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -22568,6 +23198,15 @@
       "correct": 0,
       "last_asked": "2026-11-15T06:30:00Z",
       "q": "Flat metal or porcelain plate fixed on a wall as an ornament or memorial",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "beb46379fa60": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A person who has been forced to leave his country because there is a war or for ",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -22852,9 +23491,9 @@
       "wrong": 0
     },
     "c1151a0efdbc": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To exaggerate praise or flattery; to overstate.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -22933,9 +23572,9 @@
       "wrong": 0
     },
     "c1b9cdf38339": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Hope for good luck or success.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -23032,9 +23671,9 @@
       "wrong": 0
     },
     "c2cdcd8a9811": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To prepare to work hard.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -23113,9 +23752,9 @@
       "wrong": 0
     },
     "c350f140eee9": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To use one's money or resources carefully and economically.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -23400,6 +24039,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "c6712e475e6e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A political system based on rule by God or divine authority",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "c686131cde6d": {
       "asked": 3,
       "correct": 0,
@@ -23473,9 +24121,9 @@
       "wrong": 0
     },
     "c71df2ac5391": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-12T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Someone who lacks intelligence.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -23531,6 +24179,15 @@
       "correct": 0,
       "last_asked": "2026-11-12T06:30:00Z",
       "q": "Involving death or violence in a way that is strange, frightening, or unpleasant",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "c7927e889461": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The study of origin and history of words",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -23634,6 +24291,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "c8681425bb22": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A person who lives outside his native country",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "c86a5d11be8a": {
       "asked": 1,
       "correct": 0,
@@ -23707,9 +24373,9 @@
       "wrong": 0
     },
     "c9bdc9b7ea3c": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-13T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Under someone's control or influence.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -23841,6 +24507,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "cb03fa417ace": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A song sung in the past at a funeral or for a dead person",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "cb07f9a8192e": {
       "asked": 1,
       "correct": 0,
@@ -23851,18 +24526,18 @@
       "wrong": 0
     },
     "cb089d0cf44a": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A person who is blamed for the wrongdoings or mistakes of others.",
       "quiz": "Idioms_idm",
       "skipped": 0,
       "wrong": 0
     },
     "cb17aa9a6c5a": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To delay or be slow in taking action.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -24435,6 +25110,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "d10c3cfa3d81": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Rub or wipe out",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "d10e53485dd0": {
       "asked": 1,
       "correct": 0,
@@ -24499,9 +25183,9 @@
       "wrong": 0
     },
     "d1aee2c4a578": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "An unexpected or unknown winner or competitor.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -24598,9 +25282,9 @@
       "wrong": 0
     },
     "d281cee28071": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-12T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To die.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -24616,9 +25300,9 @@
       "wrong": 0
     },
     "d2f88708d9a2": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To have a friendly, harmonious relationship.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -24702,6 +25386,15 @@
       "last_asked": "2026-11-14T06:31:00Z",
       "q": "To irritate or annoy someone.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "d4279a338452": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Constant effort to achieve something",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -24795,6 +25488,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "d4ca0cccb7a4": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The school or college one attends",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "d4cc5dd4b820": {
       "asked": 1,
       "correct": 0,
@@ -24813,6 +25515,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "d4e57e697e40": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The study or practice of improving the genetic quality of a human population",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "d4f74dd3b9a7": {
       "asked": 1,
       "correct": 0,
@@ -24828,6 +25539,15 @@
       "last_asked": "2026-11-21T06:31:00Z",
       "q": "To collapse; to yield under pressure.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "d50a5a3a48a7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Splendid and expensive-looking",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -24904,9 +25624,9 @@
       "wrong": 0
     },
     "d5be349fc738": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "Having no manners or moral sense at all.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -24944,6 +25664,15 @@
       "correct": 0,
       "last_asked": "2026-11-10T06:30:00Z",
       "q": "An unexpected piece of good fortune",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "d5eba57c2937": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "The study of languages",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -25164,6 +25893,33 @@
       "skipped": 1,
       "wrong": 0
     },
+    "d854848e94a5": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Victory won at too great a cost",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "d866800036e3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Happening or appearing again and again",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "d89bbfccb5c3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A person employed to drive a private or hired car",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "d89e29c26618": {
       "asked": 1,
       "correct": 0,
@@ -25215,6 +25971,15 @@
       "last_asked": "2026-11-14T06:31:00Z",
       "q": "To understand more than what the words suggest.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "d9712d9cf4cb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A person who loves money and hates spending it",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -25354,9 +26119,9 @@
       "wrong": 0
     },
     "da9eedcfea30": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-10T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To use resources carefully and economically.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -25453,9 +26218,9 @@
       "wrong": 0
     },
     "db578223d3a8": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "One's first speech.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -25736,6 +26501,15 @@
       "correct": 0,
       "last_asked": "2026-11-17T06:30:00Z",
       "q": "Any one of the large parts that some countries are divided into",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "ddd36957f93d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A careful preservation and protection of wildlife",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -26298,6 +27072,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "e4511d74db90": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Giving or being a sign of (something that will happen or develop in the future)",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "e48a0910668a": {
       "asked": 1,
       "correct": 0,
@@ -26469,6 +27252,24 @@
       "skipped": 0,
       "wrong": 0
     },
+    "e6333479ebb6": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Sound reflected back as in mountains",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "e635081efd94": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Group of people living together in the same locality",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "e64295ddf9df": {
       "asked": 3,
       "correct": 0,
@@ -26479,9 +27280,9 @@
       "wrong": 0
     },
     "e64bbda7bf06": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-12T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "The complete or full extent of something.",
       "quiz": "Idioms_idm",
       "skipped": 1,
@@ -26506,9 +27307,9 @@
       "wrong": 0
     },
     "e66c4ae7ffc5": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To deteriorate badly; to be ruined.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -26748,6 +27549,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "e7faa20d5f86": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A strong blast of wind",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "e83c166e4bc5": {
       "asked": 1,
       "correct": 0,
@@ -26960,6 +27770,15 @@
       "correct": 0,
       "last_asked": "2026-11-19T06:30:00Z",
       "q": "A book of names and addresses",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "e99211b51239": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Change in form, nature, or substance",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -27190,9 +28009,9 @@
       "wrong": 0
     },
     "ebac4f776120": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To continue doing something; to go around.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -27268,6 +28087,15 @@
       "q": "To squander or waste money carelessly.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "ec223976ce04": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A person who writes beautiful handwriting",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "ec84197f802c": {
@@ -27729,6 +28557,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "f16db0c726fb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "An introductory statement",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "f19d13a722f5": {
       "asked": 2,
       "correct": 0,
@@ -27856,9 +28693,9 @@
       "wrong": 0
     },
     "f2ca2b17a32a": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To discourage someone's efforts or enthusiasm.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -27990,12 +28827,30 @@
       "skipped": 0,
       "wrong": 0
     },
+    "f429a0a80342": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Money given as a reward",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "f438d37e2a82": {
       "asked": 2,
       "correct": 0,
       "last_asked": "2026-11-16T06:31:00Z",
       "q": "Said or done in an insincere or ironic manner.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f44e4b5c2a10": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A hole or tunnel dug by a small animal, especially a rabbit, as a dwelling",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -28117,9 +28972,9 @@
       "wrong": 0
     },
     "f538cb955f8e": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-14T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "A very good, honest and reliable person.",
       "quiz": "Idioms_idm",
       "skipped": 0,
@@ -28229,6 +29084,15 @@
       "correct": 0,
       "last_asked": "2026-11-10T06:30:00Z",
       "q": "The thing added to something else as a supplementary rather than an essential pa",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f660385c0a73": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Feelings of deep anxiety or dread, typically an unfocused one about the human co",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -28436,6 +29300,15 @@
       "correct": 0,
       "last_asked": "2026-11-09T06:30:00Z",
       "q": "Things collected as souvenirs",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f80784ae72a6": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Very careful about doing something in an extremely accurate and exact way",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
@@ -28710,6 +29583,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "fb17f0283d7f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "Experienced or felt by watching, hearing about, or reading about someone else ra",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "fb1f0b5bdc71": {
       "asked": 2,
       "correct": 0,
@@ -28971,6 +29853,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "fd77342c9238": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "A phrase or form of words written in memory of a person who has died",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
     "fd889cc14d58": {
       "asked": 1,
       "correct": 0,
@@ -29014,6 +29905,15 @@
       "q": "Made up of different things",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "fdc44815db10": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
+      "q": "One who has keen interest in food and drinks",
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "fde836abc3f7": {
@@ -29134,9 +30034,9 @@
       "wrong": 0
     },
     "ff30e053e0c1": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-15T06:31:00Z",
+      "last_asked": "2026-11-22T06:31:00Z",
       "q": "To earn just enough to avoid starvation or poverty.",
       "quiz": "Idioms_idm",
       "skipped": 1,
