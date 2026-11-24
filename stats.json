@@ -162,6 +162,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "017300774010": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "Which of the following is the user programmed semiconductor memory?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "017c0967db39": {
       "asked": 1,
       "correct": 0,
@@ -3420,6 +3429,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "1a978a718a5d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "First Computer mouse was built by_______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1a98d416d609": {
       "asked": 1,
       "correct": 0,
@@ -3516,6 +3534,15 @@
       "last_asked": "2026-11-16T06:30:00Z",
       "q": "Fear of flying",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "1b7a2abeb0e3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "The most frequently used instructions of a computer program are likely to be fet",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -5589,6 +5616,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "2c672fee3235": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "Desktop and Personal computers are also known as_______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "2c735cfb7b34": {
       "asked": 2,
       "correct": 0,
@@ -6939,6 +6975,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "37a8ac6f4f90": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "_________ is a computational model based on the structure of biological neural n",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "37e5952cc88e": {
       "asked": 2,
       "correct": 0,
@@ -7353,6 +7398,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "3b4d0e0d737c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "An example of peripheral equipment is _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "3b7aa81f1a74": {
       "asked": 1,
       "correct": 0,
@@ -7664,6 +7718,15 @@
       "correct": 0,
       "last_asked": "2026-11-09T14:30:00Z",
       "q": "The wheel located between the two standard buttons on a mouse is used to _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "3f04939138f6": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "Application software",
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
@@ -8592,6 +8655,15 @@
       "last_asked": "2026-11-04T14:30:00Z",
       "q": "She enrolled in a computer ___.",
       "quiz": "Homonyms_vcb",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "46b431b13da9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "Where would you find the letters “QWERTY”?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -9735,6 +9807,15 @@
       "last_asked": "2026-11-14T06:31:00Z",
       "q": "Damage caused by ordinary use over time.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "502872994ddf": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "Printer resolution is a numerical measure of print quality that is measured in _",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -12645,6 +12726,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "67d6724d9534": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "____________ is a collection of one or more files that correct flaws in the perf",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "67e288a6b6a2": {
       "asked": 1,
       "correct": 0,
@@ -13659,6 +13749,15 @@
       "last_asked": "2026-11-02T06:30:00Z",
       "q": "Persons with whom somebody spends a lot of time",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "6f7695336e82": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "______are designed specifically for capturing, creating, editing and manipulatin",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -15966,6 +16065,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "81aaad957a6b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "_________ is a group of commands for a CPU in machine language.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "81aec171a356": {
       "asked": 1,
       "correct": 0,
@@ -16629,6 +16737,15 @@
       "last_asked": "2026-11-12T06:30:00Z",
       "q": "Happy and lively in a way that is attractive",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "86dba2f0c7fe": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "Trackball is an example of a/an _____",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -18684,6 +18801,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "965033260a60": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "A computer bus that is used to specify a Physical address?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "965d05990a23": {
       "asked": 1,
       "correct": 0,
@@ -19257,6 +19383,15 @@
       "last_asked": "2026-11-14T06:31:00Z",
       "q": "Past events that are no longer important.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "9a8ae0cd2a70": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "Optical Character Recognition (OCR) is also known as _________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -23454,6 +23589,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "ba0be4ac89fa": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "The first calculator that can perform all four arithmetic operations(Addition, S",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "ba156bc01ed8": {
       "asked": 1,
       "correct": 0,
@@ -23793,6 +23937,15 @@
       "last_asked": "2026-11-23T06:30:00Z",
       "q": "A place in a large institution for the care of those who are ill",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "bd363a5e9258": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "Which of the following uses a handheld Operating Systems?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -24729,6 +24882,15 @@
       "last_asked": "2026-11-10T06:30:00Z",
       "q": "A company or person who makes or sells sweets or chocolate",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "c5c6b15cf13c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "In EDSAC, an addition operation was completed in _____ micro seconds.",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -29421,6 +29583,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "f021d8bc6c35": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "Software can be categorized as ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "f032261c394c": {
       "asked": 1,
       "correct": 0,
@@ -29967,6 +30138,15 @@
       "last_asked": "2026-11-12T06:30:00Z",
       "q": "A person who repairs broken window-glasses",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f5298c7aee1c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-23T14:30:00Z",
+      "q": "The process where in the processor constantly checks the status flags is called ",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },

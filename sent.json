@@ -223,6 +223,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-23T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-24T00:10:10Z",
+    "questions": [
+      {
+        "id": "c5c6b15cf13c",
+        "q": "In EDSAC, an addition operation was completed in _____ micro"
+      },
+      {
+        "id": "86dba2f0c7fe",
+        "q": "Trackball is an example of a/an _____"
+      },
+      {
+        "id": "bd363a5e9258",
+        "q": "Which of the following uses a handheld Operating Systems?"
+      },
+      {
+        "id": "6f7695336e82",
+        "q": "______are designed specifically for capturing, creating, edi"
+      },
+      {
+        "id": "67d6724d9534",
+        "q": "____________ is a collection of one or more files that corre"
+      },
+      {
+        "id": "f5298c7aee1c",
+        "q": "The process where in the processor constantly checks the sta"
+      },
+      {
+        "id": "502872994ddf",
+        "q": "Printer resolution is a numerical measure of print quality t"
+      },
+      {
+        "id": "46b431b13da9",
+        "q": "Where would you find the letters “QWERTY”?"
+      },
+      {
+        "id": "9a8ae0cd2a70",
+        "q": "Optical Character Recognition (OCR) is also known as _______"
+      },
+      {
+        "id": "017300774010",
+        "q": "Which of the following is the user programmed semiconductor "
+      },
+      {
+        "id": "81aaad957a6b",
+        "q": "_________ is a group of commands for a CPU in machine langua"
+      },
+      {
+        "id": "2c672fee3235",
+        "q": "Desktop and Personal computers are also known as_______"
+      },
+      {
+        "id": "1a978a718a5d",
+        "q": "First Computer mouse was built by_______"
+      },
+      {
+        "id": "1b7a2abeb0e3",
+        "q": "The most frequently used instructions of a computer program "
+      },
+      {
+        "id": "3b4d0e0d737c",
+        "q": "An example of peripheral equipment is _______"
+      },
+      {
+        "id": "f021d8bc6c35",
+        "q": "Software can be categorized as ________"
+      },
+      {
+        "id": "ba0be4ac89fa",
+        "q": "The first calculator that can perform all four arithmetic op"
+      },
+      {
+        "id": "3f04939138f6",
+        "q": "Application software"
+      },
+      {
+        "id": "965033260a60",
+        "q": "A computer bus that is used to specify a Physical address?"
+      },
+      {
+        "id": "37a8ac6f4f90",
+        "q": "_________ is a computational model based on the structure of"
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2828,408 +2916,6 @@
   "One‑Word Substitutions_ows@2026-11-19T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-19T13:50:39Z",
-    "questions": [
-      {
-        "id": "0b9632f124ab",
-        "q": "Great technical skill and brilliance shown in a performance "
-      },
-      {
-        "id": "65d06200e27b",
-        "q": "Search for something"
-      },
-      {
-        "id": "96ab44c8f131",
-        "q": "Words carved on a stone or monument"
-      },
-      {
-        "id": "fcc7beb9e97d",
-        "q": "An illegal business; a loud, unpleasant noise"
-      },
-      {
-        "id": "9d1e6e225254",
-        "q": "Use of words that mean the opposite of what one really wants"
-      },
-      {
-        "id": "26c9500e013b",
-        "q": "Extreme physical or mental sufferings"
-      },
-      {
-        "id": "dc58833c9539",
-        "q": "A short piece of writing or music taken from a longer whole"
-      },
-      {
-        "id": "4ab7d4aa4ea4",
-        "q": "Refusing (something, such as an offer or suggestion) in a ru"
-      },
-      {
-        "id": "5a699c9a442d",
-        "q": "An institution, place, or person strongly maintaining partic"
-      },
-      {
-        "id": "6bf1610f2e34",
-        "q": "The action of driving or pushing forwards"
-      },
-      {
-        "id": "937a6f3cbcda",
-        "q": "A building where animals are butchered"
-      },
-      {
-        "id": "1dad7b1617aa",
-        "q": "A person between the ages of 60 and 69"
-      },
-      {
-        "id": "6631692d45d5",
-        "q": "Periods of time during which someone does not work at his or"
-      },
-      {
-        "id": "9c29e31b6d8c",
-        "q": "Group of people working together in the same activity"
-      },
-      {
-        "id": "2185e4cf4c1d",
-        "q": "One who has suddenly gained wealth"
-      },
-      {
-        "id": "017c0967db39",
-        "q": "Showing strong feeling"
-      },
-      {
-        "id": "0f017732641e",
-        "q": "A place where young plants are grown for either sale or for "
-      },
-      {
-        "id": "b94343d81221",
-        "q": "The complete control of trade in particular goods or the sup"
-      },
-      {
-        "id": "0ca7bde334dd",
-        "q": "Amount paid to a person for work done"
-      },
-      {
-        "id": "d484a8872639",
-        "q": "The killing of one's husband"
-      },
-      {
-        "id": "5e5675c9bb76",
-        "q": "A foreigner who settles in a country"
-      },
-      {
-        "id": "29740b4dc7d8",
-        "q": "Long and angry speech"
-      },
-      {
-        "id": "c43791e0361b",
-        "q": "Rights or privileges"
-      },
-      {
-        "id": "5d0b502c605c",
-        "q": "Cause of pain or harm"
-      },
-      {
-        "id": "02197267e70c",
-        "q": "Groups of singers or dancers performing together in a suppor"
-      },
-      {
-        "id": "6eaacfe5925e",
-        "q": "A robot with a human appearance"
-      },
-      {
-        "id": "52b602ade4c0",
-        "q": "A stanza having two lines"
-      },
-      {
-        "id": "977126873d72",
-        "q": "The killing of one's wife"
-      },
-      {
-        "id": "ff4d896ec3c3",
-        "q": "Protection or exemption from something, especially an obliga"
-      },
-      {
-        "id": "9966a0d97fda",
-        "q": "Close to failure"
-      },
-      {
-        "id": "833fdb94072a",
-        "q": "Economic situations where there is high inflation but no inc"
-      },
-      {
-        "id": "1526d40c51b9",
-        "q": "An imaginary line drawn on the earth equidistant from the po"
-      },
-      {
-        "id": "2ea17fa496c4",
-        "q": "Present everywhere"
-      },
-      {
-        "id": "7e6d2f81f81e",
-        "q": "Government by new or inexperienced hands"
-      },
-      {
-        "id": "d89e29c26618",
-        "q": "The sound of birds"
-      },
-      {
-        "id": "a25ce0e60e87",
-        "q": "An object (such as a ring or stone) that is believed to have"
-      },
-      {
-        "id": "a8b2bd692f4b",
-        "q": "Chemical processes that occur within a living organism in or"
-      },
-      {
-        "id": "e38cc8bc7357",
-        "q": "A metal that can be drawn into thin wire"
-      },
-      {
-        "id": "1a98d416d609",
-        "q": "A wooden drum in which beer or oil is stored"
-      },
-      {
-        "id": "0952a63cb443",
-        "q": "A person who believes in or tries to bring about a state of "
-      },
-      {
-        "id": "72d488e48246",
-        "q": "A mass of wax cells built by honey bees to store honey"
-      },
-      {
-        "id": "9c5f9d27d728",
-        "q": "Persons or things regarded as an exact copy of another"
-      },
-      {
-        "id": "cdf869aaab1a",
-        "q": "One who shows sustained enthusiastic action with unflagging "
-      },
-      {
-        "id": "2647028f21ee",
-        "q": "Study of the law of the flow of water and other liquids"
-      },
-      {
-        "id": "e5ab558ba968",
-        "q": "Competition for young women in which their beauty, personal "
-      },
-      {
-        "id": "8de9cc0ca035",
-        "q": "Causing a mood of gloom and depression"
-      },
-      {
-        "id": "61ece9d74ca1",
-        "q": "Full of clever tricks"
-      },
-      {
-        "id": "e97ff379623f",
-        "q": "A book of names and addresses"
-      },
-      {
-        "id": "ec84197f802c",
-        "q": "A person who looks after horses at an inn"
-      },
-      {
-        "id": "5ae20ea4e135",
-        "q": "Leaving (property) to a person or other beneficiary by a wil"
-      },
-      {
-        "id": "904d69547377",
-        "q": "Take away or alter the natural qualities"
-      },
-      {
-        "id": "09dc4f02c83f",
-        "q": "Groups of vehicles or ships that are travelling together usu"
-      },
-      {
-        "id": "87b4f59320bf",
-        "q": "Repeatedly committing the same offence and typically followi"
-      },
-      {
-        "id": "dd873a040fd2",
-        "q": "Property inherited from one's father after his death"
-      },
-      {
-        "id": "70ecef975b5c",
-        "q": "Groups of separate companies that agree to increase profits "
-      },
-      {
-        "id": "c5d965faeda7",
-        "q": "Place or insert between one thing and another"
-      },
-      {
-        "id": "6161dd8cdef2",
-        "q": "A system in which advancement is based on ability and merit"
-      },
-      {
-        "id": "da16dc1d5c19",
-        "q": "A proficient public speaker"
-      },
-      {
-        "id": "5a67ef5714af",
-        "q": "To take and use something belonging to someone else with the"
-      },
-      {
-        "id": "fb875f0159da",
-        "q": "That which can not be put out"
-      },
-      {
-        "id": "03540def2e4d",
-        "q": "An animal that feeds on plants"
-      },
-      {
-        "id": "ba156bc01ed8",
-        "q": "A situation requiring a choice between equally undesirable a"
-      },
-      {
-        "id": "6929eb35150f",
-        "q": "Relating to a festival"
-      },
-      {
-        "id": "4edddce5c03c",
-        "q": "One who believes in the theory of only one god"
-      },
-      {
-        "id": "5c5a11452921",
-        "q": "Annoy (someone) by often complaining about his or her behavi"
-      },
-      {
-        "id": "91a7b464534f",
-        "q": "A thing that is not genuine"
-      },
-      {
-        "id": "39a5d9eb5668",
-        "q": "The clandestine copying and distribution of literature banne"
-      },
-      {
-        "id": "5b2f705b82b0",
-        "q": "Having (something) as a part, step, or result"
-      },
-      {
-        "id": "da9be293146c",
-        "q": "A small group of people having control of a country or organ"
-      },
-      {
-        "id": "99354ca7fbc1",
-        "q": "Killing (someone) illegally as punishment for a crime"
-      },
-      {
-        "id": "d63ed29d0ad2",
-        "q": "A statement about what will happen in the future"
-      },
-      {
-        "id": "e884cba2acde",
-        "q": "Main or central part of a city or town"
-      },
-      {
-        "id": "221d8881b102",
-        "q": "Operations in which police or other forces surround a buildi"
-      },
-      {
-        "id": "047ba73c14ac",
-        "q": "Allowing you to see through it (glass etc.)"
-      },
-      {
-        "id": "0ab00969efbc",
-        "q": "Large group of people, especially an organised group with a "
-      },
-      {
-        "id": "9b0d57f4ec15",
-        "q": "Lack of agreements between people, ideas, etc"
-      },
-      {
-        "id": "67938f3f21a6",
-        "q": "Characterised by bitterness or resentment"
-      },
-      {
-        "id": "52c71515c210",
-        "q": "One who doesn't believe in the presence of god"
-      },
-      {
-        "id": "254b53fe7c47",
-        "q": "A person who loves music"
-      },
-      {
-        "id": "64a0213a9dd3",
-        "q": "Foolish talk or ideas"
-      },
-      {
-        "id": "5ddc820092ee",
-        "q": "A soft gentle song sung to make a child go to sleep"
-      },
-      {
-        "id": "e90487e251c5",
-        "q": "Not doing or involving much physical activity"
-      },
-      {
-        "id": "c021ddf698e6",
-        "q": "Lines on a weather map that join places that have the same t"
-      },
-      {
-        "id": "5571cd84dcb5",
-        "q": "A long, complicated, and annoying process or procedure"
-      },
-      {
-        "id": "9e3b6b93f4de",
-        "q": "Lasting only for a very short while"
-      },
-      {
-        "id": "aa1b7db3a544",
-        "q": "An exact copy of handwriting or picture produced by a machin"
-      },
-      {
-        "id": "be171b03bdd8",
-        "q": "A large number of fish swimming together"
-      },
-      {
-        "id": "937f6010f5fb",
-        "q": "Fear of pain"
-      },
-      {
-        "id": "73b7e15b0ad1",
-        "q": "Language used by a particular group of people"
-      },
-      {
-        "id": "7586cf28a772",
-        "q": "Making or spreading scandalous claims about someone with the"
-      },
-      {
-        "id": "d4367999a1e4",
-        "q": "Deep, wet sand into which heavy objects sink easily"
-      },
-      {
-        "id": "e01036fbc53e",
-        "q": "Excessively concerned with minor details or rules"
-      },
-      {
-        "id": "44edd6d7767c",
-        "q": "Combine to form a whole"
-      },
-      {
-        "id": "5be0684afb18",
-        "q": "A quality that makes one person or thing different from anot"
-      },
-      {
-        "id": "15b3d838f7c5",
-        "q": "State officially in court that a person is not guilty"
-      },
-      {
-        "id": "26bb38673a77",
-        "q": "A person who shows a great or excessive fondness for one's w"
-      },
-      {
-        "id": "6fafa144eafc",
-        "q": "The period between two reigns"
-      },
-      {
-        "id": "bac1ae2e92be",
-        "q": "Card from the pack that has been chosen as the most valuable"
-      },
-      {
-        "id": "1cccd6194d93",
-        "q": "Collection of written or spoken texts"
-      },
-      {
-        "id": "0262ae51de4c",
-        "q": "Large notices or signs put up in a public place or carried b"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
