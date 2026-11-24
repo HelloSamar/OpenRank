@@ -453,6 +453,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-24T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-24T20:28:27Z",
+    "questions": [
+      {
+        "id": "7cea3f1bac68",
+        "q": "You will be ___ for the damage."
+      },
+      {
+        "id": "d95de871943a",
+        "q": "The company hired new ___."
+      },
+      {
+        "id": "530b5182cea7",
+        "q": "No one can escape his ___."
+      },
+      {
+        "id": "fef821203a39",
+        "q": "A ___ of soldiers marched past."
+      },
+      {
+        "id": "498f01743134",
+        "q": "Let us ___ at the station at six."
+      },
+      {
+        "id": "a0f7eea94342",
+        "q": "He paid her a ___ on her singing."
+      },
+      {
+        "id": "ffddc0a75476",
+        "q": "He bought a ___ of shoes."
+      },
+      {
+        "id": "3fc52a179008",
+        "q": "The old door began to ___ when opened."
+      },
+      {
+        "id": "8828970d3d4a",
+        "q": "I ___ the eight o'clock train."
+      },
+      {
+        "id": "052eb1253eae",
+        "q": "We climbed over the ___ to enter the field."
+      },
+      {
+        "id": "90ee15e5be46",
+        "q": "Sweat comes out through the ___ of the skin."
+      },
+      {
+        "id": "4ff15249b86f",
+        "q": "It was ___ luck that saved him."
+      },
+      {
+        "id": "ee24d141e00a",
+        "q": "The ___ road is blocked due to repairs."
+      },
+      {
+        "id": "93374b197000",
+        "q": "The bride wore a thin ___."
+      },
+      {
+        "id": "73fd6d2adc0f",
+        "q": "The doctor examined twenty ___ today."
+      },
+      {
+        "id": "be60acb0214c",
+        "q": "Police will ___ the illegal goods."
+      },
+      {
+        "id": "499d8bfbd27e",
+        "q": "The contract has a ___ about payment."
+      },
+      {
+        "id": "aac082f52121",
+        "q": "She ___ deeply when she heard the news."
+      },
+      {
+        "id": "fe03245415e6",
+        "q": "A ___ rolled down her cheek."
+      },
+      {
+        "id": "3617be4ae68c",
+        "q": "She pinned a gold ___ on her saree."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2846,408 +2934,6 @@
   "One‑Word Substitutions_ows@2026-11-20T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-20T10:55:37Z",
-    "questions": [
-      {
-        "id": "5c2a2592e685",
-        "q": "A person who is mentally ill"
-      },
-      {
-        "id": "6305c6d2db84",
-        "q": "In exactly the same words as were used originally"
-      },
-      {
-        "id": "c36327e65262",
-        "q": "A job, activity, etc., that is very suitable for someone"
-      },
-      {
-        "id": "c32287c65a58",
-        "q": "Belonging to a foreign country, supposedly from another worl"
-      },
-      {
-        "id": "1c3c42a46542",
-        "q": "Hitting (someone or something) very hard with a stick, whip,"
-      },
-      {
-        "id": "63d6486a6d16",
-        "q": "Land used or suitable for growing crops"
-      },
-      {
-        "id": "fd59836f8f2a",
-        "q": "Journals or newspapers, especially the official one of an or"
-      },
-      {
-        "id": "e3e654a2eff5",
-        "q": "Sets of ideas that somebody believes in and tries to persuad"
-      },
-      {
-        "id": "04358cf1a793",
-        "q": "Formal processions of people walking, on horseback, or ridin"
-      },
-      {
-        "id": "5f9594360d34",
-        "q": "Customers of a shop, bar, or place of entertainment"
-      },
-      {
-        "id": "6e41e8d2ef5a",
-        "q": "A person who is skilled in magic or who has magical powers"
-      },
-      {
-        "id": "25f4bb4f7be3",
-        "q": "The sound of parrots"
-      },
-      {
-        "id": "635872710c4c",
-        "q": "Use of force or threats to get someone to agree to something"
-      },
-      {
-        "id": "ed553fd13036",
-        "q": "An indirect or passing reference"
-      },
-      {
-        "id": "ba0196e391ca",
-        "q": "One who has the art of speaking in such a way that the sound"
-      },
-      {
-        "id": "a239ff03b0ae",
-        "q": "A person or group in a vehicle or on horseback accompanying "
-      },
-      {
-        "id": "8ad4234696af",
-        "q": "Ritual suicide by cutting open one's stomach with a sword"
-      },
-      {
-        "id": "caa935a8cf24",
-        "q": "Careful plans or methods for achieving a particular goal usu"
-      },
-      {
-        "id": "56d3a2ae441a",
-        "q": "Harsh criticisms that show a lack of respect or approval for"
-      },
-      {
-        "id": "911deb0adae0",
-        "q": "That which can not be satisfied"
-      },
-      {
-        "id": "0e3a6709e66a",
-        "q": "Talking around, a method of talking indirectly"
-      },
-      {
-        "id": "13c2cb781d42",
-        "q": "Involving a lot of violence, confusion, or disorder"
-      },
-      {
-        "id": "e96acc98d4b5",
-        "q": "New and experimental ideas and methods in art, music, or lit"
-      },
-      {
-        "id": "1465f9f798a8",
-        "q": "Incapable of being approached"
-      },
-      {
-        "id": "f5f70d18a60f",
-        "q": "The state or quality of being holy"
-      },
-      {
-        "id": "8aa8bc11141d",
-        "q": "Sailors who attacked ships at sea and stole from them"
-      },
-      {
-        "id": "d15564820f16",
-        "q": "A line of descent traced continuously from an ancestor"
-      },
-      {
-        "id": "9b62c53ba563",
-        "q": "A long musical composition for a full orchestra, usually in "
-      },
-      {
-        "id": "7ff728bae181",
-        "q": "A musical composition made up of a series of songs or short "
-      },
-      {
-        "id": "4d5f55d90006",
-        "q": "Be angry or upset about something and to refuse to discuss i"
-      },
-      {
-        "id": "a56a66d07989",
-        "q": "A lack of food over a long period of time in a region"
-      },
-      {
-        "id": "1bb55582acb3",
-        "q": "Having a pleasantly sharp, spicy taste; interesting and exci"
-      },
-      {
-        "id": "27e699f22ebd",
-        "q": "A situation where no progress is possible"
-      },
-      {
-        "id": "a06ff5af9318",
-        "q": "Feelings or a particular quality that is very noticeable and"
-      },
-      {
-        "id": "afe37a4546f7",
-        "q": "A system of government by one person with absolute power"
-      },
-      {
-        "id": "5516d79a3bd3",
-        "q": "A person who is primarily concerned with making money at the"
-      },
-      {
-        "id": "1a28474aa149",
-        "q": "Not natural"
-      },
-      {
-        "id": "e8ca39b9e3bb",
-        "q": "All the things that a person is able to do"
-      },
-      {
-        "id": "742acd605769",
-        "q": "One who loves wisdom (hence pursues it)"
-      },
-      {
-        "id": "9f9a061bd38e",
-        "q": "Write or carve words on stone or paper"
-      },
-      {
-        "id": "d351799be8f5",
-        "q": "Fear of being without your mobile phone"
-      },
-      {
-        "id": "260a7ffe3453",
-        "q": "The process by means of which plants and animals breathe"
-      },
-      {
-        "id": "eac75797a903",
-        "q": "A person who is in charge of or takes care of something"
-      },
-      {
-        "id": "a9fed463ead4",
-        "q": "Acutely distressing"
-      },
-      {
-        "id": "edf2f368fc55",
-        "q": "Beginning or first appearance of something"
-      },
-      {
-        "id": "40d38fac862f",
-        "q": "A warning of impending danger"
-      },
-      {
-        "id": "088ff0f436f2",
-        "q": "The sound of rats"
-      },
-      {
-        "id": "3565ce3f39ae",
-        "q": "Mysteries that can only be resolved by assembling various pi"
-      },
-      {
-        "id": "20e26618cc25",
-        "q": "To laugh at something in a cruel way"
-      },
-      {
-        "id": "71abbc6a8b56",
-        "q": "A medicine to nullify the effect of poison"
-      },
-      {
-        "id": "ebd62fc10222",
-        "q": "Evening prayer in church"
-      },
-      {
-        "id": "1ca9d969dfc4",
-        "q": "To take someone somewhere suddenly and quickly"
-      },
-      {
-        "id": "bfc9a3adbaec",
-        "q": "Fear of closed spaces"
-      },
-      {
-        "id": "341f69db2182",
-        "q": "Hundredth anniversary of a significant event"
-      },
-      {
-        "id": "7ddcecbf73e2",
-        "q": "One who hides away on a ship to obtain a free passage"
-      },
-      {
-        "id": "2efabae96645",
-        "q": "One who does not follow the usual rules of social life"
-      },
-      {
-        "id": "b0315ac6b313",
-        "q": "Making (someone) want to know more about something"
-      },
-      {
-        "id": "761f803e7e87",
-        "q": "A long, usually serious speech that a character in a play ma"
-      },
-      {
-        "id": "b3cb5a854187",
-        "q": "Going on someone's land without permission"
-      },
-      {
-        "id": "137da453aabc",
-        "q": "Morbid compulsion to start a fire"
-      },
-      {
-        "id": "f8604b4de2de",
-        "q": "Mental states in which one is confused and not able to think"
-      },
-      {
-        "id": "6bc0dcd8fc54",
-        "q": "Not producing the desired effect"
-      },
-      {
-        "id": "1f96c8aced2d",
-        "q": "To run after"
-      },
-      {
-        "id": "f4641e2a3895",
-        "q": "Laws or rules that limit or control something; strong critic"
-      },
-      {
-        "id": "0b6ed33eae4b",
-        "q": "Attractive in a sensual way; having a full, curvy figure (of"
-      },
-      {
-        "id": "3680f69f7cc3",
-        "q": "Close relationship with someone or something"
-      },
-      {
-        "id": "bd23112f2ad3",
-        "q": "Aware of and able to understand other people and their feeli"
-      },
-      {
-        "id": "721249d3d037",
-        "q": "A wooden object used for connecting animals that are pulling"
-      },
-      {
-        "id": "de6177cce596",
-        "q": "A person or thing that has the same name as another"
-      },
-      {
-        "id": "1d42144035e0",
-        "q": "One who is bad at spelling"
-      },
-      {
-        "id": "9685f1286a2d",
-        "q": "Intense military campaign intended to bring about a swift vi"
-      },
-      {
-        "id": "e97a04da7aaf",
-        "q": "A small amount of something that shows what the rest of it i"
-      },
-      {
-        "id": "90b412bfdb2f",
-        "q": "Mountain climbing"
-      },
-      {
-        "id": "a287f22e9baf",
-        "q": "A place where ships load and unload goods"
-      },
-      {
-        "id": "86010ce79131",
-        "q": "A woman who has control or power over others"
-      },
-      {
-        "id": "3563095b402f",
-        "q": "Persons who are sent by one government to represent it in de"
-      },
-      {
-        "id": "0609287f8e19",
-        "q": "A deity or spirit embodied in human form"
-      },
-      {
-        "id": "a7ef40063236",
-        "q": "Orders that must be followed"
-      },
-      {
-        "id": "5ad31944f092",
-        "q": "Ready and excited to start to do something"
-      },
-      {
-        "id": "0a5c57fbdc3f",
-        "q": "The condition of being honoured"
-      },
-      {
-        "id": "175586a62c9f",
-        "q": "A punishment imposed for breaking a law, rule, or contract"
-      },
-      {
-        "id": "c1408b055c56",
-        "q": "A formal expression of praise for someone who has died"
-      },
-      {
-        "id": "b69238490cd0",
-        "q": "Persons or things that take the place of someone or somethin"
-      },
-      {
-        "id": "439252483f56",
-        "q": "Allowed to know about (something secret)"
-      },
-      {
-        "id": "2e224da4797f",
-        "q": "Disease or disorder that involves a particular group of sign"
-      },
-      {
-        "id": "132a1cf67cc4",
-        "q": "A large number of things placed one on top of another"
-      },
-      {
-        "id": "e42087f7f8ea",
-        "q": "A raised passageway in a building"
-      },
-      {
-        "id": "6d09083a9545",
-        "q": "Certain to happen"
-      },
-      {
-        "id": "a56e52faa666",
-        "q": "Movies about crime that use dark shadows and lighting to sho"
-      },
-      {
-        "id": "2aa6f72b90ce",
-        "q": "Scientific study of the nervous system and brain"
-      },
-      {
-        "id": "04d66f0293cc",
-        "q": "Place where two or more rivers meet"
-      },
-      {
-        "id": "c64df8b74d9a",
-        "q": "Food that is cooked in a particular way, style of cooking"
-      },
-      {
-        "id": "a6833817436d",
-        "q": "Sharing a common border; touching"
-      },
-      {
-        "id": "6e45389e5b05",
-        "q": "Cut made in something"
-      },
-      {
-        "id": "9b507ba7127b",
-        "q": "Right or advantage available to a person"
-      },
-      {
-        "id": "202cf45aa02d",
-        "q": "Open to attack, harm, or damage"
-      },
-      {
-        "id": "0c48e42de1ce",
-        "q": "A sudden rush of a large number of frightened people or anim"
-      },
-      {
-        "id": "783f4e672837",
-        "q": "Collectable object such as a piece of furniture or work of a"
-      },
-      {
-        "id": "18d3761dfa27",
-        "q": "Existing only in name"
-      },
-      {
-        "id": "b22aa9ddf83c",
-        "q": "A temple dedicated to all the gods"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
