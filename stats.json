@@ -909,6 +909,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "073ab9bbc2de": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Which of the following software is also called as Closed Source Software?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "0741a3fca8df": {
       "asked": 1,
       "correct": 0,
@@ -1230,6 +1239,24 @@
       "last_asked": "2026-11-14T06:30:00Z",
       "q": "Able to do many different things",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "09a400d6dfc3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "___________ is a combination of software permanently stored in the memory.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "09a682e4f8eb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "A _____ terminal does not process or store data.",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -3276,6 +3303,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "1893e34624dc": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "_______ is a method of storing data bits using magnetic charges instead of the e",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "18a09a1e339e": {
       "asked": 1,
       "correct": 0,
@@ -3546,6 +3582,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "1b23b418359d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Which of these is a pointing and drop device?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1b3255758c46": {
       "asked": 1,
       "correct": 0,
@@ -3633,6 +3678,15 @@
       "last_asked": "2026-11-20T06:30:00Z",
       "q": "Having a pleasantly sharp, spicy taste; interesting and exciting",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "1bcd66db8cb9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "A _______ terminal can display images as well as text.",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -3777,6 +3831,15 @@
       "last_asked": "2026-11-19T06:30:00Z",
       "q": "Collection of written or spoken texts",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "1d1f1081dff1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Which of the following is the smallest and fastest computer imitating brain work",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -4281,6 +4344,15 @@
       "last_asked": "2026-11-13T06:30:00Z",
       "q": "Very bad or frightening experience or situation",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "20cba53521dc": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "_____________is a feature of an operating system that allows a computer to compe",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -5166,6 +5238,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "273a9f867a54": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Which is the best position for operating the mouse?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "274585936e11": {
       "asked": 2,
       "correct": 0,
@@ -5442,6 +5523,15 @@
       "last_asked": "2026-11-22T06:30:00Z",
       "q": "To decay (organic matter), producing a foul smell",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "2a78f6633ffa": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Impact printers can be divided into ______ types.",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -11025,6 +11115,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "5874cd794223": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Which of the following is an example for fourth generation language(4GL)?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "58c739842321": {
       "asked": 3,
       "correct": 0,
@@ -15156,6 +15255,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "789f6e40f618": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Printer resolution is usually measured in ________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "78a692c47f72": {
       "asked": 1,
       "correct": 0,
@@ -15783,6 +15891,15 @@
       "last_asked": "2026-11-22T06:31:00Z",
       "q": "Make a wrong assumption about something.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "7c7e2f1d4c04": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "___________ programs perform day to day tasks related to the maintenance of the ",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -16866,6 +16983,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "8532d41519cb": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "________ is the unauthorized copying of an organization’s internally developed s",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "853bed69e5d4": {
       "asked": 1,
       "correct": 0,
@@ -17241,6 +17367,15 @@
       "last_asked": "2026-11-10T06:30:00Z",
       "q": "Causing annoyance and resentment",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "87d2ac739d6d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Which of the following works as mouse?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -21159,6 +21294,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "a40f34ff42d8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "________ is a register for Short-term, intermediate storage of arithmetic and lo",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "a43aef9f10b3": {
       "asked": 3,
       "correct": 0,
@@ -22453,6 +22597,15 @@
       "q": "Slight or no comfort at all; inadequate consolation.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "ae23a5ee612f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Impact printer(s) is/are _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "ae26f1d737a5": {
@@ -29268,6 +29421,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "e896738f9f35": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "Which of the following is/are characteristics of Computer?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "e8a26ea8e6bd": {
       "asked": 3,
       "correct": 0,
@@ -30393,6 +30555,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "f1ccf21e7a00": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "The register which holds the address of the location to or from which data are t",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "f1d19251739c": {
       "asked": 1,
       "correct": 0,
@@ -31506,6 +31677,15 @@
       "last_asked": "2026-11-24T06:30:00Z",
       "q": "A collection of poems, stories, novels, etc",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "fb744781bdb3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-25T14:30:00Z",
+      "q": "MICR reads the characters by examining their shapes in _________ form.",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
