@@ -465,6 +465,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-26T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-26T23:20:21Z",
+    "questions": [
+      {
+        "id": "01fc99017b81",
+        "q": "He plucked the strings of a ___."
+      },
+      {
+        "id": "b5502a11e973",
+        "q": "The ___ lion has a thick mane."
+      },
+      {
+        "id": "71ff9d5bd728",
+        "q": "He takes great ___ in his work."
+      },
+      {
+        "id": "b9f6d105af76",
+        "q": "She felt ___ because of the heat."
+      },
+      {
+        "id": "104191e5008c",
+        "q": "The scarf was a perfect ___ to her dress."
+      },
+      {
+        "id": "fd39c09a786f",
+        "q": "We stayed up all ___."
+      },
+      {
+        "id": "db369662b987",
+        "q": "He is the ___ survivor of the crash."
+      },
+      {
+        "id": "9a5a25149a2c",
+        "q": "There is a ___ in the roof."
+      },
+      {
+        "id": "c70031eadd63",
+        "q": "Police found a ___ of weapons."
+      },
+      {
+        "id": "2f76ec94f59d",
+        "q": "The doctor will ___ some medicine."
+      },
+      {
+        "id": "22e7c014efe9",
+        "q": "The artist mixed colours on his ___."
+      },
+      {
+        "id": "602dc210c726",
+        "q": "The two countries went to ___."
+      },
+      {
+        "id": "3c3ecd7d20a8",
+        "q": "The couple decided to ___ an orphan child."
+      },
+      {
+        "id": "d7999433158f",
+        "q": "The spicy food burned his ___."
+      },
+      {
+        "id": "162280f1d526",
+        "q": "The patient is too ___ to walk."
+      },
+      {
+        "id": "54198f3d38ff",
+        "q": "A good captain will ___ his team to victory."
+      },
+      {
+        "id": "876beabb162b",
+        "q": "The two countries signed a peace ___."
+      },
+      {
+        "id": "46a10b6f0417",
+        "q": "Please ___ your name here."
+      },
+      {
+        "id": "8a9b947820b2",
+        "q": "Add some tomato ___ to the noodles."
+      },
+      {
+        "id": "019d1d9d6646",
+        "q": "Put the letter in an ___."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2882,408 +2970,6 @@
   "One‑Word Substitutions_ows@2026-11-22T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-22T09:03:50Z",
-    "questions": [
-      {
-        "id": "7ac7bf5467e4",
-        "q": "The sound of deer"
-      },
-      {
-        "id": "910c97cf8e4b",
-        "q": "Having or showing a lot of violence and blood"
-      },
-      {
-        "id": "a90d4a1ff254",
-        "q": "Be appropriate or applicable"
-      },
-      {
-        "id": "370b586fcaa0",
-        "q": "Willing to do dishonest things in return for money"
-      },
-      {
-        "id": "d4ca0cccb7a4",
-        "q": "The school or college one attends"
-      },
-      {
-        "id": "f44e4b5c2a10",
-        "q": "A hole or tunnel dug by a small animal, especially a rabbit,"
-      },
-      {
-        "id": "3d0e2de27c98",
-        "q": "An act of remembering or telling about past experiences"
-      },
-      {
-        "id": "66ebad43fb56",
-        "q": "Reasoning method involving two statements from which a concl"
-      },
-      {
-        "id": "6c72ed3e24cf",
-        "q": "Happy and enjoyable scenes or experience"
-      },
-      {
-        "id": "33249810686f",
-        "q": "Complete with regard to every detail"
-      },
-      {
-        "id": "a757432bff72",
-        "q": "Connected with particular circumstances"
-      },
-      {
-        "id": "01fae0e25ead",
-        "q": "Having or showing no moral principles"
-      },
-      {
-        "id": "665dbd8c7415",
-        "q": "A person skilled in cutting, dressing, and laying stone in b"
-      },
-      {
-        "id": "43066a517338",
-        "q": "A group of people, typically with vehicles or animals travel"
-      },
-      {
-        "id": "47e5f6465ede",
-        "q": "Not as important as something else"
-      },
-      {
-        "id": "aaf2cf17866f",
-        "q": "A student who idly or without excuse absents himself from sc"
-      },
-      {
-        "id": "2e433603dac8",
-        "q": "The original inhabitants of a country"
-      },
-      {
-        "id": "3760d039aec1",
-        "q": "Failing to show proper respect and courtesy"
-      },
-      {
-        "id": "4e88b3553715",
-        "q": "Complicated or unpleasant situation that is difficult to get"
-      },
-      {
-        "id": "2a73cf19b5b2",
-        "q": "To decay (organic matter), producing a foul smell"
-      },
-      {
-        "id": "1e48235cb661",
-        "q": "Strong, deep dislike"
-      },
-      {
-        "id": "8d81754da39e",
-        "q": "A solution or remedy for all difficulties or diseases"
-      },
-      {
-        "id": "acb85f98a200",
-        "q": "Not fresh or clean"
-      },
-      {
-        "id": "c8681425bb22",
-        "q": "A person who lives outside his native country"
-      },
-      {
-        "id": "83b85ffc2bda",
-        "q": "Conclusion or opinions that are formed because of known fact"
-      },
-      {
-        "id": "3ffb1883081d",
-        "q": "Conceal the nature or existence of (a feeling or situation)"
-      },
-      {
-        "id": "f80784ae72a6",
-        "q": "Very careful about doing something in an extremely accurate "
-      },
-      {
-        "id": "e635081efd94",
-        "q": "Group of people living together in the same locality"
-      },
-      {
-        "id": "c6712e475e6e",
-        "q": "A political system based on rule by God or divine authority"
-      },
-      {
-        "id": "506884d02c0a",
-        "q": "A drug which makes one see things that are not really there"
-      },
-      {
-        "id": "e4511d74db90",
-        "q": "Giving or being a sign of (something that will happen or dev"
-      },
-      {
-        "id": "5eccc5d85fe1",
-        "q": "An act of identifying a disease, illness, or problem by exam"
-      },
-      {
-        "id": "c7927e889461",
-        "q": "The study of origin and history of words"
-      },
-      {
-        "id": "0e11eea5fd42",
-        "q": "The speed of something in a particular direction"
-      },
-      {
-        "id": "267fa5259f60",
-        "q": "Collection of things, which may be similar or different"
-      },
-      {
-        "id": "e6333479ebb6",
-        "q": "Sound reflected back as in mountains"
-      },
-      {
-        "id": "76abf3ea07d7",
-        "q": "One who loves and admires the British"
-      },
-      {
-        "id": "b10744752484",
-        "q": "The policy of extending a country's empire and influence"
-      },
-      {
-        "id": "4ab51ee791f9",
-        "q": "A man with abnormal habits"
-      },
-      {
-        "id": "d9712d9cf4cb",
-        "q": "A person who loves money and hates spending it"
-      },
-      {
-        "id": "0a00d93c12ba",
-        "q": "Severe snowstorms with uncontrollable winds"
-      },
-      {
-        "id": "36ad63958a72",
-        "q": "A particular way of walking"
-      },
-      {
-        "id": "382849fd78e3",
-        "q": "An amount of money that is paid at one time"
-      },
-      {
-        "id": "beb46379fa60",
-        "q": "A person who has been forced to leave his country because th"
-      },
-      {
-        "id": "6c2c891b1fdb",
-        "q": "A person without a home, a job or property"
-      },
-      {
-        "id": "9b15d8b845bb",
-        "q": "The study of ancient writing and scriptures"
-      },
-      {
-        "id": "e99211b51239",
-        "q": "Change in form, nature, or substance"
-      },
-      {
-        "id": "1156a4b9e8e8",
-        "q": "A man who is controlled by his wife"
-      },
-      {
-        "id": "64a89444f813",
-        "q": "Language or behaviour that is nonsense and is intended to hi"
-      },
-      {
-        "id": "ec223976ce04",
-        "q": "A person who writes beautiful handwriting"
-      },
-      {
-        "id": "d854848e94a5",
-        "q": "Victory won at too great a cost"
-      },
-      {
-        "id": "d866800036e3",
-        "q": "Happening or appearing again and again"
-      },
-      {
-        "id": "007f5ac75e40",
-        "q": "Ceremony held in a university or college when students recei"
-      },
-      {
-        "id": "86d320d14208",
-        "q": "Seeming to be seen everywhere"
-      },
-      {
-        "id": "658d3fa1a883",
-        "q": "Which can be rooted out"
-      },
-      {
-        "id": "9d0c8627e8da",
-        "q": "Bad or immoral behaviour that involves sex, drugs, alcohol, "
-      },
-      {
-        "id": "f429a0a80342",
-        "q": "Money given as a reward"
-      },
-      {
-        "id": "a818ce97128a",
-        "q": "Skilful with your hands"
-      },
-      {
-        "id": "fd77342c9238",
-        "q": "A phrase or form of words written in memory of a person who "
-      },
-      {
-        "id": "0c95dc244066",
-        "q": "One who repairs leaking water pipes"
-      },
-      {
-        "id": "d89bbfccb5c3",
-        "q": "A person employed to drive a private or hired car"
-      },
-      {
-        "id": "fdc44815db10",
-        "q": "One who has keen interest in food and drinks"
-      },
-      {
-        "id": "987fb750d71e",
-        "q": "Not deserving serious attention"
-      },
-      {
-        "id": "f16db0c726fb",
-        "q": "An introductory statement"
-      },
-      {
-        "id": "af17bf01c0e9",
-        "q": "An internal or external framework of bones"
-      },
-      {
-        "id": "5d44e86bfe98",
-        "q": "Defeating (someone or something) easily and thoroughly"
-      },
-      {
-        "id": "fb17f0283d7f",
-        "q": "Experienced or felt by watching, hearing about, or reading a"
-      },
-      {
-        "id": "95bb9a4578c8",
-        "q": "Act of intentionally causing one's own death"
-      },
-      {
-        "id": "d50a5a3a48a7",
-        "q": "Splendid and expensive-looking"
-      },
-      {
-        "id": "1bdb9b73467d",
-        "q": "Soldiers who fight on horse"
-      },
-      {
-        "id": "8eaf7041d5e3",
-        "q": "Open resistance; refusal to obey"
-      },
-      {
-        "id": "8abf322e2485",
-        "q": "The scientific study of diseases"
-      },
-      {
-        "id": "b9cb10afbafd",
-        "q": "Happening at the same time"
-      },
-      {
-        "id": "d5eba57c2937",
-        "q": "The study of languages"
-      },
-      {
-        "id": "11c6fd317631",
-        "q": "Contests, disputes, competitions, etc., in which neither sid"
-      },
-      {
-        "id": "a8d4dfb48aaa",
-        "q": "A person aged between 80 and 89"
-      },
-      {
-        "id": "00bad3748477",
-        "q": "A division into two opposite groups"
-      },
-      {
-        "id": "816a0e92d32f",
-        "q": "Basic equipment and structures (such as roads and bridges) t"
-      },
-      {
-        "id": "f660385c0a73",
-        "q": "Feelings of deep anxiety or dread, typically an unfocused on"
-      },
-      {
-        "id": "0fdf9de4da48",
-        "q": "Showing care and effort in your work"
-      },
-      {
-        "id": "8046f220732c",
-        "q": "Happening every three years"
-      },
-      {
-        "id": "9e7774a62fd5",
-        "q": "An attack on the reputation and integrity of someone or some"
-      },
-      {
-        "id": "d10c3cfa3d81",
-        "q": "Rub or wipe out"
-      },
-      {
-        "id": "bbd32f683a99",
-        "q": "An act that has disastrous consequences"
-      },
-      {
-        "id": "d4279a338452",
-        "q": "Constant effort to achieve something"
-      },
-      {
-        "id": "b9cf82dc594a",
-        "q": "Not interesting, funny, etc., because of being used too ofte"
-      },
-      {
-        "id": "3e022029bb3f",
-        "q": "Deviation from the right course"
-      },
-      {
-        "id": "6e161dd98a44",
-        "q": "State of anxiety or dismay causing mental confusion"
-      },
-      {
-        "id": "02fad4f00371",
-        "q": "Beautiful woman; the most beautiful woman in a particular pl"
-      },
-      {
-        "id": "ddd36957f93d",
-        "q": "A careful preservation and protection of wildlife"
-      },
-      {
-        "id": "92957f8b421e",
-        "q": "Number of people who are killed or injured in an accident, d"
-      },
-      {
-        "id": "cb03fa417ace",
-        "q": "A song sung in the past at a funeral or for a dead person"
-      },
-      {
-        "id": "5feff2f0889f",
-        "q": "The killing of a newborn child"
-      },
-      {
-        "id": "4cdd0c7ec02b",
-        "q": "Well chosen or suited to the circumstances"
-      },
-      {
-        "id": "e7faa20d5f86",
-        "q": "A strong blast of wind"
-      },
-      {
-        "id": "d4e57e697e40",
-        "q": "The study or practice of improving the genetic quality of a "
-      },
-      {
-        "id": "5123736b39d1",
-        "q": "The animals living in an area or in a particular period of t"
-      },
-      {
-        "id": "72a377f61cd7",
-        "q": "Qualities of being very unwilling to spend money"
-      },
-      {
-        "id": "8c4f82d272b0",
-        "q": "A person who has recently started an activity"
-      },
-      {
-        "id": "64a8ca724075",
-        "q": "A harsh sound made by old wood, doors, or floors"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
