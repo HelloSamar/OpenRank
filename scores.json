@@ -4,23 +4,25 @@
     "2026-10-31T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 3,
+          "correct": 8,
           "name": "samar",
-          "points": -4.0,
-          "quizzes": 7,
-          "seconds": 6060.4,
-          "skipped": 597,
-          "wrong": 20
+          "points": 3.0,
+          "quizzes": 9,
+          "seconds": 8003.4,
+          "skipped": 786,
+          "wrong": 26
         }
       }
     }
   },
-  "reminded": {},
+  "reminded": {
+    "Homonyms_vcb@2026-11-26T14:30Z": "2026-11-26T14:25:32Z"
+  },
   "streaks": {
     "u23bf7a33a96f43dc": {
       "best": 4,
       "count": 1,
-      "last": "2026-11-07"
+      "last": "2026-11-26"
     }
   },
   "weekly_posted": [
@@ -37,6 +39,19 @@
           "seconds": 6060.4,
           "skipped": 597,
           "wrong": 20
+        }
+      }
+    },
+    "2026-11-22T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 5,
+          "name": "samar",
+          "points": 7.0,
+          "quizzes": 2,
+          "seconds": 1943.0,
+          "skipped": 189,
+          "wrong": 6
         }
       }
     }
