@@ -477,6 +477,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-28T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-28T21:46:17Z",
+    "questions": [
+      {
+        "id": "06b7d609d057",
+        "q": "The children opened their birthday ___."
+      },
+      {
+        "id": "9fa2cc51baff",
+        "q": "We ___ at a hotel near the sea."
+      },
+      {
+        "id": "3286540a3125",
+        "q": "The king sat on his golden ___."
+      },
+      {
+        "id": "f846ef2912f9",
+        "q": "Strangers are ___ from entering the camp."
+      },
+      {
+        "id": "27a9cde86c86",
+        "q": "The ___ old professor never joked."
+      },
+      {
+        "id": "cb5b239807ff",
+        "q": "Give me a ___ of paper."
+      },
+      {
+        "id": "adec5d249ac9",
+        "q": "A dance ___ performed at the festival."
+      },
+      {
+        "id": "e46b04742a9a",
+        "q": "The villagers lived in ___ and harmony."
+      },
+      {
+        "id": "0232d4b70fe0",
+        "q": "I lost the ___ to my locker."
+      },
+      {
+        "id": "21dbdb925b45",
+        "q": "The ___ warned the people of danger."
+      },
+      {
+        "id": "3cada0e79c96",
+        "q": "We took the shortest ___ to the station."
+      },
+      {
+        "id": "53b247968017",
+        "q": "We are going ___ the market."
+      },
+      {
+        "id": "bf460168cb4d",
+        "q": "There are ___ chairs in the room."
+      },
+      {
+        "id": "8f557b62a900",
+        "q": "The sky looked clear and ___."
+      },
+      {
+        "id": "829d63a7a3da",
+        "q": "The ___ cheated the poor villagers."
+      },
+      {
+        "id": "03c1de70eb48",
+        "q": "The army depot stores arms and ___."
+      },
+      {
+        "id": "634ed34d16f3",
+        "q": "I gave the book to ___."
+      },
+      {
+        "id": "912dcb26f5cb",
+        "q": "The rope was pulled ___."
+      },
+      {
+        "id": "ce156157a441",
+        "q": "The ball was ___ over the wall."
+      },
+      {
+        "id": "a993a1030cd8",
+        "q": "A ___ and her lamb grazed on the hill."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2918,408 +3006,6 @@
   "One‑Word Substitutions_ows@2026-11-24T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-24T10:07:13Z",
-    "questions": [
-      {
-        "id": "d6e4f56a6eb1",
-        "q": "A news article that reports the recent death of a person"
-      },
-      {
-        "id": "cc709bbbaf43",
-        "q": "Very excited or upset"
-      },
-      {
-        "id": "dc9ac66414cf",
-        "q": "A person falsely claiming to have a special knowledge or ski"
-      },
-      {
-        "id": "12aaf2e0b0dd",
-        "q": "The practice of taking someone else's work or ideas and pass"
-      },
-      {
-        "id": "837e740d7f4d",
-        "q": "Groups of people who share a common feature or aspect of beh"
-      },
-      {
-        "id": "2e87769621b6",
-        "q": "Defeating or tricking (someone) by being more intelligent or"
-      },
-      {
-        "id": "6cd8ec24e8fa",
-        "q": "Found all over the world"
-      },
-      {
-        "id": "e54c258873c0",
-        "q": "A person of intellectual or erudite tastes"
-      },
-      {
-        "id": "866900008662",
-        "q": "Having or showing knowledge that is learned by studying"
-      },
-      {
-        "id": "223118609ed4",
-        "q": "Relating to the western countries"
-      },
-      {
-        "id": "a897afbe83ed",
-        "q": "The study of rocks and soil"
-      },
-      {
-        "id": "c3b75a9f0f02",
-        "q": "One who does a thing for pleasure and not as a profession"
-      },
-      {
-        "id": "ee9923594011",
-        "q": "Something that can not be heard"
-      },
-      {
-        "id": "66a703bfdb26",
-        "q": "A formal speech, especially one given on a ceremonial occasi"
-      },
-      {
-        "id": "ff89e5e69600",
-        "q": "Objects, activities, or ideas that are used as symbols of so"
-      },
-      {
-        "id": "f61febf49a3f",
-        "q": "Large number of things that appear or happen in a short peri"
-      },
-      {
-        "id": "ee23961ec653",
-        "q": "Enjoyable in a lively or noisy way"
-      },
-      {
-        "id": "20004ee871e5",
-        "q": "Causing a strong dislike"
-      },
-      {
-        "id": "8dfa577a6d12",
-        "q": "A standard by which anything is or can be judged"
-      },
-      {
-        "id": "def125333335",
-        "q": "The state or ceremony of being married"
-      },
-      {
-        "id": "5b4c0f810812",
-        "q": "Caption to a photograph or other illustration"
-      },
-      {
-        "id": "fe7abf0661dd",
-        "q": "A seat for a passenger on a motorcycle"
-      },
-      {
-        "id": "f76036ed7f6a",
-        "q": "A position requiring little or no work but giving the holder"
-      },
-      {
-        "id": "371059a80ca5",
-        "q": "A baby carriage"
-      },
-      {
-        "id": "7f399bab1ee2",
-        "q": "The beginning of puberty"
-      },
-      {
-        "id": "971368ad7826",
-        "q": "A very steep or overhanging rock face or cliff on a mountain"
-      },
-      {
-        "id": "09b518e90ca2",
-        "q": "Flowing out of something in a fast and forceful way"
-      },
-      {
-        "id": "c010e845575a",
-        "q": "Of the highest quality"
-      },
-      {
-        "id": "1f4777eedee7",
-        "q": "Government by military class"
-      },
-      {
-        "id": "ce7966c93739",
-        "q": "Having a very noticeable quality that attracts a lot of atte"
-      },
-      {
-        "id": "ebab957162dc",
-        "q": "The return of someone to his country"
-      },
-      {
-        "id": "aabec4e47ea3",
-        "q": "A busy, main road for public use"
-      },
-      {
-        "id": "03ed43d5187c",
-        "q": "Interval between two events"
-      },
-      {
-        "id": "73b795445eef",
-        "q": "Clear message or request for people to do something"
-      },
-      {
-        "id": "9075509b385a",
-        "q": "Ideas or inventions which are considered to be a particular "
-      },
-      {
-        "id": "41af5f51d56e",
-        "q": "Existing, but not yet very noticeable, active or well develo"
-      },
-      {
-        "id": "dc5f948a5a6b",
-        "q": "Underground place for storing wine or other provision"
-      },
-      {
-        "id": "959241466e04",
-        "q": "General view of a person's character"
-      },
-      {
-        "id": "5173ed59805c",
-        "q": "An area of grassland where animals graze"
-      },
-      {
-        "id": "41b9970a3026",
-        "q": "Beliefs or opinions that do not agree with the official beli"
-      },
-      {
-        "id": "e79e12b3f3c7",
-        "q": "Curved paths along which something (such as a rocket) moves "
-      },
-      {
-        "id": "813e42f3ce25",
-        "q": "Persons or things that are connected with or related to anot"
-      },
-      {
-        "id": "bb49e17460ee",
-        "q": "Groups of people who go with and assist an important person"
-      },
-      {
-        "id": "bc260cb4ec19",
-        "q": "Parts or elements of something"
-      },
-      {
-        "id": "b7a3216e8c09",
-        "q": "Simple fast spreading plant without flowers or leaves which "
-      },
-      {
-        "id": "99f12007696f",
-        "q": "A list of items"
-      },
-      {
-        "id": "75cd67adb2d9",
-        "q": "An institution for the care of people who are mentally ill"
-      },
-      {
-        "id": "6b21a73aeb57",
-        "q": "Groups of people who operate a ship, aeroplane, or train"
-      },
-      {
-        "id": "8480efc77970",
-        "q": "A person who is good at telling stories in an interesting an"
-      },
-      {
-        "id": "eb0878e9baef",
-        "q": "Experiences that are very unpleasant or difficult"
-      },
-      {
-        "id": "9c5ed2acb7c1",
-        "q": "Comprising or relating to all sorts or varieties"
-      },
-      {
-        "id": "3de0ab32a3e4",
-        "q": "An extremely handsome young man"
-      },
-      {
-        "id": "eeee9b57a829",
-        "q": "Postponing or remitting punishment"
-      },
-      {
-        "id": "d7b106003202",
-        "q": "An accolade or honour bestowed in recognition for an achieve"
-      },
-      {
-        "id": "ac7e8e5467c0",
-        "q": "To secure a boat by attaching it to an anchor"
-      },
-      {
-        "id": "1c4770bf1bb9",
-        "q": "Sexually attracted to people of the same sex"
-      },
-      {
-        "id": "ea424ccfad73",
-        "q": "Secretly try to ruin or destroy a government, political syst"
-      },
-      {
-        "id": "9d2992d9d3f6",
-        "q": "Route or journey longer than the most direct way"
-      },
-      {
-        "id": "9fadbe6ec530",
-        "q": "Important, real, or meaningful"
-      },
-      {
-        "id": "fa875a558cfe",
-        "q": "An act of committing a serious crime such as murder or rape"
-      },
-      {
-        "id": "ea63332b314d",
-        "q": "Materials that are flowing out"
-      },
-      {
-        "id": "339c323f9086",
-        "q": "Resistant to particular infection"
-      },
-      {
-        "id": "2269a1e5d0dd",
-        "q": "Able to exist together without trouble or conflict; going to"
-      },
-      {
-        "id": "f9b9da9b44f1",
-        "q": "An extremely large mass of ice which moves very slowly, ofte"
-      },
-      {
-        "id": "aac7a1dbbee8",
-        "q": "Annoyance or distress at having failed or been humiliated"
-      },
-      {
-        "id": "7a775e66feea",
-        "q": "Writing or drawing scribbled, scratched, or sprayed illicitl"
-      },
-      {
-        "id": "126ba7410a91",
-        "q": "An act or remark that is calculated to gain an advantage"
-      },
-      {
-        "id": "aaa183640dab",
-        "q": "A person who loves automobiles / cars"
-      },
-      {
-        "id": "6819536a4362",
-        "q": "Animals and plants growing or living in or near water"
-      },
-      {
-        "id": "6339f7ce3cb4",
-        "q": "Money or food given to poor people"
-      },
-      {
-        "id": "5afa6d7800d7",
-        "q": "Fondness towards women"
-      },
-      {
-        "id": "148364caeb92",
-        "q": "In a state of tremulous excitement"
-      },
-      {
-        "id": "867f6ca49c19",
-        "q": "A self-governing country or region"
-      },
-      {
-        "id": "2f7858704d07",
-        "q": "People who are extremely poor"
-      },
-      {
-        "id": "2f0d8feb0ce4",
-        "q": "An amount (such as an amount of money) that is more than the"
-      },
-      {
-        "id": "ca0d0b39be18",
-        "q": "A computer printout sent out by a bank regarding debits and "
-      },
-      {
-        "id": "2ba339e820b1",
-        "q": "A gathering for discussion of theological questions"
-      },
-      {
-        "id": "774eb2a31316",
-        "q": "A building which is constructed to keep alive one's memory"
-      },
-      {
-        "id": "992ad2d6c4d4",
-        "q": "Made up of many different people or things"
-      },
-      {
-        "id": "0ce8ea2dc7f5",
-        "q": "One who feeds on human flesh"
-      },
-      {
-        "id": "7f0c48482068",
-        "q": "Occurring at night"
-      },
-      {
-        "id": "fb66371c26ea",
-        "q": "A collection of poems, stories, novels, etc"
-      },
-      {
-        "id": "2b279c044353",
-        "q": "Designed or intended to teach people something"
-      },
-      {
-        "id": "f9a9e3ebaf65",
-        "q": "The abandonment of one's country or cause"
-      },
-      {
-        "id": "ff48a78c0f38",
-        "q": "The study of the evolution of mankind"
-      },
-      {
-        "id": "e4118da4a90e",
-        "q": "The rejection of all religious and moral principles, in the "
-      },
-      {
-        "id": "6d4507f2ac83",
-        "q": "Extremely or unusually small"
-      },
-      {
-        "id": "f97a55cee57a",
-        "q": "Something that is extremely unpleasant"
-      },
-      {
-        "id": "f795422de5be",
-        "q": "Animals lacking a backbone"
-      },
-      {
-        "id": "75c1fe146ede",
-        "q": "Familiar or humorous names given to a person or thing instea"
-      },
-      {
-        "id": "7e216215761f",
-        "q": "Rules about the proper and polite way to communicate with ot"
-      },
-      {
-        "id": "bc5ce9f27401",
-        "q": "Insufficient feeding or nourishing"
-      },
-      {
-        "id": "b3f19deb8adf",
-        "q": "One who flatters powerful people to gain an advantage; a fla"
-      },
-      {
-        "id": "ee8adab2b4a0",
-        "q": "Senseless talk or writing"
-      },
-      {
-        "id": "184e97e926c8",
-        "q": "That can not be expressed in words"
-      },
-      {
-        "id": "63e84b921cba",
-        "q": "The branch of medical science which deals with the problems "
-      },
-      {
-        "id": "86601ca7d010",
-        "q": "Circular building or hall with a dome"
-      },
-      {
-        "id": "5d6e6ec43188",
-        "q": "Someone who is wrongly blamed for things that others have do"
-      },
-      {
-        "id": "026191476101",
-        "q": "A glass container in which fish and other water animals can "
-      },
-      {
-        "id": "ba5cced4d815",
-        "q": "Lists of the books referred to in a scholarly work, typicall"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
