@@ -387,6 +387,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "02b52bbeecdf": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "IC is made up of _________",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "02b6d6b2f8f3": {
       "asked": 1,
       "correct": 0,
@@ -882,6 +891,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "069d75fd2aa1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "Technique of using disk space to make programs believe that the system contains ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "06b7d609d057": {
       "asked": 1,
       "correct": 0,
@@ -1301,6 +1319,15 @@
       "correct": 0,
       "last_asked": "2026-11-25T14:30:00Z",
       "q": "A _____ terminal does not process or store data.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "09b35a7e956a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "What type of devices are computer speakers or headphones?",
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
@@ -3681,6 +3708,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "1b420a2c971f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "The ______ can be programmed one time either the manufacturer or the computer us",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1b43a4c74828": {
       "asked": 1,
       "correct": 0,
@@ -3894,6 +3930,15 @@
       "last_asked": "2026-11-19T06:30:00Z",
       "q": "Collection of written or spoken texts",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "1d0445170725": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "External Bus is also referred as _________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -5454,6 +5499,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "2823e163caa6": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "Which register keeps tracks of the instructions in the program stored in memory?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "284a9db484d8": {
       "asked": 1,
       "correct": 0,
@@ -5954,6 +6008,15 @@
       "correct": 0,
       "last_asked": "2026-11-05T14:30:00Z",
       "q": "Which of the following is fourth generation computer?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "2ce7d5057180": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "_________is a copy of Basic Input/Output Operating System (BIOS) routines from R",
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
@@ -7920,6 +7983,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "3d70010e20bc": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "Which is a hardware component or system of components that allows a human being ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "3d9134991985": {
       "asked": 4,
       "correct": 0,
@@ -8556,6 +8628,15 @@
       "last_asked": "2026-11-28T06:30:00Z",
       "q": "A feeling of intense longing for something",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "4295fda1187b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "Which of the following is/are example(s) of Image Editors?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -9387,6 +9468,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "48bf48ce5e04": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "Joystick allows movements in _____ directions.",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "48db943c43e6": {
       "asked": 1,
       "correct": 0,
@@ -9576,6 +9666,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "4a5b2f946dc6": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "Which of the following memories uses a MOS capacitor as its memory cell?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "4a9430968fdd": {
       "asked": 1,
       "correct": 0,
@@ -9627,6 +9726,15 @@
       "last_asked": "2026-11-19T06:30:00Z",
       "q": "Refusing (something, such as an offer or suggestion) in a rude way",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "4af285d040f7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "________ is a high-speed real-time interface for serial bus and it has data tran",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -12105,6 +12213,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "5e5e94f257d3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "The user generally applies _________ to access mainframe or super computer?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "5e65a6d4b5f4": {
       "asked": 1,
       "correct": 0,
@@ -13137,6 +13254,15 @@
       "last_asked": "2026-11-25T06:31:00Z",
       "q": "A policy of reward and punishment.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "668be16cd393": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "The transfer of data from a CPU to peripheral devices of computer is achieved th",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -19341,6 +19467,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "93afdd5192e2": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "__________ is a device that performs a variety of functions that would otherwise",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "93d9514ac4e6": {
       "asked": 1,
       "correct": 0,
@@ -21184,6 +21319,15 @@
       "q": "Books, articles, etc., that discuss a subject carefully and thoroughly",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "a0bfa438f3f2": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "EAROM stands for ______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
       "wrong": 0
     },
     "a0c4c3b8a1b5": {
@@ -23442,6 +23586,15 @@
       "last_asked": "2026-11-23T06:31:00Z",
       "q": "To result in a total and embarrassing failure.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "b0dc56236478": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "A ________ is a special program that processes statements written in a particula",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -27009,6 +27162,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "cf697c5aba4f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "The decoded instruction is stored in ______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "cf786ecd396b": {
       "asked": 1,
       "correct": 0,
@@ -27159,6 +27321,15 @@
       "last_asked": "2026-11-13T06:30:00Z",
       "q": "A vertical passageway into a mine",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "d0a19e8c5915": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "In DLP Projector, DLP stands for________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -29607,6 +29778,15 @@
       "last_asked": "2026-11-21T06:30:00Z",
       "q": "A person who is too ready to believe others",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "e68abc868e5d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-29T14:30:00Z",
+      "q": "Von Neumann Architecture is a _______",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },

@@ -241,6 +241,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-11-29T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-29T19:16:15Z",
+    "questions": [
+      {
+        "id": "4af285d040f7",
+        "q": "________ is a high-speed real-time interface for serial bus "
+      },
+      {
+        "id": "1b420a2c971f",
+        "q": "The ______ can be programmed one time either the manufacture"
+      },
+      {
+        "id": "d0a19e8c5915",
+        "q": "In DLP Projector, DLP stands for________"
+      },
+      {
+        "id": "4295fda1187b",
+        "q": "Which of the following is/are example(s) of Image Editors?"
+      },
+      {
+        "id": "e68abc868e5d",
+        "q": "Von Neumann Architecture is a _______"
+      },
+      {
+        "id": "cf697c5aba4f",
+        "q": "The decoded instruction is stored in ______"
+      },
+      {
+        "id": "09b35a7e956a",
+        "q": "What type of devices are computer speakers or headphones?"
+      },
+      {
+        "id": "48bf48ce5e04",
+        "q": "Joystick allows movements in _____ directions."
+      },
+      {
+        "id": "b0dc56236478",
+        "q": "A ________ is a special program that processes statements wr"
+      },
+      {
+        "id": "3d70010e20bc",
+        "q": "Which is a hardware component or system of components that a"
+      },
+      {
+        "id": "4a5b2f946dc6",
+        "q": "Which of the following memories uses a MOS capacitor as its "
+      },
+      {
+        "id": "02b52bbeecdf",
+        "q": "IC is made up of _________"
+      },
+      {
+        "id": "a0bfa438f3f2",
+        "q": "EAROM stands for ______"
+      },
+      {
+        "id": "5e5e94f257d3",
+        "q": "The user generally applies _________ to access mainframe or "
+      },
+      {
+        "id": "1d0445170725",
+        "q": "External Bus is also referred as _________"
+      },
+      {
+        "id": "2ce7d5057180",
+        "q": "_________is a copy of Basic Input/Output Operating System (B"
+      },
+      {
+        "id": "2823e163caa6",
+        "q": "Which register keeps tracks of the instructions in the progr"
+      },
+      {
+        "id": "93afdd5192e2",
+        "q": "__________ is a device that performs a variety of functions "
+      },
+      {
+        "id": "069d75fd2aa1",
+        "q": "Technique of using disk space to make programs believe that "
+      },
+      {
+        "id": "668be16cd393",
+        "q": "The transfer of data from a CPU to peripheral devices of com"
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -2936,408 +3024,6 @@
   "One‑Word Substitutions_ows@2026-11-25T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-25T13:57:25Z",
-    "questions": [
-      {
-        "id": "d6af7b29856a",
-        "q": "An event or occurrence"
-      },
-      {
-        "id": "6e0be5a2ced7",
-        "q": "A machine that functions by itself"
-      },
-      {
-        "id": "5592f4231c3e",
-        "q": "Meals to which everyone who is invited brings food to share"
-      },
-      {
-        "id": "20e7c8bf105f",
-        "q": "The same book or piece of writing as the one that has just b"
-      },
-      {
-        "id": "eb86ee357502",
-        "q": "The condition of being unable to sleep over a period of time"
-      },
-      {
-        "id": "3d046b10e155",
-        "q": "Building that is used for Jewish religious services"
-      },
-      {
-        "id": "0a439cca1b84",
-        "q": "Something that is imagined but does not exist"
-      },
-      {
-        "id": "04a1cb70a5f0",
-        "q": "Long poems that tell the story of a hero's adventures"
-      },
-      {
-        "id": "b2ac2d3107a4",
-        "q": "Changing (something good) so that it is no longer what it wa"
-      },
-      {
-        "id": "1f4b81e67409",
-        "q": "Money that is owed and should have been paid earlier"
-      },
-      {
-        "id": "913d23752034",
-        "q": "One who listens secretly to a private conversation"
-      },
-      {
-        "id": "f64864a2f0b0",
-        "q": "The thing added to something else as a supplementary rather "
-      },
-      {
-        "id": "b1f236624bd0",
-        "q": "Groups or organisation of nations or people united for a pur"
-      },
-      {
-        "id": "8b888a31f414",
-        "q": "A person who is fond of fighting"
-      },
-      {
-        "id": "4d003d85ffa8",
-        "q": "Assembly or parliament in which no party has got a clear maj"
-      },
-      {
-        "id": "339efaaceb76",
-        "q": "A person who studies the structure of the earth"
-      },
-      {
-        "id": "a3cabb4f9780",
-        "q": "Usage of an incorrect word in place of the one which is simi"
-      },
-      {
-        "id": "7fa886a48785",
-        "q": "Formally choosing (someone) as a candidate for a job, positi"
-      },
-      {
-        "id": "809856b37b6e",
-        "q": "Groups of military ships commanded by the same person"
-      },
-      {
-        "id": "cb36347508fe",
-        "q": "A strong interest in something or someone"
-      },
-      {
-        "id": "a7eb9a798584",
-        "q": "Inscriptions on a building, statue, or coin"
-      },
-      {
-        "id": "49f6db8f4599",
-        "q": "One who intervenes between two or more parties to settle a d"
-      },
-      {
-        "id": "9e7e5dc318c3",
-        "q": "Declare someone not guilty or free from blame"
-      },
-      {
-        "id": "adaa09c33143",
-        "q": "Persons or things that cause a change"
-      },
-      {
-        "id": "ffa51d06a055",
-        "q": "An act that is part of a usually religious ceremony"
-      },
-      {
-        "id": "4634c03b3653",
-        "q": "A supreme ruler"
-      },
-      {
-        "id": "8664451fe271",
-        "q": "The scientific study of the structure and diseases of teeth"
-      },
-      {
-        "id": "6d1faf240db7",
-        "q": "Fraudulent or dishonest acts or practices"
-      },
-      {
-        "id": "7aa924e5a19b",
-        "q": "The remains of something that has been badly damaged"
-      },
-      {
-        "id": "329e1a56f16a",
-        "q": "Having complete or unlimited power"
-      },
-      {
-        "id": "b9151cf4d95b",
-        "q": "Giving somebody a signal using your finger or hand, especial"
-      },
-      {
-        "id": "09c48097cacc",
-        "q": "Beginning to develop or exist"
-      },
-      {
-        "id": "9f7e8b1fa5ae",
-        "q": "Dishonest or immoral persons"
-      },
-      {
-        "id": "97a7c557cccc",
-        "q": "Not having made a will"
-      },
-      {
-        "id": "c0dcb39b18dd",
-        "q": "An act of illegally copying someone's product or invention w"
-      },
-      {
-        "id": "7f64852d1aed",
-        "q": "An animal that lives by killing and eating other animals"
-      },
-      {
-        "id": "6430eac5c336",
-        "q": "General laws, rules, principles, or criteria by which someth"
-      },
-      {
-        "id": "468ccc64bef9",
-        "q": "Loud and confused noises, strongly expressed protest or dema"
-      },
-      {
-        "id": "11188098b52c",
-        "q": "Dogmatic in one's opinions"
-      },
-      {
-        "id": "d1572d3031dc",
-        "q": "Public disgrace arising from shameful conduct"
-      },
-      {
-        "id": "4856a256f077",
-        "q": "Continuing for a very long time"
-      },
-      {
-        "id": "a63904245185",
-        "q": "Freedom from being required to do something that others are "
-      },
-      {
-        "id": "489dca9919dc",
-        "q": "The practice of marrying one person at a time"
-      },
-      {
-        "id": "2465b46af9b1",
-        "q": "The killing of one's brother"
-      },
-      {
-        "id": "1f260a3ca632",
-        "q": "Parts of the earth's surface that are directly above the pla"
-      },
-      {
-        "id": "e83c166e4bc5",
-        "q": "One who is easily deceived"
-      },
-      {
-        "id": "4f31d5c47117",
-        "q": "Brief trips taken for pleasure"
-      },
-      {
-        "id": "9f83ea8ffdf2",
-        "q": "Trouble and annoy continually"
-      },
-      {
-        "id": "a4dfc49984a6",
-        "q": "Complete freedom to act as one wishes"
-      },
-      {
-        "id": "61b563f69112",
-        "q": "The act of setting free from bondage of any kind"
-      },
-      {
-        "id": "dc61ebc3561c",
-        "q": "Facts or the process of ending or being brought to an end"
-      },
-      {
-        "id": "cf52fc4aba61",
-        "q": "An amount of money given to a retiring soldier or employee"
-      },
-      {
-        "id": "cdf5549444f3",
-        "q": "A written statement in which a group of people, especially a"
-      },
-      {
-        "id": "3954bb8108e1",
-        "q": "An area with people who are different in some way from the p"
-      },
-      {
-        "id": "f73132807653",
-        "q": "A person who is new to a profession without training or expe"
-      },
-      {
-        "id": "475be210ecce",
-        "q": "Happening as a result of something"
-      },
-      {
-        "id": "8d6e3cd03f74",
-        "q": "Level of respect that people have for a successful person, o"
-      },
-      {
-        "id": "803c1adbbf3e",
-        "q": "Branch of medicine concerned with children and their illness"
-      },
-      {
-        "id": "56ce59c10530",
-        "q": "Legal agreements in which a person borrows money to buy prop"
-      },
-      {
-        "id": "3ac6c0e8d2c0",
-        "q": "Concerned with beauty"
-      },
-      {
-        "id": "60ea1e52a611",
-        "q": "Ornaments or small pieces of jewellery thought to give prote"
-      },
-      {
-        "id": "ae5c2146d507",
-        "q": "An amount of money that a company or the government pays to "
-      },
-      {
-        "id": "2fe406c9e133",
-        "q": "Dry weather with no rainfall"
-      },
-      {
-        "id": "abc663187268",
-        "q": "Not showing enough care and attention"
-      },
-      {
-        "id": "795118bacf06",
-        "q": "People employed in an organisation or the armed forces"
-      },
-      {
-        "id": "9015d70e0458",
-        "q": "A drug or substance that produces sleep"
-      },
-      {
-        "id": "a1edfd623c04",
-        "q": "Persons or things that are the direct opposite of someone or"
-      },
-      {
-        "id": "ef010bbb8e05",
-        "q": "Friendly and welcoming to visitors"
-      },
-      {
-        "id": "22d3de5acc07",
-        "q": "Arrival of a large number of people"
-      },
-      {
-        "id": "67fa53b4967d",
-        "q": "That which cannot be moved"
-      },
-      {
-        "id": "85eca898ce89",
-        "q": "A person who always expects bad things to happen"
-      },
-      {
-        "id": "8e43daec90d0",
-        "q": "A person who never takes alcoholic drinks"
-      },
-      {
-        "id": "21056b72886b",
-        "q": "Having a dull, uninteresting appearance; not attractive or s"
-      },
-      {
-        "id": "7c9a2e08a1a0",
-        "q": "Official agreements that are made between two or more countr"
-      },
-      {
-        "id": "a8fe382c9183",
-        "q": "Using (something) in a foolish or wasteful way"
-      },
-      {
-        "id": "0c3ff1d348e1",
-        "q": "The part of your mind that tells you whether your actions ar"
-      },
-      {
-        "id": "57cc58997659",
-        "q": "The sound of crows"
-      },
-      {
-        "id": "9a153b26a5f3",
-        "q": "Happening or popular at a particular time"
-      },
-      {
-        "id": "c6c977099455",
-        "q": "The quality that causes people to feel sympathy and sadness"
-      },
-      {
-        "id": "1e642545b05c",
-        "q": "Use of tricks especially to hide, avoid, or get something"
-      },
-      {
-        "id": "e48a0910668a",
-        "q": "A room or building equipped for gymnastics, games, and other"
-      },
-      {
-        "id": "3090d7cab70a",
-        "q": "Entering or appearing somewhere suddenly and with a lot of f"
-      },
-      {
-        "id": "e4e5cf9bd53d",
-        "q": "Reduce or decrease in speed or intensity"
-      },
-      {
-        "id": "ae5564686262",
-        "q": "An amount of something that is produced by a person or thing"
-      },
-      {
-        "id": "84fc2c399cf4",
-        "q": "Lists that show who must do a certain job"
-      },
-      {
-        "id": "f5c4f62e8e54",
-        "q": "Be harmonious or consistent with"
-      },
-      {
-        "id": "5aa20436afd0",
-        "q": "Moving to a new place"
-      },
-      {
-        "id": "bca962acdf0b",
-        "q": "Very dramatic"
-      },
-      {
-        "id": "7d8fc35405f1",
-        "q": "A confused or messy condition"
-      },
-      {
-        "id": "6eb059584d62",
-        "q": "Persons or things that are extremely important or large in s"
-      },
-      {
-        "id": "642de9c46d3f",
-        "q": "One who sets type for books, newspaper, etc"
-      },
-      {
-        "id": "e75b6035a0fa",
-        "q": "The sound of mosquitoes"
-      },
-      {
-        "id": "0f1da383a711",
-        "q": "Long and angry fights or quarrels between two people or two "
-      },
-      {
-        "id": "480cf66285b5",
-        "q": "A perception without objective reality"
-      },
-      {
-        "id": "e92dfeb83fe9",
-        "q": "Lasting for a very short time"
-      },
-      {
-        "id": "24e34ce593ab",
-        "q": "A transcendent state in which there is neither suffering, de"
-      },
-      {
-        "id": "091b76045eed",
-        "q": "Consisting of or using both letters and numerals"
-      },
-      {
-        "id": "7cacd3fa1b19",
-        "q": "Influence or control over another country, a group of people"
-      },
-      {
-        "id": "d37f2f3f26fc",
-        "q": "Building or chamber above or below the ground in which a dea"
-      },
-      {
-        "id": "4f9c649ee63a",
-        "q": "Study of handwriting"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
