@@ -489,6 +489,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-11-30T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-11-30T23:42:41Z",
+    "questions": [
+      {
+        "id": "25e35662b70e",
+        "q": "He sings in a deep ___ voice."
+      },
+      {
+        "id": "61bb5418cccc",
+        "q": "Everyone ___ Rahul has submitted the form."
+      },
+      {
+        "id": "5ddd93cde1af",
+        "q": "He pushed the stone with all his ___."
+      },
+      {
+        "id": "603414eb98e3",
+        "q": "I must ___ you about the danger."
+      },
+      {
+        "id": "529d45dc3bea",
+        "q": "The train remained ___ for an hour."
+      },
+      {
+        "id": "4d1de3299c06",
+        "q": "The police found his finger___ on the glass."
+      },
+      {
+        "id": "c415e19151ca",
+        "q": "I watch a ___ on television every night."
+      },
+      {
+        "id": "8b695ee3b9a8",
+        "q": "She is ___ at solving difficult puzzles."
+      },
+      {
+        "id": "d7f5cc86bb88",
+        "q": "The keys are ___ the drawer."
+      },
+      {
+        "id": "823b6c738fc0",
+        "q": "I like to ___ cotton clothes in summer."
+      },
+      {
+        "id": "1f7757875b06",
+        "q": "Every citizen must pay income ___."
+      },
+      {
+        "id": "d64c6a8a1db9",
+        "q": "The ___ fighters hid in the forest."
+      },
+      {
+        "id": "95b65ebb63e4",
+        "q": "She left in a fit of ___."
+      },
+      {
+        "id": "467264f33f49",
+        "q": "I will help ___."
+      },
+      {
+        "id": "7ac898228469",
+        "q": "The ___ are playing cricket in the park."
+      },
+      {
+        "id": "411724636b9a",
+        "q": "She has a ___ for languages."
+      },
+      {
+        "id": "c0d88d19cd57",
+        "q": "The climbers reached the ___ at noon."
+      },
+      {
+        "id": "dcfeecac5c5e",
+        "q": "The prisoner was locked in a small ___."
+      },
+      {
+        "id": "e3c71842b148",
+        "q": "She hung her coat on a ___."
+      },
+      {
+        "id": "0d3e83950efb",
+        "q": "Mumbai was ___ known as Bombay."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2954,408 +3042,6 @@
   "One‑Word Substitutions_ows@2026-11-26T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-26T14:44:05Z",
-    "questions": [
-      {
-        "id": "73b7e15b0ad1",
-        "q": "Language used by a particular group of people"
-      },
-      {
-        "id": "36c6d00ddd76",
-        "q": "Feelings of like or dislike for someone or something especia"
-      },
-      {
-        "id": "111bdc41cca1",
-        "q": "To cross streets on foot carelessly"
-      },
-      {
-        "id": "1b70a204089a",
-        "q": "Fear of flying"
-      },
-      {
-        "id": "8f8f42e1e1c1",
-        "q": "Greedy for money"
-      },
-      {
-        "id": "f008765da0ff",
-        "q": "Concern for one's own area or region at the expense of natio"
-      },
-      {
-        "id": "e8f59fece716",
-        "q": "Willing to learn or be guided by another"
-      },
-      {
-        "id": "64a0213a9dd3",
-        "q": "Foolish talk or ideas"
-      },
-      {
-        "id": "2a47583bd7e4",
-        "q": "A book giving meaning of various words"
-      },
-      {
-        "id": "40a4660d18fe",
-        "q": "A lover of work"
-      },
-      {
-        "id": "fdb3600cb3a4",
-        "q": "Fear of animals"
-      },
-      {
-        "id": "106a47bfdda3",
-        "q": "Quiet and peaceful"
-      },
-      {
-        "id": "f55c91733943",
-        "q": "Covered with decoration"
-      },
-      {
-        "id": "c5c213c29647",
-        "q": "A company or person who makes or sells sweets or chocolate"
-      },
-      {
-        "id": "1196fa49ea7b",
-        "q": "Dull and ordinary"
-      },
-      {
-        "id": "d62c1f05e280",
-        "q": "A doctrine or policy of gradual reform rather than radical c"
-      },
-      {
-        "id": "59923f9da588",
-        "q": "Study of various aspects of ageing"
-      },
-      {
-        "id": "be1bd841e968",
-        "q": "Reduce something in size by gradual series of steps"
-      },
-      {
-        "id": "2eedb3e21845",
-        "q": "Make pale by excluding light"
-      },
-      {
-        "id": "111cb78795d6",
-        "q": "Effective from a particular date in the past"
-      },
-      {
-        "id": "4e9b3a9893ed",
-        "q": "An arrangement of events or dates in the order of their occu"
-      },
-      {
-        "id": "f01db396c5c5",
-        "q": "A group of guns or missile launchers operated together at on"
-      },
-      {
-        "id": "4f001191d93c",
-        "q": "One who runs away from justice"
-      },
-      {
-        "id": "918b8c51f154",
-        "q": "Not very developed or advanced"
-      },
-      {
-        "id": "5419fa9f4145",
-        "q": "Giving undue favours to one's own kith and kin"
-      },
-      {
-        "id": "889abddaaa24",
-        "q": "A traveller who moves from one region or country to another"
-      },
-      {
-        "id": "c1319837fa44",
-        "q": "A collection of weapons and military equipment"
-      },
-      {
-        "id": "7a9e88660681",
-        "q": "An amount of time that a person holds a job, office, or titl"
-      },
-      {
-        "id": "b3f0a2713cd0",
-        "q": "The greatest achievement of an artist, or a writer"
-      },
-      {
-        "id": "d8eb122847d1",
-        "q": "Ideas or stories that are not true but that many people have"
-      },
-      {
-        "id": "1459bbeb56c6",
-        "q": "A person who suffers from imaginary illness"
-      },
-      {
-        "id": "e08e42e5c7a7",
-        "q": "A person who actively uses the internet, especially in a pro"
-      },
-      {
-        "id": "fc0b792159f6",
-        "q": "Living in trees"
-      },
-      {
-        "id": "b32d7bbc9bb0",
-        "q": "A state or country run by the worst, least qualified, or mos"
-      },
-      {
-        "id": "9dc3b74a6137",
-        "q": "One who speaks on behalf of others"
-      },
-      {
-        "id": "001b6a271732",
-        "q": "Fear of relatives"
-      },
-      {
-        "id": "fc127a1d7d7d",
-        "q": "Move ahead or forward steadily and gradually"
-      },
-      {
-        "id": "b152b606f0b2",
-        "q": "Late morning meals eaten instead of breakfast and lunch"
-      },
-      {
-        "id": "5ccf28429457",
-        "q": "The state of being deprived of a right or privilege"
-      },
-      {
-        "id": "18ab89726fd7",
-        "q": "Art related to ornate, good handwriting"
-      },
-      {
-        "id": "73313612c63e",
-        "q": "Describing (someone or something) as unimportant, weak, bad,"
-      },
-      {
-        "id": "650491f6cfd1",
-        "q": "Beginning to exist and evolve"
-      },
-      {
-        "id": "486f79d6e182",
-        "q": "A box or cage, typically with a wire mesh front, for keeping"
-      },
-      {
-        "id": "f1d61a1eae91",
-        "q": "Placing different things together to create an interesting e"
-      },
-      {
-        "id": "4e75d09d879e",
-        "q": "An area of land that is controlled by a ruler"
-      },
-      {
-        "id": "b527bec72d67",
-        "q": "An involuntary action in response to a stimulus"
-      },
-      {
-        "id": "5b6c71abc288",
-        "q": "Events that may or may not happen"
-      },
-      {
-        "id": "10aa971c02b9",
-        "q": "A large natural or artificial lake used as a source of water"
-      },
-      {
-        "id": "7feade21628e",
-        "q": "Ethically good behaviour one has"
-      },
-      {
-        "id": "a0cf00be2f1a",
-        "q": "Opinions or beliefs of the majority"
-      },
-      {
-        "id": "08acd3729160",
-        "q": "Indefinite period of time"
-      },
-      {
-        "id": "0fcb82153e52",
-        "q": "Outdoor meals or parties when food is cooked in this way"
-      },
-      {
-        "id": "b8c63897e6fa",
-        "q": "Narrow passageways between or behind buildings"
-      },
-      {
-        "id": "f2ed0db698af",
-        "q": "The customary code of polite behaviour in society"
-      },
-      {
-        "id": "6fafa144eafc",
-        "q": "The period between two reigns"
-      },
-      {
-        "id": "8d04dc5ea413",
-        "q": "Expressing doubts about whether something is right, honest, "
-      },
-      {
-        "id": "8d2e095781b5",
-        "q": "Expressions of strong anger or disapproval by many people"
-      },
-      {
-        "id": "e92d970b00e4",
-        "q": "A female who flirts with a man"
-      },
-      {
-        "id": "99f50c3ce166",
-        "q": "One who can think about the future with imagination and wisd"
-      },
-      {
-        "id": "c4cea0a291a7",
-        "q": "Showing poor taste and quality"
-      },
-      {
-        "id": "3a6a93acb74f",
-        "q": "A device for deciphering codes and ciphers"
-      },
-      {
-        "id": "b06eb7715bc8",
-        "q": "An apparatus for reducing or increasing the voltage of an al"
-      },
-      {
-        "id": "42b7ebea6053",
-        "q": "Expressing feelings or opinions in a very loud or forceful w"
-      },
-      {
-        "id": "d24474163048",
-        "q": "Not feeling comfortable around people, very careful about ac"
-      },
-      {
-        "id": "b11ace3b8a65",
-        "q": "Making marks that cannot be removed"
-      },
-      {
-        "id": "5671e6cee586",
-        "q": "A person who strongly believes that people should have the f"
-      },
-      {
-        "id": "ac160d961de4",
-        "q": "Being afraid of water or being near water"
-      },
-      {
-        "id": "222b45dcfbfb",
-        "q": "Study of celestial bodies"
-      },
-      {
-        "id": "452e062aadf0",
-        "q": "To agree to a request"
-      },
-      {
-        "id": "f1b8a50ddb08",
-        "q": "Lacking foresight or intellectual insight"
-      },
-      {
-        "id": "41d0952f4745",
-        "q": "Used to indicate that a named person is also known or more f"
-      },
-      {
-        "id": "3545212c25b3",
-        "q": "The study of the human mind"
-      },
-      {
-        "id": "7c2448ca77b7",
-        "q": "Accepting and closely following the traditional beliefs and "
-      },
-      {
-        "id": "976fe150ac80",
-        "q": "A stand having three legs"
-      },
-      {
-        "id": "e97ff379623f",
-        "q": "A book of names and addresses"
-      },
-      {
-        "id": "801e748fc61e",
-        "q": "People who belong to the same country"
-      },
-      {
-        "id": "380bc8215e2f",
-        "q": "Periods of time when something (activities or programmes) ar"
-      },
-      {
-        "id": "7ab588611b6f",
-        "q": "A vehicle for carrying sick or injured people to hospital"
-      },
-      {
-        "id": "d4f74dd3b9a7",
-        "q": "A short journey of pleasure"
-      },
-      {
-        "id": "c2f1439a48a1",
-        "q": "Never done or known before"
-      },
-      {
-        "id": "4e60c61da92c",
-        "q": "A large open area of land, water or sky"
-      },
-      {
-        "id": "3257cec75e38",
-        "q": "A large impressive house"
-      },
-      {
-        "id": "4aa8932608eb",
-        "q": "Marks or qualities that show what something is or what it co"
-      },
-      {
-        "id": "85b501f34411",
-        "q": "One who is sent on a secret official mission"
-      },
-      {
-        "id": "25105056bb73",
-        "q": "A place where objects are exhibited"
-      },
-      {
-        "id": "069ab441f21b",
-        "q": "A statement which cannot be contradicted"
-      },
-      {
-        "id": "a2ed31eb7769",
-        "q": "An adversary"
-      },
-      {
-        "id": "4e56714f079a",
-        "q": "Long term security yielding a fixed rate of debenture intere"
-      },
-      {
-        "id": "dbe595be408e",
-        "q": "One who is filled with excessive enthusiasm in religious mat"
-      },
-      {
-        "id": "d5ce5d4c087d",
-        "q": "One who studies the occult meanings of numbers and their sup"
-      },
-      {
-        "id": "3c53fb30a895",
-        "q": "Block of stone or wood that is used as the base for a pillar"
-      },
-      {
-        "id": "19cd3be8fde2",
-        "q": "Unusual habits or way of behaving, something strange that ha"
-      },
-      {
-        "id": "c75fbfcfeee0",
-        "q": "Involving death or violence in a way that is strange, fright"
-      },
-      {
-        "id": "0952a63cb443",
-        "q": "A person who believes in or tries to bring about a state of "
-      },
-      {
-        "id": "a73049a46e32",
-        "q": "Government instructions that limit trade in some way"
-      },
-      {
-        "id": "23f643ba18bf",
-        "q": "Governments formed by two or more political parties working "
-      },
-      {
-        "id": "d10e53485dd0",
-        "q": "Feeling or expressing pensive sadness"
-      },
-      {
-        "id": "91a2d0adef73",
-        "q": "Climb or move with difficulty or a lot of effort, using one'"
-      },
-      {
-        "id": "97e3ca056a29",
-        "q": "That cannot be captured or grasped"
-      },
-      {
-        "id": "568e8215e1c9",
-        "q": "A collection of slaves"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
