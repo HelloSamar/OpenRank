@@ -15,6 +15,19 @@
           "wrong": 26
         }
       }
+    },
+    "2026-11-30T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 12,
+          "name": "samar",
+          "points": 11.0,
+          "quizzes": 5,
+          "seconds": 7138.1,
+          "skipped": 462,
+          "wrong": 26
+        }
+      }
     }
   },
   "reminded": {
@@ -27,7 +40,7 @@
     "u23bf7a33a96f43dc": {
       "best": 4,
       "count": 1,
-      "last": "2026-11-26"
+      "last": "2026-12-01"
     }
   },
   "weekly_posted": [
@@ -58,6 +71,19 @@
           "seconds": 1943.0,
           "skipped": 189,
           "wrong": 6
+        }
+      }
+    },
+    "2026-11-29T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 12,
+          "name": "samar",
+          "points": 11.0,
+          "quizzes": 5,
+          "seconds": 7138.1,
+          "skipped": 462,
+          "wrong": 26
         }
       }
     }
