@@ -9,6 +9,7 @@ on:
       - "schedule.json"
       - "quiz_bot.py"
       - "responder.py"
+      - "quiz_subject_*.py"
       - "requirements.txt"
       - "tests/**"
   push:
@@ -17,6 +18,7 @@ on:
       - "schedule.json"
       - "quiz_bot.py"
       - "responder.py"
+      - "quiz_subject_*.py"
       - "tests/**"
       - "requirements.txt"
   workflow_dispatch:
