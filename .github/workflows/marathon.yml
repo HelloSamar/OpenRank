@@ -2,6 +2,7 @@ name: Quiz Marathon
 
 # Runs every quiz in quizzes/ one after another, 100 questions each, round after round, and
 # announces what comes next before each quiz. Independent of schedule.json (see MARATHON.md).
+# Scores count toward the weekly and monthly leaderboards (scores.json).
 #
 # GitHub stops a job after 6 hours, so each run works for about 5 hours 35 minutes, saves its
 # place in marathon_state.json, and starts the next run by itself. The hourly schedule below is
@@ -74,11 +75,13 @@ jobs:
       - name: Save place
         if: ${{ always() && !inputs.test_chat }}
         run: |
-          if [ -f marathon_state.json ]; then git add marathon_state.json; fi
+          for f in marathon_state.json scores.json alerts.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Marathon: save place"
+            git commit -m "Marathon: save place and scores"
             git pull --rebase
             git push
           fi
