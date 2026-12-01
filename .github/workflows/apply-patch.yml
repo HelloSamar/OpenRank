@@ -1,0 +1,60 @@
+name: Apply patch
+
+# One-time helper. Upload `openrank-subject-quizzes.patch` to the repository root, then run this
+# workflow (Actions -> Apply patch -> Run workflow). It applies the patch, runs the checks, and
+# commits the result to main; the patch file is deleted in the same commit. Afterwards you can
+# delete this workflow file.
+on:
+  workflow_dispatch:
+    inputs:
+      patch:
+        description: "Patch file in the repository root"
+        required: true
+        default: "openrank-subject-quizzes.patch"
+        type: string
+
+permissions:
+  contents: write
+
+# The same lock as the quiz scheduler, so this can never overlap a quiz run.
+concurrency:
+  group: quiz-scheduler
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Apply patch
+        env:
+          PATCH: ${{ inputs.patch }}
+        run: |
+          git apply --check --whitespace=nowarn "$PATCH"
+          git apply --whitespace=nowarn "$PATCH"
+          rm -f "$PATCH"
+
+      - name: Check quizzes and run tests
+        run: |
+          pip install -r requirements.txt
+          python quiz_bot.py --dry-run > /dev/null
+          python -m unittest discover -s tests
+
+      - name: Commit
+        run: |
+          git config core.quotepath false
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Support subject quizzes and repair broken ligatures in quiz text"
+          git pull --rebase
+          git push
