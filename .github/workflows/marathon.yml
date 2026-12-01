@@ -1,0 +1,92 @@
+name: Quiz Marathon
+
+# Runs every quiz in quizzes/ one after another, 100 questions each, round after round, and
+# announces what comes next before each quiz. Independent of schedule.json (see MARATHON.md).
+#
+# GitHub stops a job after 6 hours, so each run works for about 5 hours 35 minutes, saves its
+# place in marathon_state.json, and starts the next run by itself. The hourly schedule below is
+# only a safety net: if the hand-over ever fails, the marathon is restarted within the hour.
+#
+# To pause it: set the repository variable MARATHON_PAUSED to true (Settings -> Secrets and
+# variables -> Actions -> Variables), then cancel the run that is in progress.
+on:
+  workflow_dispatch:
+    inputs:
+      test_chat:
+        description: "Try ONE quiz in the test chat (secret TEST_CHAT_ID). Saves nothing."
+        required: false
+        default: false
+        type: boolean
+  schedule:
+    - cron: "41 * * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+# Only one marathon at a time, and never two bots polling Telegram together.
+concurrency:
+  group: marathon
+  cancel-in-progress: false
+
+jobs:
+  marathon:
+    if: ${{ vars.MARATHON_PAUSED != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run the marathon
+        id: marathon
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          TEST_CHAT_ID: ${{ secrets.TEST_CHAT_ID }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+          OWNER_USERNAME: ${{ secrets.OWNER_USERNAME || vars.OWNER_USERNAME }}
+          GROUP_LINK: ${{ secrets.GROUP_LINK || vars.GROUP_LINK }}
+          DISABLE_COMMANDS: ${{ vars.DISABLE_COMMANDS }}
+          SCORES_SALT: ${{ secrets.SCORES_SALT }}
+          MARATHON_QUESTIONS: ${{ vars.MARATHON_QUESTIONS }}
+          MARATHON_BREAK_SECONDS: ${{ vars.MARATHON_BREAK_SECONDS }}
+          USE_TEST_CHAT: ${{ inputs.test_chat }}
+        run: |
+          if [ "$USE_TEST_CHAT" = "true" ]; then
+            python marathon.py --test-chat --max-quizzes 1
+          else
+            python marathon.py --max-minutes 335
+          fi
+
+      - name: Save place
+        if: ${{ always() && !inputs.test_chat }}
+        run: |
+          if [ -f marathon_state.json ]; then git add marathon_state.json; fi
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Marathon: save place"
+            git pull --rebase
+            git push
+          fi
+
+      # Only after a clean finish. A failure (wrong token, bot removed from the chat ...) does
+      # not restart itself in a loop; the hourly safety net above tries again once an hour.
+      - name: Start the next run
+        if: ${{ steps.marathon.outcome == 'success' && !inputs.test_chat && vars.MARATHON_PAUSED != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run marathon.yml --ref main
