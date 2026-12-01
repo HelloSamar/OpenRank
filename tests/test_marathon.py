@@ -89,12 +89,15 @@ class MarathonTests(unittest.TestCase):
         text = mr.announcement(state, sizes, datetime.now(timezone.utc), 0, 100)
         self.assertIn("Q&amp;A &lt;1&gt;", text)
 
-    def run_loop(self, **kwargs):
+    def run_loop(self, scores=None, **kwargs):
         posts, played = [], []
+        self.entries = []
 
-        def fake_quiz(questions, token, chat_id, quiz_id="quiz", **_):
+        def fake_quiz(questions, token, chat_id, quiz_id="quiz", entry=None, **_):
             played.append((quiz_id, [q[0] for q in questions]))
-            return qb.QuizOutcome(sent=len(questions), failed=0, skipped=0, board=[])
+            self.entries.append(entry)
+            board = [qb.Scorecard(user_id=42, name="Asha", correct=9, wrong=1, skipped=0, score=17.5, seconds=70)]
+            return qb.QuizOutcome(sent=len(questions), failed=0, skipped=0, board=board)
 
         def fake_text(token, chat_id, text, session=None, html=False):
             posts.append(text)
@@ -108,10 +111,50 @@ class MarathonTests(unittest.TestCase):
             return True
 
         with mock.patch.object(qb, "run_quiz", fake_quiz), mock.patch.object(qb, "send_text", fake_text), \
-                mock.patch.object(qb, "log_outcome"), mock.patch.object(qb, "process_commands", fake_commands):
+                mock.patch.object(qb, "log_outcome"), mock.patch.object(qb, "process_commands", fake_commands), \
+                mock.patch.object(qb, "SCORES_FILE", Path(self.tmp.name) / "scores.json"), \
+                mock.patch.object(qb, "post_weekly_if_due", self.fake_weekly), \
+                mock.patch.object(qb, "post_monthly_if_due", self.fake_monthly):
             code = mr.run_marathon("t", "c", state, count=100, break_seconds=0, persist=False,
-                                   rng=random.Random(3), **kwargs)
+                                   rng=random.Random(3), scores=scores, **kwargs)
         return code, state, posts, played
+
+    def setUp_leaderboard_calls(self):
+        self.weekly_checks = self.monthly_checks = 0
+
+    def fake_weekly(self, token, chat_id, scores, now):
+        self.weekly_checks += 1
+        return True
+
+    def fake_monthly(self, token, chat_id, scores, now):
+        self.monthly_checks += 1
+        return True
+
+    def test_scores_count_toward_weekly_and_monthly(self):
+        self.setUp_leaderboard_calls()
+        with mock.patch.object(qb, "SCORES_FILE", Path(self.tmp.name) / "none.json"):
+            scores = qb.load_scores()                                       # empty, never the real scores.json
+        code, _state, _posts, played = self.run_loop(scores=scores, max_quizzes=3)
+        self.assertEqual(code, mr.EXIT_OK)
+        self.assertEqual(len(played), 3)
+        self.assertTrue(all(e is not None and not e.key.endswith("@manual") for e in self.entries))
+        now = datetime.now(timezone.utc)
+        week = qb.week_users(scores, qb.week_start_for(now))
+        self.assertEqual(len(week), 1)
+        self.assertEqual(next(iter(week.values()))["points"], 52.5)         # 3 quizzes x 17.5
+        self.assertEqual(next(iter(week.values()))["quizzes"], 3)
+        month = scores["months"][qb.month_key(qb.month_start_for(now))]["users"]
+        self.assertEqual(next(iter(month.values()))["points"], 52.5)
+        self.assertEqual((self.weekly_checks, self.monthly_checks), (3, 3))  # leaderboards checked after each quiz
+        saved = json.loads((Path(self.tmp.name) / "scores.json").read_text(encoding="utf-8"))
+        self.assertTrue(saved["weeks"])
+
+    def test_without_scores_nothing_is_counted(self):
+        self.setUp_leaderboard_calls()
+        _code, _state, _posts, _played = self.run_loop(scores=None, max_quizzes=2)
+        self.assertTrue(all(e is None for e in self.entries))
+        self.assertEqual((self.weekly_checks, self.monthly_checks), (0, 0))
+        self.assertFalse((Path(self.tmp.name) / "scores.json").exists())
 
     def test_loop_plays_every_quiz_with_up_to_100_questions_in_order(self):
         code, state, posts, played = self.run_loop(max_quizzes=5)
@@ -155,9 +198,9 @@ class MarathonTests(unittest.TestCase):
         path.write_text("garbage", encoding="utf-8")
         self.assertEqual(mr.load_state(path)["round"], 1)
 
-    def test_marathon_never_touches_the_schedule_records(self):
+    def test_marathon_never_touches_the_schedule_sent_or_stats_records(self):
         source = Path(mr.__file__).read_text(encoding="utf-8")
-        for name in ("load_schedule", "load_sent", "load_stats", "load_scores", "SENT_FILE", "STATS_FILE", "SCORES_FILE"):
+        for name in ("load_schedule", "load_sent", "load_stats", "SENT_FILE", "STATS_FILE", "SCHEDULE_FILE"):
             self.assertNotIn(name, source)
 
 
