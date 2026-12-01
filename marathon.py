@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Non-stop quiz marathon: every quiz in quizzes/ runs in turn, 100 questions each, round after round.
 
-This is independent of schedule.json: it has its own state file (marathon_state.json), never
-reads or writes sent.json, stats.json or the weekly/monthly leaderboards, and has its own
-workflow (.github/workflows/marathon.yml). It only reuses the Telegram posting code of
-quiz_bot.py, so polls, timers and result messages look exactly like the normal quizzes.
+This is independent of schedule.json: it has its own state file (marathon_state.json) and its own
+workflow (.github/workflows/marathon.yml), and never reads or writes schedule.json, sent.json or
+stats.json. It reuses the Telegram posting code of quiz_bot.py, so polls, timers and result
+messages look exactly like the normal quizzes. Scores DO count: every quiz is added to the weekly
+and monthly leaderboards in scores.json (also streaks), and the weekly and monthly leaderboard
+posts are made by the marathon when they are due.
 
 Before every quiz it posts what is starting now and the complete list of what comes next, with
 estimated start times. Questions are drawn from a shuffled queue per quiz, so nothing repeats
@@ -213,7 +215,8 @@ def announcement(state: Dict[str, Any], sizes: Dict[str, int], now: datetime, br
 
 def run_marathon(token: str, chat_id: str, state: Dict[str, Any], *, count: int, break_seconds: int,
                  max_minutes: float = 0, max_quizzes: int = 0, persist: bool = True,
-                 rng: Optional[random.Random] = None) -> int:
+                 rng: Optional[random.Random] = None,
+                 scores: Optional[Dict[str, Any]] = None) -> int:
     rng = rng or random.Random()
     started = time.monotonic()
     played_now = failed_in_a_row = 0
@@ -251,7 +254,14 @@ def run_marathon(token: str, chat_id: str, state: Dict[str, Any], *, count: int,
             continue
         chosen = draw_questions(valid, quiz_id, state, count, rng)
         logger.info("Round %d: %s with %d question(s).", state["round"], quiz_id, len(chosen))
-        outcome = qb.run_quiz(chosen, token, chat_id, quiz_id)
+        quiz_start = datetime.now(timezone.utc)
+        # With scores, the quiz is a normal scored quiz: results carry the leaderboard note and
+        # streaks. Without scores (test chat) it is posted like a manual run and counts for nothing.
+        entry = None
+        if scores is not None:
+            entry = qb.ScheduleEntry(when=quiz_start, quiz_id=quiz_id,
+                                     key=f"{quiz_id}@marathon-r{state['round']}-{state['position']}")
+        outcome = qb.run_quiz(chosen, token, chat_id, quiz_id, entry=entry, now=quiz_start, scores=scores)
         qb.log_outcome(quiz_id, outcome)
 
         if outcome.sent == 0:
@@ -272,6 +282,14 @@ def run_marathon(token: str, chat_id: str, state: Dict[str, Any], *, count: int,
         advance(state)
         if persist:
             save_state(state)
+        if scores is not None and outcome.board:
+            qb.add_to_scores(scores, outcome.board, quiz_start)
+            qb.update_streaks(scores, outcome.board, quiz_start)
+            qb.save_data(qb.SCORES_FILE, scores, "This quiz was not added to the weekly and monthly totals.")
+        if scores is not None:
+            # The same checks the normal scheduler makes after its quizzes; each posts only when due.
+            qb.post_weekly_if_due(token, chat_id, scores, datetime.now(timezone.utc))
+            qb.post_monthly_if_due(token, chat_id, scores, datetime.now(timezone.utc))
         # Answer /start, /quizlists ... that people sent while the quiz was running (the normal
         # scheduler does this after its quizzes; with only the marathon running, nobody else would).
         qb.process_commands(token)
@@ -332,7 +350,7 @@ def parse_args(argv: Any = None) -> argparse.Namespace:
                         help="stop cleanly before a quiz that would not fit in this many minutes (0 = no limit)")
     parser.add_argument("--max-quizzes", type=int, default=0, help="stop after this many quizzes (0 = no limit)")
     parser.add_argument("--test-chat", action="store_true",
-                        help="post to TEST_CHAT_ID instead of the real group and do not save any state")
+                        help="post to TEST_CHAT_ID instead of the real group; nothing is saved or counted")
     return parser.parse_args(argv)
 
 
@@ -361,11 +379,18 @@ def main(argv: Any = None) -> int:
     except Exception:
         pass
     state = fresh_state() if args.test_chat else load_state()
+    scores = None
     if not args.test_chat:
         qb.sync_bot_commands(token)            # keep the bot's command menu up to date
+        try:
+            scores = qb.load_scores()
+            if qb.anonymise_scores(scores):
+                qb.save_data(qb.SCORES_FILE, scores, "scores.json still contains Telegram IDs.")
+        except RuntimeError as exc:
+            logger.error("%s. Scores are not counted in this run.", exc)
     return run_marathon(token, chat_id, state, count=count, break_seconds=break_seconds,
                         max_minutes=args.max_minutes, max_quizzes=args.max_quizzes,
-                        persist=not args.test_chat)
+                        persist=not args.test_chat, scores=scores)
 
 
 if __name__ == "__main__":

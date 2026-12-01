@@ -12,9 +12,14 @@ estimated times (IST). It is independent of `schedule.json`.
   question of that quiz has been asked. A quiz with fewer than 100 questions uses all of them.
 - Speed: the usual timer of each quiz (15 s for the subject quizzes, 10 s for One-Word
   Substitutions ...). Results are posted after every quiz, as usual.
-- State: `marathon_state.json` (the place in the rotation and the queues). The marathon never reads
-  or writes `schedule.json`, `sent.json`, `stats.json` or the weekly/monthly leaderboards, so
-  marathon scores do **not** count toward those leaderboards.
+- Scores: **every marathon quiz counts toward the weekly and monthly leaderboards** (+2 correct, -0.5
+  wrong, as usual), and toward daily streaks. The results message after each quiz says so. The
+  marathon posts the weekly leaderboard (Sunday 7 PM IST) and the monthly one (last day of the month,
+  7 PM IST) itself when they are due, exactly like the normal scheduler.
+- State: `marathon_state.json` (the place in the rotation and the queues) and `scores.json` (shared
+  with the normal bot, so nothing is lost if you switch back). The marathon never reads or writes
+  `schedule.json`, `sent.json` or `stats.json`. Question statistics (used by the "hardest" pick of
+  the normal schedule) are not recorded by the marathon.
 - Non-stop on GitHub: each run lasts about 5 h 35 min, saves its place and starts the next run.
   An hourly check restarts it if the hand-over ever fails.
 
@@ -25,8 +30,9 @@ estimated times (IST). It is independent of `schedule.json`.
    **Switch the normal scheduler off first**: Actions -> Quiz Scheduler -> the three dots ->
    Disable workflow. Telegram allows only one program to collect answers per bot, so the marathon and
    the scheduler would disturb each other, and their quizzes would mix in one chat.
-   While the scheduler is off, the weekly and monthly leaderboard posts and tomorrow's schedule posts
-   stop too. The marathon itself answers the bot's commands (`/start`, `/quizlists` ...) after every quiz.
+   While the scheduler is off, only tomorrow's-schedule posts and the quiz reminders stop; the
+   marathon takes over the weekly and monthly leaderboards and answers the bot's commands
+   (`/start`, `/quizlists` ...) after every quiz.
 2. Try it: Actions -> Quiz Marathon -> Run workflow, tick **test_chat** (needs `TEST_CHAT_ID`). It
    plays one quiz in the test chat and saves nothing.
 3. Start it: Actions -> Quiz Marathon -> Run workflow (without test_chat). From then on it runs by
@@ -50,5 +56,8 @@ estimated times (IST). It is independent of `schedule.json`.
 
 - The marathon keeps one GitHub Actions job busy all day. Public repositories have no minutes limit;
   on a private repository this uses roughly 43,000 minutes a month, far above the free allowance.
+- Scores are saved to `scores.json` after every quiz and committed to the repository at the end of
+  each run (about every 5 hours 35 minutes). If a run is killed abruptly, at most the quizzes of that
+  run could be missing from the committed file.
 - If three quizzes in a row post nothing (wrong token, bot removed from the chat), it stops and does
   not restart itself; the hourly safety net tries again once an hour.
