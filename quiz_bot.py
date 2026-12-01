@@ -34,6 +34,8 @@ import threading
 
 import requests
 import responder
+from quiz_subject_prefixes import SUBJECT_BY_PREFIX as _SUBJECT_BY_PREFIX
+from quiz_subject_support import TIMER_BY_SUBJECT_PREFIX, subject_for_quiz_id
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 # --------------------------------------------------------------------------- #
@@ -57,6 +59,7 @@ TIMER_BY_PREFIX = {
     "mth": 60,    # maths
     "cmp": 15,    # computer knowledge
 }
+TIMER_BY_PREFIX.update({k: v for k, v in TIMER_BY_SUBJECT_PREFIX.items() if k not in TIMER_BY_PREFIX})
 POLL_GAP_SECONDS = 0              # extra pause after a poll closes, before the next one
 
 REPEAT_COOLDOWN_DAYS = 7
@@ -75,13 +78,7 @@ RESULTS_MAX_ROWS = 20
 RESULT_GRACE_SECONDS = 3
 MAX_LONG_POLL = 3               # keep short: a shutdown request waits for the current poll
 
-SUBJECT_BY_PREFIX = {
-    "ows": "One Word Substitution",
-    "idm": "Idioms",
-    "rsn": "Reasoning",
-    "mth": "Maths",
-    "cmp": "Computer Knowledge",
-}
+SUBJECT_BY_PREFIX = dict(_SUBJECT_BY_PREFIX)
 
 # --- Safety nets ----------------------------------------------------------------
 MAX_LATE_HOURS = 12             # a quiz later than this is skipped, not posted (0 = never skip)
@@ -413,8 +410,12 @@ def split_quiz_id(quiz_id: str) -> Tuple[str, str]:
     The id is 'Quiz Name_ows': the name comes first (spaces and special characters are fine),
     then an underscore and the prefix that decides the speed. The underscore that counts is the
     last one. An id without that pattern, such as the older 'ows000', is returned whole as its
-    own name, with its leading letters as the prefix.
+    own name, with its leading letters as the prefix. A plain subject file such as 'Biology' or
+    'Static GK' is recognised by name and mapped to its subject prefix.
     """
+    subject = subject_for_quiz_id(quiz_id)
+    if subject:
+        return subject
     name, underscore, tail = quiz_id.rpartition("_")
     if underscore and name.strip() and tail.strip():
         return name.strip(), tail.strip().lower()
@@ -429,6 +430,8 @@ def quiz_prefix(quiz_id: str) -> str:
 def quiz_title(quiz_id: str) -> str:
     """The name used in the group's messages: the quiz name as written, without the prefix."""
     name = split_quiz_id(quiz_id)[0]
+    if subject_for_quiz_id(quiz_id):
+        return name
     return quiz_id.upper() if name == quiz_id else name
 
 

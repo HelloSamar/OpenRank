@@ -26,7 +26,9 @@ Practice daily, sharpen your instincts, and stay ahead with quick-fire quizzes c
 | English | Vocabulary, Grammar, Idioms, Synonyms |
 | Reasoning | Logical thinking and pattern-based questions |
 | Quant | Speed math and aptitude practice |
-| GK | General awareness and static facts |
+| GK | Static GK, History, Geography, Polity, Economics |
+| Science | Physics, Chemistry, Biology |
+| Computer | Computer awareness |
 | Current Affairs | Recent events, schemes, awards, and news |
 
 More subjects and quiz modes are on the way.
