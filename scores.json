@@ -21,11 +21,11 @@
         "u23bf7a33a96f43dc": {
           "correct": 20,
           "name": "samar",
-          "points": 20.0,
-          "quizzes": 10,
-          "seconds": 13970.0,
-          "skipped": 940,
-          "wrong": 40
+          "points": 18.5,
+          "quizzes": 11,
+          "seconds": 15460.9,
+          "skipped": 1037,
+          "wrong": 43
         }
       }
     }
@@ -40,7 +40,7 @@
     "u23bf7a33a96f43dc": {
       "best": 4,
       "count": 1,
-      "last": "2026-12-06"
+      "last": "2026-12-08"
     }
   },
   "weekly_posted": [
@@ -93,11 +93,11 @@
         "u23bf7a33a96f43dc": {
           "correct": 1,
           "name": "samar",
-          "points": 0.0,
-          "quizzes": 2,
-          "seconds": 2959.1,
-          "skipped": 195,
-          "wrong": 4
+          "points": -1.5,
+          "quizzes": 3,
+          "seconds": 4450.0,
+          "skipped": 292,
+          "wrong": 7
         }
       }
     }
