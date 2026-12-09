@@ -385,6 +385,94 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-12-08T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-12-09T00:26:38Z",
+    "questions": [
+      {
+        "id": "ef66433c5368",
+        "q": "The poet wrote an ___ to the nightingale."
+      },
+      {
+        "id": "4287cac2f18d",
+        "q": "People stood in a long ___ at the bank."
+      },
+      {
+        "id": "8ce727a9aca2",
+        "q": "He gave a sharp ___ on the door."
+      },
+      {
+        "id": "2560679cab6d",
+        "q": "The golfer placed the ball on the ___."
+      },
+      {
+        "id": "f8b739b5c08f",
+        "q": "A bird sat on the ___ of the tree."
+      },
+      {
+        "id": "93632d16a2e6",
+        "q": "The plant has ___ very tall."
+      },
+      {
+        "id": "88c524a26c85",
+        "q": "The opinion ___ showed a close contest."
+      },
+      {
+        "id": "7f5bbef6245a",
+        "q": "I ___ you to start preparing early."
+      },
+      {
+        "id": "ca7e6a5d83ff",
+        "q": "The leader tried to ___ the crowd to violence."
+      },
+      {
+        "id": "145e657174ad",
+        "q": "The field ___ led the army."
+      },
+      {
+        "id": "f693bad03dc7",
+        "q": "Possession of ___ is a serious crime."
+      },
+      {
+        "id": "9220abc972c4",
+        "q": "The coat was lined with soft ___."
+      },
+      {
+        "id": "9c2a79ca4dd4",
+        "q": "He carried a ___ of potatoes."
+      },
+      {
+        "id": "f39422eb3345",
+        "q": "The old man has a ___ head."
+      },
+      {
+        "id": "6f3bc3b5f081",
+        "q": "A ripe ___ fell from the tree."
+      },
+      {
+        "id": "02829f78c843",
+        "q": "The poem describes a rural ___."
+      },
+      {
+        "id": "59180eca6bc3",
+        "q": "___ finished our homework."
+      },
+      {
+        "id": "b8a5aac325bf",
+        "q": "A dove is a ___ of peace."
+      },
+      {
+        "id": "9e88fd836651",
+        "q": "The accused was represented by an expert ___."
+      },
+      {
+        "id": "d9d7751d0318",
+        "q": "We ___ more time to complete the work."
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -3330,408 +3418,6 @@
   "One‑Word Substitutions_ows@2026-11-30T06:30Z": {
     "failed": 0,
     "posted_at": "2026-11-30T10:50:22Z",
-    "questions": [
-      {
-        "id": "bbd32f683a99",
-        "q": "An act that has disastrous consequences"
-      },
-      {
-        "id": "7b1dd5ec4159",
-        "q": "Unable to be captured, entered, or overcome"
-      },
-      {
-        "id": "5be0684afb18",
-        "q": "A quality that makes one person or thing different from anot"
-      },
-      {
-        "id": "96db544deaee",
-        "q": "Charging an important public figure with a serious crime"
-      },
-      {
-        "id": "82ee87edb376",
-        "q": "In a way that is clear or obvious to the eye or mind"
-      },
-      {
-        "id": "83dee3b43712",
-        "q": "Believe in or follow the practices of"
-      },
-      {
-        "id": "bd8379d78ea2",
-        "q": "Very different, strange, or unusual"
-      },
-      {
-        "id": "c306b9b135bf",
-        "q": "A person who performs gymnastics"
-      },
-      {
-        "id": "e3680294faae",
-        "q": "Something which can be easily broken"
-      },
-      {
-        "id": "7ae252214ea3",
-        "q": "One who walks on ropes"
-      },
-      {
-        "id": "9b68cfb394f3",
-        "q": "Morally corrupt"
-      },
-      {
-        "id": "d1d61a33c2a0",
-        "q": "The sound a bear makes"
-      },
-      {
-        "id": "5ad31944f092",
-        "q": "Ready and excited to start to do something"
-      },
-      {
-        "id": "bc15710349d4",
-        "q": "Two lengths of rope, bamboo or wood with rungs used for clim"
-      },
-      {
-        "id": "414de3dd5ddd",
-        "q": "A line that has a series of short, sharp turns or angles"
-      },
-      {
-        "id": "e4511d74db90",
-        "q": "Giving or being a sign of (something that will happen or dev"
-      },
-      {
-        "id": "f4101a64853d",
-        "q": "A place where clothes are washed and pressed"
-      },
-      {
-        "id": "d016cf53a0e5",
-        "q": "A solemn promise, especially to tell the truth in court"
-      },
-      {
-        "id": "fad859d9eafe",
-        "q": "An area of land that has a particular quality or appearance"
-      },
-      {
-        "id": "ee7eaea7834b",
-        "q": "Morbid delusion of power, importance or godliness"
-      },
-      {
-        "id": "9c5f9d27d728",
-        "q": "Persons or things regarded as an exact copy of another"
-      },
-      {
-        "id": "9c546bab20f0",
-        "q": "A delay permitted in the suffering of a penalty or the disch"
-      },
-      {
-        "id": "1c24c13bd94a",
-        "q": "Words with the same meaning"
-      },
-      {
-        "id": "9f9b1579fdc6",
-        "q": "Having a very eager appetite; greedy"
-      },
-      {
-        "id": "2ec79da7080a",
-        "q": "Surface where offerings are made to a deity"
-      },
-      {
-        "id": "c1b26103b389",
-        "q": "Rough or noisy"
-      },
-      {
-        "id": "7260147927f4",
-        "q": "Great number of things or people"
-      },
-      {
-        "id": "af742caafb04",
-        "q": "Amusing and very strange"
-      },
-      {
-        "id": "f7d2cb271c2a",
-        "q": "Die because one is unable to breathe"
-      },
-      {
-        "id": "206bba9567a1",
-        "q": "Not able to be corrected or changed"
-      },
-      {
-        "id": "8c899c74a209",
-        "q": "Beyond or above the range of normal or physical human experi"
-      },
-      {
-        "id": "be171b03bdd8",
-        "q": "A large number of fish swimming together"
-      },
-      {
-        "id": "a757432bff72",
-        "q": "Connected with particular circumstances"
-      },
-      {
-        "id": "1ca9d969dfc4",
-        "q": "To take someone somewhere suddenly and quickly"
-      },
-      {
-        "id": "4252d25334c8",
-        "q": "A leader or orator who espouses the cause of the common peop"
-      },
-      {
-        "id": "8b196f9ca07a",
-        "q": "Defeating and gaining control of (someone or something) by t"
-      },
-      {
-        "id": "010134c009ea",
-        "q": "Stop something from burning"
-      },
-      {
-        "id": "726202894893",
-        "q": "One who helps a person in need"
-      },
-      {
-        "id": "8d6e3a7c8d83",
-        "q": "A person's attitude or set of opinions about something"
-      },
-      {
-        "id": "5813e5193370",
-        "q": "Character and atmosphere of a place"
-      },
-      {
-        "id": "1958c16f9817",
-        "q": "To develop gradually"
-      },
-      {
-        "id": "579e44a074d0",
-        "q": "Not able to produce children"
-      },
-      {
-        "id": "fb875f0159da",
-        "q": "That which can not be put out"
-      },
-      {
-        "id": "c96346bbf715",
-        "q": "Person who gives written testimony for use in a law court"
-      },
-      {
-        "id": "e7faa20d5f86",
-        "q": "A strong blast of wind"
-      },
-      {
-        "id": "f69f3d0e7e07",
-        "q": "A ruler with total power over a country, typically one who h"
-      },
-      {
-        "id": "726c566b0349",
-        "q": "Full of twists and turns"
-      },
-      {
-        "id": "8120779cb3f6",
-        "q": "A state of perfect balance"
-      },
-      {
-        "id": "2ecb614e0aec",
-        "q": "A person who dishonestly pretends to be somebody else"
-      },
-      {
-        "id": "9c29e31b6d8c",
-        "q": "Group of people working together in the same activity"
-      },
-      {
-        "id": "ebb0f9e4fa41",
-        "q": "A new word coined by an author"
-      },
-      {
-        "id": "a8b2bd692f4b",
-        "q": "Chemical processes that occur within a living organism in or"
-      },
-      {
-        "id": "2f84dd1fe125",
-        "q": "Eat or drink quickly and in large amounts"
-      },
-      {
-        "id": "9536bb4c18ea",
-        "q": "Hitting or beating something or someone and make a loud, dee"
-      },
-      {
-        "id": "a818ce97128a",
-        "q": "Skilful with your hands"
-      },
-      {
-        "id": "b423c000da35",
-        "q": "Clever trick or plan that is used to get someone to do somet"
-      },
-      {
-        "id": "8eb1dd8f1334",
-        "q": "A person who knows several foreign languages well"
-      },
-      {
-        "id": "8530f8274b96",
-        "q": "Nursery where babies and young children are cared for during"
-      },
-      {
-        "id": "635872710c4c",
-        "q": "Use of force or threats to get someone to agree to something"
-      },
-      {
-        "id": "643b3af9cdac",
-        "q": "Having a particular habit, activity, or interest that is lon"
-      },
-      {
-        "id": "733e08ebb80a",
-        "q": "Shiny quality of a surface that reflects light"
-      },
-      {
-        "id": "6e9563bf92e9",
-        "q": "The thing that existed before or logically precedes another"
-      },
-      {
-        "id": "34557addca07",
-        "q": "Two children born at the same birth"
-      },
-      {
-        "id": "67903ec4013d",
-        "q": "A person who betrays and deserts an organisation or country"
-      },
-      {
-        "id": "6c72ed3e24cf",
-        "q": "Happy and enjoyable scenes or experience"
-      },
-      {
-        "id": "beab816c5113",
-        "q": "Flat metal or porcelain plate fixed on a wall as an ornament"
-      },
-      {
-        "id": "675408d2b149",
-        "q": "A claim or piece of evidence that one was elsewhere when an "
-      },
-      {
-        "id": "c3a4cededf31",
-        "q": "Represent something as larger, better or worse than it reall"
-      },
-      {
-        "id": "51c377500a76",
-        "q": "A person who preserves the skins of animals"
-      },
-      {
-        "id": "da9be293146c",
-        "q": "A small group of people having control of a country or organ"
-      },
-      {
-        "id": "b2e2cefa8e24",
-        "q": "Insatiable desire for wealth"
-      },
-      {
-        "id": "f73c98af7ddc",
-        "q": "Mixed up or distorted so as to be unclear"
-      },
-      {
-        "id": "509257b081bd",
-        "q": "Body of remedial substances used in the practice of medicine"
-      },
-      {
-        "id": "e01036fbc53e",
-        "q": "Excessively concerned with minor details or rules"
-      },
-      {
-        "id": "e880321f4901",
-        "q": "Forgive or pardon some wrongdoing or an offence"
-      },
-      {
-        "id": "a3f38c4f36fb",
-        "q": "Goods that are bought and sold"
-      },
-      {
-        "id": "f39ae28dcefe",
-        "q": "Reasons or explanations for something"
-      },
-      {
-        "id": "8844ca6c8ac7",
-        "q": "Very brave or courageous"
-      },
-      {
-        "id": "da16dc1d5c19",
-        "q": "A proficient public speaker"
-      },
-      {
-        "id": "15b67e0b5efc",
-        "q": "A large crowd of people, especially one that may become viol"
-      },
-      {
-        "id": "46efeb441a9f",
-        "q": "A person who rides in horse races, especially as a professio"
-      },
-      {
-        "id": "00201b0d8e8e",
-        "q": "Relating to soldiers or war"
-      },
-      {
-        "id": "44b2f21a864e",
-        "q": "Feeling of being sorry for doing something bad or wrong in t"
-      },
-      {
-        "id": "439252483f56",
-        "q": "Allowed to know about (something secret)"
-      },
-      {
-        "id": "9f48add3e3b7",
-        "q": "Passing out of use"
-      },
-      {
-        "id": "12ac91435c76",
-        "q": "Said to somebody who is leaving on a journey, to wish them a"
-      },
-      {
-        "id": "26bb38673a77",
-        "q": "A person who shows a great or excessive fondness for one's w"
-      },
-      {
-        "id": "27089b3eb2bd",
-        "q": "Not having one obvious meaning"
-      },
-      {
-        "id": "8fcf6f7cf337",
-        "q": "Doctor's opinion about how someone will recover from an illn"
-      },
-      {
-        "id": "4e3d716c7db7",
-        "q": "The range of what someone knows or understands"
-      },
-      {
-        "id": "506884d02c0a",
-        "q": "A drug which makes one see things that are not really there"
-      },
-      {
-        "id": "adba760f13d3",
-        "q": "Benefits which one enjoys or is entitled to on account of on"
-      },
-      {
-        "id": "55c5b9cd4025",
-        "q": "Killing (a person or animal) by squeezing the throat"
-      },
-      {
-        "id": "98da4c05d3c2",
-        "q": "A strong feeling that something is about to happen"
-      },
-      {
-        "id": "56d3a2ae441a",
-        "q": "Harsh criticisms that show a lack of respect or approval for"
-      },
-      {
-        "id": "c9816dc7f0e5",
-        "q": "Continuing for a long time"
-      },
-      {
-        "id": "386e2e89abdc",
-        "q": "One who lends money at high interest rates"
-      },
-      {
-        "id": "de44b4d45ec5",
-        "q": "Well known phrases that express a general truth about life o"
-      },
-      {
-        "id": "95bb9a4578c8",
-        "q": "Act of intentionally causing one's own death"
-      },
-      {
-        "id": "54d979f596dc",
-        "q": "Substitution of a mild for a very blunt expression"
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },
