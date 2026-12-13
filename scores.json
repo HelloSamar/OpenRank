@@ -19,13 +19,13 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 28,
+          "correct": 30,
           "name": "samar",
-          "points": 27.5,
-          "quizzes": 20,
-          "seconds": 28288.0,
-          "skipped": 1915,
-          "wrong": 57
+          "points": 30.0,
+          "quizzes": 21,
+          "seconds": 29737.8,
+          "skipped": 2010,
+          "wrong": 60
         }
       }
     }
@@ -39,14 +39,15 @@
   "streaks": {
     "u23bf7a33a96f43dc": {
       "best": 4,
-      "count": 1,
-      "last": "2026-12-12"
+      "count": 2,
+      "last": "2026-12-13"
     }
   },
   "weekly_posted": [
     "2026-11-01T14:30Z",
     "2026-11-22T14:30Z",
-    "2026-11-29T14:30Z"
+    "2026-11-29T14:30Z",
+    "2026-12-06T14:30Z"
   ],
   "weeks": {
     "2026-11-01T14:30Z": {
@@ -91,13 +92,13 @@
     "2026-12-06T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 9,
+          "correct": 11,
           "name": "samar",
-          "points": 7.5,
-          "quizzes": 12,
-          "seconds": 17277.1,
-          "skipped": 1170,
-          "wrong": 21
+          "points": 10.0,
+          "quizzes": 13,
+          "seconds": 18726.9,
+          "skipped": 1265,
+          "wrong": 24
         }
       }
     }
