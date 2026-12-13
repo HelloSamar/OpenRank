@@ -131,6 +131,94 @@
     "sent": 0,
     "skipped": 0
   },
+  "Computer Awareness_cmp@2026-12-13T14:30Z": {
+    "failed": 0,
+    "posted_at": "2026-12-13T22:50:17Z",
+    "questions": [
+      {
+        "id": "06cbf6488e2f",
+        "q": "Third Generation computers were based on _______"
+      },
+      {
+        "id": "b579c3f9e3ec",
+        "q": "____________ is a type of non-volatile memory composed of a "
+      },
+      {
+        "id": "9677a078e851",
+        "q": "Father of modern computer______"
+      },
+      {
+        "id": "a957392eb4ac",
+        "q": "_________ is a type of non-volatile memory that erases data "
+      },
+      {
+        "id": "1499431e5020",
+        "q": "A scanner that is moved by hand over the material being capt"
+      },
+      {
+        "id": "438b54009c4c",
+        "q": "Comparing with secondary storage, primary storage is ______"
+      },
+      {
+        "id": "9d1fd92cd511",
+        "q": "A group of bits that tell the computer to perform a specific"
+      },
+      {
+        "id": "51ccaa1e0b5d",
+        "q": "Which of the following type of printer uses a thermal transf"
+      },
+      {
+        "id": "531ddeb7844e",
+        "q": "MICR stands for ____________"
+      },
+      {
+        "id": "a6284006f0ab",
+        "q": "The computer performs all mathematical and logical operation"
+      },
+      {
+        "id": "39e962b7a573",
+        "q": "Which input device is usually a standard feature of laptops?"
+      },
+      {
+        "id": "f964ed182eb8",
+        "q": "Which is not an integral part of computer?"
+      },
+      {
+        "id": "48050185c290",
+        "q": "Who coined the term “Artificial Intelligence”?"
+      },
+      {
+        "id": "5e1ab0c56e02",
+        "q": "Laser printers and Ink-jet printers are an example of ______"
+      },
+      {
+        "id": "4e24b4f7fe6a",
+        "q": "_________ is a generic term for organized collection of comp"
+      },
+      {
+        "id": "7933cd987a40",
+        "q": "The communication line between CPU memory and Peripherals is"
+      },
+      {
+        "id": "45331a9390a2",
+        "q": "_________ is a device used for reading bar coded data (conta"
+      },
+      {
+        "id": "a1153beb2d9c",
+        "q": "Radial Basis Function (RBF) networks have _____ layers."
+      },
+      {
+        "id": "bab09bcbb37a",
+        "q": "Which of the following is the smallest measure of storage?"
+      },
+      {
+        "id": "ce18e6de9a31",
+        "q": "Which of the following Unit can be used to measure the speed"
+      }
+    ],
+    "sent": 20,
+    "skipped": 0
+  },
   "Homonyms_vcb@2026-11-04T14:30Z": {
     "failed": 0,
     "posted_at": "2026-11-04T17:32:25Z",
@@ -764,408 +852,6 @@
   "Idioms_idm@2026-12-08T06:31Z": {
     "failed": 0,
     "posted_at": "2026-12-08T14:16:30Z",
-    "questions": [
-      {
-        "id": "b8a433b9c13d",
-        "q": "Someone who has had a bad experience is very cautious about "
-      },
-      {
-        "id": "187d3dc4ef19",
-        "q": "To take up or promote an idea enthusiastically."
-      },
-      {
-        "id": "9209f4d0afd0",
-        "q": "A large sum of money given to someone when they leave a comp"
-      },
-      {
-        "id": "a44dd243d5e8",
-        "q": "In a manipulative and unfair way."
-      },
-      {
-        "id": "8b4c959612b4",
-        "q": "To pass and be forgotten; to subside."
-      },
-      {
-        "id": "4d32d9ca398d",
-        "q": "To save money for a particular purpose."
-      },
-      {
-        "id": "4f9001004d5f",
-        "q": "Overwhelmed by what is happening in the moment."
-      },
-      {
-        "id": "0b7ba73a0952",
-        "q": "To maintain the momentum of an activity."
-      },
-      {
-        "id": "00dd81ab98a4",
-        "q": "Relatives and friends."
-      },
-      {
-        "id": "d10c18ca3048",
-        "q": "In writing; in a clear and definite form."
-      },
-      {
-        "id": "796aecdc46e1",
-        "q": "To be guided or influenced by what someone else has done."
-      },
-      {
-        "id": "788b02ae641b",
-        "q": "Extremely silly or foolish."
-      },
-      {
-        "id": "ab6f47a9b8b3",
-        "q": "Something or someone that one does not like or is not intere"
-      },
-      {
-        "id": "c8dde072c0e4",
-        "q": "Start to suspect trickery or deception."
-      },
-      {
-        "id": "23e31dd4ed4e",
-        "q": "A complete mess; something done very badly."
-      },
-      {
-        "id": "a66f1a0d6d80",
-        "q": "One positive event does not mean that everything will be fin"
-      },
-      {
-        "id": "86794332ecf9",
-        "q": "The school, college or university that one formerly attended"
-      },
-      {
-        "id": "f05df7108fe0",
-        "q": "To be important or influential; to have significance."
-      },
-      {
-        "id": "0b1d7098db3e",
-        "q": "A weak point or area of vulnerability."
-      },
-      {
-        "id": "07197e4b5031",
-        "q": "Die."
-      },
-      {
-        "id": "779e2d311444",
-        "q": "A difficult or awkward situation."
-      },
-      {
-        "id": "180e1bcae4aa",
-        "q": "People who share the same character or interests."
-      },
-      {
-        "id": "aeec3c73b94d",
-        "q": "In a difficult situation."
-      },
-      {
-        "id": "aebd55e8d84e",
-        "q": "To die."
-      },
-      {
-        "id": "54a8abf6aa0b",
-        "q": "To try to calm a dispute or difficult situation."
-      },
-      {
-        "id": "eda082570b28",
-        "q": "An essential or integral part of something."
-      },
-      {
-        "id": "9d3dbd8dd689",
-        "q": "To hide or ignore a problem rather than dealing with it."
-      },
-      {
-        "id": "190e9a346179",
-        "q": "To act without restraint; to get out of control."
-      },
-      {
-        "id": "b61fd2ae89ea",
-        "q": "To avoid drawing attention to oneself."
-      },
-      {
-        "id": "965fdf530104",
-        "q": "A weak or unconvincing explanation."
-      },
-      {
-        "id": "fe8c4418bda4",
-        "q": "In full view of someone; in an obvious place."
-      },
-      {
-        "id": "12883e23637d",
-        "q": "Very fast or quickly."
-      },
-      {
-        "id": "8aca0d64a3ae",
-        "q": "In a difficult situation without any means of help or soluti"
-      },
-      {
-        "id": "b9aa3469e6e4",
-        "q": "A matter causing disagreement or dispute."
-      },
-      {
-        "id": "879c411233e2",
-        "q": "Rushing to finish something before a deadline."
-      },
-      {
-        "id": "11db1ad9cd9d",
-        "q": "To admire or respect someone greatly for an achievement."
-      },
-      {
-        "id": "7ffd4248b8dd",
-        "q": "An insecure or fragile scheme or plan."
-      },
-      {
-        "id": "2e76f5c9b57f",
-        "q": "The unpleasant or immoral aspect of something."
-      },
-      {
-        "id": "aac48d7a1944",
-        "q": "To ask for something impossible."
-      },
-      {
-        "id": "0814f4ca30c9",
-        "q": "To be completely and arrogantly certain."
-      },
-      {
-        "id": "3d97d8a42798",
-        "q": "A learned or intellectual woman."
-      },
-      {
-        "id": "6b17948703e7",
-        "q": "To become less popular or to fall behind."
-      },
-      {
-        "id": "5342e77f8496",
-        "q": "To appear; to arrive."
-      },
-      {
-        "id": "d74cb3aa8bc4",
-        "q": "Every bad situation has some good aspect."
-      },
-      {
-        "id": "90039d14a45a",
-        "q": "An uninvited guest who attends an event without being invite"
-      },
-      {
-        "id": "a40842b7a0c7",
-        "q": "To stop talking; to keep quiet."
-      },
-      {
-        "id": "9862e9288807",
-        "q": "To restrict someone's freedom or power."
-      },
-      {
-        "id": "a76d2cd92b43",
-        "q": "To suddenly lose one's temper completely."
-      },
-      {
-        "id": "20c2e8c4f556",
-        "q": "Having a friendly relationship with someone."
-      },
-      {
-        "id": "73790f4189b3",
-        "q": "In private; away from public view."
-      },
-      {
-        "id": "0d4f4e69d07f",
-        "q": "Permanently; for always."
-      },
-      {
-        "id": "91cd8472442a",
-        "q": "Decide or act spontaneously based on the situation."
-      },
-      {
-        "id": "9a6a513f248c",
-        "q": "Past events that are no longer important."
-      },
-      {
-        "id": "892d3e200174",
-        "q": "To reconsider a previous decision."
-      },
-      {
-        "id": "ae8536f5789f",
-        "q": "Repeatedly; on many occasions."
-      },
-      {
-        "id": "54700ede3182",
-        "q": "To do something before someone else does."
-      },
-      {
-        "id": "9acf825a66d4",
-        "q": "In trouble or facing difficulties."
-      },
-      {
-        "id": "42417ab54bdc",
-        "q": "To listen attentively to every word spoken."
-      },
-      {
-        "id": "7162c0c9a5ea",
-        "q": "To fail to produce the intended effect; to be unsuccessful."
-      },
-      {
-        "id": "082809fe0580",
-        "q": "Reacting or responding quickly."
-      },
-      {
-        "id": "707c4d7603a8",
-        "q": "A huge attraction; something that draws a large audience."
-      },
-      {
-        "id": "14cff6c740db",
-        "q": "No decision has been reached yet; the outcome is still uncer"
-      },
-      {
-        "id": "e659454ae140",
-        "q": "In the same difficult situation as others."
-      },
-      {
-        "id": "03497e44a65e",
-        "q": "To be exactly what is needed."
-      },
-      {
-        "id": "8369cc5ff08a",
-        "q": "The full details of something; all aspects."
-      },
-      {
-        "id": "36ca77957a6e",
-        "q": "Something that gives encouragement or renewed energy."
-      },
-      {
-        "id": "7b8e92f7fe90",
-        "q": "To eat a lot of food greedily."
-      },
-      {
-        "id": "46e2e32b41b0",
-        "q": "To fail to reach a required standard or expectation."
-      },
-      {
-        "id": "58c739842321",
-        "q": "To hear rumors or unofficial news."
-      },
-      {
-        "id": "485b6771381f",
-        "q": "Cheerful and optimistic."
-      },
-      {
-        "id": "6b1a25566fb8",
-        "q": "To feel very nervous or anxious."
-      },
-      {
-        "id": "6d2675e49bf3",
-        "q": "The shortest or most direct route."
-      },
-      {
-        "id": "188926d148b5",
-        "q": "Instead of; in place of."
-      },
-      {
-        "id": "4dd536866237",
-        "q": "A memorable or important day."
-      },
-      {
-        "id": "aea567506197",
-        "q": "Permanently; forever."
-      },
-      {
-        "id": "1fe6982ae543",
-        "q": "A period of misfortune or hardship."
-      },
-      {
-        "id": "c19cc0300063",
-        "q": "To be ultimately successful after earlier setbacks."
-      },
-      {
-        "id": "0392d68712fc",
-        "q": "One who does the same thing in the same way."
-      },
-      {
-        "id": "b44d532cd8f7",
-        "q": "To try to gain an advantage from a difficult or confused sit"
-      },
-      {
-        "id": "60ff0b17e2cf",
-        "q": "To falsify or manipulate financial records."
-      },
-      {
-        "id": "9671c27023df",
-        "q": "To try to gain more than one has already achieved, risking l"
-      },
-      {
-        "id": "80b5c251aaff",
-        "q": "To be a pioneer; to lead the way."
-      },
-      {
-        "id": "fb1f0b5bdc71",
-        "q": "To hear a rumor or find out about something."
-      },
-      {
-        "id": "65d93e1f99a5",
-        "q": "Happening consistently or repeatedly every year."
-      },
-      {
-        "id": "bbc453d620c7",
-        "q": "A natural talent for gardening or growing plants."
-      },
-      {
-        "id": "a8540bc269be",
-        "q": "To challenge or express doubt about something."
-      },
-      {
-        "id": "ea3d5e2bd66d",
-        "q": "To spread very quickly."
-      },
-      {
-        "id": "01e5ba09a856",
-        "q": "Indulging in irresponsible pleasures during youth."
-      },
-      {
-        "id": "6a16ca562f12",
-        "q": "On the verge or point of something."
-      },
-      {
-        "id": "22b611c09b4b",
-        "q": "A severe scolding."
-      },
-      {
-        "id": "33d405bbbd5d",
-        "q": "To divert attention from something important to something tr"
-      },
-      {
-        "id": "4764fe833f83",
-        "q": "To advance in harmony; to follow the same path."
-      },
-      {
-        "id": "7726d0711639",
-        "q": "To refuse to change one's opinions or plans; to state them p"
-      },
-      {
-        "id": "9ccb88ec9e79",
-        "q": "Give a false alarm or exaggerate a situation."
-      },
-      {
-        "id": "8cc5c7f8f4f4",
-        "q": "Someone who takes a position for the sake of argument."
-      },
-      {
-        "id": "972fcb935ef3",
-        "q": "To continue fighting even though you are losing."
-      },
-      {
-        "id": "b0c17ac4675f",
-        "q": "To result in a total and embarrassing failure."
-      },
-      {
-        "id": "9f4caff26301",
-        "q": "To react very angrily to something someone says."
-      },
-      {
-        "id": "dd1804ff1453",
-        "q": "To cost too much money; to be very expensive."
-      },
-      {
-        "id": "1d76c9f2a19a",
-        "q": "To attack someone's weakest point ruthlessly."
-      }
-    ],
     "sent": 100,
     "skipped": 0
   },

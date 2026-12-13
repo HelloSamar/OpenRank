@@ -936,6 +936,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "06cbf6488e2f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Third Generation computers were based on _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "06e8695b4ed2": {
       "asked": 5,
       "correct": 0,
@@ -2841,6 +2850,15 @@
       "last_asked": "2026-12-13T06:30:00Z",
       "q": "A stately or impressive building housing a tomb or group of tombs",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "1499431e5020": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "A scanner that is moved by hand over the material being captured is known as ___",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -7839,6 +7857,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "39e962b7a573": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Which input device is usually a standard feature of laptops?",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "39eae63b5add": {
       "asked": 2,
       "correct": 0,
@@ -8982,6 +9009,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "438b54009c4c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Comparing with secondary storage, primary storage is ______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "439252483f56": {
       "asked": 2,
       "correct": 0,
@@ -9195,6 +9231,15 @@
       "last_asked": "2026-11-06T14:30:00Z",
       "q": "Do not sit ___ when there is work to do.",
       "quiz": "Homonyms_vcb",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "45331a9390a2": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "_________ is a device used for reading bar coded data (contains light and dark l",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -9618,6 +9663,15 @@
       "last_asked": "2026-12-07T06:30:00Z",
       "q": "Not as important as something else",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "48050185c290": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Who coined the term “Artificial Intelligence”?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -10332,6 +10386,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "4e24b4f7fe6a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "_________ is a generic term for organized collection of computer data and instru",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "4e36699345e4": {
       "asked": 1,
       "correct": 0,
@@ -10854,6 +10917,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "51ccaa1e0b5d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Which of the following type of printer uses a thermal transfer ribbon that conta",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "51e2520e9909": {
       "asked": 1,
       "correct": 0,
@@ -11040,6 +11112,15 @@
       "last_asked": "2026-11-24T14:30:00Z",
       "q": "No one can escape his ___.",
       "quiz": "Homonyms_vcb",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "531ddeb7844e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "MICR stands for ____________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -12498,6 +12579,15 @@
       "last_asked": "2026-11-03T06:30:00Z",
       "q": "Fear of riding in a car",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "5e1ab0c56e02": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Laser printers and Ink-jet printers are an example of _______",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -16134,6 +16224,15 @@
       "last_asked": "2026-12-07T06:31:00Z",
       "q": "A very strong determination.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "7933cd987a40": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "The communication line between CPU memory and Peripherals is called a _________",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -20394,6 +20493,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "9677a078e851": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Father of modern computer______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "9685f1286a2d": {
       "asked": 2,
       "correct": 0,
@@ -21429,6 +21537,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "9d1fd92cd511": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "A group of bits that tell the computer to perform a specific operation is known ",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "9d2992d9d3f6": {
       "asked": 2,
       "correct": 0,
@@ -21975,6 +22092,15 @@
       "last_asked": "2026-11-24T14:30:00Z",
       "q": "He paid her a ___ on her singing.",
       "quiz": "Homonyms_vcb",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "a1153beb2d9c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Radial Basis Function (RBF) networks have _____ layers.",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -22689,6 +22815,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "a6284006f0ab": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "The computer performs all mathematical and logical operations inside its _______",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "a63904245185": {
       "asked": 2,
       "correct": 0,
@@ -23154,6 +23289,15 @@
       "last_asked": "2026-11-28T06:30:00Z",
       "q": "Lack of seriousness",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "a957392eb4ac": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "_________ is a type of non-volatile memory that erases data in units called bloc",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -24903,6 +25047,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "b579c3f9e3ec": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "____________ is a type of non-volatile memory composed of a thin layer of materi",
+      "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
     "b584d92399ac": {
       "asked": 1,
       "correct": 0,
@@ -25476,6 +25629,15 @@
       "last_asked": "2026-12-01T06:30:00Z",
       "q": "Situated on the back",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "bab09bcbb37a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Which of the following is the smallest measure of storage?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -27735,6 +27897,15 @@
       "last_asked": "2026-11-28T14:30:00Z",
       "q": "The ball was ___ over the wall.",
       "quiz": "Homonyms_vcb",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "ce18e6de9a31": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Which of the following Unit can be used to measure the speed of a computer?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
@@ -33036,6 +33207,15 @@
       "last_asked": "2026-11-10T14:30:00Z",
       "q": "The lion pounced on its ___.",
       "quiz": "Homonyms_vcb",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f964ed182eb8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-13T14:30:00Z",
+      "q": "Which is not an integral part of computer?",
+      "quiz": "Computer Awareness_cmp",
       "skipped": 0,
       "wrong": 0
     },
