@@ -19,12 +19,12 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 30,
+          "correct": 31,
           "name": "samar",
-          "points": 30.0,
-          "quizzes": 21,
-          "seconds": 29737.8,
-          "skipped": 2010,
+          "points": 32.0,
+          "quizzes": 22,
+          "seconds": 31223.9,
+          "skipped": 2109,
           "wrong": 60
         }
       }
@@ -99,6 +99,19 @@
           "seconds": 18726.9,
           "skipped": 1265,
           "wrong": 24
+        }
+      }
+    },
+    "2026-12-13T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 1,
+          "name": "samar",
+          "points": 2.0,
+          "quizzes": 1,
+          "seconds": 1486.1,
+          "skipped": 99,
+          "wrong": 0
         }
       }
     }
