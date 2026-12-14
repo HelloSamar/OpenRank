@@ -8,6 +8,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
+import random
+
 import marathon as mr
 import marathon_schedule as ms
 import quiz_bot as qb
@@ -108,7 +110,7 @@ class CheckTests(unittest.TestCase):
 
     def test_default_times_when_the_variable_is_empty(self):
         _code, out = self.run_check(ist(2026, 12, 14, 8, 3), MARATHON_START_TIMES="")
-        self.assertEqual((out["due"], out["slot"], out["quizzes"]), ("true", "2026-12-14T08:00", "1"))
+        self.assertEqual((out["due"], out["slot"], out["quizzes"]), ("true", "2026-12-14T08:00", "all"))
         _code, later = self.run_check(ist(2026, 12, 14, 20, 3), MARATHON_START_TIMES="")   # once a day only
         self.assertEqual(later["due"], "false")
 
@@ -138,6 +140,168 @@ class CheckTests(unittest.TestCase):
         self.assertEqual(state["sessions"], {"2026-12-14T12:00": "x"})
         self.assertTrue(mr.save_state(state, self.path))
         self.assertIn("2026-12-14T12:00", json.loads(self.path.read_text(encoding="utf-8"))["sessions"])
+
+
+class QuizzesSettingTests(unittest.TestCase):
+    def setting(self, value):
+        env = {} if value is None else {"MARATHON_QUIZZES_PER_SESSION": value}
+        with mock.patch.dict(os.environ, env, clear=False):
+            if value is None:
+                os.environ.pop("MARATHON_QUIZZES_PER_SESSION", None)
+            return ms.quizzes_setting()
+
+    def test_all_is_the_default_and_numbers_are_limited(self):
+        self.assertEqual(self.setting(None), "all")
+        self.assertEqual(self.setting(" ALL "), "all")
+        self.assertEqual(self.setting("0"), "all")
+        self.assertEqual(self.setting("6"), "6")
+        self.assertEqual(self.setting("500"), "50")
+        self.assertEqual(self.setting("lots"), "all")
+
+
+class ResumeTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.path = Path(self.tmp.name) / "marathon_state.json"
+        self.output = Path(self.tmp.name) / "github_output"
+
+    def stamp(self, moment):
+        return moment.astimezone(timezone.utc).isoformat(timespec="seconds")
+
+    def call(self, func, *args, **kwargs):
+        self.output.write_text("", encoding="utf-8")
+        with mock.patch.dict(os.environ, {"GITHUB_OUTPUT": str(self.output), "MARATHON_START_TIMES": "08:00"}):
+            func(*args, **kwargs)
+        return dict(line.split("=", 1) for line in self.output.read_text(encoding="utf-8").splitlines())
+
+    def test_session_resume_needs_a_recent_hand_over(self):
+        now = ist(2026, 12, 14, 13, 40)
+        recent = {"session_left": 2, "updated": self.stamp(now - timedelta(minutes=3))}
+        self.assertEqual(ms.session_resume(recent, now), 2)
+        stale = {"session_left": 2, "updated": self.stamp(now - timedelta(hours=3))}
+        self.assertEqual(ms.session_resume(stale, now), 0)
+        self.assertEqual(ms.session_resume({"session_left": 0, "updated": self.stamp(now)}, now), 0)
+        self.assertEqual(ms.session_resume({"session_left": 2}, now), 0)                 # no timestamp
+        self.assertEqual(ms.session_resume({"session_left": "x", "updated": "?"}, now), 0)
+
+    def test_follow_up_run_plays_the_rest_without_using_a_slot(self):
+        now = ist(2026, 12, 14, 13, 40)
+        self.path.write_text(json.dumps({"session_left": 2, "updated": self.stamp(now - timedelta(minutes=2))}),
+                             encoding="utf-8")
+        for manual in (True, False):                 # the dispatched run, or a wake-up as a safety net
+            out = self.call(ms.check, manual, now=now, path=self.path)
+            self.assertEqual((out["due"], out["quizzes"], out["slot"]), ("true", "2", ""))
+        self.assertNotIn("sessions", json.loads(self.path.read_text(encoding="utf-8")))
+
+    def test_old_leftover_does_not_start_a_session_at_a_random_time(self):
+        now = ist(2026, 12, 14, 15, 0)
+        self.path.write_text(json.dumps({"session_left": 2, "updated": self.stamp(now - timedelta(hours=5))}),
+                             encoding="utf-8")
+        out = self.call(ms.check, False, now=now, path=self.path)
+        self.assertEqual(out["due"], "false")
+
+    def test_pending_reports_whether_the_session_continues(self):
+        now = datetime.now(timezone.utc)
+        self.path.write_text(json.dumps({"session_left": 5, "updated": self.stamp(now)}), encoding="utf-8")
+        self.assertEqual(self.call(ms.pending, path=self.path)["pending"], "true")
+        self.path.write_text(json.dumps({"session_left": 0, "updated": self.stamp(now)}), encoding="utf-8")
+        self.assertEqual(self.call(ms.pending, path=self.path)["pending"], "false")
+
+
+class SessionChainTests(unittest.TestCase):
+    """A full round that does not fit in one GitHub job is finished by follow-up runs."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        quiz_dir = Path(self.tmp.name) / "quizzes"
+        quiz_dir.mkdir()
+        self.names = ["Biology", "History", "Physics", "Polity", "Static GK"]
+        for name in self.names:
+            data = [[f"{name} {i}?", ["a", "b", "c", "d"], i % 4, "x"] for i in range(30)]
+            (quiz_dir / f"{name}.json").write_text(json.dumps(data), encoding="utf-8")
+        self.state_path = Path(self.tmp.name) / "marathon_state.json"
+        for target, value in ((qb, ("QUIZ_DIR", quiz_dir)), (mr, ("STATE_FILE", self.state_path))):
+            patcher = mock.patch.object(target, *value)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        qb.shutdown_event.clear()
+        self.addCleanup(qb.shutdown_event.clear)
+        self.output = Path(self.tmp.name) / "github_output"
+
+    def play(self, state, quizzes, minutes=0):
+        played = []
+
+        def fake_quiz(questions, token, chat_id, quiz_id="quiz", **_):
+            played.append(quiz_id)
+            return qb.QuizOutcome(sent=len(questions), failed=0, skipped=0, board=[])
+
+        with mock.patch.object(qb, "run_quiz", fake_quiz), mock.patch.object(qb, "send_text", return_value=True), \
+                mock.patch.object(qb, "log_outcome"), mock.patch.object(qb, "process_commands", return_value=True):
+            code = mr.run_marathon("t", "c", state, count=100, break_seconds=0, persist=True,
+                                   max_quizzes=quizzes, max_minutes=minutes, rng=random.Random(5))
+        return code, played
+
+    def next_quota(self, now):
+        self.output.write_text("", encoding="utf-8")
+        with mock.patch.dict(os.environ, {"GITHUB_OUTPUT": str(self.output), "MARATHON_START_TIMES": "08:00"}):
+            ms.check(True, now=now, path=self.state_path)           # the follow-up run is a dispatch
+        return dict(line.split("=", 1) for line in self.output.read_text(encoding="utf-8").splitlines())
+
+    def test_a_round_split_over_three_runs_plays_every_quiz_exactly_once(self):
+        state = mr.fresh_state()
+        total = len(self.names)
+        code, first = self.play(state, total, minutes=0.001)        # time is up after one quiz
+        self.assertEqual((code, first, state["session_left"]), (mr.EXIT_OK, ["Biology"], total - 1))
+
+        out = self.next_quota(datetime.now(timezone.utc))           # what the next workflow run would do
+        self.assertEqual(out["quizzes"], str(total - 1))
+        state = mr.load_state(self.state_path)
+        _code, second = self.play(state, int(out["quizzes"]), minutes=0.001)
+        self.assertEqual((second, state["session_left"]), (["History"], total - 2))
+
+        out = self.next_quota(datetime.now(timezone.utc))
+        state = mr.load_state(self.state_path)
+        _code, third = self.play(state, int(out["quizzes"]))        # enough time: finishes the round
+        self.assertEqual(third, ["Physics", "Polity", "Static GK"])
+        self.assertEqual(state["session_left"], 0)
+        self.assertEqual(state["round"], 2)
+        self.assertEqual(state["position"], 0)                       # tomorrow starts at the first subject again
+        saved = json.loads(self.state_path.read_text(encoding="utf-8"))
+        self.assertEqual(saved["session_left"], 0)
+        self.assertEqual(sorted(first + second + third), sorted(self.names))
+
+    def test_all_means_one_quiz_of_every_subject(self):
+        self.assertEqual(mr.quota("all"), mr.ALL_QUIZZES)
+        self.assertEqual(mr.quota("7"), 7)
+        for bad in ("x", "-2"):
+            with self.subTest(bad=bad), self.assertRaises(Exception):
+                mr.quota(bad)
+        captured = {}
+
+        def fake_run(token, chat_id, state, **kwargs):
+            captured.update(kwargs)
+            return mr.EXIT_OK
+
+        with mock.patch.object(mr, "run_marathon", fake_run), \
+                mock.patch.object(mr, "marathon_config", return_value=("t", "c")), \
+                mock.patch.object(qb, "sync_bot_commands"), mock.patch.object(qb, "load_scores", return_value={}), \
+                mock.patch.object(qb, "anonymise_scores", return_value=False):
+            self.assertEqual(mr.main(["--max-quizzes", "all"]), mr.EXIT_OK)
+        self.assertEqual(captured["max_quizzes"], len(self.names))
+
+    def test_a_failed_session_does_not_chain_on(self):
+        state = mr.fresh_state()
+        state["session_left"] = 4
+
+        def failing(questions, token, chat_id, quiz_id="quiz", **_):
+            return qb.QuizOutcome(sent=0, failed=len(questions), skipped=0, board=[])
+
+        with mock.patch.object(qb, "run_quiz", failing), mock.patch.object(qb, "send_text", return_value=True), \
+                mock.patch.object(qb, "log_outcome"), mock.patch.object(qb.shutdown_event, "wait", return_value=False):
+            code = mr.run_marathon("t", "c", state, count=100, break_seconds=0, persist=True, max_quizzes=4)
+        self.assertEqual((code, state["session_left"]), (mr.EXIT_FAILED, 0))
 
 
 class SessionAnnouncementTests(unittest.TestCase):
