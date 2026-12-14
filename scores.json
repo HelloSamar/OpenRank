@@ -19,95 +19,28 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 46,
-          "name": "Samar",
-          "points": 30.0,
-          "quizzes": 29,
-          "seconds": 40995.6,
-          "skipped": 2730,
-          "wrong": 124
-        },
-        "u33a386e0bde866ac": {
-          "correct": 1,
-          "name": "Nujabes",
-          "points": 2.0,
-          "quizzes": 1,
-          "seconds": 1498.0,
-          "skipped": 99,
-          "wrong": 0
-        },
-        "u35d6d8b9414e5771": {
-          "correct": 1,
-          "name": "Sssss",
-          "points": 2.0,
-          "quizzes": 1,
-          "seconds": 1492.5,
-          "skipped": 99,
-          "wrong": 0
-        },
-        "u42855314c4234a8f": {
-          "correct": 30,
-          "name": "Surya",
-          "points": 54.5,
-          "quizzes": 5,
-          "seconds": 6843.1,
-          "skipped": 459,
-          "wrong": 11
-        },
-        "u6428c483a3fc126b": {
-          "correct": 1,
-          "name": "King",
-          "points": 2.0,
-          "quizzes": 1,
-          "seconds": 1498.6,
-          "skipped": 99,
-          "wrong": 0
-        },
-        "ub49f75392e04c22d": {
-          "correct": 1,
-          "name": "....",
-          "points": 2.0,
-          "quizzes": 1,
-          "seconds": 1489.1,
-          "skipped": 99,
-          "wrong": 0
+          "correct": 31,
+          "name": "samar",
+          "points": 32.0,
+          "quizzes": 22,
+          "seconds": 31223.9,
+          "skipped": 2109,
+          "wrong": 60
         }
       }
     }
   },
   "reminded": {
-    "Homonyms_vcb@2026-12-14T14:30Z": "2026-12-14T14:07:33Z"
+    "Homonyms_vcb@2026-11-28T14:30Z": "2026-11-28T14:06:14Z",
+    "Homonyms_vcb@2026-11-30T14:30Z": "2026-11-30T14:05:21Z",
+    "Idioms_idm@2026-12-01T06:31Z": "2026-12-01T06:04:48Z",
+    "One‑Word Substitutions_ows@2026-12-01T06:30Z": "2026-12-01T06:04:48Z"
   },
   "streaks": {
     "u23bf7a33a96f43dc": {
       "best": 4,
-      "count": 3,
-      "last": "2026-12-14"
-    },
-    "u33a386e0bde866ac": {
-      "best": 1,
-      "count": 1,
-      "last": "2026-12-14"
-    },
-    "u35d6d8b9414e5771": {
-      "best": 1,
-      "count": 1,
-      "last": "2026-12-14"
-    },
-    "u42855314c4234a8f": {
-      "best": 1,
-      "count": 1,
-      "last": "2026-12-14"
-    },
-    "u6428c483a3fc126b": {
-      "best": 1,
-      "count": 1,
-      "last": "2026-12-14"
-    },
-    "ub49f75392e04c22d": {
-      "best": 1,
-      "count": 1,
-      "last": "2026-12-14"
+      "count": 2,
+      "last": "2026-12-13"
     }
   },
   "weekly_posted": [
@@ -172,56 +105,11 @@
     "2026-12-13T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 16,
-          "name": "Samar",
-          "points": 0.0,
-          "quizzes": 8,
-          "seconds": 11257.8,
-          "skipped": 720,
-          "wrong": 64
-        },
-        "u33a386e0bde866ac": {
           "correct": 1,
-          "name": "Nujabes",
+          "name": "samar",
           "points": 2.0,
           "quizzes": 1,
-          "seconds": 1498.0,
-          "skipped": 99,
-          "wrong": 0
-        },
-        "u35d6d8b9414e5771": {
-          "correct": 1,
-          "name": "Sssss",
-          "points": 2.0,
-          "quizzes": 1,
-          "seconds": 1492.5,
-          "skipped": 99,
-          "wrong": 0
-        },
-        "u42855314c4234a8f": {
-          "correct": 30,
-          "name": "Surya",
-          "points": 54.5,
-          "quizzes": 5,
-          "seconds": 6843.1,
-          "skipped": 459,
-          "wrong": 11
-        },
-        "u6428c483a3fc126b": {
-          "correct": 1,
-          "name": "King",
-          "points": 2.0,
-          "quizzes": 1,
-          "seconds": 1498.6,
-          "skipped": 99,
-          "wrong": 0
-        },
-        "ub49f75392e04c22d": {
-          "correct": 1,
-          "name": "....",
-          "points": 2.0,
-          "quizzes": 1,
-          "seconds": 1489.1,
+          "seconds": 1486.1,
           "skipped": 99,
           "wrong": 0
         }

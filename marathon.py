@@ -185,6 +185,24 @@ def plan_after(state: Dict[str, Any], sizes: Dict[str, int], start: datetime, br
     return rows
 
 
+def plan_session(state: Dict[str, Any], sizes: Dict[str, int], start: datetime, break_seconds: int,
+                 count: int, quizzes: int) -> List[Tuple[str, int, datetime]]:
+    """The next `quizzes` quizzes of a session: (id, questions, estimated start).
+
+    Unlike plan_after this does not stop at the end of the round: a session that starts in the middle
+    of the rotation continues with the first quizzes of the next round.
+    """
+    order = state["order"]
+    rows = []
+    moment = start
+    for step in range(quizzes):
+        quiz_id = order[(state["position"] + step) % len(order)]
+        questions = min(count, sizes.get(quiz_id, count))
+        rows.append((quiz_id, questions, moment))
+        moment += timedelta(seconds=estimate_seconds(quiz_id, questions) + break_seconds + 5)
+    return rows
+
+
 def clock(moment: datetime, today) -> str:
     local = moment.astimezone(qb.LOCAL_TZ)
     day = "" if local.date() == today else f"{local:%a} "
@@ -198,9 +216,11 @@ def announcement(state: Dict[str, Any], sizes: Dict[str, int], now: datetime, br
     With `session_left` (quizzes still to play in this session, this one included) only those quizzes
     are listed, and the post says when the next session starts instead of "never stops".
     """
-    rows = plan_after(state, sizes, now + timedelta(seconds=break_seconds), break_seconds, count)
+    first_start = now + timedelta(seconds=break_seconds)
     if session_left:
-        rows = rows[:session_left]
+        rows = plan_session(state, sizes, first_start, break_seconds, count, session_left)
+    else:
+        rows = plan_after(state, sizes, first_start, break_seconds, count)
     today = now.astimezone(qb.LOCAL_TZ).date()
     title = lambda quiz_id: htmllib.escape(qb.quiz_display_name(quiz_id), quote=False)   # noqa: E731
     first_id, first_questions, first_start = rows[0]
