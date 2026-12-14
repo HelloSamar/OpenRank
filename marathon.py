@@ -20,6 +20,7 @@ Usage:
     python marathon.py --plan            show the next quizzes and times (no token needed)
     python marathon.py                   run forever
     python marathon.py --max-quizzes 4   play 4 quizzes (one session) and stop
+    python marathon.py --max-quizzes all play one quiz of every subject (a full round) and stop
     python marathon.py --max-minutes 335 run until this time budget is nearly used up, then stop
                                          cleanly (the workflow starts the next run by itself)
     python marathon.py --test-chat --max-quizzes 1   try one quiz in the test chat; nothing is saved
@@ -78,7 +79,7 @@ def env_int(name: str, default: int, low: int, high: int) -> int:
 
 def fresh_state() -> Dict[str, Any]:
     return {"version": STATE_VERSION, "round": 1, "position": 0, "order": [], "queues": {},
-            "played": {}, "sessions": {}, "updated": None}
+            "played": {}, "sessions": {}, "session_left": 0, "updated": None}
 
 
 def load_state(path: Path = None) -> Dict[str, Any]:
@@ -252,11 +253,18 @@ def run_marathon(token: str, chat_id: str, state: Dict[str, Any], *, count: int,
 
         if max_quizzes and played_now >= max_quizzes:
             logger.info("Reached --max-quizzes (%d).", max_quizzes)
+            state["session_left"] = 0                  # the session is complete
+            if persist:
+                save_state(state)
             return EXIT_OK
         # Hand over before a quiz that would not fit in this run (always play at least one per run).
         needed = estimate_seconds(quiz_id, questions) + break_seconds
         if max_minutes and played_now and (time.monotonic() - started) + needed > max_minutes * 60:
             logger.info("Time budget of %s minutes is used up; handing over to the next run.", max_minutes)
+            # A session that did not finish continues in the next run with the quizzes still to play.
+            state["session_left"] = max(0, max_quizzes - played_now) if max_quizzes else 0
+            if persist:
+                save_state(state)
             return EXIT_OK
 
         now = datetime.now(timezone.utc)
@@ -292,6 +300,7 @@ def run_marathon(token: str, chat_id: str, state: Dict[str, Any], *, count: int,
             if failed_in_a_row >= MAX_FAILED_IN_A_ROW:
                 logger.error("%d quizzes in a row posted nothing. Check BOT_TOKEN/CHAT_ID and that the bot "
                              "may post in the chat. Stopping.", failed_in_a_row)
+                state["session_left"] = 0              # do not chain further runs after a failure
                 if persist:
                     save_state(state)
                 return EXIT_FAILED
@@ -314,6 +323,7 @@ def run_marathon(token: str, chat_id: str, state: Dict[str, Any], *, count: int,
         # Answer /start, /quizlists ... that people sent while the quiz was running (the normal
         # scheduler does this after its quizzes; with only the marathon running, nobody else would).
         qb.process_commands(token)
+    state["session_left"] = 0
     if persist:
         save_state(state)
     return EXIT_OK
@@ -363,13 +373,31 @@ def print_plan(state: Dict[str, Any], count: int, break_seconds: int, limit: int
     return EXIT_OK
 
 
+ALL_QUIZZES = -1
+
+
+def quota(value: str) -> int:
+    """--max-quizzes: a whole number, or "all" for one full round (every quiz once)."""
+    if str(value).strip().lower() == "all":
+        return ALL_QUIZZES
+    try:
+        number = int(value)
+    except ValueError:
+        raise argparse.ArgumentTypeError(f"{value!r} is not a whole number or 'all'") from None
+    if number < 0:
+        raise argparse.ArgumentTypeError("must not be negative")
+    return number
+
+
 def parse_args(argv: Any = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Non-stop quiz marathon (independent of schedule.json).")
     parser.add_argument("--plan", nargs="?", type=int, const=13, metavar="N",
                         help="print the next N quizzes (default 13) with estimated times and exit")
     parser.add_argument("--max-minutes", type=float, default=0,
                         help="stop cleanly before a quiz that would not fit in this many minutes (0 = no limit)")
-    parser.add_argument("--max-quizzes", type=int, default=0, help="stop after this many quizzes (0 = no limit)")
+    parser.add_argument("--max-quizzes", type=quota, default=0,
+                        help="stop after this many quizzes (0 = no limit; 'all' = one full round, "
+                             "every quiz once)")
     parser.add_argument("--test-chat", action="store_true",
                         help="post to TEST_CHAT_ID instead of the real group; nothing is saved or counted")
     return parser.parse_args(argv)
@@ -409,6 +437,11 @@ def main(argv: Any = None) -> int:
                 qb.save_data(qb.SCORES_FILE, scores, "scores.json still contains Telegram IDs.")
         except RuntimeError as exc:
             logger.error("%s. Scores are not counted in this run.", exc)
+    if args.max_quizzes == ALL_QUIZZES:
+        args.max_quizzes = len(available_quizzes())
+        if not args.max_quizzes:
+            logger.error("No quiz with valid questions found in quizzes/.")
+            return EXIT_CONFIG
     next_session = None
     if args.max_quizzes and not args.test_chat:
         next_session = sched.next_session_text(os.environ.get("MARATHON_START_TIMES", "").strip()

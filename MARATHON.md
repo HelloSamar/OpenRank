@@ -14,10 +14,20 @@ editing, and a change applies from the next wake-up.
 | Variable | Default | Meaning |
 |---|---|---|
 | `MARATHON_START_TIMES` | `08:00` (once a day) | Session start times, India time, 24-hour clock, comma-separated. The number of times is the number of sessions per day. `continuous` = non-stop (old behaviour) |
-| `MARATHON_QUIZZES_PER_SESSION` | 1 | Quizzes played at each start (1-50). Each quiz takes about 20-30 minutes (see `python marathon.py --plan`) |
+| `MARATHON_QUIZZES_PER_SESSION` | `all` | Quizzes played at each start: a number (1-50), or `all` = one quiz of **every subject** (a full round, 13 quizzes today). Each quiz takes about 20-30 minutes (see `python marathon.py --plan`) |
 | `MARATHON_START_GRACE_MINUTES` | 90 | How late a session may still start when GitHub is slow to wake the workflow. After that the session is skipped, not run late |
 
-Examples: `09:00,15:00,21:00` = three sessions a day; `07:30` = one session a day at 7:30 AM.
+Examples: `08:00` (the default) = every subject once a day, starting at 8 AM; `09:00,21:00` with
+`MARATHON_QUIZZES_PER_SESSION=6` = two sessions of 6 quizzes; `07:30` with `1` = one quiz a day.
+
+**A full round does not fit in one GitHub job.** All 13 quizzes take about 5 h 45 min, and GitHub
+stops a job after 6 hours. So a run stops cleanly after about 5 h 35 min, saves how many quizzes of the
+session are still to play (`session_left` in `marathon_state.json`), commits it and starts a follow-up
+run that plays the rest straight away. With the default settings a session that starts at 8 AM plays
+about 11 quizzes in the first run and the last 2 in a second run, and ends around 2 PM IST. Each
+subject is played exactly once per session, in A-Z order, continuing from where the rotation stopped.
+A follow-up is only started right after a hand-over (within about 90 minutes), so an old leftover can
+never start a session at a random time of day.
 
 How it works: the workflow wakes every 15 minutes (at :11, :26, :41, :56) and runs
 `marathon_schedule.py --check`. If a start time has passed and its session has not started yet, the
@@ -47,8 +57,8 @@ from the environment).
   with the normal bot, so nothing is lost if you switch back). The marathon never reads or writes
   `schedule.json`, `sent.json` or `stats.json`. Question statistics (used by the "hardest" pick of
   the normal schedule) are not recorded by the marathon.
-- Sessions on GitHub: a run plays its quizzes, saves its place and ends. A session is cut off after
-  about 5 h 35 min (GitHub's job limit), so keep `MARATHON_QUIZZES_PER_SESSION` x ~28 min below that.
+- Sessions on GitHub: a run plays its quizzes, saves its place and ends. A run is limited to about
+  5 h 35 min (GitHub's job limit); a longer session simply continues in a follow-up run (see above).
   In `continuous` mode each run instead lasts about 5 h 35 min, saves its place and starts the next
   run itself; the 15-minute wake-up acts as the safety net.
 

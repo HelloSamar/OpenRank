@@ -2,15 +2,21 @@
 """When does a marathon session start? (India time, standard library only.)
 
 The marathon no longer has to run non-stop. Set the repository variable MARATHON_START_TIMES to
-the India-time clock times at which a session should start, for example ``12:00,20:00``. Each
-session plays MARATHON_QUIZZES_PER_SESSION quizzes in a row and then stops until the next start
-time. The place in the rotation (marathon_state.json) carries on from session to session.
+the India-time clock times at which a session should start, for example ``08:00``. Each session
+plays MARATHON_QUIZZES_PER_SESSION quizzes in a row (by default ``all``: one quiz of every subject,
+a full round) and then stops until the next start time. The place in the rotation
+(marathon_state.json) carries on from session to session.
+
+A full round takes almost six hours and GitHub stops a job after six, so a session that is not
+finished when a run's time is nearly up continues in a follow-up run straight away: the run saves
+how many quizzes are left ("session_left" in marathon_state.json) and starts the next run.
 
 Settings (environment / repository variables):
 
     MARATHON_START_TIMES          "HH:MM,HH:MM,..." in IST (24-hour clock). Default "08:00" (once a day).
                                   The word "continuous" brings back the old non-stop marathon.
-    MARATHON_QUIZZES_PER_SESSION  Quizzes played per session (1-50). Default 1.
+    MARATHON_QUIZZES_PER_SESSION  Quizzes played per session: a number (1-50) or "all" = one quiz of
+                                  every subject (a full round). Default "all".
     MARATHON_START_GRACE_MINUTES  How late a session may still start if GitHub is slow to wake the
                                   workflow (5-720). Later than that, the session is skipped.
                                   Default 90.
@@ -24,6 +30,8 @@ Usage:
     python marathon_schedule.py --check              decide, claim the slot, write GitHub outputs
     python marathon_schedule.py --check --manual     a person pressed "Run workflow": always due,
                                                      no slot is claimed
+    python marathon_schedule.py --pending            write pending=true/false: is part of a session
+                                                     still to be played (the workflow then continues)
     python marathon_schedule.py --next               print the upcoming start times
 """
 
@@ -42,7 +50,8 @@ IST_NAME = "IST"
 STATE_FILE = Path(__file__).resolve().parent / "marathon_state.json"
 
 DEFAULT_START_TIMES = "08:00"
-DEFAULT_QUIZZES_PER_SESSION = 1
+DEFAULT_QUIZZES_PER_SESSION = "all"
+RESUME_WINDOW_MINUTES = 90       # an unfinished session is continued only this soon after its last quiz
 DEFAULT_GRACE_MINUTES = 90
 KEEP_SESSION_DAYS = 10
 CONTINUOUS_WORDS = ("continuous", "continuously", "always", "nonstop", "non-stop")
@@ -172,9 +181,41 @@ def claim(path: Path, key: str, now: datetime) -> None:
     write_state(path, data)
 
 
+def session_resume(data: Dict[str, Any], now: datetime) -> int:
+    """Quizzes still to play of a session that a run handed over, or 0.
+
+    Only a recent hand-over counts: a leftover from a run that died long ago must not start a
+    session at a random time of day.
+    """
+    try:
+        left = int(data.get("session_left") or 0)
+        updated = datetime.fromisoformat(str(data.get("updated")))
+    except (TypeError, ValueError):
+        return 0
+    if updated.tzinfo is None:
+        updated = updated.replace(tzinfo=timezone.utc)
+    if left > 0 and timedelta(0) <= now - updated <= timedelta(minutes=RESUME_WINDOW_MINUTES):
+        return left
+    return 0
+
+
 # --------------------------------------------------------------------------- #
 # Command line
 # --------------------------------------------------------------------------- #
+
+def quizzes_setting() -> str:
+    """"all" or a whole number of quizzes (as text), from MARATHON_QUIZZES_PER_SESSION."""
+    raw = os.environ.get("MARATHON_QUIZZES_PER_SESSION", "").strip().lower()
+    if not raw:
+        return str(DEFAULT_QUIZZES_PER_SESSION)
+    if raw in ("all", "0", "every", "full", "round"):
+        return "all"
+    try:
+        return str(min(max(int(raw), 1), 50))
+    except ValueError:
+        print(f"MARATHON_QUIZZES_PER_SESSION={raw!r} is not a number or 'all'; using "
+              f"{DEFAULT_QUIZZES_PER_SESSION}.", file=sys.stderr)
+        return str(DEFAULT_QUIZZES_PER_SESSION)
 
 def env_int(name: str, default: int, low: int, high: int) -> int:
     raw = os.environ.get(name, "").strip()
@@ -201,11 +242,16 @@ def emit(**outputs: str) -> None:
 def check(manual: bool, now: Optional[datetime] = None, path: Path = STATE_FILE) -> int:
     now = now or datetime.now(timezone.utc)
     raw = os.environ.get("MARATHON_START_TIMES", "").strip() or DEFAULT_START_TIMES
-    quizzes = env_int("MARATHON_QUIZZES_PER_SESSION", DEFAULT_QUIZZES_PER_SESSION, 1, 50)
+    quizzes = quizzes_setting()
     grace = env_int("MARATHON_START_GRACE_MINUTES", DEFAULT_GRACE_MINUTES, 5, 720)
 
     if is_continuous(raw):
         emit(due="true", mode="continuous", quizzes="0", slot="")
+        return 0
+    left = session_resume(read_state(path), now)
+    if left:                                  # a session was handed over a moment ago: finish it
+        print(f"Continuing the session: {left} quiz(zes) still to play.")
+        emit(due="true", mode="session", quizzes=str(left), slot="")
         return 0
     if manual:
         emit(due="true", mode="session", quizzes=str(quizzes), slot="")
@@ -231,11 +277,20 @@ def check(manual: bool, now: Optional[datetime] = None, path: Path = STATE_FILE)
     return 0
 
 
+def pending(now: Optional[datetime] = None, path: Path = STATE_FILE) -> int:
+    left = session_resume(read_state(path), now or datetime.now(timezone.utc))
+    print(f"session_left={left}")
+    emit(pending="true" if left else "false", left=str(left))
+    return 0
+
+
 def main(argv: Any = None) -> int:
     parser = argparse.ArgumentParser(description="Decide when a marathon session starts (India time).")
     parser.add_argument("--check", action="store_true", help="decide whether a session is due now")
     parser.add_argument("--manual", action="store_true",
                         help="with --check: a person started the run, so it is always due")
+    parser.add_argument("--pending", action="store_true",
+                        help="is part of a handed-over session still to be played?")
     parser.add_argument("--next", nargs="?", type=int, const=5, metavar="N",
                         help="print the next N start times (default 5)")
     args = parser.parse_args(argv)
@@ -253,6 +308,8 @@ def main(argv: Any = None) -> int:
         for moment in upcoming(now, times, max(1, args.next)):
             print(f"  {moment:%Y-%m-%d} {format_slot(moment)}")
         return 0
+    if args.pending:
+        return pending()
     if args.check:
         return check(args.manual)
     parser.print_help()
