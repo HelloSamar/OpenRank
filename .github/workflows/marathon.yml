@@ -8,7 +8,8 @@ name: Quiz Marathon
 # Actions -> Variables); no file needs editing to change the times:
 #   MARATHON_START_TIMES          e.g. 08:00 or 08:00,20:00 (24-hour clock, IST). Default 08:00.
 #                                 Use the word "continuous" for the old non-stop marathon.
-#   MARATHON_QUIZZES_PER_SESSION  quizzes played at each start time. Default 1.
+#   MARATHON_QUIZZES_PER_SESSION  quizzes played at each start time: a number, or "all" = one quiz
+#                                 of every subject (a full round). Default all.
 #   MARATHON_START_GRACE_MINUTES  how late a session may still start if GitHub is slow. Default 90.
 #
 # The workflow wakes every 15 minutes (the minutes are 11, 26, 41, 56 on purpose: GitHub delays
@@ -16,7 +17,9 @@ name: Quiz Marathon
 # time has just passed and its session has not started yet; if not, the run ends in seconds.
 # Each session is recorded in marathon_state.json before it plays, so it can never start twice.
 #
-# GitHub stops a job after 6 hours, so a session is also cut off after about 5 hours 35 minutes.
+# GitHub stops a job after 6 hours and a full round takes almost 6 hours. So a run stops cleanly
+# after about 5 hours 35 minutes; if the session is not finished, it saves how many quizzes are
+# left (session_left in marathon_state.json) and starts a follow-up run that plays the rest.
 #
 # To pause it: set the repository variable MARATHON_PAUSED to true, then cancel the run in progress.
 on:
@@ -131,11 +134,17 @@ jobs:
             git push
           fi
 
-      # Only for MARATHON_START_TIMES=continuous, and only after a clean finish. A failure (wrong
-      # token, bot removed from the chat ...) does not restart itself in a loop. In session mode a
-      # session simply ends and the next start time begins the next one.
-      - name: Start the next run (continuous mode only)
-        if: ${{ steps.marathon.outcome == 'success' && steps.due.outputs.mode == 'continuous' && !inputs.test_chat && vars.MARATHON_PAUSED != 'true' }}
+      # Did this run stop only because its time was nearly up, with quizzes of the session left?
+      - name: Does the session continue?
+        id: more
+        if: ${{ steps.marathon.outcome == 'success' && !inputs.test_chat }}
+        run: python3 marathon_schedule.py --pending
+
+      # Only after a clean finish: a failure (wrong token, bot removed from the chat ...) does not
+      # restart itself in a loop. The follow-up run is told what is left by marathon_state.json.
+      # In continuous mode every run starts the next one.
+      - name: Start the next run (rest of the session, or continuous mode)
+        if: ${{ steps.marathon.outcome == 'success' && !inputs.test_chat && vars.MARATHON_PAUSED != 'true' && (steps.more.outputs.pending == 'true' || steps.due.outputs.mode == 'continuous') }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run marathon.yml --ref main
