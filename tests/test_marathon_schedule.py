@@ -1,5 +1,6 @@
 """Tests for the India-time session schedule of the marathon (marathon_schedule.py)."""
 
+import argparse
 import json
 import os
 import tempfile
@@ -276,7 +277,7 @@ class SessionChainTests(unittest.TestCase):
         self.assertEqual(mr.quota("all"), mr.ALL_QUIZZES)
         self.assertEqual(mr.quota("7"), 7)
         for bad in ("x", "-2"):
-            with self.subTest(bad=bad), self.assertRaises(Exception):
+            with self.subTest(bad=bad), self.assertRaises(argparse.ArgumentTypeError):
                 mr.quota(bad)
         captured = {}
 
@@ -328,6 +329,22 @@ class SessionAnnouncementTests(unittest.TestCase):
         self.assertIn("Next session: 8:00 PM IST", text)
         self.assertIn("This session ends around", text)
         self.assertNotIn("never stops", text)
+
+    def test_session_that_starts_mid_rotation_lists_the_quizzes_after_the_round_wraps(self):
+        state, sizes = mr.fresh_state(), dict(mr.available_quizzes())
+        mr.refresh_order(state, list(sizes))
+        state["position"] = 2                                   # Physics, Polity, then Biology, History again
+        now = datetime(2026, 12, 15, 2, 30, tzinfo=timezone.utc)
+        text = mr.announcement(state, sizes, now, 90, 100, session_left=4)
+        self.assertIn("Now:</b> Physics", text)
+        for name in ("Polity", "Biology", "History"):
+            self.assertIn(name, text)
+        self.assertEqual(text.count("Biology"), 1)
+        # the end time covers all four quizzes, not only the two that are left in this round
+        rows = mr.plan_session(state, sizes, now, 90, 100, 4)
+        self.assertEqual([q for q, _, _ in rows], ["Physics", "Polity", "Biology", "History"])
+        self.assertEqual(len(mr.plan_after(state, sizes, now, 90, 100)), 2)
+        self.assertTrue(rows[-1][2] > rows[1][2])
 
     def test_last_quiz_of_a_session_has_no_next_list(self):
         state, sizes = mr.fresh_state(), dict(mr.available_quizzes())
