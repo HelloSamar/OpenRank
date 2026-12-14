@@ -23,6 +23,7 @@ Each question is a poll with a countdown; the next poll appears when the previou
 | `.github/workflows/quiz.yml` | Checks every 15 minutes (at :07, :22, :37 and :52) and posts what is due, or posts a quiz manually |
 | `.github/workflows/rename-quiz.yml` | The safe way to rename a quiz (button in the Actions tab) |
 | `.github/workflows/validate.yml` | Checks your files whenever you edit them |
+| `.github/workflows/marathon.yml`, `marathon.py`, `marathon_schedule.py` | The marathon: plays quizzes in sessions that start at fixed IST times (`MARATHON_START_TIMES`). See `MARATHON.md` |
 
 ## schedule.json
 

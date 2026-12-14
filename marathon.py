@@ -12,9 +12,14 @@ Before every quiz it posts what is starting now and the complete list of what co
 estimated start times. Questions are drawn from a shuffled queue per quiz, so nothing repeats
 until every question of that quiz has been asked once.
 
+It can run non-stop, or in sessions that start at fixed India-time clock times (see
+marathon_schedule.py and MARATHON.md): the workflow starts a session with --max-quizzes N and the
+marathon stops by itself after N quizzes.
+
 Usage:
     python marathon.py --plan            show the next quizzes and times (no token needed)
     python marathon.py                   run forever
+    python marathon.py --max-quizzes 4   play 4 quizzes (one session) and stop
     python marathon.py --max-minutes 335 run until this time budget is nearly used up, then stop
                                          cleanly (the workflow starts the next run by itself)
     python marathon.py --test-chat --max-quizzes 1   try one quiz in the test chat; nothing is saved
@@ -38,6 +43,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
+import marathon_schedule as sched
 import quiz_bot as qb
 
 logger = logging.getLogger("marathon")
@@ -72,7 +78,7 @@ def env_int(name: str, default: int, low: int, high: int) -> int:
 
 def fresh_state() -> Dict[str, Any]:
     return {"version": STATE_VERSION, "round": 1, "position": 0, "order": [], "queues": {},
-            "played": {}, "updated": None}
+            "played": {}, "sessions": {}, "updated": None}
 
 
 def load_state(path: Path = None) -> Dict[str, Any]:
@@ -185,9 +191,15 @@ def clock(moment: datetime, today) -> str:
 
 
 def announcement(state: Dict[str, Any], sizes: Dict[str, int], now: datetime, break_seconds: int,
-                 count: int) -> str:
-    """The post before each quiz: what starts now and everything that comes next, as Telegram HTML."""
+                 count: int, session_left: int = 0, next_session: Optional[str] = None) -> str:
+    """The post before each quiz: what starts now and everything that comes next, as Telegram HTML.
+
+    With `session_left` (quizzes still to play in this session, this one included) only those quizzes
+    are listed, and the post says when the next session starts instead of "never stops".
+    """
     rows = plan_after(state, sizes, now + timedelta(seconds=break_seconds), break_seconds, count)
+    if session_left:
+        rows = rows[:session_left]
     today = now.astimezone(qb.LOCAL_TZ).date()
     title = lambda quiz_id: htmllib.escape(qb.quiz_display_name(quiz_id), quote=False)   # noqa: E731
     first_id, first_questions, first_start = rows[0]
@@ -202,6 +214,12 @@ def announcement(state: Dict[str, Any], sizes: Dict[str, int], now: datetime, br
         for number, (quiz_id, questions, moment) in enumerate(later, start=1):
             lines.append(f"{number}. {clock(moment, today)} \u2013 {title(quiz_id)} ({questions} Qs)")
     end = rows[-1][2] + timedelta(seconds=estimate_seconds(rows[-1][0], rows[-1][1]))
+    if session_left:
+        lines += ["", f"\U0001F51A This session ends around {clock(end, today)} {qb.LOCAL_TZ_NAME}."]
+        if next_session:
+            lines.append(f"\U0001F552 Next session: {next_session}")
+        lines.append("\u2705 Times are estimates.")
+        return qb.join_message(lines)
     restart = state["order"][0] if state["order"] else first_id
     lines += ["", f"\U0001F501 Round {state['round']} ends around {clock(end, today)}; "
                   f"then Round {state['round'] + 1} starts again with {title(restart)}.",
@@ -216,7 +234,8 @@ def announcement(state: Dict[str, Any], sizes: Dict[str, int], now: datetime, br
 def run_marathon(token: str, chat_id: str, state: Dict[str, Any], *, count: int, break_seconds: int,
                  max_minutes: float = 0, max_quizzes: int = 0, persist: bool = True,
                  rng: Optional[random.Random] = None,
-                 scores: Optional[Dict[str, Any]] = None) -> int:
+                 scores: Optional[Dict[str, Any]] = None,
+                 next_session: Optional[str] = None) -> int:
     rng = rng or random.Random()
     started = time.monotonic()
     played_now = failed_in_a_row = 0
@@ -241,7 +260,9 @@ def run_marathon(token: str, chat_id: str, state: Dict[str, Any], *, count: int,
             return EXIT_OK
 
         now = datetime.now(timezone.utc)
-        if not qb.send_text(token, chat_id, announcement(state, sizes, now, break_seconds, count), html=True):
+        session_left = max_quizzes - played_now if max_quizzes else 0
+        if not qb.send_text(token, chat_id, announcement(state, sizes, now, break_seconds, count,
+                                                         session_left, next_session), html=True):
             logger.warning("Could not post the 'what is next' message.")
         if qb.shutdown_event.wait(break_seconds):
             break
@@ -388,9 +409,13 @@ def main(argv: Any = None) -> int:
                 qb.save_data(qb.SCORES_FILE, scores, "scores.json still contains Telegram IDs.")
         except RuntimeError as exc:
             logger.error("%s. Scores are not counted in this run.", exc)
+    next_session = None
+    if args.max_quizzes and not args.test_chat:
+        next_session = sched.next_session_text(os.environ.get("MARATHON_START_TIMES", "").strip()
+                                               or sched.DEFAULT_START_TIMES)
     return run_marathon(token, chat_id, state, count=count, break_seconds=break_seconds,
                         max_minutes=args.max_minutes, max_quizzes=args.max_quizzes,
-                        persist=not args.test_chat, scores=scores)
+                        persist=not args.test_chat, scores=scores, next_session=next_session)
 
 
 if __name__ == "__main__":

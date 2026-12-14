@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""When does a marathon session start? (India time, standard library only.)
+
+The marathon no longer has to run non-stop. Set the repository variable MARATHON_START_TIMES to
+the India-time clock times at which a session should start, for example ``12:00,20:00``. Each
+session plays MARATHON_QUIZZES_PER_SESSION quizzes in a row and then stops until the next start
+time. The place in the rotation (marathon_state.json) carries on from session to session.
+
+Settings (environment / repository variables):
+
+    MARATHON_START_TIMES          "HH:MM,HH:MM,..." in IST (24-hour clock). Default "08:00" (once a day).
+                                  The word "continuous" brings back the old non-stop marathon.
+    MARATHON_QUIZZES_PER_SESSION  Quizzes played per session (1-50). Default 1.
+    MARATHON_START_GRACE_MINUTES  How late a session may still start if GitHub is slow to wake the
+                                  workflow (5-720). Later than that, the session is skipped.
+                                  Default 90.
+
+How it works on GitHub: the workflow wakes every 15 minutes and runs ``--check``. If a start time
+has passed (within the grace period) and its session was not started yet, the slot is written to
+marathon_state.json under "sessions" (so it can never start twice) and the workflow plays the
+session. Otherwise the run ends in a few seconds.
+
+Usage:
+    python marathon_schedule.py --check              decide, claim the slot, write GitHub outputs
+    python marathon_schedule.py --check --manual     a person pressed "Run workflow": always due,
+                                                     no slot is claimed
+    python marathon_schedule.py --next               print the upcoming start times
+"""
+
+import argparse
+import json
+import os
+import sys
+import tempfile
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+IST = timezone(timedelta(hours=5, minutes=30))
+IST_NAME = "IST"
+
+STATE_FILE = Path(__file__).resolve().parent / "marathon_state.json"
+
+DEFAULT_START_TIMES = "08:00"
+DEFAULT_QUIZZES_PER_SESSION = 1
+DEFAULT_GRACE_MINUTES = 90
+KEEP_SESSION_DAYS = 10
+CONTINUOUS_WORDS = ("continuous", "continuously", "always", "nonstop", "non-stop")
+
+
+class ScheduleError(ValueError):
+    """The start-time setting could not be understood."""
+
+
+def is_continuous(raw: str) -> bool:
+    return (raw or "").strip().lower() in CONTINUOUS_WORDS
+
+
+def parse_times(raw: str) -> List[Tuple[int, int]]:
+    """"12:00, 20:30" -> [(12, 0), (20, 30)], sorted and without duplicates."""
+    found = set()
+    for part in (raw or "").replace(";", ",").split(","):
+        part = part.strip()
+        if not part:
+            continue
+        pieces = part.split(":")
+        if len(pieces) != 2 or not all(piece.strip().isdigit() for piece in pieces):
+            raise ScheduleError(f"{part!r} is not a time like 09:30 (24-hour clock, India time).")
+        hour, minute = int(pieces[0]), int(pieces[1])
+        if not (0 <= hour <= 23 and 0 <= minute <= 59):
+            raise ScheduleError(f"{part!r} is not a valid time of day.")
+        found.add((hour, minute))
+    if not found:
+        raise ScheduleError("No start time given. Use something like 12:00,20:00.")
+    return sorted(found)
+
+
+def slot_key(day, hour: int, minute: int) -> str:
+    return f"{day.isoformat()}T{hour:02d}:{minute:02d}"
+
+
+def slot_moment(day, hour: int, minute: int) -> datetime:
+    return datetime(day.year, day.month, day.day, hour, minute, tzinfo=IST)
+
+
+def due_slot(now: datetime, times: List[Tuple[int, int]], sessions: Dict[str, Any],
+             grace_minutes: int) -> Optional[Tuple[str, datetime]]:
+    """The oldest start time that has passed (within the grace period) and was not started yet."""
+    today = now.astimezone(IST).date()
+    grace = timedelta(minutes=grace_minutes)
+    candidates = []
+    for day in (today - timedelta(days=1), today):          # yesterday: a late slot can cross midnight
+        for hour, minute in times:
+            moment = slot_moment(day, hour, minute)
+            key = slot_key(day, hour, minute)
+            if moment <= now < moment + grace and key not in sessions:
+                candidates.append((moment, key))
+    if not candidates:
+        return None
+    moment, key = min(candidates)
+    return key, moment
+
+
+def upcoming(now: datetime, times: List[Tuple[int, int]], count: int = 5) -> List[datetime]:
+    """The next start times after `now`, soonest first."""
+    today = now.astimezone(IST).date()
+    result = []
+    for offset in range(0, 3 + count):
+        for hour, minute in times:
+            moment = slot_moment(today + timedelta(days=offset), hour, minute)
+            if moment > now:
+                result.append(moment)
+    return sorted(result)[:count]
+
+
+def format_slot(moment: datetime, now: Optional[datetime] = None) -> str:
+    local = moment.astimezone(IST)
+    clock = f"{local:%I:%M %p}".lstrip("0")
+    if now is not None and local.date() == now.astimezone(IST).date():
+        return f"{clock} {IST_NAME}"
+    return f"{local:%a} {clock} {IST_NAME}"
+
+
+def next_session_text(raw_times: str, now: Optional[datetime] = None) -> Optional[str]:
+    """For the announcement: 'Next session: Tue 12:00 PM IST', or None when not applicable."""
+    if is_continuous(raw_times):
+        return None
+    try:
+        times = parse_times(raw_times or DEFAULT_START_TIMES)
+    except ScheduleError:
+        return None
+    now = now or datetime.now(timezone.utc)
+    following = upcoming(now, times, 1)
+    return format_slot(following[0], now) if following else None
+
+
+# --------------------------------------------------------------------------- #
+# State (read and written as plain JSON so no other module is needed)
+# --------------------------------------------------------------------------- #
+
+def read_state(path: Path) -> Dict[str, Any]:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def write_state(path: Path, data: Dict[str, Any]) -> None:
+    fd, tmp_name = tempfile.mkstemp(dir=path.parent, prefix=".tmp-", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as handle:
+            json.dump(data, handle, indent=2, sort_keys=True, ensure_ascii=False)   # same layout as quiz_bot
+            handle.write("\n")
+        os.replace(tmp_name, path)
+    except BaseException:
+        try:
+            os.unlink(tmp_name)
+        except OSError:
+            pass
+        raise
+
+
+def claim(path: Path, key: str, now: datetime) -> None:
+    """Record that this slot's session has started, and forget slots older than a few days."""
+    data = read_state(path)
+    sessions = data.get("sessions")
+    sessions = dict(sessions) if isinstance(sessions, dict) else {}
+    sessions[key] = now.astimezone(timezone.utc).isoformat(timespec="seconds")
+    cutoff = (now.astimezone(IST) - timedelta(days=KEEP_SESSION_DAYS)).date().isoformat()
+    data["sessions"] = {k: v for k, v in sessions.items() if k[:10] >= cutoff}
+    write_state(path, data)
+
+
+# --------------------------------------------------------------------------- #
+# Command line
+# --------------------------------------------------------------------------- #
+
+def env_int(name: str, default: int, low: int, high: int) -> int:
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        return default
+    try:
+        return min(max(int(raw), low), high)
+    except ValueError:
+        print(f"{name}={raw!r} is not a whole number; using {default}.", file=sys.stderr)
+        return default
+
+
+def emit(**outputs: str) -> None:
+    """Print the decision and, on GitHub, hand it to the next steps."""
+    for name, value in outputs.items():
+        print(f"{name}={value}")
+    target = os.environ.get("GITHUB_OUTPUT")
+    if target:
+        with open(target, "a", encoding="utf-8") as handle:
+            for name, value in outputs.items():
+                handle.write(f"{name}={value}\n")
+
+
+def check(manual: bool, now: Optional[datetime] = None, path: Path = STATE_FILE) -> int:
+    now = now or datetime.now(timezone.utc)
+    raw = os.environ.get("MARATHON_START_TIMES", "").strip() or DEFAULT_START_TIMES
+    quizzes = env_int("MARATHON_QUIZZES_PER_SESSION", DEFAULT_QUIZZES_PER_SESSION, 1, 50)
+    grace = env_int("MARATHON_START_GRACE_MINUTES", DEFAULT_GRACE_MINUTES, 5, 720)
+
+    if is_continuous(raw):
+        emit(due="true", mode="continuous", quizzes="0", slot="")
+        return 0
+    if manual:
+        emit(due="true", mode="session", quizzes=str(quizzes), slot="")
+        return 0
+    try:
+        times = parse_times(raw)
+    except ScheduleError as exc:
+        print(f"MARATHON_START_TIMES is not valid: {exc}", file=sys.stderr)
+        emit(due="false", mode="session", quizzes=str(quizzes), slot="")
+        return 2
+
+    due = due_slot(now, times, read_state(path).get("sessions") or {}, grace)
+    if due is None:
+        following = upcoming(now, times, 1)
+        print("No session is due now. Next start: "
+              + (format_slot(following[0], now) if following else "unknown"))
+        emit(due="false", mode="session", quizzes=str(quizzes), slot="")
+        return 0
+    key, moment = due
+    claim(path, key, now)
+    print(f"Session for {format_slot(moment)} is due; starting {quizzes} quiz(zes).")
+    emit(due="true", mode="session", quizzes=str(quizzes), slot=key)
+    return 0
+
+
+def main(argv: Any = None) -> int:
+    parser = argparse.ArgumentParser(description="Decide when a marathon session starts (India time).")
+    parser.add_argument("--check", action="store_true", help="decide whether a session is due now")
+    parser.add_argument("--manual", action="store_true",
+                        help="with --check: a person started the run, so it is always due")
+    parser.add_argument("--next", nargs="?", type=int, const=5, metavar="N",
+                        help="print the next N start times (default 5)")
+    args = parser.parse_args(argv)
+    if args.next is not None:
+        raw = os.environ.get("MARATHON_START_TIMES", "").strip() or DEFAULT_START_TIMES
+        if is_continuous(raw):
+            print("MARATHON_START_TIMES=continuous: the marathon runs non-stop.")
+            return 0
+        try:
+            times = parse_times(raw)
+        except ScheduleError as exc:
+            print(f"MARATHON_START_TIMES is not valid: {exc}", file=sys.stderr)
+            return 2
+        now = datetime.now(timezone.utc)
+        for moment in upcoming(now, times, max(1, args.next)):
+            print(f"  {moment:%Y-%m-%d} {format_slot(moment)}")
+        return 0
+    if args.check:
+        return check(args.manual)
+    parser.print_help()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
