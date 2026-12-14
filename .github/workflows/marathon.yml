@@ -1,15 +1,24 @@
 name: Quiz Marathon
 
-# Runs every quiz in quizzes/ one after another, 100 questions each, round after round, and
-# announces what comes next before each quiz. Independent of schedule.json (see MARATHON.md).
+# Plays the quizzes in quizzes/ one after another, 100 questions each, with the "what comes next"
+# post before each quiz. Independent of schedule.json (see MARATHON.md).
 # Scores count toward the weekly and monthly leaderboards (scores.json).
 #
-# GitHub stops a job after 6 hours, so each run works for about 5 hours 35 minutes, saves its
-# place in marathon_state.json, and starts the next run by itself. The hourly schedule below is
-# only a safety net: if the hand-over ever fails, the marathon is restarted within the hour.
+# WHEN IT RUNS (India time) - set these repository variables (Settings -> Secrets and variables ->
+# Actions -> Variables); no file needs editing to change the times:
+#   MARATHON_START_TIMES          e.g. 08:00 or 08:00,20:00 (24-hour clock, IST). Default 08:00.
+#                                 Use the word "continuous" for the old non-stop marathon.
+#   MARATHON_QUIZZES_PER_SESSION  quizzes played at each start time. Default 1.
+#   MARATHON_START_GRACE_MINUTES  how late a session may still start if GitHub is slow. Default 90.
 #
-# To pause it: set the repository variable MARATHON_PAUSED to true (Settings -> Secrets and
-# variables -> Actions -> Variables), then cancel the run that is in progress.
+# The workflow wakes every 15 minutes (the minutes are 11, 26, 41, 56 on purpose: GitHub delays
+# runs most at the start of the hour). Each wake-up only asks marathon_schedule.py whether a start
+# time has just passed and its session has not started yet; if not, the run ends in seconds.
+# Each session is recorded in marathon_state.json before it plays, so it can never start twice.
+#
+# GitHub stops a job after 6 hours, so a session is also cut off after about 5 hours 35 minutes.
+#
+# To pause it: set the repository variable MARATHON_PAUSED to true, then cancel the run in progress.
 on:
   workflow_dispatch:
     inputs:
@@ -19,7 +28,7 @@ on:
         default: false
         type: boolean
   schedule:
-    - cron: "41 * * * *"
+    - cron: "11,26,41,56 * * * *"
 
 permissions:
   contents: write
@@ -42,17 +51,48 @@ jobs:
         with:
           ref: main
 
+      # Standard library only, so nothing is installed for a wake-up that has nothing to do.
+      - name: Is a session due?
+        id: due
+        env:
+          MARATHON_START_TIMES: ${{ vars.MARATHON_START_TIMES }}
+          MARATHON_QUIZZES_PER_SESSION: ${{ vars.MARATHON_QUIZZES_PER_SESSION }}
+          MARATHON_START_GRACE_MINUTES: ${{ vars.MARATHON_START_GRACE_MINUTES }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          if [ "$MANUAL" = "true" ]; then
+            python3 marathon_schedule.py --check --manual
+          else
+            python3 marathon_schedule.py --check
+          fi
+
+      # Write the claim down before playing, so a cancelled run cannot start the same slot twice.
+      - name: Record the session start
+        if: ${{ steps.due.outputs.due == 'true' && steps.due.outputs.slot != '' }}
+        run: |
+          git add marathon_state.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Marathon: session ${{ steps.due.outputs.slot }} started"
+            git pull --rebase
+            git push
+          fi
+
       - name: Set up Python
+        if: ${{ steps.due.outputs.due == 'true' }}
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install dependencies
+        if: ${{ steps.due.outputs.due == 'true' }}
         run: pip install -r requirements.txt
 
       - name: Run the marathon
         id: marathon
+        if: ${{ steps.due.outputs.due == 'true' }}
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
@@ -64,16 +104,21 @@ jobs:
           SCORES_SALT: ${{ secrets.SCORES_SALT }}
           MARATHON_QUESTIONS: ${{ vars.MARATHON_QUESTIONS }}
           MARATHON_BREAK_SECONDS: ${{ vars.MARATHON_BREAK_SECONDS }}
+          MARATHON_START_TIMES: ${{ vars.MARATHON_START_TIMES }}
           USE_TEST_CHAT: ${{ inputs.test_chat }}
+          MODE: ${{ steps.due.outputs.mode }}
+          QUIZZES: ${{ steps.due.outputs.quizzes }}
         run: |
           if [ "$USE_TEST_CHAT" = "true" ]; then
             python marathon.py --test-chat --max-quizzes 1
-          else
+          elif [ "$MODE" = "continuous" ]; then
             python marathon.py --max-minutes 335
+          else
+            python marathon.py --max-quizzes "$QUIZZES" --max-minutes 335
           fi
 
       - name: Save place
-        if: ${{ always() && !inputs.test_chat }}
+        if: ${{ always() && steps.due.outputs.due == 'true' && !inputs.test_chat }}
         run: |
           for f in marathon_state.json scores.json alerts.json; do
             if [ -f "$f" ]; then git add "$f"; fi
@@ -86,10 +131,11 @@ jobs:
             git push
           fi
 
-      # Only after a clean finish. A failure (wrong token, bot removed from the chat ...) does
-      # not restart itself in a loop; the hourly safety net above tries again once an hour.
-      - name: Start the next run
-        if: ${{ steps.marathon.outcome == 'success' && !inputs.test_chat && vars.MARATHON_PAUSED != 'true' }}
+      # Only for MARATHON_START_TIMES=continuous, and only after a clean finish. A failure (wrong
+      # token, bot removed from the chat ...) does not restart itself in a loop. In session mode a
+      # session simply ends and the next start time begins the next one.
+      - name: Start the next run (continuous mode only)
+        if: ${{ steps.marathon.outcome == 'success' && steps.due.outputs.mode == 'continuous' && !inputs.test_chat && vars.MARATHON_PAUSED != 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run marathon.yml --ref main
