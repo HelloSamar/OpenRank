@@ -118,7 +118,7 @@ def available_quizzes() -> List[Tuple[str, int]]:
             logger.warning("Skipping %s: %s", path.stem, error or "no valid questions")
             continue
         found.append((path.stem, valid))
-    return sorted(found, key=lambda item: qb.quiz_display_name(item[0]).casefold())
+    return sorted(found, key=lambda item: qb.natural_key(qb.quiz_display_name(item[0])))
 
 
 def refresh_order(state: Dict[str, Any], ids: List[str]) -> None:

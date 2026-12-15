@@ -192,6 +192,10 @@ WEBHOOK_UPDATES: "queue.Queue[Dict[str, Any]]" = queue.Queue()
 # so Telegram keeps messages that arrive while a quiz is running.
 ALLOWED_UPDATES = ["poll_answer", "message"]
 COMMAND_INBOX: List[Dict[str, Any]] = []   # command messages the collector saw during a quiz
+# Optional: called for every update the collector reads that is not a poll answer (admin_quiz.py uses
+# it to answer commands and menu buttons at once, even while a quiz is running). Return True when the
+# update was handled; otherwise it is kept for process_commands as before.
+UPDATE_HOOK: Optional[Callable[[Dict[str, Any]], bool]] = None
 MAX_COMMAND_INBOX = 1000
 MAX_COMMAND_FETCHES = 5                    # x100 updates per run; the rest waits for the next run
 
@@ -404,8 +408,35 @@ def normalize_timer(value: Any) -> Optional[int]:
     return None
 
 
+CHAPTER_ID = re.compile(r"^(?P<subject>.+?)_(?P<number>\d{1,4})_(?P<chapter>.+)$")
+_PREFIX_BY_SUBJECT_NAME = {name.casefold(): prefix for prefix, name in _SUBJECT_BY_PREFIX.items()}
+
+
+def parse_chapter_id(quiz_id: str) -> Optional[Tuple[str, int, str]]:
+    """'Biology_3_Cell Structure' -> ('Biology', 3, 'Cell Structure'); None for any other id.
+
+    The structure is  Subject Name_Chapter No_Chapter Name : three parts separated by underscores,
+    with a whole number in the middle. Spaces and special characters are fine inside the parts.
+    """
+    match = CHAPTER_ID.match(quiz_id)
+    if match is None:
+        return None
+    subject, chapter = match.group("subject").strip(), match.group("chapter").strip()
+    if not subject or not chapter:
+        return None
+    return subject, int(match.group("number")), chapter
+
+
+def natural_key(text: str) -> List[Any]:
+    """Sort key that puts 'Chapter 2' before 'Chapter 10' and ignores upper/lower case."""
+    return [int(part) if part.isdigit() else part.casefold() for part in re.split(r"(\d+)", text)]
+
+
 def split_quiz_id(quiz_id: str) -> Tuple[str, str]:
     """Split a quiz id into (name, prefix).
+
+    A chapter quiz, 'Biology_3_Cell Structure' (Subject_Chapter No_Chapter Name), is shown as
+    'Biology \u2013 Chapter 3: Cell Structure'; its prefix (speed and topic) is the subject's.
 
     The id is 'Quiz Name_ows': the name comes first (spaces and special characters are fine),
     then an underscore and the prefix that decides the speed. The underscore that counts is the
@@ -416,6 +447,13 @@ def split_quiz_id(quiz_id: str) -> Tuple[str, str]:
     subject = subject_for_quiz_id(quiz_id)
     if subject:
         return subject
+    chapter = parse_chapter_id(quiz_id)
+    if chapter:
+        subject_name, number, chapter_name = chapter
+        known = subject_for_quiz_id(subject_name)
+        prefix = known[1] if known else _PREFIX_BY_SUBJECT_NAME.get(subject_name.casefold(), "")
+        shown = known[0] if known else subject_name
+        return f"{shown} \u2013 Chapter {number}: {chapter_name}", prefix
     name, underscore, tail = quiz_id.rpartition("_")
     if underscore and name.strip() and tail.strip():
         return name.strip(), tail.strip().lower()
@@ -889,6 +927,7 @@ class AnswerCollector:
             time.sleep(min(2, remaining))
             return
 
+        others: List[Dict[str, Any]] = []
         for update in data.get("result") or []:
             if not isinstance(update, dict):
                 continue
@@ -897,6 +936,16 @@ class AnswerCollector:
                 self.offset = update_id + 1
                 self._save_offset()
             self._record(update.get("poll_answer"))
+            others.append(update)
+        # Everything else is handled after all answers of this batch were recorded, so a slow reply
+        # to a command can never delay the time stamp of somebody's answer.
+        for update in others:
+            if UPDATE_HOOK is not None and update.get("poll_answer") is None:
+                try:
+                    if UPDATE_HOOK(update):
+                        continue
+                except Exception:
+                    logger.exception("The update hook failed (quiz posting is not affected).")
             if responder.wanted(update) and len(COMMAND_INBOX) < MAX_COMMAND_INBOX:
                 COMMAND_INBOX.append(update)
 
@@ -2407,7 +2456,7 @@ def quiz_catalog(now: Optional[datetime] = None) -> List[Dict[str, Any]]:
             upcoming[entry.quiz_id] = upcoming.get(entry.quiz_id, 0) + 1
 
     rows: List[Dict[str, Any]] = []
-    for quiz_id in sorted((path.stem for path in QUIZ_DIR.glob("*.json")), key=str.casefold):
+    for quiz_id in sorted((path.stem for path in QUIZ_DIR.glob("*.json")), key=natural_key):
         valid, invalid, error = inspect_quiz(quiz_id)
         rows.append({
             "id": quiz_id,

@@ -24,6 +24,7 @@ Each question is a poll with a countdown; the next poll appears when the previou
 | `.github/workflows/rename-quiz.yml` | The safe way to rename a quiz (button in the Actions tab) |
 | `.github/workflows/validate.yml` | Checks your files whenever you edit them |
 | `.github/workflows/marathon.yml`, `marathon.py`, `marathon_schedule.py` | The marathon: plays quizzes in sessions that start at fixed IST times (`MARATHON_START_TIMES`). See `MARATHON.md` |
+| `.github/workflows/admin_bot.yml`, `admin_quiz.py` | Lets admins start a quiz from Telegram with `/startOpenRank` (subject, chapter, number of questions, time). See `ADMIN_QUIZ.md` |
 
 ## schedule.json
 

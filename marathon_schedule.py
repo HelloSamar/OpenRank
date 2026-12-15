@@ -33,6 +33,9 @@ Usage:
     python marathon_schedule.py --pending            write pending=true/false: is part of a session
                                                      still to be played (the workflow then continues)
     python marathon_schedule.py --next               print the upcoming start times
+    python marathon_schedule.py --in-window          write inside=true/false: is it now within the
+                                                     daily hours of the admin quiz bot
+                                                     (ADMIN_BOT_HOURS, India time; see admin_quiz.py)
 """
 
 import argparse
@@ -181,6 +184,38 @@ def claim(path: Path, key: str, now: datetime) -> None:
     write_state(path, data)
 
 
+ALWAYS_WORDS = ("", "always", "24h", "24/7", "all", "all day", "allday")
+
+
+def parse_window(raw: str) -> Optional[Tuple[Tuple[int, int], Tuple[int, int]]]:
+    """"06:30-23:00" -> ((6, 30), (23, 0)); empty / "always" -> None (no limit).
+
+    The window may cross midnight ("22:00-02:00").
+    """
+    text = (raw or "").strip().lower()
+    if text in ALWAYS_WORDS:
+        return None
+    parts = text.replace("\u2013", "-").replace("\u2014", "-").replace(" to ", "-").split("-")
+    if len(parts) != 2:
+        raise ScheduleError(f"{raw!r} is not a time window like 06:00-23:00 (India time).")
+    start, end = parse_times(parts[0])[0], parse_times(parts[1])[0]
+    if start == end:
+        raise ScheduleError(f"{raw!r}: the start and the end of the window must differ "
+                            "(leave it empty to run all day).")
+    return start, end
+
+
+def in_window(raw: str, now: datetime) -> bool:
+    """True when `now` (any timezone) falls inside the daily India-time window `raw`."""
+    window = parse_window(raw)
+    if window is None:
+        return True
+    local = now.astimezone(IST)
+    minute = local.hour * 60 + local.minute
+    start, end = window[0][0] * 60 + window[0][1], window[1][0] * 60 + window[1][1]
+    return start <= minute < end if start < end else (minute >= start or minute < end)
+
+
 def session_resume(data: Dict[str, Any], now: datetime) -> int:
     """Quizzes still to play of a session that a run handed over, or 0.
 
@@ -277,6 +312,19 @@ def check(manual: bool, now: Optional[datetime] = None, path: Path = STATE_FILE)
     return 0
 
 
+def window_check(now: Optional[datetime] = None) -> int:
+    raw = os.environ.get("ADMIN_BOT_HOURS", "")
+    try:
+        inside = in_window(raw, now or datetime.now(timezone.utc))
+    except ScheduleError as exc:
+        print(f"ADMIN_BOT_HOURS is not valid: {exc}", file=sys.stderr)
+        emit(inside="false")
+        return 2
+    print(f"ADMIN_BOT_HOURS={raw or 'always'}: " + ("inside the window." if inside else "outside the window."))
+    emit(inside="true" if inside else "false")
+    return 0
+
+
 def pending(now: Optional[datetime] = None, path: Path = STATE_FILE) -> int:
     left = session_resume(read_state(path), now or datetime.now(timezone.utc))
     print(f"session_left={left}")
@@ -289,6 +337,8 @@ def main(argv: Any = None) -> int:
     parser.add_argument("--check", action="store_true", help="decide whether a session is due now")
     parser.add_argument("--manual", action="store_true",
                         help="with --check: a person started the run, so it is always due")
+    parser.add_argument("--in-window", action="store_true",
+                        help="is it now inside the daily hours of the admin quiz bot (ADMIN_BOT_HOURS)?")
     parser.add_argument("--pending", action="store_true",
                         help="is part of a handed-over session still to be played?")
     parser.add_argument("--next", nargs="?", type=int, const=5, metavar="N",
@@ -308,6 +358,8 @@ def main(argv: Any = None) -> int:
         for moment in upcoming(now, times, max(1, args.next)):
             print(f"  {moment:%Y-%m-%d} {format_slot(moment)}")
         return 0
+    if args.in_window:
+        return window_check()
     if args.pending:
         return pending()
     if args.check:
