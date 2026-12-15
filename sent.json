@@ -589,6 +589,14 @@
     "sent": 20,
     "skipped": 0
   },
+  "Homonyms_vcb@2026-12-14T14:30Z": {
+    "failed": 0,
+    "late": true,
+    "posted_at": "2026-12-15T03:53:25Z",
+    "questions": [],
+    "sent": 0,
+    "skipped": 0
+  },
   "Idioms_idm@2026-10-19T06:31Z": {
     "failed": 0,
     "posted_at": "2026-10-20T16:33:20Z",
@@ -2893,6 +2901,14 @@
       }
     ],
     "sent": 100,
+    "skipped": 0
+  },
+  "Idioms_idm@2026-12-14T06:31Z": {
+    "failed": 0,
+    "late": true,
+    "posted_at": "2026-12-15T03:53:25Z",
+    "questions": [],
+    "sent": 0,
     "skipped": 0
   },
   "One‑Word Substitutions_ows@2026-10-17T17:00Z": {
@@ -5257,6 +5273,14 @@
       }
     ],
     "sent": 100,
+    "skipped": 0
+  },
+  "One‑Word Substitutions_ows@2026-12-14T06:30Z": {
+    "failed": 0,
+    "late": true,
+    "posted_at": "2026-12-15T03:53:25Z",
+    "questions": [],
+    "sent": 0,
     "skipped": 0
   },
   "idm001@2026-10-17T17:30Z": {
