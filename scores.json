@@ -19,22 +19,40 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 38,
+          "correct": 40,
           "name": "Samar",
-          "points": 33.5,
-          "quizzes": 26,
-          "seconds": 36971.9,
-          "skipped": 2477,
-          "wrong": 85
+          "points": 35.5,
+          "quizzes": 27,
+          "seconds": 38420.0,
+          "skipped": 2571,
+          "wrong": 89
+        },
+        "u35d6d8b9414e5771": {
+          "correct": 2,
+          "name": "Sssss",
+          "points": 2.0,
+          "quizzes": 1,
+          "seconds": 1457.5,
+          "skipped": 94,
+          "wrong": 4
         },
         "u42855314c4234a8f": {
-          "correct": 0,
+          "correct": 3,
           "name": "Surya",
-          "points": -0.5,
+          "points": 5.0,
+          "quizzes": 2,
+          "seconds": 2958.0,
+          "skipped": 195,
+          "wrong": 2
+        },
+        "u65e559a713775007": {
+          "correct": 8,
+          "name": ".",
+          "points": 12.5,
           "quizzes": 1,
-          "seconds": 1489.3,
-          "skipped": 99,
-          "wrong": 1
+          "seconds": 1408.5,
+          "skipped": 85,
+          "wrong": 7
         },
         "u867ae44a1e3fcb34": {
           "correct": 1,
@@ -69,7 +87,17 @@
       "count": 1,
       "last": "2026-12-15"
     },
+    "u35d6d8b9414e5771": {
+      "best": 1,
+      "count": 1,
+      "last": "2026-12-15"
+    },
     "u42855314c4234a8f": {
+      "best": 1,
+      "count": 1,
+      "last": "2026-12-15"
+    },
+    "u65e559a713775007": {
       "best": 1,
       "count": 1,
       "last": "2026-12-15"
@@ -147,22 +175,40 @@
     "2026-12-13T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 8,
+          "correct": 10,
           "name": "Samar",
-          "points": 3.5,
-          "quizzes": 5,
-          "seconds": 7234.1,
-          "skipped": 467,
-          "wrong": 25
+          "points": 5.5,
+          "quizzes": 6,
+          "seconds": 8682.2,
+          "skipped": 561,
+          "wrong": 29
+        },
+        "u35d6d8b9414e5771": {
+          "correct": 2,
+          "name": "Sssss",
+          "points": 2.0,
+          "quizzes": 1,
+          "seconds": 1457.5,
+          "skipped": 94,
+          "wrong": 4
         },
         "u42855314c4234a8f": {
-          "correct": 0,
+          "correct": 3,
           "name": "Surya",
-          "points": -0.5,
+          "points": 5.0,
+          "quizzes": 2,
+          "seconds": 2958.0,
+          "skipped": 195,
+          "wrong": 2
+        },
+        "u65e559a713775007": {
+          "correct": 8,
+          "name": ".",
+          "points": 12.5,
           "quizzes": 1,
-          "seconds": 1489.3,
-          "skipped": 99,
-          "wrong": 1
+          "seconds": 1408.5,
+          "skipped": 85,
+          "wrong": 7
         },
         "u867ae44a1e3fcb34": {
           "correct": 1,
