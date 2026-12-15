@@ -1,119 +1,60 @@
 [
-
 ["Which state's team won the Women's U-18 Hockey in the Khelo India Youth Games 2022?", ["Haryana", "Odisha", "Jharkhand", "Madhya Pradesh"], 0, "Haryana. The Women's U-18 Hockey Tournament in the Khelo India Youth Games 2022 was held in Panchkula, Haryana, showcasing young talent nationwide."],
-
 ["India won which of the following medals in the 2022 Asia Cup hockey tournament?", ["None", "Silver", "Bronze", "Gold"], 2, "Bronze. India won the bronze medal in the 2022 Asia Cup Hockey Tournament held in Jakarta, Indonesia, by defeating Japan 1-0 in the third-place match."],
-
 ["The first edition of Indian Women's Premier League (cricket) was held in the year ________ .", ["2022", "2023", "2000", "2021"], 1, "2023. The Women's Premier League (WPL), also known as the TATA WPL for sponsorship reasons, is a women's Twenty20 cricket franchise league in India, owned and operated by the Board of Control for…"],
-
 ["In December 2022, who became the first woman President of the Indian Olympic Association?", ["PV Sindhu", "Sakshi Malik", "PT Usha", "Mary Kom"], 2, "PT Usha. The Indian Olympic Association (IOA) is the governing body for India's participation in the Olympic Games."],
-
 ["The 23rd FIFA World Cup Football will be jointly organised by:", ["France, Germany and Italy", "France, Germany and Spain", "Canada, USA and Mexico", "Germany, Poland and Austria"], 2, "Canada, USA and Mexico. The 2026 FIFA World Cup will be the 23rd edition, held from 11 June to 19 July 2026. The FIFA World Cup started in 1930."],
-
 ["Chennai Open 2022 Tennis Singles was won by _________ .", ["Sania Mirza", "Linda Fruhvirtova", "Luisa Stefani", "Gabriela Dabrowski"], 1, "Linda Fruhvirtova. The 2022 Chennai Open was a professional women's tennis tournament played on outdoor hard courts. Champions: Doubles - Gabriela Dabrowski."],
-
 ["Paavo Nurmi games 2022 were hosted by _________ .", ["Switzerland", "Finland", "Scotland", "Ireland"], 1, "Finland. The Paavo Nurmi Games, an annual track and field event, takes place at Paavo Nurmi Stadium in Turku, Finland. First held in 1957, it is one of the prestigious athletics meets."],
-
 ["Pankaj Advani won his 25th World Title in October 2022 at _________ .", ["Canberra", "Paris", "Kuala Lumpur", "London"], 2, "Kuala Lumpur. Pankaj Advani claimed his 25th world championship gold by winning the IBSF World Billiards Championship in Malaysia, in the 150-up format."],
-
 ["Who was the captain of Royal Challengers Bangalore in the Women's Premier League event 2023?", ["Harmanpreet Kaur", "Deepti Sharma", "Shafali Verma", "Smriti Mandhana"], 3, "Smriti Mandhana. The Women's Premier League (WPL), or TATA WPL, is India's women's Twenty20 cricket league, run by the BCCI."],
-
 ["Which country won the 4th Asian Kho-Kho Championship 2023 event in the Men's category?", ["Iran", "Indonesia", "South Korea", "India"], 3, "India. The first edition of the tournament was held in Kolkata, India, in 1996. The 4th edition was hosted in Assam, and India won both the men's and women's categories."],
-
 ["Who was the Indian match referee in the ICC - T20 World Cup 2021 tournament?", ["Rahul Dravid", "Venkatesh Prasad", "Sunil Gavaskar", "Javagal Srinath"], 3, "Javagal Srinath. The 2021 ICC Men's T20 World Cup, the seventh edition of the tournament, was held from 17 October to 14 November 2021."],
-
 ["What is the name of Formula E's first ever race in India, which was hosted in collaboration with the Telangana government?", ["The 2023 Mahindra Mumbai E-Prix", "The 2023 Greenko Hyderabad E-Prix", "The 2023 Mahindra Bangalore E-Prix", "The 2023 Greenko Buddha Circuit E-Prix"], 1, "The 2023 Greenko Hyderabad E-Prix. It was a Formula E event held at the Hyderabad Street Circuit in the city of Hyderabad, Telangana, as the fourth round of the 2022-23 Formula E World Championship."],
-
 ["Which edition of the Intercontinental Cup event was played in India in 2023?", ["10th", "1st", "3rd", "5th"], 2, "3rd. The 2023 Intercontinental Cup (known as the 2023 Hero Intercontinental Cup for sponsorship reasons) is a four-nation football tournament held at the Kalinga Stadium, Bhubaneswar (Odisha)."],
-
 ["Which team won the Women's Asian Hockey Champions Trophy in 2023?", ["Malaysia", "India", "Japan", "South Korea"], 1, "India. Women's Asian Champions Trophy 2023 (Ranchi, Jharkhand): Winner - India, Runner-up - Japan. Women's Asian Champions Trophy 2024 (Rajgir, Bihar): Winner - India, Runner-up - China."],
-
 ["Which edition of the Pro Kabaddi League was started in December 2023?", ["12th", "11th", "10th", "8th"], 2, "10th. Launched in 2014 and broadcast on Star Sports, the Pro Kabaddi League is the world's most popular kabaddi league and India's second most-watched sports league after the IPL…"],
-
 ["Who became the first woman to win two gold medals in a single Para Asian Games event in 2023?", ["Sheetal Devi", "Neema Rani", "Sarita Devi", "Disha Dhayal"], 0, "Sheetal Devi. Paris 2024 Paralympics (Bronze medal) - At just 17 years old, she became India's youngest Paralympic medallist and only the second armless archer in history to win a Paralympic medal."],
-
 ["Which city hosted the XXII Commonwealth Games 2022?", ["Glasgow", "Birmingham", "Gold Coast", "Delhi"], 1, "Birmingham (England). This was the third time England hosted the Commonwealth Games, following London in 1934 and Manchester in 2002. The 2026 Commonwealth Games will be held in Glasgow, Scotland."],
-
 ["Ujjwala was the mascot of which national sports event held in 2023?", ["Khelo India Para Games 2023", "Khelo India Youth Games 2023", "National Games 2023", "Khelo India University Games 2022"], 0, "Khelo India Para Games 2023 was the first edition, hosted in New Delhi. Haryana won the inaugural title, securing 105 medals: 40 gold, 39 silver, and 26 bronze."],
-
 ["Which state topped the medal tally at the 37th National Games event held in Goa ?", ["Punjab", "Kerala", "Haryana", "Maharashtra"], 3, "Maharashtra (with a total of 228 medals, including 80 gold, 69 silver, and 79 bronze). The National Games of India were established in 1924 as the Indian Olympic Games."],
-
 ["Which of the following countries hosted the ACC Under-19 Asia Cup cricket in the year 2023?", ["Pakistan", "UAE", "India", "Sri Lanka"], 1, "UAE. Bangladesh won their maiden Under-19 Asia Cup title, beating the United Arab Emirates in the final by 195 runs."],
-
 ["How many gold medals did Maharashtra win to top the medal tally at the 37th National Games event held in Goa?", ["80", "69", "79", "72"], 0, "80. The 37th National Games took place in Goa from 25 October to 9 November, 2023, featuring 10,000+ athletes competing in 43 sports disciplines across 28 venues."],
-
 ["_________ was/were the mascot(s) of the Women's Asian Hockey Champions Trophy in 2023.", ["Hansa", "Juhi", "Blaze and Tonk", "Yashi"], 1, "Juhi. The Women's Asian Champions Trophy is a biennial women's international field hockey competition contested by the best six women's national teams of the member associations of Asian Hockey…"],
-
 ["Which Indian city hosted the Women's Asian Hockey Champions Trophy event in 2023 ?", ["Ranchi", "Bhubaneshwar", "Bhopal", "New Delhi"], 0, "Ranchi. The Women's Asian Hockey Champions Trophy is a prestigious field hockey tournament organised by the Asian Hockey Federation. Founded in 2010. In 2021, the tournament expanded to six teams."],
-
 ["Australia won the Men's T20 World Cup Cricket in 2021 defeating New Zealand by ______.", ["10 wickets", "10 runs", "8 wickets", "8 runs"], 2, "8 wickets. Australia triumphed in the 2021 ICC Men's T20 World Cup, claiming their first-ever T20 title. The tournament, which began on 17 October, was held in the UAE and Oman."],
-
 ["Which of the following countries won its 8th Men's Asian Cup cricket title in 2023?", ["Pakistan", "India", "Sri Lanka", "Bangladesh"], 1, "India. The Asia Cup, officially known as the Men's Asia Cup, is the biennial Cricket tournament organised by the Asian Cricket Council (ACC). It was established in 1983."],
-
 ["Who became the first female archer to win a medal at the Para World Championship event, 2023 ?", ["Seema Devi", "Shreya Devi", "Shikha Devi", "Sheetal Devi"], 3, "Sheetal Devi. Sheetal Devi is an Indian para-archer who won a bronze at the 2024 Paralympics, becoming the youngest Indian Paralympian medalist."],
-
 ["What was the name of the official torch for the Khelo India University Games 2022?", ["Ujala", "Mitra", "Samarth", "Shakti"], 3, "Shakti. The Khelo India University Games (KIUG) is a national multi-sport event where university athletes from India compete in various disciplines."],
-
 ["In which athletics event did Eldhose Paul win a gold medal at the Commonwealth Games 2022?", ["Javelin Throw", "Shot Put", "Long Jump", "Triple Jump"], 3, "Triple Jump. In 2022, he made history as the first Indian to reach the triple jump final at the World Athletics Championships."],
-
 ["Where was the inaugural season of Ultimate Kho-Kho League held in 2022?", ["Bhusawal", "Thane", "Pune", "Amravati"], 2, "Pune. The inaugural season of Ultimate Kho Kho was held from 14 August to 4 September 2022, featuring six teams in 34 matches. Odisha Juggernauts defeated Telugu Yoddhas 46-45 in a thrilling final."],
-
 ["In which weight category did Nitu Ghanghas win the IBA Women's World Boxing Championship event, 2023?", ["75 kg", "50 kg", "48 kg", "81 kg"], 2, "48 kg. She is an Indian boxer and the 2023 world champion in the minimumweight category, as well as a two-time world youth champion in light flyweight."],
-
 ["Which team won the first edition of the Women's Premier League (WPL) event in the year 2023?", ["Gujarat Giants", "Royal Challengers Bangalore", "Delhi Capitals", "Mumbai Indians"], 3, "Mumbai Indians. The inaugural season of the league took place from 4 March to 26 March 2023, featuring 22 games. Mumbai Indians claimed their first trophy by defeating Delhi Capitals in the final."],
-
 ["Which state in India hosted the 7th edition of the Santosh Trophy?", ["Arunachal Pradesh", "Madhya Pradesh", "Himachal Pradesh", "Uttar Pradesh"], 0, "Arunachal Pradesh. The 2023-24 Santosh Trophy marked the 77th edition of India's premier football competition for senior men's teams representing states, union territories, and government…"],
-
 ["In which city was the 141 st session of the International Olympic Committee (IOC) inaugurated in India?", ["Delhi", "Chennai", "Prayagraj", "Mumbai"], 3, "Mumbai. Prime Minister Shri Narendra Modi will inaugurate the 141st International Olympic Committee (IOC) Session on 14 October, 2023, at Mumbai's Jio World Centre."],
-
 ["At the ____________, Neeraj Chopra became the first Indian to win a gold medal in javelin throw.", ["Asian Games, 2022", "Asian Games, 2014", "Asian Games, 2010", "Asian Games, 2018"], 3, "Asian Games, 2018. Neeraj Chopra made history as the first Indian to win a javelin gold at the 2018 Asian Games in Jakarta with a throw of 88.06m."],
-
 ["Where did the IBA Women's World Boxing Championships 2023 take place in India?", ["Mumbai", "New Delhi", "Kolkata", "Bengaluru"], 1, "New Delhi. The 13th IBA Women's World Boxing Championships took place from 15 to 26 March 2023 in New Delhi, India. India topped the medal tally for the first time since 2006."],
-
 ["In which year did India host the FIFA U-17 Women's Football World Cup?", ["2021", "2020", "2022", "2019"], 2, "2022. The FIFA U-17 Women's World Cup is a biennial international tournament for female players under 17, organised by FIFA since 2008."],
-
 ["Which of the following Indian cities was the host of the ICC Men's World Cup final cricket match in 2023?", ["Mumbai", "Chennai", "New Delhi", "Ahmedabad"], 3, "Ahmedabad. The 2023 Cricket World Cup Final was a One Day International match held at the Narendra Modi Stadium in Ahmedabad, India, on 19 November 2023, to determine the World Cup winner."],
-
 ["Which of the following was the mascot of the 37th National Games?", ["Ammu", "Chhaua", "Savaj", "Moga"], 3, "Moga. The official mascot and jersey of the 37th National Games were unveiled in Goa."],
-
 ["Which state hosted the 6th edition of Khelo India Youth Games in 2024?", ["Telangana", "Tamil Nadu", "Kerala", "Karnataka"], 1, "Tamil Nadu. The 6th edition of the Khelo India Youth Games (KIYG) took place in Tamil Nadu from January 19-31, 2024. Location: The events were hosted across Chennai, Coimbatore, Madurai, and Trichy."],
-
 ["The inaugural match of the Women Premier League 2023 cricket was played in which of the following venues?", ["Delhi", "Mumbai", "Chennai", "Kolkata"], 1, "Mumbai. Women's Premier League (WPL) is a women's Twenty20 cricket franchise league in India, owned and operated by the Board of Control for Cricket in India (BCCI)."],
-
 ["Which of the following was the mascot of the FIH Men's Hockey World Cup 2023?", ["Jitu", "Bheema", "Olly", "Asha"], 2, "Olly. The Men's FIH Hockey World Cup is an international field hockey tournament organised by the International Hockey Federation, first held in 1971."],
-
 ["How many medals did India win in the International Shooting Sport Federation (ISSF) World Cup 2022, which was held in Cairo, Egypt?", ["9", "6", "7", "8"], 2, "7. ISSF World Cup 2022: India finished second in the medal tally (winning 4 gold, 2 silver, and 1 bronze medal) at the Shooting World Cup, behind China."],
-
 ["Which of the following famous Indian athletes won the Zurich Diamond League final 2022 in September 2022?", ["Bajrang Punia", "Mirabai Chanu", "Neeraj Chopra", "PT Usha"], 2, "Neeraj Chopra is an Indian athlete who competes in track and field. He has won two Olympic medals: a gold medal at Tokyo 2020 and a silver medal at Paris 2024 in javelin throw."],
-
 ["Which of the following nations won the seven-time Women's Asia Cup cricket Championship?", ["Pakistan", "Bangladesh", "India", "Sri Lanka"], 2, "India. The Women's Asia Cup (Asian Women's Cricket Championships) is a women's One Day International and Twenty20 International cricket tournament."],
-
 ["Match the sports in List I with the sportsperson in List II who were in news for their sports achievement in 2022: LIST I - Sports LIST II - Sports man A Lakshya Sen i Boxing B Rameshbabu Praggnanandhaa ii Badminton C Nikhat Zareen iii Shooting D Rudrankksh Patil iv Chess", ["A-iv, B-ii, C-i, D-iii", "A-iii, B-iv, C-i, D-ii", "A-i, B-iv, C-ii, D-iii", "A-ii, B-iv, C-i, D-iii"], 3, "A-ii, B-iv, C-i, D-iii. Sports and their players: Boxing - Paresh Lal Roy, Vijender Singh, Lovlina Borgohain, Amit Panghal, MC Mary Kom."],
-
 ["Who among the following famous Indian women cricketers announced retirement in June 2022?", ["Smriti Mandhana", "Jhulan Goswami", "Anjum Chopra", "Mithali Raj"], 3, "Mithali Raj was the captain of the India women's national team from 2004 to 2022. Her awards include the Arjuna Award (2003), Padma Shri (2015), and Major Dhyan Chand Khel Ratna (2021)."],
-
 ["Which team won the T20 cricket event, Syed Mushtaq Ali Trophy 2022-2023?", ["Mumbai", "Punjab", "Vidarbha", "Himachal Pradesh"], 0, "Mumbai. This was the 15th edition of the Syed Mushtaq Ali Trophy, an annual Twenty20 tournament in India organised by the Board of Control for Cricket in India (BCCI)."],
-
 ["Which of the following nations won the ICC World Test Championship, defeating India, in 2023?", ["New Zealand", "Australia", "South Africa", "England"], 1, "Australia. The ICC World Test Championship 2021-2023 final was held in June 2023 at the Oval in London."],
-
 ["Who among the following won a Gold Medal at the 2021 World Cadet Wrestling Championship held in Budapest, Hungary?", ["Geeta Phogat", "Vinesh Phogat", "Pooja Dhanda", "Priya Malik"], 3, "Priya Malik. 2021 World Cadet Wrestling Championship: She won Gold in the 73 kg weight category by defeating Kseniya Patapovich of Belarus with a score of 5-0."],
-
 ["In which of the following years will India host the World Badminton Championship?", ["2025", "2028", "2026", "2027"], 2, "2026. BWF World Championships: It is also known as the World Badminton Championships, a prestigious badminton tournament organised by the Badminton World Federation."],
-
 ["Who was the player of the match in the semi- final of the T20 Women's World Cup 2023 played between India and Australia?", ["Deepti Sharma", "Ashleigh Gardner", "Meg Lanning", "Harmanpreet Kaur"], 1, "Ashleigh Gardner. The 8th ICC Women's T20 World Cup was held in South Africa and concluded in Cape Town. In the semi- finals, Australia defeated India by 5 runs."],
-
 ["Who among the following Indian women boxers was elected as the Chairperson and a voting member of the International Boxing Association in 2022?", ["Pooja Rani", "Mary Kom", "Nikhat Zareen", "Lovlina Borgohain"], 3, "Lovlina Borgohain. She won a bronze medal at the 2020 Olympic Games in the women's welterweight event, becoming only the third Indian boxer to win a medal at the Olympics."],
-
 ["Which of the following was the mascot of the Khelo India University Games 2022?", ["Bheema", "Moga", "Jitu", "Saavaj"], 2, "Jitu. Mascot of KIUG 2023 - Ashtalakshmi (a butterfly). Mascot of KIUG 2021 - Veera (an elephant). Khelo India University Games (KIUG) : First event - 2020, in Bhubaneswar, Odisha."],
-
 ["In which year did the Central Government launch the National Air Sports Policy?", ["2022", "2021", "2023", "2020"], 0, "2022. National Air Sports Policy (NASP): It was launched by the Civil Aviation Ministry to create a safe, affordable, and sustainable air sports ecosystem in India."],
-
 ["As of 14 October 2021, which Indian footballer was in the news for breaking Pele's 77 international goals?", ["Bhaichung Bhutia", "Sunil Chhetri", "Gurpreet Singh Sandhu", "Sandesh Jhingan"], 1, "Sunil Chhetri. His Awards: Arjuna Award (2011), Dhyan Chand Khel Ratna Award (2021) and Padma Shri (2019)."],
-
 ["The third edition of the Khelo India University Games was hosted by which of the following states?", ["Uttar Pradesh", "Haryana", "Punjab", "Madhya Pradesh"], 0, "Uttar Pradesh. 3rd Khelo India University Games (KIUG) 2023: The games were held in multiple cities: Varanasi, Lucknow, Gautam Buddha Nagar, and Gorakhpur."],
-
 ["Who holds the record for the longest long jump in India as of 2023?", ["Jeswin Aldrin", "TC Yohannan", "Murali S", "Nayana James"], 0, "Jeswin Aldrin holds the national record in the men's long jump event thanks to an 8.42m effort he logged at the Indian Open Throws Competition 2023 at Bellary, Karnataka."],
-
 ["Who among the following Indian cricketers were named the Wisden's cricketer of the year in the 2022 edition of the Almanack?", ["Surya Kumar Yadav and Axar Patel", "Virat Kohli and Bhuvneshwar Kumar", "Rohit Sharma and Jasprit Bumrah", "Rohit Sharma and Virat Kohli"], 2, "Rohit Sharma and Jasprit Bumrah. Wisden Cricketers of the Year: They are selected by the annual publication Wisden Cricketers' Almanack, primarily based on their influence in the previous English…"],
-
 ["Which of the following countries will host the ICC men's Cricket World Cup in the year 2031?", ["India, Bangladesh", "India, Sri Lanka", "Sri Lanka and Pakistan", "Sri Lanka and Bangladesh"], 0, "India, Bangladesh. ICC (International Cricket Council) - Founded - 15 June 1909, Headquarters - Dubai. Men's ICC Cricket World Cup (ODI) 2027 - Host Country (Namibia, South Africa and Zimbabwe)."],
