@@ -1,0 +1,2334 @@
+[
+  [
+    "A group of wolves",
+    [
+      "Flock",
+      "Pride",
+      "Herd",
+      "Pack"
+    ],
+    3,
+    "Pack = झुंड. Flock = group of birds or sheep; Pride = group of lions; Herd = group of cattle."
+  ],
+  [
+    "A doctor who treats children's diseases",
+    [
+      "Geriatrician",
+      "Gynaecologist",
+      "Paediatrician",
+      "Obstetrician"
+    ],
+    2,
+    "Paediatrician = बच्चों का चिकित्सक. Geriatrician = old-age specialist; Gynaecologist = women's health doctor; Obstetrician = childbirth doctor."
+  ],
+  [
+    "Competition for young women in which their beauty, personal qualities and skills are judged",
+    [
+      "Tournament",
+      "Gala",
+      "Pageant",
+      "Parade"
+    ],
+    2,
+    "Pageant = सौंदर्य प्रतियोगिता. Tournament = competition of skill; Gala = festive social occasion; Parade = public procession."
+  ],
+  [
+    "The act of making something less severe without curing it",
+    [
+      "Palliation",
+      "Pallor",
+      "Prophylaxis",
+      "Palpitation"
+    ],
+    0,
+    "Palliation = उपशमन. Pallor = paleness; Prophylaxis = prevention of disease; Palpitation = rapid heartbeat."
+  ],
+  [
+    "Sudden uncontrollable fear or anxiety, often causing wildly unthinking behaviour",
+    [
+      "Panic",
+      "Paranoia",
+      "Panacea",
+      "Pandemonium"
+    ],
+    0,
+    "Panic = घबराहट. Paranoia = irrational suspicion; Panacea = cure-all; Pandemonium = wild uproar."
+  ],
+  [
+    "Breathe hard and with difficulty",
+    [
+      "Yawn",
+      "Sneeze",
+      "Pant",
+      "Snore"
+    ],
+    2,
+    "Pant = हाँफना. Yawn = open the mouth wide when tired; Sneeze = sudden nose expulsion; Snore = breathe noisily while asleep."
+  ],
+  [
+    "A doctrine which identifies god with the universe",
+    [
+      "Pantheism",
+      "Monotheism",
+      "Polytheism",
+      "Deism"
+    ],
+    0,
+    "Pantheism = सर्वेश्वरवाद. Monotheism = belief in one god; Polytheism = belief in many gods; Deism = belief in a non-intervening creator."
+  ],
+  [
+    "A small room in a big house, hotel, ship etc. where glasses, dishes, spoons, food etc. are kept",
+    [
+      "Pantry",
+      "Cellar",
+      "Attic",
+      "Parlour"
+    ],
+    0,
+    "Pantry = कोठार. Cellar = underground room; Attic = room under the roof; Parlour = sitting room."
+  ],
+  [
+    "To boil food briefly to cook it slightly",
+    [
+      "Parry",
+      "Parboil",
+      "Parch",
+      "Pare"
+    ],
+    1,
+    "Parboil = हल्का उबालना. Parry = ward off; Parch = make dry; Pare = trim the edges."
+  ],
+  [
+    "Killing of a parent or other near relative",
+    [
+      "Regicide",
+      "Parricide",
+      "Suicide",
+      "Genocide"
+    ],
+    1,
+    "Parricide = निकट संबंधी की हत्या. Regicide = killing of a king; Suicide = killing oneself; Genocide = killing of a race."
+  ],
+  [
+    "Qualities of being very unwilling to spend money",
+    [
+      "Parsimony",
+      "Philanthropy",
+      "Parody",
+      "Parity"
+    ],
+    0,
+    "Parsimony = कंजूसी. Philanthropy = love of humankind; Parody = humorous imitation; Parity = equality."
+  ],
+  [
+    "The quality that causes people to feel sympathy and sadness",
+    [
+      "Pathology",
+      "Patois",
+      "Pathos",
+      "Bathos"
+    ],
+    2,
+    "Pathos = करुणा. Pathology = study of disease; Patois = local dialect; Bathos = fall from the sublime to the ridiculous."
+  ],
+  [
+    "Property inherited from one's father after his death",
+    [
+      "Patronage",
+      "Patriarchy",
+      "Patrimony",
+      "Matrimony"
+    ],
+    2,
+    "Patrimony = विरासत. Patronage = support; Patriarchy = male-led society; Matrimony = state of being married."
+  ],
+  [
+    "To go around an area to keep a watch",
+    [
+      "Patrol",
+      "Parole",
+      "Pursue",
+      "Parade"
+    ],
+    0,
+    "Patrol = गश्त लगाना. Parole = release on a promise; Pursue = run after; Parade = public procession."
+  ],
+  [
+    "A person who insists on adherence to formal rules and literal meaning",
+    [
+      "Pedestrian",
+      "Pedant",
+      "Pedagogue",
+      "Peddler"
+    ],
+    1,
+    "Pedant = नियमपरायण. Pedestrian = person on foot; Pedagogue = teacher; Peddler = seller of small goods."
+  ],
+  [
+    "The area that surrounds a place or thing",
+    [
+      "Periphery",
+      "Epicentre",
+      "Hub",
+      "Core"
+    ],
+    0,
+    "Periphery = परिधि. Epicentre = point above an earthquake's focus; Hub = centre of activity; Core = central part."
+  ],
+  [
+    "Benefits which one enjoys or is entitled to on account of one's job or position",
+    [
+      "Prerequisite",
+      "Premium",
+      "Pittance",
+      "Perquisite"
+    ],
+    3,
+    "Perquisite = अनुलाभ. Prerequisite = required beforehand; Premium = extra payment; Pittance = very small amount."
+  ],
+  [
+    "People employed in an organisation or the armed forces",
+    [
+      "Personnel",
+      "Pensioner",
+      "Personage",
+      "Persona"
+    ],
+    0,
+    "Personnel = कार्मिक. Pensioner = person receiving a pension; Personage = important person; Persona = public image."
+  ],
+  [
+    "Changing (something good) so that it is no longer what it was or should be",
+    [
+      "Perforate",
+      "Peruse",
+      "Pervade",
+      "Pervert"
+    ],
+    3,
+    "Pervert = बिगाड़ना. Perforate = pierce; Peruse = read carefully; Pervade = spread through."
+  ],
+  [
+    "A substance used for killing pests",
+    [
+      "Disinfectant",
+      "Pesticide",
+      "Fertiliser",
+      "Antiseptic"
+    ],
+    1,
+    "Pesticide = कीटनाशक. Disinfectant = kills germs on surfaces; Fertiliser = plant nutrient; Antiseptic = prevents infection."
+  ],
+  [
+    "Stick with a thick end used in a mortar for pounding",
+    [
+      "Spatula",
+      "Pistil",
+      "Pestilence",
+      "Pestle"
+    ],
+    3,
+    "Pestle = मूसल. Spatula = flat tool for spreading; Pistil = female part of a flower; Pestilence = deadly epidemic."
+  ],
+  [
+    "The branch of science concerned with the origin, structure and composition of rocks",
+    [
+      "Pedology",
+      "Seismology",
+      "Palaeontology",
+      "Petrology"
+    ],
+    3,
+    "Petrology = शिला विज्ञान. Pedology = study of soils; Seismology = study of earthquakes; Palaeontology = study of fossils."
+  ],
+  [
+    "A man who has casual love affairs with women",
+    [
+      "Philanthropist",
+      "Misogynist",
+      "Philanderer",
+      "Philatelist"
+    ],
+    2,
+    "Philanderer = स्त्रीलंपट. Philanthropist = generous donor; Misogynist = hater of women; Philatelist = stamp collector."
+  ],
+  [
+    "A person who does not like, understand or enjoy the beauty of art, literature, music, etc",
+    [
+      "Bohemian",
+      "Connoisseur",
+      "Philistine",
+      "Aesthete"
+    ],
+    2,
+    "Philistine = कलाविमुख. Bohemian = unconventional artistic person; Connoisseur = expert judge of art; Aesthete = lover of beauty."
+  ],
+  [
+    "A person who likes or admires women",
+    [
+      "Philologist",
+      "Misogynist",
+      "Philogynist",
+      "Philanderer"
+    ],
+    2,
+    "Philogynist = स्त्री-प्रेमी. Philologist = student of language; Misogynist = hater of women; Philanderer = man with casual affairs."
+  ],
+  [
+    "An extremely strong dislike or fear of someone or something",
+    [
+      "Phobia",
+      "Philia",
+      "Fetish",
+      "Mania"
+    ],
+    0,
+    "Phobia = भय. Philia = strong liking; Fetish = obsessive attachment; Mania = obsessive enthusiasm."
+  ],
+  [
+    "Written by light",
+    [
+      "Photograph",
+      "Photosynthesis",
+      "Phonograph",
+      "Photon"
+    ],
+    0,
+    "Photograph = छायाचित्र. Photosynthesis = plants making food using light; Phonograph = record player; Photon = particle of light."
+  ],
+  [
+    "An act of illegally copying someone's product or invention without permission",
+    [
+      "Pillage",
+      "Pilferage",
+      "Piety",
+      "Piracy"
+    ],
+    3,
+    "Piracy = बौद्धिक चोरी. Pillage = steal with violence; Pilferage = theft of small items; Piety = religious devotion."
+  ],
+  [
+    "A harmless inactive substance given like a real treatment",
+    [
+      "Placebo",
+      "Panacea",
+      "Placenta",
+      "Placard"
+    ],
+    0,
+    "Placebo = निष्क्रिय औषधि. Panacea = cure-all; Placenta = organ in the womb; Placard = sign carried in protest."
+  ],
+  [
+    "An optical device for projecting various celestial images and effects",
+    [
+      "Periscope",
+      "Telescope",
+      "Kaleidoscope",
+      "Planetarium"
+    ],
+    3,
+    "Planetarium = तारामंडल. Periscope = tube for seeing over obstacles; Telescope = instrument for viewing distant objects; Kaleidoscope = tube showing patterns."
+  ],
+  [
+    "A period when something does not increase or advance any further",
+    [
+      "Surge",
+      "Plummet",
+      "Slump",
+      "Plateau"
+    ],
+    3,
+    "Plateau = ठहराव की अवधि. Surge = sudden increase; Plummet = fall steeply; Slump = sharp decline."
+  ],
+  [
+    "Seeming reasonable",
+    [
+      "Palpable",
+      "Plausible",
+      "Pliable",
+      "Plaintive"
+    ],
+    1,
+    "Plausible = विश्वसनीय. Palpable = able to be felt; Pliable = easily bent; Plaintive = sounding sad."
+  ],
+  [
+    "A deciding match or contest after a tie",
+    [
+      "Walkover",
+      "Draw",
+      "Fixture",
+      "Play Off"
+    ],
+    3,
+    "Play Off = निर्णायक मैच. Walkover = easy victory; Draw = match with no winner; Fixture = scheduled match."
+  ],
+  [
+    "Block of stone or wood that is used as the base for a pillar, statue, etc",
+    [
+      "Pillar",
+      "Pylon",
+      "Plank",
+      "Plinth"
+    ],
+    3,
+    "Plinth = चबूतरा. Pillar = upright support; Pylon = tall metal tower; Plank = long flat piece of wood."
+  ],
+  [
+    "A small raised platform for a speaker, conductor or winner",
+    [
+      "Pedestal",
+      "Podium",
+      "Gallery",
+      "Pulpit"
+    ],
+    1,
+    "Podium = मंच. Pedestal = base for a statue; Gallery = upper tier of seats; Pulpit = raised stand for a preacher."
+  ],
+  [
+    "A temporary police force",
+    [
+      "Garrison",
+      "Militia",
+      "Cabal",
+      "Posse"
+    ],
+    3,
+    "Posse = अस्थायी पुलिस दल. Garrison = troops stationed in a place; Militia = army of civilians; Cabal = secret political group."
+  ],
+  [
+    "Meals to which everyone who is invited brings food to share",
+    [
+      "Banquet",
+      "Buffet",
+      "Barbecue",
+      "Pot Luck"
+    ],
+    3,
+    "Pot Luck = साझा भोजन. Banquet = formal feast; Buffet = self-service meal; Barbecue = meal cooked over open fire."
+  ],
+  [
+    "Collection of different things",
+    [
+      "Potion",
+      "Pottery",
+      "Potpourri",
+      "Posy"
+    ],
+    2,
+    "Potpourri = मिश्रण. Potion = liquid medicine; Pottery = ceramic ware; Posy = small bunch of flowers."
+  ],
+  [
+    "One who values practicality",
+    [
+      "Dogmatist",
+      "Pragmatist",
+      "Fatalist",
+      "Idealist"
+    ],
+    1,
+    "Pragmatist = व्यावहारिकतावादी. Dogmatist = asserts opinions as true; Fatalist = believes all is predetermined; Idealist = guided by ideals."
+  ],
+  [
+    "An introductory statement",
+    [
+      "Amendment",
+      "Clause",
+      "Preamble",
+      "Prelude"
+    ],
+    2,
+    "Preamble = प्रस्तावना. Amendment = change to a document; Clause = part of a document; Prelude = introductory piece."
+  ],
+  [
+    "An animal that lives by killing and eating other animals",
+    [
+      "Prey",
+      "Scavenger",
+      "Predator",
+      "Parasite"
+    ],
+    2,
+    "Predator = शिकारी. Prey = animal hunted for food; Scavenger = feeds on dead animals; Parasite = lives on another organism."
+  ],
+  [
+    "A person or thing that came before another in a job, position, or series",
+    [
+      "Contemporary",
+      "Ancestor",
+      "Successor",
+      "Predecessor"
+    ],
+    3,
+    "Predecessor = पूर्ववर्ती. Contemporary = living at the same time; Ancestor = forebear; Successor = one who follows."
+  ],
+  [
+    "Having or showing prejudice",
+    [
+      "Prejudicial",
+      "Prejudiced",
+      "Predisposed",
+      "Impartial"
+    ],
+    1,
+    "Prejudiced = पक्षपातपूर्ण. Prejudicial = causing harm; Predisposed = inclined beforehand; Impartial = fair and unbiased."
+  ],
+  [
+    "Giving or being a sign of (something that will happen or develop in the future)",
+    [
+      "Presage",
+      "Presume",
+      "Prestige",
+      "Prescribe"
+    ],
+    0,
+    "Presage = पूर्वाभास. Presume = suppose; Prestige = high reputation; Prescribe = advise a treatment."
+  ],
+  [
+    "To make evasive or misleading statements",
+    [
+      "Pontificate",
+      "Procrastinate",
+      "Prevail",
+      "Prevaricate"
+    ],
+    3,
+    "Prevaricate = टालमटोल करना. Pontificate = speak pompously; Procrastinate = delay doing something; Prevail = prove stronger."
+  ],
+  [
+    "A group of lions",
+    [
+      "Pod",
+      "Pack",
+      "Pride",
+      "Herd"
+    ],
+    2,
+    "Pride = सिंहों का झुंड. Pod = group of whales; Pack = group of wolves; Herd = group of cattle."
+  ],
+  [
+    "Very ancient",
+    [
+      "Pristine",
+      "Prominent",
+      "Prodigal",
+      "Primordial"
+    ],
+    3,
+    "Primordial = आदिम. Pristine = in original condition; Prominent = standing out; Prodigal = wastefully extravagant."
+  ],
+  [
+    "A person working on a trial period",
+    [
+      "Proctor",
+      "Proprietor",
+      "Probationer",
+      "Prosecutor"
+    ],
+    2,
+    "Probationer = परिवीक्षाधीन व्यक्ति. Proctor = exam supervisor; Proprietor = owner of a business; Prosecutor = lawyer pressing charges."
+  ],
+  [
+    "A young person who is unusually talented in some way",
+    [
+      "Novice",
+      "Progeny",
+      "Prodigy",
+      "Prodigal"
+    ],
+    2,
+    "Prodigy = विलक्षण प्रतिभा वाला बालक. Novice = beginner; Progeny = offspring; Prodigal = wastefully extravagant."
+  ],
+  [
+    "A high degree of skill",
+    [
+      "Prosperity",
+      "Deficiency",
+      "Proficiency",
+      "Profusion"
+    ],
+    2,
+    "Proficiency = प्रवीणता. Prosperity = wealth; Deficiency = a lack; Profusion = abundance."
+  ],
+  [
+    "An introduction to a literary work",
+    [
+      "Postscript",
+      "Epilogue",
+      "Interlude",
+      "Prologue"
+    ],
+    3,
+    "Prologue = प्रस्तावना. Postscript = note added at the end; Epilogue = closing section; Interlude = pause between events."
+  ],
+  [
+    "A piece of wood, metal, etc. used for supporting something or keeping it in position",
+    [
+      "Plank",
+      "Prop",
+      "Prod",
+      "Prow"
+    ],
+    1,
+    "Prop = सहारा. Plank = long flat board; Prod = poke; Prow = front of a ship."
+  ],
+  [
+    "Ideas or statements that are often false or exaggerated and that are spread in order to help a cause, a political leader, a government, etc",
+    [
+      "Prophecy",
+      "Propagation",
+      "Propaganda",
+      "Proclamation"
+    ],
+    2,
+    "Propaganda = प्रचार. Prophecy = prediction; Propagation = breeding or spreading; Proclamation = public announcement."
+  ],
+  [
+    "Behaviour that is accepted as socially or morally correct and proper",
+    [
+      "Prosperity",
+      "Property",
+      "Propriety",
+      "Piety"
+    ],
+    2,
+    "Propriety = औचित्य. Prosperity = wealth; Property = things owned; Piety = religious devotion."
+  ],
+  [
+    "A person who has been converted to another religious or political belief",
+    [
+      "Prophet",
+      "Pontiff",
+      "Proselyte",
+      "Pilgrim"
+    ],
+    2,
+    "Proselyte = नवधर्मान्तरित व्यक्ति. Prophet = messenger of God; Pontiff = the Pope; Pilgrim = traveller to a holy place."
+  ],
+  [
+    "A young person who is taught and helped by someone who has a lot of knowledge and experience",
+    [
+      "Mentor",
+      "Prodigy",
+      "Patron",
+      "Protege"
+    ],
+    3,
+    "Protege = शिष्य. Mentor = experienced adviser; Prodigy = exceptionally talented youth; Patron = one who supports."
+  ],
+  [
+    "A system of fixed rules and formal behaviour used at official meetings",
+    [
+      "Protagonist",
+      "Protocol",
+      "Prototype",
+      "Prosody"
+    ],
+    1,
+    "Protocol = शिष्टाचार. Protagonist = main character; Prototype = first model; Prosody = patterns of rhythm in verse."
+  ],
+  [
+    "A person who moves stealthily about or loiters near a place with a view to committing a crime",
+    [
+      "Vagrant",
+      "Pickpocket",
+      "Poacher",
+      "Prowler"
+    ],
+    3,
+    "Prowler = घात लगाने वाला. Vagrant = homeless wanderer; Pickpocket = steals from pockets; Poacher = illegal hunter."
+  ],
+  [
+    "One who studies the elections and trends in voting",
+    [
+      "Pathologist",
+      "Psychologist",
+      "Psephologist",
+      "Psychiatrist"
+    ],
+    2,
+    "Psephologist = चुनाव विश्लेषक. Pathologist = studies disease; Psychologist = studies the mind; Psychiatrist = doctor of mental illness."
+  ],
+  [
+    "Study of election trends",
+    [
+      "Psychology",
+      "Psephology",
+      "Pathology",
+      "Phonology"
+    ],
+    1,
+    "Psephology = चुनाव विश्लेषण. Psychology = study of the mind; Pathology = study of disease; Phonology = study of speech sounds."
+  ],
+  [
+    "The study of the human mind",
+    [
+      "Psychiatry",
+      "Sociology",
+      "Psychology",
+      "Physiology"
+    ],
+    2,
+    "Psychology = मनोविज्ञान. Psychiatry = treatment of mental illness; Sociology = study of society; Physiology = study of body functions."
+  ],
+  [
+    "To run after",
+    [
+      "Persuade",
+      "Plunge",
+      "Pursue",
+      "Peruse"
+    ],
+    2,
+    "Pursue = पीछा करना. Persuade = convince; Plunge = dive suddenly; Peruse = read carefully."
+  ],
+  [
+    "An opponent that is easy to defeat",
+    [
+      "Underdog",
+      "Pushy",
+      "Frontrunner",
+      "Pushover"
+    ],
+    3,
+    "Pushover = कमज़ोर प्रतिद्वंद्वी. Underdog = weaker competitor; Pushy = aggressively persistent; Frontrunner = leader in a race."
+  ],
+  [
+    "Victory won at too great a cost",
+    [
+      "Pecuniary",
+      "Pyrotechnic",
+      "Pyramidal",
+      "Pyrrhic"
+    ],
+    3,
+    "Pyrrhic = महँगी जीत. Pecuniary = relating to money; Pyrotechnic = relating to fireworks; Pyramidal = shaped like a pyramid."
+  ],
+  [
+    "Belief that war and violence are unjustified",
+    [
+      "Militarism",
+      "Pragmatism",
+      "Pacifism",
+      "Pacification"
+    ],
+    2,
+    "Pacifism = शांतिवाद. Militarism = glorifying military power; Pragmatism = practical approach; Pacification = bringing peace by force."
+  ],
+  [
+    "A person who opposes war or use of military force",
+    [
+      "Pacifier",
+      "Pacifist",
+      "Patriot",
+      "Militarist"
+    ],
+    1,
+    "Pacifist = शांतिवादी. Pacifier = baby's dummy; Patriot = lover of one's country; Militarist = supporter of military force."
+  ],
+  [
+    "Branch of medicine concerned with children and their illnesses",
+    [
+      "Paediatrics",
+      "Geriatrics",
+      "Pathology",
+      "Podiatry"
+    ],
+    0,
+    "Paediatrics = बाल चिकित्सा. Geriatrics = medicine for old age; Pathology = study of disease; Podiatry = care of the feet."
+  ],
+  [
+    "The study of ancient writing and scriptures",
+    [
+      "Palaeontology",
+      "Pharmacology",
+      "Photography",
+      "Palaeography"
+    ],
+    3,
+    "Palaeography = पुरालिपि-विज्ञान. Palaeontology = study of fossils; Pharmacology = study of drugs; Photography = making pictures with light."
+  ],
+  [
+    "A word that reads the same backwards as forwards",
+    [
+      "Palimpsest",
+      "Palindrome",
+      "Acronym",
+      "Anagram"
+    ],
+    1,
+    "Palindrome = विलोमपद. Palimpsest = manuscript reused after erasing; Acronym = word from initials; Anagram = word formed by rearranging letters."
+  ],
+  [
+    "That can be felt or touched",
+    [
+      "Pallid",
+      "Palatable",
+      "Plausible",
+      "Palpable"
+    ],
+    3,
+    "Palpable = स्पर्शनीय. Pallid = pale; Palatable = pleasant to taste; Plausible = seeming reasonable."
+  ],
+  [
+    "A solution or remedy for all difficulties or diseases",
+    [
+      "Panache",
+      "Pancreas",
+      "Placebo",
+      "Panacea"
+    ],
+    3,
+    "Panacea = रामबाण. Panache = flamboyant style; Pancreas = gland that makes insulin; Placebo = harmless dummy treatment."
+  ],
+  [
+    "Lots of energy and style",
+    [
+      "Panache",
+      "Pannier",
+      "Pinnacle",
+      "Panacea"
+    ],
+    0,
+    "Panache = आकर्षक शैली. Pannier = basket carried on a bicycle; Pinnacle = highest point; Panacea = cure-all."
+  ],
+  [
+    "Disease that spreads over a whole country or the whole world",
+    [
+      "Endemic",
+      "Pandemonium",
+      "Pandemic",
+      "Panorama"
+    ],
+    2,
+    "Pandemic = महामारी. Endemic = constantly present in an area; Pandemonium = wild uproar; Panorama = wide view."
+  ],
+  [
+    "Wild and noisy disorder",
+    [
+      "Pandemonium",
+      "Pantomime",
+      "Panorama",
+      "Pandemic"
+    ],
+    0,
+    "Pandemonium = अफ़रा-तफ़री. Pantomime = acting without words; Panorama = wide view; Pandemic = widespread disease."
+  ],
+  [
+    "Gratify an immoral or distasteful desire",
+    [
+      "Ponder",
+      "Pester",
+      "Pardon",
+      "Pander"
+    ],
+    3,
+    "Pander = बढ़ावा देना. Ponder = think deeply; Pester = annoy persistently; Pardon = forgive."
+  ],
+  [
+    "Full and wide view of something",
+    [
+      "Pantheon",
+      "Diorama",
+      "Panorama",
+      "Pandemonium"
+    ],
+    2,
+    "Panorama = विहंगम दृश्य. Pantheon = temple of all gods; Diorama = three-dimensional model scene; Pandemonium = wild uproar."
+  ],
+  [
+    "One who believes that god is union of all forces of the universe",
+    [
+      "Polytheist",
+      "Monotheist",
+      "Atheist",
+      "Pantheist"
+    ],
+    3,
+    "Pantheist = सर्वेश्वरवादी. Polytheist = believer in many gods; Monotheist = believer in one god; Atheist = denies God's existence."
+  ],
+  [
+    "A temple dedicated to all the gods",
+    [
+      "Pantheist",
+      "Pagoda",
+      "Parthenon",
+      "Pantheon"
+    ],
+    3,
+    "Pantheon = सब देवताओं का मंदिर. Pantheist = identifies God with the universe; Pagoda = Asian tiered tower; Parthenon = temple of Athena."
+  ],
+  [
+    "Better than all others",
+    [
+      "Per se",
+      "Per capita",
+      "Par Excellence",
+      "Pro bono"
+    ],
+    2,
+    "Par Excellence = सर्वोत्कृष्ट. Per se = by itself; Per capita = for each person; Pro bono = done free of charge."
+  ],
+  [
+    "Story told to illustrate a moral or spiritual truth",
+    [
+      "Parabola",
+      "Paradox",
+      "Parable",
+      "Paradigm"
+    ],
+    2,
+    "Parable = दृष्टांत. Parabola = symmetrical curve; Paradox = self-contradictory statement; Paradigm = model or pattern."
+  ],
+  [
+    "Theories or a group of ideas about how something should be done, made, or thought about",
+    [
+      "Paradise",
+      "Paradox",
+      "Parable",
+      "Paradigm"
+    ],
+    3,
+    "Paradigm = प्रतिमान. Paradise = place of perfect bliss; Paradox = self-contradictory statement; Parable = story with a moral."
+  ],
+  [
+    "Objects of a particular kind",
+    [
+      "Paraphrase",
+      "Paralysis",
+      "Paraphernalia",
+      "Parasite"
+    ],
+    2,
+    "Paraphernalia = सामग्री. Paraphrase = restate in other words; Paralysis = loss of movement; Parasite = lives on another organism."
+  ],
+  [
+    "An animal or plant that lives in or on another animal or plant and gets food or protection from it",
+    [
+      "Parasite",
+      "Predator",
+      "Parasol",
+      "Scavenger"
+    ],
+    0,
+    "Parasite = परजीवी. Predator = hunts other animals; Parasol = sunshade; Scavenger = feeds on dead animals."
+  ],
+  [
+    "Language used by a particular group of people",
+    [
+      "Parlour",
+      "Parable",
+      "Parley",
+      "Parlance"
+    ],
+    3,
+    "Parlance = बोल-चाल. Parlour = sitting room; Parable = story with a moral; Parley = talks between enemies."
+  ],
+  [
+    "Having a limited or narrow outlook or scope",
+    [
+      "Peripheral",
+      "Parental",
+      "Parochial",
+      "Perennial"
+    ],
+    2,
+    "Parochial = संकीर्ण. Peripheral = on the edge; Parental = relating to parents; Perennial = lasting through the years."
+  ],
+  [
+    "Permission that is given to a prisoner to leave prison before the end of his sentence on condition that he behaves well",
+    [
+      "Remand",
+      "Parley",
+      "Parlour",
+      "Parole"
+    ],
+    3,
+    "Parole = पैरोल. Remand = send back into custody; Parley = talks between enemies; Parlour = sitting room."
+  ],
+  [
+    "One who has suddenly gained wealth",
+    [
+      "Pauper",
+      "Plutocrat",
+      "Patrician",
+      "Parvenu"
+    ],
+    3,
+    "Parvenu = नया रईस. Pauper = very poor person; Plutocrat = person ruling by wealth; Patrician = aristocrat."
+  ],
+  [
+    "Sole right to make and sell some invention",
+    [
+      "Patent",
+      "Patient",
+      "Pattern",
+      "Patron"
+    ],
+    0,
+    "Patent = पेटेंट. Patient = person receiving treatment; Pattern = repeated design; Patron = supporter."
+  ],
+  [
+    "Something or someone makes you feel deep sadness or pity",
+    [
+      "Pathetic",
+      "Patriotic",
+      "Apathetic",
+      "Sympathetic"
+    ],
+    0,
+    "Pathetic = दयनीय. Patriotic = loving one's country; Apathetic = showing no interest; Sympathetic = feeling pity."
+  ],
+  [
+    "The scientific study of diseases",
+    [
+      "Pathogen",
+      "Physiology",
+      "Pathos",
+      "Pathology"
+    ],
+    3,
+    "Pathology = विकृति विज्ञान. Pathogen = disease-causing organism; Physiology = study of body functions; Pathos = quality arousing pity."
+  ],
+  [
+    "A system of society or government in which men hold the power and women are largely excluded from it",
+    [
+      "Matriarchy",
+      "Patriotism",
+      "Patrimony",
+      "Patriarchy"
+    ],
+    3,
+    "Patriarchy = पितृसत्ता. Matriarchy = rule by women; Patriotism = love of one's country; Patrimony = inherited property."
+  ],
+  [
+    "The killing of a father",
+    [
+      "Regicide",
+      "Matricide",
+      "Fratricide",
+      "Patricide"
+    ],
+    3,
+    "Patricide = पितृहत्या. Regicide = killing of a king; Matricide = killing of a mother; Fratricide = killing of a brother."
+  ],
+  [
+    "Relationship between father and child that continues in a family with each generation",
+    [
+      "Patriotic",
+      "Matrimonial",
+      "Patrilineal",
+      "Matrilineal"
+    ],
+    2,
+    "Patrilineal = पितृवंशीय. Patriotic = loving one's country; Matrimonial = relating to marriage; Matrilineal = descended through the mother."
+  ],
+  [
+    "One who loves his country",
+    [
+      "Patriot",
+      "Pacifist",
+      "Partisan",
+      "Pariah"
+    ],
+    0,
+    "Patriot = देश-भक्त. Pacifist = opposes war; Partisan = committed supporter of a party; Pariah = social outcast."
+  ],
+  [
+    "One who has no money",
+    [
+      "Pauper",
+      "Philanthropist",
+      "Plutocrat",
+      "Parvenu"
+    ],
+    0,
+    "Pauper = कंगाल. Philanthropist = generous donor; Plutocrat = person ruling by wealth; Parvenu = suddenly rich person."
+  ],
+  [
+    "Lists of the people who work for a company and the amount of money that the company has agreed to pay them",
+    [
+      "Portfolio",
+      "Pension",
+      "Payoff",
+      "Payroll"
+    ],
+    3,
+    "Payroll = पेरोल. Portfolio = case for documents; Pension = payment after retirement; Payoff = final settlement."
+  ],
+  [
+    "The profession of teaching or the approach or style of teaching",
+    [
+      "Pedagogy",
+      "Pedicure",
+      "Pedestrian",
+      "Pedigree"
+    ],
+    0,
+    "Pedagogy = शिक्षाशास्त्र. Pedicure = foot treatment; Pedestrian = person on foot; Pedigree = ancestry."
+  ],
+  [
+    "Excessively concerned with minor details or rules",
+    [
+      "Pedantic",
+      "Pedestrian",
+      "Pedagogic",
+      "Pathetic"
+    ],
+    0,
+    "Pedantic = पंडिताऊ. Pedestrian = dull and ordinary; Pedagogic = relating to teaching; Pathetic = arousing pity."
+  ],
+  [
+    "A person who is walking in a city, along a road, etc",
+    [
+      "Pedestrian",
+      "Pedlar",
+      "Equestrian",
+      "Pedant"
+    ],
+    0,
+    "Pedestrian = पैदल यात्री. Pedlar = seller of small goods; Equestrian = horse rider; Pedant = fussy about minor details."
+  ],
+  [
+    "The treatment to improve the appearance and health of the feet or toenails",
+    [
+      "Pedigree",
+      "Pedestal",
+      "Manicure",
+      "Pedicure"
+    ],
+    3,
+    "Pedicure = पेडीक्योर. Pedigree = ancestry; Pedestal = base for a statue; Manicure = hand treatment."
+  ],
+  [
+    "History of the family members in a person's or animal's past especially when it is good or impressive",
+    [
+      "Peerage",
+      "Pedigree",
+      "Pedicure",
+      "Pedagogy"
+    ],
+    1,
+    "Pedigree = वंशावली. Peerage = the nobility; Pedicure = foot treatment; Pedagogy = art of teaching."
+  ],
+  [
+    "A punishment imposed for breaking a law, rule, or contract",
+    [
+      "Penury",
+      "Pendant",
+      "Penalty",
+      "Pennant"
+    ],
+    2,
+    "Penalty = दंड. Penury = extreme poverty; Pendant = hanging ornament; Pennant = flag."
+  ],
+  [
+    "A special fondness or liking for something",
+    [
+      "Pension",
+      "Penchant",
+      "Pennant",
+      "Pendant"
+    ],
+    1,
+    "Penchant = झुकाव. Pension = payment after retirement; Pennant = flag; Pendant = hanging ornament."
+  ],
+  [
+    "A small ornament which hangs down especially from a necklace",
+    [
+      "Pendant",
+      "Pennant",
+      "Penchant",
+      "Pedant"
+    ],
+    0,
+    "Pendant = लटकन. Pennant = flag; Penchant = fondness; Pedant = fussy scholar."
+  ],
+  [
+    "A large mass of land projecting into a body of water",
+    [
+      "Isthmus",
+      "Archipelago",
+      "Atoll",
+      "Peninsula"
+    ],
+    3,
+    "Peninsula = प्रायद्वीप. Isthmus = narrow strip of land; Archipelago = group of islands; Atoll = ring-shaped coral island."
+  ],
+  [
+    "An amount of money that a company or the government pays to a person who is old or sick and no longer works",
+    [
+      "Penchant",
+      "Tension",
+      "Pension",
+      "Pittance"
+    ],
+    2,
+    "Pension = पेंशन. Penchant = fondness; Tension = tightness; Pittance = very small amount."
+  ],
+  [
+    "Deep in thought",
+    [
+      "Passive",
+      "Pervasive",
+      "Expensive",
+      "Pensive"
+    ],
+    3,
+    "Pensive = विचारमग्न. Passive = inactive; Pervasive = spreading widely; Expensive = costly."
+  ],
+  [
+    "By or for each person",
+    [
+      "Per Capita",
+      "Per diem",
+      "Per annum",
+      "Pro rata"
+    ],
+    0,
+    "Per Capita = प्रति व्यक्ति. Per diem = each day; Per annum = each year; Pro rata = in proportion."
+  ],
+  [
+    "A baby carriage",
+    [
+      "Pedometer",
+      "Palanquin",
+      "Perambulator",
+      "Ambulance"
+    ],
+    2,
+    "Perambulator = बच्चागाड़ी. Pedometer = step counter; Palanquin = covered litter; Ambulance = vehicle for the sick."
+  ],
+  [
+    "Existing or continuing in the same way for a long time",
+    [
+      "Ephemeral",
+      "Annual",
+      "Biennial",
+      "Perennial"
+    ],
+    3,
+    "Perennial = चिरस्थायी. Ephemeral = short-lived; Annual = yearly; Biennial = every two years."
+  ],
+  [
+    "Continuing for a long period of time without interruption",
+    [
+      "Intermittent",
+      "Perpendicular",
+      "Perplexed",
+      "Perpetual"
+    ],
+    3,
+    "Perpetual = लगातार. Intermittent = starting and stopping; Perpendicular = at right angles; Perplexed = puzzled."
+  ],
+  [
+    "Subject someone to hostility and ill-treatment, especially because of their race or political or religious beliefs",
+    [
+      "Prosecute",
+      "Pursue",
+      "Execute",
+      "Persecute"
+    ],
+    3,
+    "Persecute = सताना. Prosecute = take legal action; Pursue = run after; Execute = carry out or put to death."
+  ],
+  [
+    "Constant effort to achieve something",
+    [
+      "Persecution",
+      "Persuasion",
+      "Perseverance",
+      "Perspicacity"
+    ],
+    2,
+    "Perseverance = दृढ़ता. Persecution = ill-treatment; Persuasion = act of convincing; Perspicacity = keen insight."
+  ],
+  [
+    "Feelings or beliefs that bad things will happen in the future",
+    [
+      "Cynicism",
+      "Optimism",
+      "Pessimism",
+      "Fatalism"
+    ],
+    2,
+    "Pessimism = निराशावाद. Cynicism = distrust of motives; Optimism = hopeful outlook; Fatalism = belief in fate."
+  ],
+  [
+    "A person who always expects bad things to happen",
+    [
+      "Cynic",
+      "Optimist",
+      "Pessimist",
+      "Fatalist"
+    ],
+    2,
+    "Pessimist = निराशावादी. Cynic = distrusts human motives; Optimist = expects good outcomes; Fatalist = believes in fate."
+  ],
+  [
+    "That which is morally dangerous",
+    [
+      "Pestiferous",
+      "Pestilence",
+      "Pesticide",
+      "Pester"
+    ],
+    0,
+    "Pestiferous = अनिष्टकारक. Pestilence = deadly epidemic; Pesticide = pest-killing substance; Pester = annoy persistently."
+  ],
+  [
+    "Decrease or fade gradually before coming to an end",
+    [
+      "Flare up",
+      "Pass out",
+      "Break out",
+      "Peter out"
+    ],
+    3,
+    "Peter out = धीरे-धीरे ख़त्म होना. Flare up = burst into flame; Pass out = faint; Break out = begin suddenly."
+  ],
+  [
+    "A lover of mankind",
+    [
+      "Philanderer",
+      "Philatelist",
+      "Misanthrope",
+      "Philanthropist"
+    ],
+    3,
+    "Philanthropist = लोकहितैषी. Philanderer = man with casual affairs; Philatelist = stamp collector; Misanthrope = hater of mankind."
+  ],
+  [
+    "Love for mankind",
+    [
+      "Philanthropy",
+      "Misanthropy",
+      "Philology",
+      "Philately"
+    ],
+    0,
+    "Philanthropy = लोकोपकार. Misanthropy = hatred of mankind; Philology = study of languages; Philately = stamp collecting."
+  ],
+  [
+    "A person who collects or studies stamps",
+    [
+      "Numismatist",
+      "Philanthropist",
+      "Philologist",
+      "Philatelist"
+    ],
+    3,
+    "Philatelist = डाक के टिकट का संग्रहक. Numismatist = coin collector; Philanthropist = lover of mankind; Philologist = studies languages."
+  ],
+  [
+    "Fondness towards women",
+    [
+      "Philology",
+      "Philogyny",
+      "Philanthropy",
+      "Misogyny"
+    ],
+    1,
+    "Philogyny = स्त्री प्रेम. Philology = study of languages; Philanthropy = love of mankind; Misogyny = hatred of women."
+  ],
+  [
+    "The study of languages",
+    [
+      "Philosophy",
+      "Philately",
+      "Phonology",
+      "Philology"
+    ],
+    3,
+    "Philology = भाषाशास्त्र. Philosophy = study of fundamental truths; Philately = stamp collecting; Phonology = study of speech sounds."
+  ],
+  [
+    "One who loves wisdom (hence pursues it)",
+    [
+      "Pedant",
+      "Philanthropist",
+      "Sophist",
+      "Philosopher"
+    ],
+    3,
+    "Philosopher = दार्शनिक. Pedant = fussy scholar; Philanthropist = lover of mankind; Sophist = clever but misleading reasoner."
+  ],
+  [
+    "Fraudulent practices of sending emails purporting to be from reputable companies in order to induce individuals to reveal personal information",
+    [
+      "Spamming",
+      "Phasing",
+      "Phishing",
+      "Hacking"
+    ],
+    2,
+    "Phishing = फिशिंग. Spamming = sending unwanted bulk messages; Phasing = carrying out in stages; Hacking = unauthorised computer access."
+  ],
+  [
+    "The study of and classification of sounds",
+    [
+      "Phonograph",
+      "Phonetics",
+      "Phonics",
+      "Photonics"
+    ],
+    1,
+    "Phonetics = स्वनविज्ञान. Phonograph = record player; Phonics = teaching reading by sounds; Photonics = science of light particles."
+  ],
+  [
+    "A doctor, who is a specialist in general medicine and not surgery",
+    [
+      "Physiotherapist",
+      "Physician",
+      "Surgeon",
+      "Physicist"
+    ],
+    1,
+    "Physician = चिकित्सक. Physiotherapist = treats by exercise; Surgeon = operates on patients; Physicist = scientist of physics."
+  ],
+  [
+    "A study of the human body",
+    [
+      "Psychology",
+      "Physiology",
+      "Physiotherapy",
+      "Physics"
+    ],
+    1,
+    "Physiology = शरीर क्रिया विज्ञान. Psychology = study of the mind; Physiotherapy = treatment by exercise; Physics = science of matter and energy."
+  ],
+  [
+    "Treatment by means of exercise and massage",
+    [
+      "Hydrotherapy",
+      "Psychotherapy",
+      "Physiotherapy",
+      "Physiology"
+    ],
+    2,
+    "Physiotherapy = भौतिक चिकित्सा. Hydrotherapy = treatment with water; Psychotherapy = treatment by talking; Physiology = study of body functions."
+  ],
+  [
+    "A large number of things placed one on top of another",
+    [
+      "Pole",
+      "Pill",
+      "Pile",
+      "Pylon"
+    ],
+    2,
+    "Pile = ढेर. Pole = long rod; Pill = tablet; Pylon = tall metal tower."
+  ],
+  [
+    "The act of stealing something in small quantities",
+    [
+      "Pillage",
+      "Pilferage",
+      "Pillar",
+      "Pilgrimage"
+    ],
+    1,
+    "Pilferage = चोरी. Pillage = steal with violence; Pillar = upright support; Pilgrimage = journey to a holy place."
+  ],
+  [
+    "A seat for a passenger on a motorcycle",
+    [
+      "Pavilion",
+      "Pillow",
+      "Pillion",
+      "Pinion"
+    ],
+    2,
+    "Pillion = पीछे की सीट. Pavilion = ornamental building; Pillow = head cushion; Pinion = wing."
+  ],
+  [
+    "Best or most important part of something; the point of greatest success or achievement",
+    [
+      "Pinafore",
+      "Panache",
+      "Pinnacle",
+      "Pigment"
+    ],
+    2,
+    "Pinnacle = शिखर. Pinafore = apron; Panache = flamboyant style; Pigment = colouring matter."
+  ],
+  [
+    "One who does something for the first time",
+    [
+      "Pauper",
+      "Pilgrim",
+      "Pioneer",
+      "Pundit"
+    ],
+    2,
+    "Pioneer = अग्रणी. Pauper = very poor person; Pilgrim = traveller to a holy place; Pundit = learned expert."
+  ],
+  [
+    "The sound of nightingales",
+    [
+      "Coo",
+      "Caw",
+      "Hoot",
+      "Pipe"
+    ],
+    3,
+    "Pipe = पक्षी का गायन. Coo = sound of doves; Caw = cry of crows; Hoot = sound of owls."
+  ],
+  [
+    "Having a pleasantly sharp, spicy taste; interesting and exciting",
+    [
+      "Pliant",
+      "Poignant",
+      "Piquant",
+      "Placid"
+    ],
+    2,
+    "Piquant = सरस. Pliant = flexible; Poignant = deeply moving; Placid = calm."
+  ],
+  [
+    "A person who attacks and robs ships at sea",
+    [
+      "Pilgrim",
+      "Pilot",
+      "Mariner",
+      "Pirate"
+    ],
+    3,
+    "Pirate = समुद्री डाकू. Pilgrim = traveller to a holy place; Pilot = flies an aircraft; Mariner = sailor."
+  ],
+  [
+    "Controlled breeding and rearing of fish",
+    [
+      "Sericulture",
+      "Pisciculture",
+      "Apiculture",
+      "Horticulture"
+    ],
+    1,
+    "Pisciculture = मछली पालन. Sericulture = rearing silkworms; Apiculture = beekeeping; Horticulture = cultivating gardens."
+  ],
+  [
+    "One who lives on fish",
+    [
+      "Herbivorous",
+      "Pisciculture",
+      "Insectivorous",
+      "Piscivorous"
+    ],
+    3,
+    "Piscivorous = मछली खानेवाला. Herbivorous = plant-eating; Pisciculture = fish farming; Insectivorous = insect-eating."
+  ],
+  [
+    "Dangers or problems that are hidden or not obvious at first",
+    [
+      "Landfall",
+      "Downfall",
+      "Pitfall",
+      "Windfall"
+    ],
+    2,
+    "Pitfall = ख़तरा. Landfall = reaching land; Downfall = sudden loss of power; Windfall = unexpected gain."
+  ],
+  [
+    "Large notices or signs put up in a public place or carried by people",
+    [
+      "Placard",
+      "Placate",
+      "Pledge",
+      "Plaque"
+    ],
+    0,
+    "Placard = तख़्ती. Placate = soothe; Pledge = solemn promise; Plaque = wall plate."
+  ],
+  [
+    "Make someone less angry or hostile",
+    [
+      "Plagiarise",
+      "Placate",
+      "Placard",
+      "Provoke"
+    ],
+    1,
+    "Placate = शांत करना. Plagiarise = copy another's work; Placard = notice carried in protest; Provoke = stir up anger."
+  ],
+  [
+    "Not easily excited or upset",
+    [
+      "Plaid",
+      "Placate",
+      "Placard",
+      "Placid"
+    ],
+    3,
+    "Placid = सौम्य. Plaid = tartan cloth; Placate = soothe; Placard = notice carried in protest."
+  ],
+  [
+    "The practice of taking someone else's work or ideas and passing them off as one's own",
+    [
+      "Plebiscite",
+      "Plague",
+      "Pilferage",
+      "Plagiarism"
+    ],
+    3,
+    "Plagiarism = साहित्यिक चोरी. Plebiscite = direct public vote; Plague = deadly epidemic; Pilferage = theft of small items."
+  ],
+  [
+    "One who copies from other writers",
+    [
+      "Pamphleteer",
+      "Pianist",
+      "Plagiarist",
+      "Playwright"
+    ],
+    2,
+    "Plagiarist = साहित्यिक चोर. Pamphleteer = writer of pamphlets; Pianist = piano player; Playwright = writes plays."
+  ],
+  [
+    "Person who files a suit",
+    [
+      "Defendant",
+      "Prosecutor",
+      "Plaintiff",
+      "Plaintive"
+    ],
+    2,
+    "Plaintiff = वादी. Defendant = person accused in court; Prosecutor = lawyer pressing charges; Plaintive = sounding sad."
+  ],
+  [
+    "Flat metal or porcelain plate fixed on a wall as an ornament or memorial",
+    [
+      "Plaque",
+      "Plinth",
+      "Plague",
+      "Placard"
+    ],
+    0,
+    "Plaque = फलक. Plinth = base of a column; Plague = deadly epidemic; Placard = notice carried in protest."
+  ],
+  [
+    "Groups of people who are doing something together",
+    [
+      "Plateau",
+      "Platoon",
+      "Platform",
+      "Platter"
+    ],
+    1,
+    "Platoon = दस्ता. Plateau = flat highland; Platform = raised surface; Platter = large serving dish."
+  ],
+  [
+    "A decision made by public voting",
+    [
+      "Plaudit",
+      "Pledge",
+      "Plebiscite",
+      "Plebeian"
+    ],
+    2,
+    "Plebiscite = जनमत-संग्रह. Plaudit = praise; Pledge = solemn promise; Plebeian = belonging to the lower class."
+  ],
+  [
+    "A solemn promise or undertaking",
+    [
+      "Ledge",
+      "Pleat",
+      "Pledge",
+      "Pillage"
+    ],
+    2,
+    "Pledge = प्रतिज्ञा. Ledge = narrow shelf; Pleat = fold in cloth; Pillage = steal with violence."
+  ],
+  [
+    "Clever trick or plan that is used to get someone to do something or to gain an advantage over someone",
+    [
+      "Plough",
+      "Plume",
+      "Ploy",
+      "Employ"
+    ],
+    2,
+    "Ploy = चाल. Plough = turn soil; Plume = feather; Employ = give work."
+  ],
+  [
+    "Having or showing a lot of courage or determination",
+    [
+      "Lucky",
+      "Plucky",
+      "Puckish",
+      "Plush"
+    ],
+    1,
+    "Plucky = हिम्मती. Lucky = fortunate; Puckish = mischievous; Plush = luxurious."
+  ],
+  [
+    "One who repairs leaking water pipes",
+    [
+      "Electrician",
+      "Plumber",
+      "Carpenter",
+      "Mason"
+    ],
+    1,
+    "Plumber = प्लंबर. Electrician = works with wiring; Carpenter = works with wood; Mason = works with stone."
+  ],
+  [
+    "Government by the wealthy",
+    [
+      "Aristocracy",
+      "Autocracy",
+      "Theocracy",
+      "Plutocracy"
+    ],
+    3,
+    "Plutocracy = धनिकतंत्र. Aristocracy = rule by nobles; Autocracy = rule by one person; Theocracy = rule by priests."
+  ],
+  [
+    "Having several husbands",
+    [
+      "Polyglot",
+      "Monogamy",
+      "Polygon",
+      "Polyandry"
+    ],
+    3,
+    "Polyandry = बहुपतित्व. Polyglot = speaker of many languages; Monogamy = one spouse at a time; Polygon = many-sided figure."
+  ],
+  [
+    "A person having more than one wife at the same time",
+    [
+      "Polygamist",
+      "Polyglot",
+      "Monogamist",
+      "Polytheist"
+    ],
+    0,
+    "Polygamist = बहुपत्नीवादी. Polyglot = speaker of many languages; Monogamist = one with a single spouse; Polytheist = believer in many gods."
+  ],
+  [
+    "The practice of having more than one spouse at the same time",
+    [
+      "Polygamy",
+      "Polytheism",
+      "Polygon",
+      "Monogamy"
+    ],
+    0,
+    "Polygamy = बहुविवाह. Polytheism = belief in many gods; Polygon = many-sided figure; Monogamy = one spouse at a time."
+  ],
+  [
+    "A person who speaks more than one language",
+    [
+      "Polytheist",
+      "Polygon",
+      "Polyglot",
+      "Polygamist"
+    ],
+    2,
+    "Polyglot = बहुभाषी. Polytheist = believer in many gods; Polygon = many-sided figure; Polygamist = one with many spouses."
+  ],
+  [
+    "A flat shape with at least three straight sides and three angles, and usually five or more",
+    [
+      "Polyglot",
+      "Polygamy",
+      "Polygon",
+      "Polyp"
+    ],
+    2,
+    "Polygon = बहुभुज. Polyglot = speaker of many languages; Polygamy = having many spouses; Polyp = small growth."
+  ],
+  [
+    "One who believes in many gods",
+    [
+      "Pantheist",
+      "Monotheist",
+      "Atheist",
+      "Polytheist"
+    ],
+    3,
+    "Polytheist = बहुदेववादी. Pantheist = identifies God with the universe; Monotheist = believer in one god; Atheist = denies God's existence."
+  ],
+  [
+    "A place where ships load and unload goods",
+    [
+      "Pore",
+      "Port",
+      "Portal",
+      "Pier"
+    ],
+    1,
+    "Port = पत्तन. Pore = tiny opening in the skin; Portal = doorway; Pier = platform jutting into water."
+  ],
+  [
+    "Something that can be carried easily",
+    [
+      "Probable",
+      "Portly",
+      "Portable",
+      "Potable"
+    ],
+    2,
+    "Portable = पोर्टेबल. Probable = likely; Portly = stout; Potable = safe to drink."
+  ],
+  [
+    "A flat case for carrying documents or drawings; the investments owned by a person or organisation",
+    [
+      "Portico",
+      "Folio",
+      "Portfolio",
+      "Payroll"
+    ],
+    2,
+    "Portfolio = पोर्टफोलियो. Portico = porch with columns; Folio = large sheet of paper; Payroll = list of employees and pay."
+  ],
+  [
+    "People in the future",
+    [
+      "Posterior",
+      "Priority",
+      "Prosperity",
+      "Posterity"
+    ],
+    3,
+    "Posterity = भावी पीढ़ी. Posterior = back part; Priority = order of importance; Prosperity = wealth."
+  ],
+  [
+    "Published after someone's death",
+    [
+      "Pious",
+      "Posthumous",
+      "Prestigious",
+      "Pompous"
+    ],
+    1,
+    "Posthumous = मरणोत्तर. Pious = devout; Prestigious = having high status; Pompous = self-important."
+  ],
+  [
+    "A child born after the death of its father",
+    [
+      "Foundling",
+      "Prodigy",
+      "Changeling",
+      "Posthumous child"
+    ],
+    3,
+    "Posthumous child = पिता की मृत्यु के बाद जन्मा बच्चा. Foundling = abandoned child; Prodigy = exceptionally talented child; Changeling = child swapped by fairies."
+  ],
+  [
+    "An examination of a dead body to determine the cause of death",
+    [
+      "Postscript",
+      "Postmortem",
+      "Posthumous",
+      "Biopsy"
+    ],
+    1,
+    "Postmortem = शवपरीक्षा. Postscript = note added at the end; Posthumous = after death; Biopsy = examination of living tissue."
+  ],
+  [
+    "Delay an event to a later date or time",
+    [
+      "Postpone",
+      "Prepone",
+      "Proclaim",
+      "Propose"
+    ],
+    0,
+    "Postpone = स्थगित करना. Prepone = bring forward; Proclaim = announce; Propose = suggest."
+  ],
+  [
+    "An additional fact or piece of information about a story that occurs after the main part",
+    [
+      "Postpone",
+      "Manuscript",
+      "Postscript",
+      "Preface"
+    ],
+    2,
+    "Postscript = परिशिष्ट भाग. Postpone = put off; Manuscript = handwritten text; Preface = introduction to a book."
+  ],
+  [
+    "Safe to drink",
+    [
+      "Palatable",
+      "Potable",
+      "Portable",
+      "Potent"
+    ],
+    1,
+    "Potable = पीने योग्य. Palatable = pleasant to taste; Portable = easily carried; Potent = powerful."
+  ],
+  [
+    "A liquid with healing, magical, or poisonous properties",
+    [
+      "Potion",
+      "Portion",
+      "Lotion",
+      "Notion"
+    ],
+    0,
+    "Potion = औषधि. Portion = share; Lotion = cosmetic liquid; Notion = idea."
+  ],
+  [
+    "A previous case that might serve as an example or guide in subsequent situations",
+    [
+      "Precedent",
+      "Prescient",
+      "President",
+      "Predecessor"
+    ],
+    0,
+    "Precedent = मिसाल. Prescient = knowing events in advance; President = head of a republic; Predecessor = one who came before."
+  ],
+  [
+    "Rules that say how people should behave",
+    [
+      "Receipt",
+      "Precinct",
+      "Concept",
+      "Precept"
+    ],
+    3,
+    "Precept = नियम. Receipt = proof of payment; Precinct = area around a place; Concept = idea."
+  ],
+  [
+    "A very steep or overhanging rock face or cliff on a mountain",
+    [
+      "Precipitation",
+      "Pinnacle",
+      "Precipice",
+      "Principle"
+    ],
+    2,
+    "Precipice = खड़ी चट्टान. Precipitation = rain or snow falling; Pinnacle = highest point; Principle = basic rule."
+  ],
+  [
+    "A statement about what will happen in the future",
+    [
+      "Prediction",
+      "Predilection",
+      "Prescription",
+      "Predicament"
+    ],
+    0,
+    "Prediction = भविष्यवाणी. Predilection = preference; Prescription = doctor's written order; Predicament = difficult situation."
+  ],
+  [
+    "Introduction to a book or speech",
+    [
+      "Prefix",
+      "Premise",
+      "Postscript",
+      "Preface"
+    ],
+    3,
+    "Preface = प्रस्तावना. Prefix = letters added to a word's start; Premise = basis of an argument; Postscript = note added at the end."
+  ],
+  [
+    "Letter or group of letters that is added at the beginning of a word to change its meaning",
+    [
+      "Preface",
+      "Suffix",
+      "Prefix",
+      "Prelude"
+    ],
+    2,
+    "Prefix = उपसर्ग. Preface = introduction to a book; Suffix = letters added to a word's end; Prelude = introductory piece."
+  ],
+  [
+    "Feelings of like or dislike for someone or something especially when it is not reasonable or logical",
+    [
+      "Presumption",
+      "Precipice",
+      "Prejudice",
+      "Prestige"
+    ],
+    2,
+    "Prejudice = पूर्वाग्रह. Presumption = assumption; Precipice = steep cliff; Prestige = high reputation."
+  ],
+  [
+    "The first public performance of a musical or theatrical work or the first showing of a film",
+    [
+      "Preview",
+      "Premier",
+      "Premiere",
+      "Premium"
+    ],
+    2,
+    "Premiere = प्रथम प्रदर्शन. Preview = advance showing; Premier = prime minister; Premium = insurance payment."
+  ],
+  [
+    "A building and the land it stands on; a statement or idea accepted as true and used as the basis of an argument",
+    [
+      "Promise",
+      "Premise",
+      "Premier",
+      "Premium"
+    ],
+    1,
+    "Premise = आधार. Promise = pledge; Premier = prime minister; Premium = insurance payment."
+  ],
+  [
+    "A strong feeling that something is about to happen",
+    [
+      "Premium",
+      "Admonition",
+      "Preoccupation",
+      "Premonition"
+    ],
+    3,
+    "Premonition = पूर्व-सूचना. Premium = insurance payment; Admonition = warning; Preoccupation = being absorbed."
+  ],
+  [
+    "Rights or privileges",
+    [
+      "Prerogative",
+      "Pretext",
+      "Prelude",
+      "Prerequisite"
+    ],
+    0,
+    "Prerogative = परमाधिकार. Pretext = false excuse; Prelude = introductory piece; Prerequisite = required beforehand."
+  ],
+  [
+    "Reasons that you give to hide your real reason for doing something",
+    [
+      "Pretend",
+      "Pretext",
+      "Context",
+      "Prefix"
+    ],
+    1,
+    "Pretext = बहाना. Pretend = act falsely; Context = circumstances of an event; Prefix = letters added to a word's start."
+  ],
+  [
+    "Based on what is known or seen when something is first considered or dealt with",
+    [
+      "Prima donna",
+      "Per se",
+      "Prima Facie",
+      "Pro bono"
+    ],
+    2,
+    "Prima Facie = प्रथम दृष्टया. Prima donna = principal female singer; Per se = by itself; Pro bono = done free of charge."
+  ],
+  [
+    "Of, belonging to, or seeming to come from an early time in the very ancient past",
+    [
+      "Pristine",
+      "Primitive",
+      "Primate",
+      "Primary"
+    ],
+    1,
+    "Primitive = आदिम. Pristine = in original condition; Primate = mammal such as an ape; Primary = first in order."
+  ],
+  [
+    "Right or advantage available to a person",
+    [
+      "Priority",
+      "Provision",
+      "Privilege",
+      "Privy"
+    ],
+    2,
+    "Privilege = विशेषाधिकार. Priority = order of importance; Provision = supply; Privy = allowed to know a secret."
+  ],
+  [
+    "Allowed to know about (something secret)",
+    [
+      "Privilege",
+      "Prying",
+      "Privy",
+      "Privet"
+    ],
+    2,
+    "Privy = गुप्त. Privilege = special advantage; Prying = inquisitive; Privet = hedge plant."
+  ],
+  [
+    "The act of delaying things",
+    [
+      "Procession",
+      "Procrastination",
+      "Prognosis",
+      "Proclamation"
+    ],
+    1,
+    "Procrastination = टालमटोल. Procession = line of people moving; Prognosis = forecast of an illness; Proclamation = public announcement."
+  ],
+  [
+    "An invigilator at a university or college examination",
+    [
+      "Proprietor",
+      "Prosecutor",
+      "Proctor",
+      "Prospector"
+    ],
+    2,
+    "Proctor = परीक्षाधीक्षक. Proprietor = owner of a business; Prosecutor = lawyer pressing charges; Prospector = searches for minerals."
+  ],
+  [
+    "General view of a person's character",
+    [
+      "Profuse",
+      "Profit",
+      "Prolific",
+      "Profile"
+    ],
+    3,
+    "Profile = संक्षिप्त परिचय. Profuse = abundant; Profit = financial gain; Prolific = producing much."
+  ],
+  [
+    "Recklessly extravagant or wasteful in the use of resources",
+    [
+      "Profuse",
+      "Profligate",
+      "Proficient",
+      "Prolific"
+    ],
+    1,
+    "Profligate = अपव्ययी. Profuse = abundant; Proficient = skilled; Prolific = producing much."
+  ],
+  [
+    "Doctor's opinion about how someone will recover from an illness or injury",
+    [
+      "Prophylaxis",
+      "Diagnosis",
+      "Prognosis",
+      "Progress"
+    ],
+    2,
+    "Prognosis = रोग का पूर्वानुमान. Prophylaxis = prevention of disease; Diagnosis = identifying a disease; Progress = forward movement."
+  ],
+  [
+    "Working-class people regarded collectively",
+    [
+      "Aristocracy",
+      "Bourgeoisie",
+      "Proletariat",
+      "Peasantry"
+    ],
+    2,
+    "Proletariat = सर्वहारा. Aristocracy = the nobility; Bourgeoisie = the middle class; Peasantry = rural poor."
+  ],
+  [
+    "Rapid increase in the number or amount of something",
+    [
+      "Perforation",
+      "Profligacy",
+      "Proliferation",
+      "Prolongation"
+    ],
+    2,
+    "Proliferation = प्रसार. Perforation = holes; Profligacy = wastefulness; Prolongation = extension in time."
+  ],
+  [
+    "Continuing for a long time",
+    [
+      "Prolific",
+      "Prolonged",
+      "Provoked",
+      "Profound"
+    ],
+    1,
+    "Prolonged = दीर्घकालिक. Prolific = producing much; Provoked = made angry; Profound = very deep."
+  ],
+  [
+    "Make (an idea, belief, etc.) known to many people",
+    [
+      "Prosecute",
+      "Procure",
+      "Prolong",
+      "Promulgate"
+    ],
+    3,
+    "Promulgate = घोषणा करना. Prosecute = take legal action; Procure = obtain; Prolong = extend."
+  ],
+  [
+    "A person sent by god to teach the people and give them messages from god",
+    [
+      "Proselyte",
+      "Prophet",
+      "Priest",
+      "Profit"
+    ],
+    1,
+    "Prophet = पैगंबर. Proselyte = new convert; Priest = ordained minister; Profit = financial gain."
+  ],
+  [
+    "Likely to have or produce good results",
+    [
+      "Propitiate",
+      "Pernicious",
+      "Propensity",
+      "Propitious"
+    ],
+    3,
+    "Propitious = अनुकूल. Propitiate = appease; Pernicious = harmful; Propensity = inclination."
+  ],
+  [
+    "The action of driving or pushing forwards",
+    [
+      "Propulsion",
+      "Pulsation",
+      "Compulsion",
+      "Repulsion"
+    ],
+    0,
+    "Propulsion = प्रणोदन. Pulsation = throbbing; Compulsion = irresistible urge; Repulsion = strong dislike."
+  ],
+  [
+    "Central character in a story or play",
+    [
+      "Protagonist",
+      "Prototype",
+      "Antagonist",
+      "Protocol"
+    ],
+    0,
+    "Protagonist = नायक. Prototype = first model; Antagonist = opponent; Protocol = official procedure."
+  ],
+  [
+    "The first design of something from which other forms are copied or developed",
+    [
+      "Prototype",
+      "Protagonist",
+      "Protocol",
+      "Stereotype"
+    ],
+    0,
+    "Prototype = प्रोटोटाइप. Protagonist = main character; Protocol = official procedure; Stereotype = fixed idea about a group."
+  ],
+  [
+    "Food for farm animals",
+    [
+      "Province",
+      "Provender",
+      "Provenance",
+      "Lavender"
+    ],
+    1,
+    "Provender = चारा. Province = region of a country; Provenance = place of origin; Lavender = fragrant plant."
+  ],
+  [
+    "Any one of the large parts that some countries are divided into",
+    [
+      "Provender",
+      "Province",
+      "Provenance",
+      "Prowess"
+    ],
+    1,
+    "Province = प्रांत. Provender = animal feed; Provenance = place of origin; Prowess = skill."
+  ],
+  [
+    "Concern for one's own area or region at the expense of national or supranational unity",
+    [
+      "Patriotism",
+      "Cosmopolitanism",
+      "Provincialism",
+      "Nationalism"
+    ],
+    2,
+    "Provincialism = संकीर्णता. Patriotism = love of one's country; Cosmopolitanism = worldly outlook; Nationalism = devotion to one's nation."
+  ],
+  [
+    "A fictitious name especially one assumed by an author",
+    [
+      "Antonym",
+      "Pseudonym",
+      "Acronym",
+      "Eponym"
+    ],
+    1,
+    "Pseudonym = उपनाम. Antonym = word of opposite meaning; Acronym = word from initials; Eponym = person after whom something is named."
+  ],
+  [
+    "A scientist trained in psychology",
+    [
+      "Psychologist",
+      "Pathologist",
+      "Psychic",
+      "Psychiatrist"
+    ],
+    0,
+    "Psychologist = मनोविज्ञानी. Pathologist = studies disease; Psychic = person claiming mystic powers; Psychiatrist = doctor of mental illness."
+  ],
+  [
+    "Very careful about behaving properly and doing things in a correct and accurate way",
+    [
+      "Pungent",
+      "Pugnacious",
+      "Punctilious",
+      "Punctual"
+    ],
+    2,
+    "Punctilious = नियमों का पक्का. Pungent = sharp in smell or taste; Pugnacious = eager to fight; Punctual = on time."
+  ],
+  [
+    "Having a strong, sharp taste or smell",
+    [
+      "Pungent",
+      "Pugnacious",
+      "Punctilious",
+      "Pliant"
+    ],
+    0,
+    "Pungent = तीखा. Pugnacious = eager to fight; Punctilious = very careful about correct behaviour; Pliant = flexible."
+  ],
+  [
+    "A person who gambles, places a bet, or makes a risky investment",
+    [
+      "Punster",
+      "Punter",
+      "Pundit",
+      "Pointer"
+    ],
+    1,
+    "Punter = बाज़ी लगाने वाला. Punster = maker of puns; Pundit = learned expert; Pointer = indicator."
+  ],
+  [
+    "An area within which someone or something has authority, influence, or knowledge",
+    [
+      "Purvey",
+      "Overview",
+      "Purview",
+      "Preview"
+    ],
+    2,
+    "Purview = अधिकार-क्षेत्र. Purvey = supply; Overview = general summary; Preview = advance showing."
+  ],
+  [
+    "To decay (organic matter), producing a foul smell",
+    [
+      "Putrefy",
+      "Pacify",
+      "Purify",
+      "Petrify"
+    ],
+    0,
+    "Putrefy = सड़ना. Pacify = calm; Purify = make clean; Petrify = turn to stone."
+  ],
+  [
+    "Decayed with usually a very bad or disgusting smell",
+    [
+      "Pudgy",
+      "Placid",
+      "Putrid",
+      "Pungent"
+    ],
+    2,
+    "Putrid = सड़ा हुआ. Pudgy = slightly fat; Placid = calm; Pungent = sharp in smell."
+  ],
+  [
+    "Morbid compulsion to start a fire",
+    [
+      "Kleptomania",
+      "Pyrophobia",
+      "Dipsomania",
+      "Pyromania"
+    ],
+    3,
+    "Pyromania = आगज़नी का उन्माद. Kleptomania = compulsive stealing; Pyrophobia = fear of fire; Dipsomania = craving for alcohol."
+  ]
+]

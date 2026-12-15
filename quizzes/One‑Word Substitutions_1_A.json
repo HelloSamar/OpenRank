@@ -1,0 +1,2103 @@
+[
+  [
+    "The superior of a monastery",
+    [
+      "Friar",
+      "Deacon",
+      "Monk",
+      "Abbot"
+    ],
+    3,
+    "Abbot = मठाधीश. Friar = mendicant religious brother; Deacon = clergyman ranking below a priest; Monk = member of a monastic community."
+  ],
+  [
+    "The original inhabitants of a country",
+    [
+      "Aborigines",
+      "Refugees",
+      "Nomads",
+      "Immigrants"
+    ],
+    0,
+    "Aborigines = मूल निवासी. Refugees = people fleeing danger; Nomads = people who keep wandering; Immigrants = people settling in a new country."
+  ],
+  [
+    "To shorten a piece of writing without losing the sense",
+    [
+      "Abridge",
+      "Abrogate",
+      "Paraphrase",
+      "Annotate"
+    ],
+    0,
+    "Abridge = संक्षेप करना. Abrogate = to cancel formally; Paraphrase = restate in different words; Annotate = add explanatory notes."
+  ],
+  [
+    "Eager to own and collect things",
+    [
+      "Frugal",
+      "Philanthropic",
+      "Acquisitive",
+      "Ascetic"
+    ],
+    2,
+    "Acquisitive = लोभी. Frugal = careful with money; Philanthropic = generous in helping others; Ascetic = practising severe self-denial."
+  ],
+  [
+    "A person who performs gymnastics",
+    [
+      "Mime",
+      "Ventriloquist",
+      "Juggler",
+      "Acrobat"
+    ],
+    3,
+    "Acrobat = नट. Mime = performs without words; Ventriloquist = throws voice to a dummy; Juggler = keeps objects in the air."
+  ],
+  [
+    "The beginning of puberty",
+    [
+      "Senescence",
+      "Infancy",
+      "Adolescence",
+      "Maturity"
+    ],
+    2,
+    "Adolescence = किशोरावस्था. Senescence = process of growing old; Infancy = earliest years of life; Maturity = state of being fully grown."
+  ],
+  [
+    "An extremely handsome young man",
+    [
+      "Casanova",
+      "Narcissus",
+      "Adonis",
+      "Hercules"
+    ],
+    2,
+    "Adonis = सुंदर युवा लड़का. Casanova = man famed for love affairs; Narcissus = youth in love with himself; Hercules = man of great strength."
+  ],
+  [
+    "Make impure by adding inferior substances",
+    [
+      "Adulterate",
+      "Ameliorate",
+      "Adulate",
+      "Purify"
+    ],
+    0,
+    "Adulterate = मिलावट करना. Ameliorate = make better; Adulate = praise excessively; Purify = make clean."
+  ],
+  [
+    "Fear of flying",
+    [
+      "Acrophobia",
+      "Aerophobia",
+      "Agoraphobia",
+      "Claustrophobia"
+    ],
+    1,
+    "Aerophobia = उड़ने से डर. Acrophobia = fear of heights; Agoraphobia = fear of open spaces; Claustrophobia = fear of enclosed spaces."
+  ],
+  [
+    "In a state of tremulous excitement",
+    [
+      "Apathetic",
+      "Aghast",
+      "Aflutter",
+      "Aloof"
+    ],
+    2,
+    "Aflutter = व्याकुल. Apathetic = showing no interest; Aghast = filled with horror; Aloof = distant and cool."
+  ],
+  [
+    "In preparation or progress happening or beginning to happen",
+    [
+      "Askew",
+      "Afoot",
+      "Aloft",
+      "Afield"
+    ],
+    1,
+    "Afoot = प्रगति में. Askew = crooked; Aloft = high up in the air; Afield = away from home."
+  ],
+  [
+    "Japanese form of self defence and martial art",
+    [
+      "Kung Fu",
+      "Taekwondo",
+      "Aikido",
+      "Capoeira"
+    ],
+    2,
+    "Aikido = जापानी मार्शल आर्ट. Kung Fu = Chinese martial art; Taekwondo = Korean martial art; Capoeira = Brazilian martial art dance."
+  ],
+  [
+    "Passages between rows of seats in a building such as a church or theatre, an aircraft, or train",
+    [
+      "Aisle",
+      "Transept",
+      "Alcove",
+      "Atrium"
+    ],
+    0,
+    "Aisle = गलियारा. Transept = arm crossing a church nave; Alcove = recess in a wall; Atrium = central open hall."
+  ],
+  [
+    "The ancient search for a universal panacea, and of the philosopher's stone",
+    [
+      "Necromancy",
+      "Metallurgy",
+      "Astrology",
+      "Alchemy"
+    ],
+    3,
+    "Alchemy = कीमियागिरी. Necromancy = communing with the dead; Metallurgy = science of metals; Astrology = study of stars' influence."
+  ],
+  [
+    "Fear of pain",
+    [
+      "Nyctophobia",
+      "Haemophobia",
+      "Hydrophobia",
+      "Algophobia"
+    ],
+    3,
+    "Algophobia = दर्द से डर. Nyctophobia = fear of darkness; Haemophobia = fear of blood; Hydrophobia = fear of water."
+  ],
+  [
+    "A claim or piece of evidence that one was elsewhere when an act was committed",
+    [
+      "Alibi",
+      "Affidavit",
+      "Alias",
+      "Alimony"
+    ],
+    0,
+    "Alibi = अन्यत्र उपस्थिति. Affidavit = sworn written statement; Alias = assumed name; Alimony = money paid to ex-spouse."
+  ],
+  [
+    "Narrow passageways between or behind buildings",
+    [
+      "Alley",
+      "Avenue",
+      "Arcade",
+      "Cul-de-sac"
+    ],
+    0,
+    "Alley = गली. Avenue = broad tree-lined road; Arcade = covered passage with shops; Cul-de-sac = dead-end street."
+  ],
+  [
+    "Repetition of an initial sound in two or more words in a line",
+    [
+      "Onomatopoeia",
+      "Hyperbole",
+      "Assonance",
+      "Alliteration"
+    ],
+    3,
+    "Alliteration = अनुप्रास. Onomatopoeia = word imitating a sound; Hyperbole = deliberate exaggeration; Assonance = repeated vowel sounds."
+  ],
+  [
+    "Noisy arguments or disagreements, especially in public",
+    [
+      "Negotiation",
+      "Allegation",
+      "Altercation",
+      "Alteration"
+    ],
+    2,
+    "Altercation = तकरार. Negotiation = talks to reach agreement; Allegation = claim without proof; Alteration = a change made."
+  ],
+  [
+    "Someone who makes charitable donations",
+    [
+      "Misanthrope",
+      "Altruist",
+      "Egoist",
+      "Hedonist"
+    ],
+    1,
+    "Altruist = परोपकारी. Misanthrope = hater of mankind; Egoist = self-centred person; Hedonist = pleasure seeker."
+  ],
+  [
+    "One who can use either hand with ease",
+    [
+      "Ambivalent",
+      "Ambiguous",
+      "Ambidextrous",
+      "Ambitious"
+    ],
+    2,
+    "Ambidextrous = उभयहस्तकुशल. Ambivalent = having mixed feelings; Ambiguous = open to many meanings; Ambitious = eager to succeed."
+  ],
+  [
+    "Not following any moral values",
+    [
+      "Amoral",
+      "Asocial",
+      "Apolitical",
+      "Agnostic"
+    ],
+    0,
+    "Amoral = नीतिहीन. Asocial = avoiding social contact; Apolitical = uninterested in politics; Agnostic = says God is unknowable."
+  ],
+  [
+    "Ornaments or small pieces of jewellery thought to give protection against evil, danger, or disease",
+    [
+      "Amulet",
+      "Trinket",
+      "Heirloom",
+      "Relic"
+    ],
+    0,
+    "Amulet = ताबीज़. Trinket = small ornament of little value; Heirloom = valued item inherited; Relic = object from the past."
+  ],
+  [
+    "A person who presents a radio or television programme",
+    [
+      "Anchor",
+      "Reporter",
+      "Correspondent",
+      "Narrator"
+    ],
+    0,
+    "Anchor = समाचार-वाचक. Reporter = gathers news in the field; Correspondent = reports from a distant place; Narrator = one who tells a story."
+  ],
+  [
+    "Excessive sexual desire in a woman for men",
+    [
+      "Kleptomania",
+      "Andromania",
+      "Pyromania",
+      "Megalomania"
+    ],
+    1,
+    "Andromania = स्त्रीकामोन्माद. Kleptomania = urge to steal; Pyromania = urge to start fires; Megalomania = delusion of grandeur."
+  ],
+  [
+    "Feelings of deep anxiety or dread, typically an unfocused one about the human condition or the state of the world in general",
+    [
+      "Nostalgia",
+      "Angst",
+      "Euphoria",
+      "Ennui"
+    ],
+    1,
+    "Angst = चिंता. Nostalgia = longing for the past; Euphoria = intense happiness; Ennui = weariness from boredom."
+  ],
+  [
+    "Severe mental or physical pain or suffering",
+    [
+      "Anger",
+      "Languish",
+      "Vanquish",
+      "Anguish"
+    ],
+    3,
+    "Anguish = पीड़ा. Anger = strong displeasure; Languish = grow weak; Vanquish = defeat completely."
+  ],
+  [
+    "Like a weak old woman; senile",
+    [
+      "Juvenile",
+      "Anile",
+      "Virile",
+      "Puerile"
+    ],
+    1,
+    "Anile = निर्बल. Juvenile = childish; Virile = manly; Puerile = childishly silly."
+  ],
+  [
+    "Obsessive desire to lose weight by refusing to eat",
+    [
+      "Anorexia",
+      "Bulimia",
+      "Obesity",
+      "Dyspepsia"
+    ],
+    0,
+    "Anorexia = भूख न लगना. Bulimia = binge eating then purging; Obesity = excess body fat; Dyspepsia = indigestion."
+  ],
+  [
+    "The thing that existed before or logically precedes another",
+    [
+      "Antecedent",
+      "Descendant",
+      "Consequence",
+      "Sequel"
+    ],
+    0,
+    "Antecedent = पूर्वपद. Descendant = one descended from an ancestor; Consequence = a result; Sequel = what follows."
+  ],
+  [
+    "Collectable object such as a piece of furniture or work of art that has a high value because of its age and quality",
+    [
+      "Replica",
+      "Antique",
+      "Souvenir",
+      "Trophy"
+    ],
+    1,
+    "Antique = पुरातन वस्तु. Replica = exact copy; Souvenir = keepsake of a place; Trophy = prize for winning."
+  ],
+  [
+    "Persons or things that are the direct opposite of someone or something else",
+    [
+      "Antithesis",
+      "Prosthesis",
+      "Synthesis",
+      "Hypothesis"
+    ],
+    0,
+    "Antithesis = विलोम. Prosthesis = artificial body part; Synthesis = combining into a whole; Hypothesis = unproven proposition."
+  ],
+  [
+    "A place where bees are kept; a collection of beehives",
+    [
+      "Apothecary",
+      "Arboretum",
+      "Aviary",
+      "Apiary"
+    ],
+    3,
+    "Apiary = मधुमक्खी पालन केंद्र. Apothecary = pharmacist's shop; Arboretum = garden of trees; Aviary = enclosure for birds."
+  ],
+  [
+    "Moral fables, especially one with animals as characters",
+    [
+      "Epigram",
+      "Apology",
+      "Apologue",
+      "Anecdote"
+    ],
+    2,
+    "Apologue = नीति कथा. Epigram = short witty saying; Apology = expression of regret; Anecdote = short amusing story."
+  ],
+  [
+    "A person who has changed his faith",
+    [
+      "Atheist",
+      "Apostle",
+      "Apostate",
+      "Zealot"
+    ],
+    2,
+    "Apostate = स्वधर्मत्यागी. Atheist = denies God's existence; Apostle = one of Christ's disciples; Zealot = fanatical supporter."
+  ],
+  [
+    "Being afraid of water or being near water",
+    [
+      "Aerophobia",
+      "Aquaphobia",
+      "Pyrophobia",
+      "Ophidiophobia"
+    ],
+    1,
+    "Aquaphobia = पानी से डर. Aerophobia = fear of flying; Pyrophobia = fear of fire; Ophidiophobia = fear of snakes."
+  ],
+  [
+    "A glass container in which fish and other water animals can be kept",
+    [
+      "Aquarium",
+      "Apiary",
+      "Aviary",
+      "Terrarium"
+    ],
+    0,
+    "Aquarium = मछलीघर. Apiary = place for bees; Aviary = enclosure for birds; Terrarium = glass enclosure for land plants."
+  ],
+  [
+    "A person appointed by two parties to solve a dispute",
+    [
+      "Litigant",
+      "Arbitrator",
+      "Prosecutor",
+      "Plaintiff"
+    ],
+    1,
+    "Arbitrator = पंच. Litigant = party in a lawsuit; Prosecutor = lawyer pressing charges; Plaintiff = person who files a suit."
+  ],
+  [
+    "Heavy guns; large-calibre military weapons",
+    [
+      "Cavalry",
+      "Infantry",
+      "Armoury",
+      "Artillery"
+    ],
+    3,
+    "Artillery = तोपें. Cavalry = soldiers on horseback; Infantry = soldiers fighting on foot; Armoury = place storing weapons."
+  ],
+  [
+    "Looking at someone or something with suspicion or disapproval, from the side",
+    [
+      "Askew",
+      "Aghast",
+      "Awry",
+      "Askance"
+    ],
+    3,
+    "Askance = शक की नज़र से. Askew = crooked; Aghast = filled with horror; Awry = off the intended course."
+  ],
+  [
+    "A person who physically attacks another",
+    [
+      "Witness",
+      "Accomplice",
+      "Assailant",
+      "Victim"
+    ],
+    2,
+    "Assailant = हमलावर. Witness = one who sees an event; Accomplice = partner in crime; Victim = person attacked."
+  ],
+  [
+    "A person who is trained to travel in a spacecraft",
+    [
+      "Astronaut",
+      "Aeronaut",
+      "Astrologer",
+      "Astronomer"
+    ],
+    0,
+    "Astronaut = अंतरिक्ष यात्री. Aeronaut = balloon or airship traveller; Astrologer = predicts events from stars; Astronomer = studies celestial bodies."
+  ],
+  [
+    "A person who loves stars or astronomy",
+    [
+      "Heliophile",
+      "Astrologer",
+      "Astrophile",
+      "Selenophile"
+    ],
+    2,
+    "Astrophile = खगोलप्रेमी. Heliophile = lover of the sun; Astrologer = predicts from the stars; Selenophile = lover of the moon."
+  ],
+  [
+    "An institution for the care of people who are mentally ill",
+    [
+      "Orphanage",
+      "Asylum",
+      "Penitentiary",
+      "Hospice"
+    ],
+    1,
+    "Asylum = पागलखाना. Orphanage = home for orphans; Penitentiary = prison; Hospice = care for the terminally ill."
+  ],
+  [
+    "The part of a theatre where people who are watching and listening sit",
+    [
+      "Foyer",
+      "Auditorium",
+      "Proscenium",
+      "Amphitheatre"
+    ],
+    1,
+    "Auditorium = सभागार. Foyer = entrance hall; Proscenium = stage area before the curtain; Amphitheatre = open circular arena."
+  ],
+  [
+    "The signature of a famous person",
+    [
+      "Memento",
+      "Monogram",
+      "Autograph",
+      "Signet"
+    ],
+    2,
+    "Autograph = हस्ताक्षर. Memento = keepsake; Monogram = interlaced initials; Signet = small seal ring."
+  ],
+  [
+    "A person who loves automobiles / cars",
+    [
+      "Audiophile",
+      "Cinephile",
+      "Autophile",
+      "Bibliophile"
+    ],
+    2,
+    "Autophile = कार-प्रेमी. Audiophile = lover of sound quality; Cinephile = lover of films; Bibliophile = lover of books."
+  ],
+  [
+    "A large cage, building, or enclosure to keep birds",
+    [
+      "Menagerie",
+      "Aviary",
+      "Apiary",
+      "Kennel"
+    ],
+    1,
+    "Aviary = पक्षीशाला. Menagerie = collection of caged wild animals; Apiary = place for bees; Kennel = shelter for dogs."
+  ],
+  [
+    "Study or practice of flying aeroplanes",
+    [
+      "Aerobics",
+      "Aviation",
+      "Astronautics",
+      "Navigation"
+    ],
+    1,
+    "Aviation = विमानन. Aerobics = vigorous exercise; Astronautics = science of space travel; Navigation = finding a route."
+  ],
+  [
+    "Killing of birds",
+    [
+      "Fungicide",
+      "Homicide",
+      "Insecticide",
+      "Avicide"
+    ],
+    3,
+    "Avicide = पक्षिनाशी. Fungicide = kills fungi; Homicide = killing of a human; Insecticide = kills insects."
+  ],
+  [
+    "Become less intense or widespread",
+    [
+      "Abate",
+      "Amplify",
+      "Abet",
+      "Abide"
+    ],
+    0,
+    "Abate = कम होना. Amplify = make stronger; Abet = encourage wrongdoing; Abide = tolerate."
+  ],
+  [
+    "A building where animals are butchered",
+    [
+      "Abattoir",
+      "Stable",
+      "Dairy",
+      "Granary"
+    ],
+    0,
+    "Abattoir = कसाईखाना. Stable = building for horses; Dairy = place for milk products; Granary = store for grain."
+  ],
+  [
+    "A shortened form of a word or phrase",
+    [
+      "Alliteration",
+      "Acronym",
+      "Abridgement",
+      "Abbreviation"
+    ],
+    3,
+    "Abbreviation = संक्षिप्त रूप. Alliteration = repeated initial sounds; Acronym = word from initials; Abridgement = shortened version of a book."
+  ],
+  [
+    "To give up one's throne",
+    [
+      "Abstain",
+      "Abdicate",
+      "Abduct",
+      "Abominate"
+    ],
+    1,
+    "Abdicate = त्यागना. Abstain = keep from doing; Abduct = carry off by force; Abominate = hate intensely."
+  ],
+  [
+    "An act of abdicating or renouncing the throne",
+    [
+      "Abolition",
+      "Abdication",
+      "Abduction",
+      "Abstention"
+    ],
+    1,
+    "Abdication = त्याग. Abolition = ending a system; Abduction = taking away by force; Abstention = choosing not to vote."
+  ],
+  [
+    "Forcing someone to go somewhere with you, often using threats or violence",
+    [
+      "Abduction",
+      "Abdication",
+      "Abstraction",
+      "Extortion"
+    ],
+    0,
+    "Abduction = अपहरण. Abdication = giving up a throne; Abstraction = thought without concrete form; Extortion = obtaining by threats."
+  ],
+  [
+    "Deviation from the right course",
+    [
+      "Aspiration",
+      "Adoration",
+      "Aberration",
+      "Abrasion"
+    ],
+    2,
+    "Aberration = विपथन. Aspiration = ambition; Adoration = deep love; Abrasion = scrape."
+  ],
+  [
+    "Formally put an end to a system",
+    [
+      "Abolish",
+      "Abridge",
+      "Demolish",
+      "Admonish"
+    ],
+    0,
+    "Abolish = समाप्त करना. Abridge = shorten; Demolish = pull down; Admonish = warn firmly."
+  ],
+  [
+    "Wildly unreasonable, illogical",
+    [
+      "Absolute",
+      "Abstruse",
+      "Absurd",
+      "Abrupt"
+    ],
+    2,
+    "Absurd = बेतुका. Absolute = complete; Abstruse = hard to understand; Abrupt = sudden."
+  ],
+  [
+    "An unexpected and unfortunate event that causes damage or injury",
+    [
+      "Ascent",
+      "Accident",
+      "Accent",
+      "Assent"
+    ],
+    1,
+    "Accident = दुर्घटना. Ascent = upward movement; Accent = stress on a syllable; Assent = agreement."
+  ],
+  [
+    "A partner in crime",
+    [
+      "Accomplice",
+      "Acquaintance",
+      "Adversary",
+      "Bystander"
+    ],
+    0,
+    "Accomplice = साथी. Acquaintance = person known slightly; Adversary = opponent; Bystander = onlooker."
+  ],
+  [
+    "Be harmonious or consistent with",
+    [
+      "Discord",
+      "Accost",
+      "Accrue",
+      "Accord"
+    ],
+    3,
+    "Accord = मेल खाना. Discord = disagreement; Accost = approach and speak boldly; Accrue = accumulate."
+  ],
+  [
+    "The branch of physics concerned with the properties of sound",
+    [
+      "Optics",
+      "Mechanics",
+      "Acrobatics",
+      "Acoustics"
+    ],
+    3,
+    "Acoustics = ध्वनि-विज्ञान. Optics = science of light; Mechanics = science of motion; Acrobatics = gymnastic feats."
+  ],
+  [
+    "State officially in court that a person is not guilty",
+    [
+      "Convict",
+      "Remand",
+      "Acquit",
+      "Acquire"
+    ],
+    2,
+    "Acquit = बरी करना. Convict = declare guilty; Remand = send back into custody; Acquire = gain."
+  ],
+  [
+    "Full of anger, arguments and bad feelings",
+    [
+      "Harmonious",
+      "Ceremonious",
+      "Anonymous",
+      "Acrimonious"
+    ],
+    3,
+    "Acrimonious = उग्र. Harmonious = in agreement; Ceremonious = formal; Anonymous = nameless."
+  ],
+  [
+    "An abbreviation formed from the initial letters of other words and pronounced as a word",
+    [
+      "Antonym",
+      "Acronym",
+      "Acrostic",
+      "Homonym"
+    ],
+    1,
+    "Acronym = परिवर्णी शब्द. Antonym = word of opposite meaning; Acrostic = poem spelling a word with first letters; Homonym = word sounding alike."
+  ],
+  [
+    "Fear of great heights",
+    [
+      "Agoraphobia",
+      "Acrophobia",
+      "Hydrophobia",
+      "Claustrophobia"
+    ],
+    1,
+    "Acrophobia = ऊंचाई का डर. Agoraphobia = fear of open spaces; Hydrophobia = fear of water; Claustrophobia = fear of enclosed spaces."
+  ],
+  [
+    "An ability to make good judgements and take quick decisions",
+    [
+      "Acumen",
+      "Acrimony",
+      "Acuity",
+      "Alacrity"
+    ],
+    0,
+    "Acumen = कुशाग्रता. Acrimony = bitterness; Acuity = sharpness of vision; Alacrity = brisk eagerness."
+  ],
+  [
+    "Refusing to be persuaded or to change one's mind",
+    [
+      "Adamant",
+      "Amenable",
+      "Adept",
+      "Arrogant"
+    ],
+    0,
+    "Adamant = अडिग. Amenable = willing to accept advice; Adept = highly skilled; Arrogant = overly proud."
+  ],
+  [
+    "Items of additional material added at the end of a book or other publication",
+    [
+      "Preface",
+      "Addendum",
+      "Adage",
+      "Agenda"
+    ],
+    1,
+    "Addendum = परिशिष्ट. Preface = introduction to a book; Adage = proverb; Agenda = list of items to discuss."
+  ],
+  [
+    "A person who is physically dependent on a substance or harmful drugs",
+    [
+      "Adept",
+      "Edict",
+      "Adherent",
+      "Addict"
+    ],
+    3,
+    "Addict = व्यसनी. Adept = highly skilled; Edict = official order; Adherent = follower."
+  ],
+  [
+    "Believe in or follow the practices of",
+    [
+      "Adjure",
+      "Adhere",
+      "Abhor",
+      "Adore"
+    ],
+    1,
+    "Adhere = पालन करना. Adjure = urge earnestly; Abhor = hate strongly; Adore = love deeply."
+  ],
+  [
+    "Break off (a meeting, legal case, or game) with the intention of resuming it later",
+    [
+      "Dissolve",
+      "Adjust",
+      "Adjourn",
+      "Convene"
+    ],
+    2,
+    "Adjourn = स्थगित करना. Dissolve = end an assembly formally; Adjust = adapt; Convene = call together."
+  ],
+  [
+    "The thing added to something else as a supplementary rather than an essential part",
+    [
+      "Junction",
+      "Adjective",
+      "Adjutant",
+      "Adjunct"
+    ],
+    3,
+    "Adjunct = सहायक. Junction = meeting point; Adjective = describing word; Adjutant = officer assisting a commander."
+  ],
+  [
+    "Urging or requesting (someone) solemnly or earnestly to do something",
+    [
+      "Adduce",
+      "Abjure",
+      "Adjure",
+      "Adjourn"
+    ],
+    2,
+    "Adjure = शपथ लेकर कहना. Adduce = cite as evidence; Abjure = solemnly renounce; Adjourn = break off for later."
+  ],
+  [
+    "Indefinite period of time",
+    [
+      "Instant",
+      "Aeon",
+      "Paean",
+      "Iota"
+    ],
+    1,
+    "Aeon = कल्प. Instant = very short moment; Paean = song of praise; Iota = tiny amount."
+  ],
+  [
+    "Growing or living in air",
+    [
+      "Aerobic",
+      "Arboreal",
+      "Aerie",
+      "Aerial"
+    ],
+    3,
+    "Aerial = हवाई. Aerobic = needing oxygen; Arboreal = living in trees; Aerie = eagle's nest."
+  ],
+  [
+    "Concerned with beauty",
+    [
+      "Aesthetic",
+      "Ascetic",
+      "Athletic",
+      "Ecstatic"
+    ],
+    0,
+    "Aesthetic = सौंदर्य संबंधी. Ascetic = practising self-denial; Athletic = physically strong; Ecstatic = overjoyed."
+  ],
+  [
+    "Natural likings for and understanding of someone or something",
+    [
+      "Affinity",
+      "Infinity",
+      "Antipathy",
+      "Affluence"
+    ],
+    0,
+    "Affinity = आत्मीयता. Infinity = endless extent; Antipathy = strong dislike; Affluence = wealth."
+  ],
+  [
+    "Cause of pain or harm",
+    [
+      "Affliction",
+      "Affection",
+      "Affectation",
+      "Affiliation"
+    ],
+    0,
+    "Affliction = यातना. Affection = fondness; Affectation = artificial behaviour; Affiliation = official connection."
+  ],
+  [
+    "Consequences or after effects of a significant and unpleasant event",
+    [
+      "Afterglow",
+      "Afterword",
+      "Aftermath",
+      "Aftershock"
+    ],
+    2,
+    "Aftermath = परिणाम. Afterglow = glow after sunset; Afterword = closing note in a book; Aftershock = tremor after an earthquake."
+  ],
+  [
+    "A list of items",
+    [
+      "Adage",
+      "Agent",
+      "Agenda",
+      "Ledger"
+    ],
+    2,
+    "Agenda = कार्यसूची. Adage = proverb; Agent = representative; Ledger = account book."
+  ],
+  [
+    "Collecting or forming into a mass or group",
+    [
+      "Agonise",
+      "Agitate",
+      "Agglomerate",
+      "Aggravate"
+    ],
+    2,
+    "Agglomerate = ढेरी. Agonise = suffer anguish; Agitate = stir up; Aggravate = make worse."
+  ],
+  [
+    "A person who is unsure about god's existence",
+    [
+      "Pagan",
+      "Agnostic",
+      "Atheist",
+      "Theist"
+    ],
+    1,
+    "Agnostic = अज्ञेयवादी. Pagan = follower of an old polytheistic religion; Atheist = denies God's existence; Theist = believes in God."
+  ],
+  [
+    "Very eager or curious to hear or see something",
+    [
+      "Aloof",
+      "Agog",
+      "Aghast",
+      "Agape"
+    ],
+    1,
+    "Agog = उत्सुक. Aloof = distant and cool; Aghast = filled with horror; Agape = with mouth wide open."
+  ],
+  [
+    "Extreme physical or mental sufferings",
+    [
+      "Apathy",
+      "Atrophy",
+      "Agony",
+      "Ecstasy"
+    ],
+    2,
+    "Agony = पीड़ा. Apathy = lack of interest; Atrophy = wasting away; Ecstasy = overwhelming joy."
+  ],
+  [
+    "Used to indicate that a named person is also known or more familiar under another specified name",
+    [
+      "Alien",
+      "Alias",
+      "Alibi",
+      "Allies"
+    ],
+    1,
+    "Alias = उपनाम. Alien = foreigner; Alibi = proof of being elsewhere; Allies = partners in a cause."
+  ],
+  [
+    "Belonging to a foreign country, supposedly from another world; unfamiliar and disturbing or distasteful",
+    [
+      "Native",
+      "Alienated",
+      "Alien",
+      "Allied"
+    ],
+    2,
+    "Alien = विदेशी. Native = born in a place; Alienated = made unfriendly; Allied = united by agreement."
+  ],
+  [
+    "Husband's (or wife's) provision for a spouse after separation or divorce",
+    [
+      "Alimentary",
+      "Alimony",
+      "Dowry",
+      "Acrimony"
+    ],
+    1,
+    "Alimony = निर्वाह निधि. Alimentary = relating to food; Dowry = property given at marriage; Acrimony = bitterness."
+  ],
+  [
+    "A story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one",
+    [
+      "Allegro",
+      "Allegory",
+      "Anagram",
+      "Allergy"
+    ],
+    1,
+    "Allegory = रूपक. Allegro = fast musical tempo; Anagram = word formed by rearranging letters; Allergy = sensitivity to a substance."
+  ],
+  [
+    "Metals made by combining two or more metallic elements",
+    [
+      "Slag",
+      "Ingot",
+      "Ore",
+      "Alloy"
+    ],
+    3,
+    "Alloy = मिश्र धातु. Slag = waste from smelting; Ingot = block of cast metal; Ore = rock containing metal."
+  ],
+  [
+    "An indirect or passing reference",
+    [
+      "Delusion",
+      "Allusion",
+      "Collusion",
+      "Illusion"
+    ],
+    1,
+    "Allusion = संकेत. Delusion = false belief; Collusion = secret cooperation; Illusion = false idea."
+  ],
+  [
+    "The school or college one attends",
+    [
+      "Faculty",
+      "Alma Mater",
+      "Campus",
+      "Alumnus"
+    ],
+    1,
+    "Alma Mater = अल्मा मेटर. Faculty = staff of a university; Campus = grounds of a college; Alumnus = former student."
+  ],
+  [
+    "An annual calendar containing important dates and statistical information such as astronomical data and tide tables",
+    [
+      "Almanac",
+      "Directory",
+      "Gazetteer",
+      "Diary"
+    ],
+    0,
+    "Almanac = पंचांग. Directory = list of names and addresses; Gazetteer = geographical index; Diary = daily record."
+  ],
+  [
+    "Money or food given to poor people",
+    [
+      "Alms",
+      "Alum",
+      "Arms",
+      "Tithe"
+    ],
+    0,
+    "Alms = भिक्षा. Alum = astringent salt; Arms = weapons; Tithe = tenth of income given to the church."
+  ],
+  [
+    "Consisting of or using both letters and numerals",
+    [
+      "Algorithmic",
+      "Numerical",
+      "Alphabetical",
+      "Alphanumeric"
+    ],
+    3,
+    "Alphanumeric = अक्षरांकीय. Algorithmic = following a set of rules; Numerical = relating to numbers; Alphabetical = in order of letters."
+  ],
+  [
+    "Mountain climbing",
+    [
+      "Skydiving",
+      "Speleology",
+      "Alpinism",
+      "Angling"
+    ],
+    2,
+    "Alpinism = पहाड़ पर चढ़ना. Skydiving = jumping with a parachute; Speleology = cave exploration; Angling = fishing with a rod."
+  ],
+  [
+    "Surface where offerings are made to a deity",
+    [
+      "Pulpit",
+      "Alter",
+      "Font",
+      "Altar"
+    ],
+    3,
+    "Altar = वेदी. Pulpit = raised stand for a preacher; Alter = change; Font = basin for baptismal water."
+  ],
+  [
+    "Height of an object or point in relation to sea level or ground level",
+    [
+      "Latitude",
+      "Longitude",
+      "Altitude",
+      "Attitude"
+    ],
+    2,
+    "Altitude = ऊंचाई. Latitude = distance from the equator; Longitude = distance east or west; Attitude = way of thinking."
+  ],
+  [
+    "One who does a thing for pleasure and not as a profession",
+    [
+      "Amateur",
+      "Mercenary",
+      "Apprentice",
+      "Professional"
+    ],
+    0,
+    "Amateur = शौकिया. Mercenary = working only for money; Apprentice = trainee; Professional = paid practitioner."
+  ],
+  [
+    "Fear of riding in a car",
+    [
+      "Hydrophobia",
+      "Aerophobia",
+      "Acrophobia",
+      "Amaxophobia"
+    ],
+    3,
+    "Amaxophobia = वाहनों का डर. Hydrophobia = fear of water; Aerophobia = fear of flying; Acrophobia = fear of heights."
+  ],
+  [
+    "A diplomatic representative in another country",
+    [
+      "Ambassador",
+      "Governor",
+      "Mayor",
+      "Senator"
+    ],
+    0,
+    "Ambassador = दूत. Governor = head of a state; Mayor = head of a city; Senator = member of a senate."
+  ],
+  [
+    "Character and atmosphere of a place",
+    [
+      "Ambush",
+      "Ambience",
+      "Ambrosia",
+      "Ambition"
+    ],
+    1,
+    "Ambience = माहौल. Ambush = surprise attack; Ambrosia = food of the gods; Ambition = strong desire to succeed."
+  ],
+  [
+    "Not having one obvious meaning",
+    [
+      "Ambidextrous",
+      "Ambiguous",
+      "Anonymous",
+      "Ambivalent"
+    ],
+    1,
+    "Ambiguous = अस्पष्ट. Ambidextrous = using either hand equally; Anonymous = nameless; Ambivalent = having mixed feelings."
+  ],
+  [
+    "Having mixed feelings or contradictory ideas about something or someone",
+    [
+      "Ambitious",
+      "Ambiguous",
+      "Ambidextrous",
+      "Ambivalent"
+    ],
+    3,
+    "Ambivalent = उभयभावी. Ambitious = eager to succeed; Ambiguous = open to many meanings; Ambidextrous = using either hand equally."
+  ],
+  [
+    "A vehicle for carrying sick or injured people to hospital",
+    [
+      "Ambulance",
+      "Ambush",
+      "Stretcher",
+      "Hearse"
+    ],
+    0,
+    "Ambulance = रोगी वाहन. Ambush = surprise attack; Stretcher = litter for the injured; Hearse = vehicle carrying a coffin."
+  ],
+  [
+    "Willing to accept advice or authority; obedient",
+    [
+      "Amenable",
+      "Amiable",
+      "Amenity",
+      "Amicable"
+    ],
+    0,
+    "Amenable = वश्य. Amiable = friendly; Amenity = useful feature; Amicable = friendly between parties."
+  ],
+  [
+    "Impartial advisers to a court of law in a particular case",
+    [
+      "Sub judice",
+      "Habeas corpus",
+      "Amicus Curiae",
+      "Prima facie"
+    ],
+    2,
+    "Amicus Curiae = न्याय मित्र. Sub judice = under judicial consideration; Habeas corpus = writ to produce a person in court; Prima facie = at first sight."
+  ],
+  [
+    "Partial or total loss of memory",
+    [
+      "Anaesthesia",
+      "Amnesty",
+      "Amnesia",
+      "Aphasia"
+    ],
+    2,
+    "Amnesia = स्मृतिलोप. Anaesthesia = loss of sensation; Amnesty = official pardon; Aphasia = loss of speech."
+  ],
+  [
+    "An official pardon",
+    [
+      "Armistice",
+      "Amnesia",
+      "Annulment",
+      "Amnesty"
+    ],
+    3,
+    "Amnesty = आम माफ़ी. Armistice = agreement to stop fighting; Amnesia = loss of memory; Annulment = declaring something invalid."
+  ],
+  [
+    "A cold-blooded vertebrate animal that is born in water and breathes with gills when young",
+    [
+      "Crustacean",
+      "Reptile",
+      "Amphibian",
+      "Mollusc"
+    ],
+    2,
+    "Amphibian = उभयचर. Crustacean = hard-shelled animal; Reptile = scaly cold-blooded animal; Mollusc = soft-bodied animal."
+  ],
+  [
+    "A person who has had one or more limbs removed",
+    [
+      "Amputee",
+      "Convalescent",
+      "Paraplegic",
+      "Outpatient"
+    ],
+    0,
+    "Amputee = जिसका अंग काटा गया हो. Convalescent = recovering from illness; Paraplegic = paralysed in the legs; Outpatient = patient not kept overnight."
+  ],
+  [
+    "Comparing between one thing and another, typically for the purpose of explanation or clarification",
+    [
+      "Antonym",
+      "Analogy",
+      "Anagram",
+      "Anomaly"
+    ],
+    1,
+    "Analogy = सादृश्य. Antonym = word of opposite meaning; Anagram = word formed by rearranging letters; Anomaly = something unusual."
+  ],
+  [
+    "Detailed examination of something complex",
+    [
+      "Synthesis",
+      "Paralysis",
+      "Analysis",
+      "Analogy"
+    ],
+    2,
+    "Analysis = विश्लेषण. Synthesis = combining into a whole; Paralysis = loss of movement; Analogy = comparison for explanation."
+  ],
+  [
+    "A person who believes in or tries to bring about a state of lawlessness",
+    [
+      "Autocrat",
+      "Nihilist",
+      "Anarchist",
+      "Monarchist"
+    ],
+    2,
+    "Anarchist = अराजकतावादी. Autocrat = absolute ruler; Nihilist = believes in nothing; Monarchist = supports monarchy."
+  ],
+  [
+    "A robot with a human appearance",
+    [
+      "Android",
+      "Golem",
+      "Homunculus",
+      "Cyborg"
+    ],
+    0,
+    "Android = एंड्रॉयड. Golem = clay figure brought to life; Homunculus = tiny artificial human; Cyborg = part human, part machine."
+  ],
+  [
+    "One who loves men",
+    [
+      "Gynophile",
+      "Androphile",
+      "Anglophile",
+      "Misandrist"
+    ],
+    1,
+    "Androphile = पुरुष प्रेमी. Gynophile = lover of women; Anglophile = admirer of the British; Misandrist = hater of men."
+  ],
+  [
+    "A short interesting and amazing story about a real person or an event",
+    [
+      "Fable",
+      "Epigram",
+      "Anecdote",
+      "Antidote"
+    ],
+    2,
+    "Anecdote = उपाख्यान. Fable = story with a moral; Epigram = short witty saying; Antidote = cure for poison."
+  ],
+  [
+    "One who loves and admires the British",
+    [
+      "Francophile",
+      "Sinophile",
+      "Anglophile",
+      "Anglophobe"
+    ],
+    2,
+    "Anglophile = अंग्रेज़ों का प्रशंसक. Francophile = lover of France; Sinophile = lover of China; Anglophobe = hater of England."
+  ],
+  [
+    "A strong dislike",
+    [
+      "Unanimity",
+      "Animosity",
+      "Amity",
+      "Anonymity"
+    ],
+    1,
+    "Animosity = बैर. Unanimity = complete agreement; Amity = friendly relations; Anonymity = being unnamed."
+  ],
+  [
+    "Records of events year by year",
+    [
+      "Annuals",
+      "Almanac",
+      "Annals",
+      "Anecdotes"
+    ],
+    2,
+    "Annals = वर्षक्रमिक इतिहास. Annuals = plants lasting a year; Almanac = yearly calendar; Anecdotes = short stories."
+  ],
+  [
+    "To destroy completely",
+    [
+      "Annihilate",
+      "Annul",
+      "Annoy",
+      "Annex"
+    ],
+    0,
+    "Annihilate = संहार करना. Annul = declare void; Annoy = irritate; Annex = add territory."
+  ],
+  [
+    "The date on which an event happened in some previous year",
+    [
+      "Anthem",
+      "Annuity",
+      "Anniversary",
+      "Annex"
+    ],
+    2,
+    "Anniversary = सालगिरह. Anthem = song of loyalty; Annuity = fixed yearly payment; Annex = add territory."
+  ],
+  [
+    "Add notes to (a text or diagram) giving explanation or comment",
+    [
+      "Annul",
+      "Annotate",
+      "Denote",
+      "Annex"
+    ],
+    1,
+    "Annotate = टिप्पणी करना. Annul = cancel; Denote = indicate; Annex = attach."
+  ],
+  [
+    "Fixed sum of money paid to someone each year, typically for the rest of their life",
+    [
+      "Annuity",
+      "Annals",
+      "Annulment",
+      "Anniversary"
+    ],
+    0,
+    "Annuity = वार्षिकी. Annals = yearly records; Annulment = declaring a marriage invalid; Anniversary = yearly date."
+  ],
+  [
+    "Lack of the usual social or ethical standards in an individual or group",
+    [
+      "Anomie",
+      "Apathy",
+      "Anomaly",
+      "Anonymity"
+    ],
+    0,
+    "Anomie = मानदंडहीनता. Apathy = lack of interest; Anomaly = deviation from the norm; Anonymity = being unnamed."
+  ],
+  [
+    "An adversary",
+    [
+      "Mediator",
+      "Protagonist",
+      "Ally",
+      "Antagonist"
+    ],
+    3,
+    "Antagonist = प्रतिपक्षी. Mediator = go-between; Protagonist = main character; Ally = partner in a cause."
+  ],
+  [
+    "A collection of poems, stories, novels, etc",
+    [
+      "Anatomy",
+      "Anthology",
+      "Antiphon",
+      "Trilogy"
+    ],
+    1,
+    "Anthology = संकलन. Anatomy = study of body structure; Antiphon = short sung phrase; Trilogy = set of three works."
+  ],
+  [
+    "One who studies the evolution of mankind",
+    [
+      "Geologist",
+      "Anthropologist",
+      "Anthologist",
+      "Sociologist"
+    ],
+    1,
+    "Anthropologist = मानव विज्ञानी. Geologist = studies the earth; Anthologist = compiles anthologies; Sociologist = studies society."
+  ],
+  [
+    "The study of the evolution of mankind",
+    [
+      "Sociology",
+      "Geology",
+      "Anthropology",
+      "Anthology"
+    ],
+    2,
+    "Anthropology = मनुष्य जाति का विज्ञान. Sociology = study of society; Geology = study of the earth; Anthology = collection of writings."
+  ],
+  [
+    "Disappointing end to an exciting or impressive series of events",
+    [
+      "Climax",
+      "Antithesis",
+      "Anticlimax",
+      "Epilogue"
+    ],
+    2,
+    "Anticlimax = निराशाजनक अंत. Climax = peak of excitement; Antithesis = direct opposite; Epilogue = closing section."
+  ],
+  [
+    "A medicine to nullify the effect of poison",
+    [
+      "Anecdote",
+      "Antibody",
+      "Antidote",
+      "Anaesthetic"
+    ],
+    2,
+    "Antidote = विषहर औषध. Anecdote = short amusing story; Antibody = infection-fighting protein; Anaesthetic = causes loss of feeling."
+  ],
+  [
+    "Strong, deep dislike",
+    [
+      "Antipathy",
+      "Apathy",
+      "Antiquity",
+      "Sympathy"
+    ],
+    0,
+    "Antipathy = घृणा. Apathy = lack of interest; Antiquity = ancient times; Sympathy = feeling of pity."
+  ],
+  [
+    "One who studies antique things",
+    [
+      "Antiquated",
+      "Antiquarian",
+      "Archivist",
+      "Antique"
+    ],
+    1,
+    "Antiquarian = पुरावस्तु विशेषज्ञ. Antiquated = old-fashioned; Archivist = keeper of records; Antique = collectable old object."
+  ],
+  [
+    "A policy that segregates people on the basis of race",
+    [
+      "Apartheid",
+      "Absolutism",
+      "Fascism",
+      "Colonialism"
+    ],
+    0,
+    "Apartheid = रंगभेद. Absolutism = absolute rule; Fascism = authoritarian nationalist system; Colonialism = control over foreign territory."
+  ],
+  [
+    "Showing no feeling or no interest",
+    [
+      "Sympathetic",
+      "Apologetic",
+      "Pathetic",
+      "Apathetic"
+    ],
+    3,
+    "Apathetic = उदासीन. Sympathetic = feeling pity; Apologetic = expressing regret; Pathetic = arousing pity."
+  ],
+  [
+    "Feeling of not being interested in or enthusiastic",
+    [
+      "Apathy",
+      "Empathy",
+      "Sympathy",
+      "Antipathy"
+    ],
+    0,
+    "Apathy = उदासीनता. Empathy = sharing others' feelings; Sympathy = feeling of pity; Antipathy = strong dislike."
+  ],
+  [
+    "Loss of speech due to medical problem",
+    [
+      "Amnesia",
+      "Dyslexia",
+      "Aphasia",
+      "Paralysis"
+    ],
+    2,
+    "Aphasia = बोली बंद होना. Amnesia = loss of memory; Dyslexia = reading difficulty; Paralysis = loss of movement."
+  ],
+  [
+    "Events involving destruction or damage on a catastrophic scale",
+    [
+      "Apocrypha",
+      "Epiphany",
+      "Apocalypse",
+      "Apostasy"
+    ],
+    2,
+    "Apocalypse = कयामत. Apocrypha = books of doubtful authenticity; Epiphany = sudden realisation; Apostasy = abandoning one's faith."
+  ],
+  [
+    "Highest point in the development of something; a climax or culmination",
+    [
+      "Apogee",
+      "Aphelion",
+      "Perigee",
+      "Nadir"
+    ],
+    0,
+    "Apogee = पराकाष्ठा. Aphelion = farthest point from the sun; Perigee = nearest point to the earth; Nadir = lowest point."
+  ],
+  [
+    "The state of having rejected your religious beliefs or your political party",
+    [
+      "Blasphemy",
+      "Apostasy",
+      "Apotheosis",
+      "Heresy"
+    ],
+    1,
+    "Apostasy = स्वधर्मत्याग. Blasphemy = insulting the sacred; Apotheosis = elevation to divine status; Heresy = belief against orthodoxy."
+  ],
+  [
+    "A pioneer of a reform movement",
+    [
+      "Apostate",
+      "Epistle",
+      "Apostle",
+      "Apothecary"
+    ],
+    2,
+    "Apostle = प्रेरित. Apostate = one who abandons faith; Epistle = letter; Apothecary = pharmacist."
+  ],
+  [
+    "Causing shock or dismay",
+    [
+      "Appealing",
+      "Applauding",
+      "Appeasing",
+      "Appalling"
+    ],
+    3,
+    "Appalling = भय उत्पन्न करनेवाला. Appealing = attractive; Applauding = praising by clapping; Appeasing = pacifying."
+  ],
+  [
+    "The thing that is added or attached to something larger or more important",
+    [
+      "Apparatus",
+      "Appendicitis",
+      "Appendage",
+      "Appetiser"
+    ],
+    2,
+    "Appendage = उपांग. Apparatus = equipment; Appendicitis = inflammation of the appendix; Appetiser = starter before a meal."
+  ],
+  [
+    "Sections or tables of subsidiary matter at the end of a book or document",
+    [
+      "Preface",
+      "Foreword",
+      "Appendix",
+      "Appendicitis"
+    ],
+    2,
+    "Appendix = अनुबंध. Preface = introduction to a book; Foreword = introductory remarks; Appendicitis = inflammation of the appendix."
+  ],
+  [
+    "Be appropriate or applicable",
+    [
+      "Appertain",
+      "Appease",
+      "Apprehend",
+      "Appraise"
+    ],
+    0,
+    "Appertain = संबंध रखना. Appease = pacify; Apprehend = arrest; Appraise = assess the value of."
+  ],
+  [
+    "Estimation of the worth of things",
+    [
+      "Appeasement",
+      "Approval",
+      "Appraisal",
+      "Apprehension"
+    ],
+    2,
+    "Appraisal = मूल्यांकन. Appeasement = pacifying by concessions; Approval = consent; Apprehension = anxiety."
+  ],
+  [
+    "A person who works under an expert to learn a trade",
+    [
+      "Foreman",
+      "Journeyman",
+      "Apprentice",
+      "Mentor"
+    ],
+    2,
+    "Apprentice = शिक्षु. Foreman = leader of workers; Journeyman = qualified tradesman; Mentor = experienced adviser."
+  ],
+  [
+    "Animals and plants growing or living in or near water",
+    [
+      "Arboreal",
+      "Aerial",
+      "Terrestrial",
+      "Aquatic"
+    ],
+    3,
+    "Aquatic = जलीय. Arboreal = living in trees; Aerial = living in the air; Terrestrial = living on land."
+  ],
+  [
+    "Land used or suitable for growing crops",
+    [
+      "Arbitrary",
+      "Arid",
+      "Arboreal",
+      "Arable"
+    ],
+    3,
+    "Arable = कृषि योग्य. Arbitrary = based on whim; Arid = very dry; Arboreal = living in trees."
+  ],
+  [
+    "Based on random choices or personal whims, rather than any reason or system",
+    [
+      "Arable",
+      "Arboreal",
+      "Arduous",
+      "Arbitrary"
+    ],
+    3,
+    "Arbitrary = मनमाना. Arable = suitable for crops; Arboreal = living in trees; Arduous = difficult."
+  ],
+  [
+    "Living in trees",
+    [
+      "Terrestrial",
+      "Aquatic",
+      "Arboreal",
+      "Subterranean"
+    ],
+    2,
+    "Arboreal = वृक्ष-संबंधी. Terrestrial = living on land; Aquatic = living in water; Subterranean = underground."
+  ],
+  [
+    "Covered passages with arches along one or both sides",
+    [
+      "Arcane",
+      "Atrium",
+      "Arcade",
+      "Colonnade"
+    ],
+    2,
+    "Arcade = मेहराबदार गलियारा. Arcane = mysterious; Atrium = central open hall; Colonnade = row of columns."
+  ],
+  [
+    "The study of the ancient and recent human past through material remains",
+    [
+      "Geology",
+      "Epigraphy",
+      "Palaeontology",
+      "Archaeology"
+    ],
+    3,
+    "Archaeology = पुरातत्त्व. Geology = study of the earth; Epigraphy = study of inscriptions; Palaeontology = study of fossils."
+  ],
+  [
+    "Extensive groups of islands",
+    [
+      "Continent",
+      "Peninsula",
+      "Atoll",
+      "Archipelago"
+    ],
+    3,
+    "Archipelago = द्वीपसमूह. Continent = large landmass; Peninsula = land surrounded by water on three sides; Atoll = ring-shaped coral island."
+  ],
+  [
+    "Collection of historical documents or records providing information about a place, institution, or group of people",
+    [
+      "Archive",
+      "Museum",
+      "Library",
+      "Archway"
+    ],
+    0,
+    "Archive = पुरालेख. Museum = building displaying objects; Library = collection of books; Archway = arched passage."
+  ],
+  [
+    "A place or scene of activity, debate, or conflict",
+    [
+      "Arcade",
+      "Arena",
+      "Arsenal",
+      "Aroma"
+    ],
+    1,
+    "Arena = अखाड़ा. Arcade = covered passage with arches; Arsenal = collection of weapons; Aroma = pleasant smell."
+  ],
+  [
+    "Jargon or slang of a particular group or class",
+    [
+      "Ergot",
+      "Argon",
+      "Argot",
+      "Argosy"
+    ],
+    2,
+    "Argot = कठबोली. Ergot = fungal disease of rye; Argon = inert gas; Argosy = large merchant ship."
+  ],
+  [
+    "A form of government in which power is held by the nobility",
+    [
+      "Autocracy",
+      "Plutocracy",
+      "Theocracy",
+      "Aristocracy"
+    ],
+    3,
+    "Aristocracy = कुलीनतंत्र. Autocracy = rule by one person; Plutocracy = rule by the wealthy; Theocracy = rule by priests."
+  ],
+  [
+    "Fleet of warships",
+    [
+      "Armoury",
+      "Armada",
+      "Armistice",
+      "Armadillo"
+    ],
+    1,
+    "Armada = बेड़ा. Armoury = place storing weapons; Armistice = agreement to stop fighting; Armadillo = armoured mammal."
+  ],
+  [
+    "Impressive display or range of a particular type of thing",
+    [
+      "Arrogance",
+      "Array",
+      "Arraign",
+      "Arrears"
+    ],
+    1,
+    "Array = श्रेणी. Arrogance = excessive pride; Arraign = charge in court; Arrears = overdue debts."
+  ],
+  [
+    "Money that is owed and should have been paid earlier",
+    [
+      "Arrest",
+      "Arrears",
+      "Array",
+      "Arrogance"
+    ],
+    1,
+    "Arrears = बकाया राशि. Arrest = take into custody; Array = impressive display; Arrogance = excessive pride."
+  ],
+  [
+    "A collection of weapons and military equipment",
+    [
+      "Arsenic",
+      "Arsonist",
+      "Armada",
+      "Arsenal"
+    ],
+    3,
+    "Arsenal = शस्त्रागार. Arsenic = poisonous element; Arsonist = one who sets fires; Armada = fleet of warships."
+  ],
+  [
+    "A person who deliberately sets fire to a building",
+    [
+      "Arsonist",
+      "Looter",
+      "Burglar",
+      "Fireman"
+    ],
+    0,
+    "Arsonist = आगजनी करने वाला. Looter = steals during unrest; Burglar = breaks in to steal; Fireman = puts out fires."
+  ],
+  [
+    "Formations of clear and distinct sounds in speech",
+    [
+      "Aspiration",
+      "Alliteration",
+      "Arbitration",
+      "Articulation"
+    ],
+    3,
+    "Articulation = स्पष्ट उच्चारण. Aspiration = ambition; Alliteration = repeated initial sounds; Arbitration = settling a dispute."
+  ],
+  [
+    "One who leads an austere life",
+    [
+      "Aesthete",
+      "Epicure",
+      "Hedonist",
+      "Ascetic"
+    ],
+    3,
+    "Ascetic = तपस्वी. Aesthete = lover of beauty; Epicure = lover of fine food; Hedonist = pleasure seeker."
+  ],
+  [
+    "Regard something as being due to a cause",
+    [
+      "Ascribe",
+      "Prescribe",
+      "Describe",
+      "Proscribe"
+    ],
+    0,
+    "Ascribe = कारण बताना. Prescribe = advise a treatment; Describe = give an account of; Proscribe = forbid."
+  ],
+  [
+    "An attack on the reputation and integrity of someone or something",
+    [
+      "Aspersion",
+      "Aspiration",
+      "Asperity",
+      "Immersion"
+    ],
+    0,
+    "Aspersion = कलंक. Aspiration = ambition; Asperity = harshness; Immersion = dipping into liquid."
+  ],
+  [
+    "To agree to a request",
+    [
+      "Assent",
+      "Ascent",
+      "Assert",
+      "Dissent"
+    ],
+    0,
+    "Assent = सहमति. Ascent = upward movement; Assert = state firmly; Dissent = disagreement."
+  ],
+  [
+    "Study of celestial bodies",
+    [
+      "Gastronomy",
+      "Agronomy",
+      "Astrology",
+      "Astronomy"
+    ],
+    3,
+    "Astronomy = खगोल विज्ञान. Gastronomy = art of good eating; Agronomy = science of crop production; Astrology = predicting events from stars."
+  ],
+  [
+    "One who doesn't believe in the presence of god",
+    [
+      "Theist",
+      "Atheist",
+      "Agnostic",
+      "Pagan"
+    ],
+    1,
+    "Atheist = नास्तिक. Theist = believer in God; Agnostic = says God is unknowable; Pagan = follower of an old polytheistic religion."
+  ],
+  [
+    "An action of making amends for a wrong or injury",
+    [
+      "Appeasement",
+      "Atonement",
+      "Atrophy",
+      "Retribution"
+    ],
+    1,
+    "Atonement = प्रायश्चित. Appeasement = pacifying by concessions; Atrophy = wasting away; Retribution = deserved punishment."
+  ],
+  [
+    "Clothes, especially fine or formal ones",
+    [
+      "Attire",
+      "Attic",
+      "Attrition",
+      "Entire"
+    ],
+    0,
+    "Attire = पोशाक. Attic = room under the roof; Attrition = wearing down; Entire = whole."
+  ],
+  [
+    "That can be heard easily",
+    [
+      "Audible",
+      "Edible",
+      "Visible",
+      "Legible"
+    ],
+    0,
+    "Audible = सुनाई देने योग्य. Edible = fit to eat; Visible = able to be seen; Legible = easy to read."
+  ],
+  [
+    "Groups of people who have gathered to watch or listen to something (a play, concert, somebody speaking, etc.)",
+    [
+      "Audit",
+      "Audition",
+      "Audacity",
+      "Audience"
+    ],
+    3,
+    "Audience = श्रोता. Audit = official examination of accounts; Audition = trial performance; Audacity = boldness."
+  ],
+  [
+    "One who makes an official examination of accounts",
+    [
+      "Auditor",
+      "Auctioneer",
+      "Treasurer",
+      "Actuary"
+    ],
+    0,
+    "Auditor = लेखा परीक्षक. Auctioneer = sells goods at auction; Treasurer = keeper of funds; Actuary = calculates insurance risks."
+  ],
+  [
+    "Feelings or a particular quality that is very noticeable and seems to surround a person or place",
+    [
+      "Aura",
+      "Aural",
+      "Aroma",
+      "Aurora"
+    ],
+    0,
+    "Aura = आभा. Aural = relating to hearing; Aroma = pleasant smell; Aurora = lights in the sky."
+  ],
+  [
+    "Writing of one's own life story",
+    [
+      "Epitaph",
+      "Diary",
+      "Autobiography",
+      "Obituary"
+    ],
+    2,
+    "Autobiography = आत्मकथा. Epitaph = inscription on a tomb; Diary = daily record; Obituary = notice of a death."
+  ],
+  [
+    "A system of government by one person with absolute power",
+    [
+      "Autocracy",
+      "Autonomy",
+      "Aristocracy",
+      "Democracy"
+    ],
+    0,
+    "Autocracy = एकतंत्र. Autonomy = self-government; Aristocracy = rule by nobles; Democracy = rule by the people."
+  ],
+  [
+    "A ruler who has complete power",
+    [
+      "Bureaucrat",
+      "Democrat",
+      "Autocrat",
+      "Aristocrat"
+    ],
+    2,
+    "Autocrat = निरंकुश. Bureaucrat = official in a bureaucracy; Democrat = supporter of democracy; Aristocrat = noble-born person."
+  ],
+  [
+    "Self-fertilisation especially in plants",
+    [
+      "Parthenogenesis",
+      "Autogamy",
+      "Allogamy",
+      "Autonomy"
+    ],
+    1,
+    "Autogamy = स्व-निषेचन. Parthenogenesis = reproduction without fertilisation; Allogamy = cross-fertilisation; Autonomy = self-government."
+  ],
+  [
+    "A machine that functions by itself",
+    [
+      "Automatic",
+      "Mechanic",
+      "Automotive",
+      "Aeronautic"
+    ],
+    0,
+    "Automatic = स्वचालित. Mechanic = repairs machines; Automotive = relating to motor vehicles; Aeronautic = relating to flight."
+  ],
+  [
+    "Use of machines to do work that was previously done by people",
+    [
+      "Annotation",
+      "Autonomy",
+      "Automation",
+      "Animation"
+    ],
+    2,
+    "Automation = स्वचालन. Annotation = explanatory note; Autonomy = self-government; Animation = making moving pictures."
+  ],
+  [
+    "A self-moving vehicle",
+    [
+      "Palanquin",
+      "Automobile",
+      "Carriage",
+      "Rickshaw"
+    ],
+    1,
+    "Automobile = ऑटोमोबाइल. Palanquin = covered litter; Carriage = horse-drawn vehicle; Rickshaw = hand-pulled cart."
+  ],
+  [
+    "A self-governing country or region",
+    [
+      "Autocracy",
+      "Anatomy",
+      "Economy",
+      "Autonomy"
+    ],
+    3,
+    "Autonomy = स्वायत्तता. Autocracy = rule by one person; Anatomy = study of body structure; Economy = management of resources."
+  ],
+  [
+    "An official examination of dead body in hospital",
+    [
+      "Anatomy",
+      "Obituary",
+      "Autopsy",
+      "Biopsy"
+    ],
+    2,
+    "Autopsy = शव-परीक्षा. Anatomy = study of body structure; Obituary = notice of a death; Biopsy = examination of living tissue."
+  ],
+  [
+    "Giving help or support to the main group of workers",
+    [
+      "Axillary",
+      "Alluvial",
+      "Auxiliary",
+      "Auditory"
+    ],
+    2,
+    "Auxiliary = सहायक. Axillary = relating to the armpit; Alluvial = made of river deposits; Auditory = relating to hearing."
+  ],
+  [
+    "New and experimental ideas and methods in art, music, or literature",
+    [
+      "Classical",
+      "Archaic",
+      "Avant-garde",
+      "Conventional"
+    ],
+    2,
+    "Avant-garde = अग्रगामी. Classical = traditional high-quality; Archaic = very old-fashioned; Conventional = following accepted norms."
+  ],
+  [
+    "Insatiable desire for wealth",
+    [
+      "Austerity",
+      "Generosity",
+      "Avidity",
+      "Avarice"
+    ],
+    3,
+    "Avarice = लोभ. Austerity = severe simplicity; Generosity = willingness to give; Avidity = keen eagerness."
+  ],
+  [
+    "Keen interest or enthusiasm",
+    [
+      "Acidity",
+      "Avarice",
+      "Avidity",
+      "Aridity"
+    ],
+    2,
+    "Avidity = उत्कट इच्छा. Acidity = sourness; Avarice = greed for wealth; Aridity = dryness."
+  ],
+  [
+    "A statement or proposition on which an abstractly defined structure is based",
+    [
+      "Axis",
+      "Theorem",
+      "Axiom",
+      "Axle"
+    ],
+    2,
+    "Axiom = स्वयंसिद्ध. Axis = line about which something rotates; Theorem = statement proved from axioms; Axle = rod on which wheels turn."
+  ]
+]
