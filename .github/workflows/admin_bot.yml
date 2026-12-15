@@ -1,0 +1,129 @@
+name: Admin Quiz Bot
+
+# Lets the ADMINS of the group start a quiz from Telegram: an admin sends /startOpenRank and taps the
+# subject, the chapter, the number of questions (25 / 50 / 75 / 100) and the time per question
+# (10 / 15 / 20 s); then the quiz starts. See ADMIN_QUIZ.md.
+#
+# This job LISTENS to Telegram all the time (so a command is answered within a second or two). A job
+# can run for 6 hours at most, so it stops after about 5 hours 30 minutes (when no quiz is running) and
+# starts the next one; the 15-minute wake-up below is only a safety net.
+#
+# IMPORTANT
+#   * Telegram lets only ONE program per bot read its messages. Switch OFF the "Quiz Scheduler"
+#     (quiz.yml) and the "Quiz Marathon" (marathon.yml) workflows (Actions -> the workflow -> the three
+#     dots -> Disable workflow), or this bot reports a conflict.
+#   * It keeps one job busy all day. Public repositories have no minutes limit. On a PRIVATE repository
+#     this uses about 43,000 minutes a month; GitHub's free allowance is 2,000. Limit it with the
+#     repository variable ADMIN_BOT_HOURS (see below) or run `python admin_quiz.py` on your own computer.
+#
+# Settings: repository variables (Settings -> Secrets and variables -> Actions -> Variables). All optional.
+#   ADMIN_BOT_HOURS         India-time hours the bot listens, e.g. 06:00-23:00 (may cross midnight,
+#                           22:00-02:00). Empty = all day.
+#   ADMIN_TIMERS            the time choices in seconds. Default 10,15,20
+#   ADMIN_COUNTS            the choices for the number of questions. Default 25,50,75,100
+#   ADMIN_QUIZ_STRATEGY     random (default) or hardest
+#   ADMIN_BOT_PAUSED        true = do nothing and do not restart (also cancel the run in progress)
+on:
+  workflow_dispatch:
+    inputs:
+      test_chat:
+        description: "Listen in the test chat (secret TEST_CHAT_ID) instead of the group. Saves nothing."
+        required: false
+        default: false
+        type: boolean
+  schedule:
+    - cron: "5,20,35,50 * * * *"
+
+permissions:
+  contents: write
+  actions: write
+
+# One listener at a time (two would fight over Telegram's messages).
+concurrency:
+  group: admin-quiz-bot
+  cancel-in-progress: false
+
+jobs:
+  listen:
+    if: ${{ vars.ADMIN_BOT_PAUSED != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # Standard library only: outside the bot's hours this wake-up ends in a few seconds.
+      - name: Inside the bot's hours?
+        id: hours
+        env:
+          ADMIN_BOT_HOURS: ${{ vars.ADMIN_BOT_HOURS }}
+        run: python3 marathon_schedule.py --in-window
+
+      - name: Set up Python
+        if: ${{ steps.hours.outputs.inside == 'true' || inputs.test_chat }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        if: ${{ steps.hours.outputs.inside == 'true' || inputs.test_chat }}
+        run: pip install -r requirements.txt
+
+      - name: Listen for /startOpenRank
+        id: bot
+        if: ${{ steps.hours.outputs.inside == 'true' || inputs.test_chat }}
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          TEST_CHAT_ID: ${{ secrets.TEST_CHAT_ID }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+          OWNER_USERNAME: ${{ secrets.OWNER_USERNAME || vars.OWNER_USERNAME }}
+          GROUP_LINK: ${{ secrets.GROUP_LINK || vars.GROUP_LINK }}
+          DISABLE_COMMANDS: ${{ vars.DISABLE_COMMANDS }}
+          SCORES_SALT: ${{ secrets.SCORES_SALT }}
+          ADMIN_BOT_HOURS: ${{ vars.ADMIN_BOT_HOURS }}
+          ADMIN_TIMERS: ${{ vars.ADMIN_TIMERS }}
+          ADMIN_COUNTS: ${{ vars.ADMIN_COUNTS }}
+          ADMIN_QUIZ_STRATEGY: ${{ vars.ADMIN_QUIZ_STRATEGY }}
+          ADMIN_COMMIT_DATA: ${{ inputs.test_chat && 'test' || '1' }}
+          USE_TEST_CHAT: ${{ inputs.test_chat }}
+        run: |
+          if [ "$USE_TEST_CHAT" = "true" ]; then
+            python admin_quiz.py --test-chat --max-minutes 330 --hard-minutes 345
+          else
+            python admin_quiz.py --max-minutes 330 --hard-minutes 345
+          fi
+
+      # The bot also saves the scores to git after every quiz; this catches whatever is left.
+      - name: Save scores
+        if: ${{ always() && steps.bot.outcome != 'skipped' && !inputs.test_chat }}
+        run: |
+          for f in scores.json stats.json alerts.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Admin quiz bot: save scores"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      # Only after a clean stop (time is up, or the bot's hours ended). A failure (wrong token, another
+      # program reading the messages ...) does not restart itself in a loop; the 15-minute wake-up tries again.
+      - name: Inside the bot's hours still?
+        id: hours_after
+        if: ${{ steps.bot.outcome == 'success' && !inputs.test_chat }}
+        env:
+          ADMIN_BOT_HOURS: ${{ vars.ADMIN_BOT_HOURS }}
+        run: python3 marathon_schedule.py --in-window
+
+      - name: Start the next listener
+        if: ${{ steps.hours_after.outputs.inside == 'true' && vars.ADMIN_BOT_PAUSED != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run admin_bot.yml --ref main
