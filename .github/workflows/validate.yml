@@ -1,19 +1,10 @@
 name: Validate quiz files
 
-# Runs whenever quizzes, the schedule or the script change, and shows a red cross
-# if something is broken (for example a missing comma in schedule.json).
+# Runs on every pull request (so it can be made a required check, see CONTRIBUTING.md) and, after a push
+# to main, whenever quizzes or code change. It shows a red cross if something is broken: a missing comma in
+# schedule.json, a quiz file Telegram would refuse, an exam-source tag left in a question ...
 on:
   pull_request:
-    paths:
-      - "quizzes/**"
-      - "schedule.json"
-      - "quiz_bot.py"
-      - "responder.py"
-      - "marathon*.py"
-      - "admin_quiz.py"
-      - "quiz_subject_*.py"
-      - "requirements.txt"
-      - "tests/**"
   push:
     paths:
       - "quizzes/**"
@@ -22,6 +13,8 @@ on:
       - "responder.py"
       - "marathon*.py"
       - "admin_quiz.py"
+      - "check_quizzes.py"
+      - "migrate_question_ids.py"
       - "quiz_subject_*.py"
       - "tests/**"
       - "requirements.txt"
@@ -50,6 +43,9 @@ jobs:
 
       - name: Check schedule and quiz files
         run: python quiz_bot.py --dry-run
+
+      - name: Check the quiz files (exam tags, duplicate chapters, Telegram limits)
+        run: python check_quizzes.py
 
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
