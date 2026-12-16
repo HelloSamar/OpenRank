@@ -19,3 +19,8 @@ __pycache__/
 node_modules/
 .wrangler/
 dist/
+
+# Server settings with secrets
+deploy/openrank.env
+.admin_quiz_progress.json
+.last_admin_quiz.json

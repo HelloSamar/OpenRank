@@ -7,10 +7,22 @@ Instead of quizzes starting by themselves, **an admin of the group starts a quiz
 3. The bot lists the **chapters** of that subject (chapter number and name). The admin taps one.
 4. The bot asks **how many questions**: 25, 50, 75 or 100.
 5. The bot asks the **time per question**: 10 s, 15 s or 20 s.
-6. The quiz starts at once. Everything else works as before: quiz polls, results, the weekly and monthly
+6. The bot shows a **summary** ("50 questions · 15 s each · about 14 min. Start this quiz now?"). The admin taps **Start**.
+7. The quiz starts. Everything else works as before: quiz polls, results, the weekly and monthly
    leaderboards, streaks and question statistics.
 
-Back and Cancel buttons are on every step. Nothing is started until the time is tapped.
+Back and Cancel buttons are on every step. Nothing is started until **Start** is tapped.
+
+**Repeat last:** once a quiz has been started, the first screen of `/startOpenRank` has a button
+"Repeat last: ..." with the same chapter, number of questions and time (it still asks for the Start tap).
+
+**Stopping a quiz:** an admin sends `/stopOpenRank`. No further questions are posted; the question that is open
+stays open until its time is up, then the results of the questions asked so far are posted and counted.
+
+**If the bot stops in the middle of a quiz** (crash, restart, cancelled job): the bot saves its progress after every
+question. When it starts again it posts "The quiz bot was restarted during ..." with the results of the questions that
+were asked, and counts them, including answers people gave while the bot was down (those count as the slowest time).
+A quiz interrupted more than 12 hours ago, or one run in the test chat, is not counted.
 
 ## Naming the quiz files
 
@@ -51,6 +63,28 @@ admins work too. Only one quiz runs at a time: while one is running, `/startOpen
 running right now". A menu stops working after 10 minutes without a tap. `/start`, `/quizlists` and `/contact`
 now get an answer within seconds, and the weekly and monthly leaderboards are still posted when due.
 
+## Before the first real quiz: the preflight check
+
+```
+python admin_quiz.py --preflight               (on GitHub: Actions -> Admin Quiz Bot -> Run workflow -> tick "preflight")
+python admin_quiz.py --preflight --test-chat   (the same for the test chat)
+```
+
+It asks Telegram and looks at your settings, and prints a tick, a warning or a cross for: the token, the group, whether the
+bot is an admin there, a webhook or another program that would block the bot, the owner alert address, the quiz files
+(`check_quizzes.py`), the settings, `SCORES_SALT`, and the heartbeat. Fix every cross before going live.
+(If this same bot is already running and listening, the "another program is reading the messages" line is expected.)
+
+## Checking the quiz files
+
+`python check_quizzes.py` (also run by the **Validate quiz files** check on every pull request) fails on: questions Telegram
+would refuse or the bot would skip, exam-source tags left in a question, two files for one chapter, and unreadable files.
+It warns about chapters with fewer than 25 questions, file names that look like chapter files but are not, and answer
+options that look merged together. See CONTRIBUTING.md.
+
+Edited the wording of questions? Run `python migrate_question_ids.py` (preview) and `--apply`: it keeps each question's
+statistics and queue place instead of treating it as new.
+
 ## How it runs (important)
 
 Telegram only talks to a program that is running right then, and a button has to be answered within a
@@ -59,7 +93,8 @@ second or two. So this bot **listens all the time**. It is `admin_quiz.py`, and 
 * **on GitHub Actions** (`.github/workflows/admin_bot.yml`): a job that listens for about 5 h 30 min and
   then starts the next job. Scores are saved to the repository after every quiz; or
 * **on any computer or server**: `python admin_quiz.py` (needs `BOT_TOKEN` and `CHAT_ID`; set
-  `OWNER_CHAT_ID` too). This is the cheapest and most reliable way if you have a server.
+  `OWNER_CHAT_ID` too). This is the cheapest and most reliable way. **HOSTING.md** has the steps for a server
+  (systemd or Docker, backups, updates) and for the heartbeat that tells you when the bot has stopped.
 
 ### Cost on GitHub (read this)
 
@@ -71,16 +106,17 @@ bot does not run at all and `/startOpenRank` gets no answer.
 
 ## Setup
 
-1. **Switch off the old automatic quizzes.** Telegram lets only one program per bot read its messages, so
-   the bot reports a conflict if these keep running. In the Actions tab, open **Quiz Scheduler** and
-   **Quiz Marathon**, then the three dots, then **Disable workflow**.
+1. **The old automatic quizzes are switched off for you.** Telegram lets only one program per bot read its messages. The
+   **Admin Quiz Bot** workflow disables the **Quiz Scheduler** and the **Quiz Marathon** workflows each time it starts (set
+   `ADMIN_BOT_KEEP_OTHERS` to `true` to prevent that). To bring one back later, enable it in the Actions tab.
 2. Apply these files and push to `main`. Secrets are the same as before (`BOT_TOKEN`, `CHAT_ID`,
    `OWNER_CHAT_ID`, optionally `OWNER_USERNAME`, `GROUP_LINK`, `SCORES_SALT`, `TEST_CHAT_ID`). Keep
    `SCORES_SALT` unchanged or people start new leaderboard rows. The bot must be a member of the group and,
    as now, an **admin** of it: an admin bot sees every message in the group, which is what makes the command
    reach it. (A bot that is not an admin only sees commands written like `/startOpenRank@YourBotName`.)
-3. **Try it:** Actions, **Admin Quiz Bot**, **Run workflow**, tick **test_chat**. In your test chat send
-   `/startOpenRank`. Nothing is saved to the leaderboards in test mode.
+3. **Check, then try it:** Actions, **Admin Quiz Bot**, **Run workflow**, tick **preflight** (fix every cross). Then run it
+   again with **test_chat** ticked and, in your test chat, send `/startOpenRank` and run a short quiz. Nothing is saved to
+   the leaderboards in test mode. RELEASE_CHECKLIST.md lists what to try.
 4. **Go live:** Actions, **Admin Quiz Bot**, **Run workflow** (untick test_chat). It then keeps itself running;
    a 15-minute wake-up restarts it if it ever stops.
 
@@ -93,6 +129,8 @@ Settings are repository variables (Settings, Secrets and variables, Actions, Var
 | `ADMIN_TIMERS` | `10,15,20` | the time choices in seconds (5 to 600, up to 6 choices) |
 | `ADMIN_QUIZ_STRATEGY` | `random` | `random` or `hardest` (the questions fewest people got right) |
 | `ADMIN_BOT_PAUSED` | | `true` = do nothing and do not restart (also cancel the run in progress) |
+| `ADMIN_BOT_KEEP_OTHERS` | | `true` = do not switch off the Quiz Scheduler and the Quiz Marathon |
+| `HEARTBEAT_URL` (secret) | | ping address of a free watcher (healthchecks.io): you are told when the bot stops |
 
 ## Good to know
 

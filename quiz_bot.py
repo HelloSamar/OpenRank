@@ -168,6 +168,26 @@ MEDALS = {1: "\U0001F947", 2: "\U0001F948", 3: "\U0001F949"}
 
 # Graceful shutdown event
 shutdown_event = threading.Event()
+# Set to end the quiz that is running now (the bot itself keeps running): the questions already posted are
+# scored and the results are posted, exactly as after a normal ending. admin_quiz.py sets it for /stopOpenRank.
+QUIZ_ABORT = threading.Event()
+# Optional: called about every few seconds while a quiz waits (admin_quiz.py uses it as a heartbeat).
+TICK_HOOK: Optional[Callable[[], None]] = None
+
+
+def stop_requested() -> bool:
+    """True when the bot is shutting down or an admin asked to stop the running quiz."""
+    return shutdown_event.is_set() or QUIZ_ABORT.is_set()
+
+
+def wait_or_stop(seconds: float) -> None:
+    """Sleep for `seconds`, but wake up at once when a stop is requested."""
+    deadline = time.monotonic() + seconds
+    while not stop_requested():
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            return
+        shutdown_event.wait(min(remaining, 0.5))
 
 # Webhook configuration (opt-in)
 WEBHOOK_ENABLED = os.environ.get("WEBHOOK_ENABLED", "false").lower() in ("1", "true", "yes")
@@ -263,6 +283,7 @@ class QuizOutcome:
     board: List[Scorecard]
     stats: Dict[str, QuestionResult] = field(default_factory=dict)
     asked: List[Tuple[str, str]] = field(default_factory=list)
+    stopped: bool = False        # ended early because an admin asked to stop it
 
 # --------------------------------------------------------------------------- #
 # Helpers
@@ -877,13 +898,18 @@ class AnswerCollector:
     def wait(self, seconds: float) -> None:
         deadline = time.monotonic() + seconds
         while True:
-            if shutdown_event.is_set():
+            if TICK_HOOK is not None:
+                try:
+                    TICK_HOOK()
+                except Exception:
+                    logger.exception("The tick hook failed (quiz posting is not affected).")
+            if stop_requested():
                 return
             remaining = deadline - time.monotonic()
             if remaining <= 0:
                 return
             if not self.enabled:
-                shutdown_event.wait(remaining)
+                wait_or_stop(remaining)
                 return
             self._read_once(remaining)
 
@@ -1130,7 +1156,14 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
              stats: Optional[Dict[str, Any]] = None,
              now: Optional[datetime] = None,
              manual_intro: Optional[str] = None,
-             scores: Optional[Dict[str, Any]] = None) -> QuizOutcome:
+             scores: Optional[Dict[str, Any]] = None,
+             progress: Optional[Callable[[List[SentPoll], "AnswerCollector"], None]] = None) -> QuizOutcome:
+    """Post one quiz and its results.
+
+    `progress(sent_polls, collector)`, if given, is called after every poll and every wait, so a caller can
+    save what happened so far (admin_quiz.py does, to recover from a crash).
+    """
+    QUIZ_ABORT.clear()                      # a stop asked for before this quiz began does not count
     title = quiz_title(quiz_id)
     timer = quiz_timer(quiz_id, entry.timer if entry else None)
     valid, skipped = filter_valid(questions)
@@ -1185,12 +1218,22 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
             if not send_text(token, chat_id, text, session):
                 logger.warning("Could not post the intro message for %s.", quiz_id)
 
+        def report_progress() -> None:
+            if progress is not None:
+                try:
+                    progress(sent_polls, collector)
+                except Exception:
+                    logger.exception("Could not save the quiz progress (the quiz goes on).")
+
         results_posted = False
+        stopped = False
         try:
             for position, (question, options, correct_index, explanation) in enumerate(
                     valid, start=1):
-                if shutdown_event.is_set():
-                    logger.warning("Shutdown requested — stopping quiz early.")
+                if stop_requested():
+                    stopped = QUIZ_ABORT.is_set() and not shutdown_event.is_set()
+                    logger.warning("%s — stopping quiz early.",
+                                   "Stopped by an admin" if stopped else "Shutdown requested")
                     break
 
                 shown = f"Q{position}/{total}: {question}" if SHOW_QUESTION_NUMBERS else question
@@ -1228,10 +1271,21 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                 else:
                     failed += 1
                     logger.error("FAILED: poll %d/%d could not be posted.", position, total)
+                report_progress()
 
-                if position < total and not shutdown_event.is_set():
+                if position < total and not stop_requested():
                     logger.info("Waiting %d seconds before the next poll...", gap)
                     collector.wait(gap)
+                    report_progress()
+
+            if QUIZ_ABORT.is_set() and not shutdown_event.is_set():
+                # Stopped during the last wait or between polls: the polls already posted still get their results.
+                QUIZ_ABORT.clear()
+                stopped = stopped or sent + failed < total
+            if stopped:
+                QUIZ_ABORT.clear()
+                send_text(token, chat_id, f"\u23F9 The quiz was stopped by an admin after {sent} of {total} "
+                                          "questions. The last question is still open; results follow.", session)
 
             if POST_RESULTS and sent_polls and not shutdown_event.is_set():
                 wait_seconds = (timer or DELAY_BETWEEN_POLLS) + RESULT_GRACE_SECONDS
@@ -1268,7 +1322,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
 
     return QuizOutcome(sent=sent, failed=failed, skipped=skipped, board=board,
                        stats=question_stats,
-                       asked=[(poll.qid, poll.question) for poll in sent_polls])
+                       asked=[(poll.qid, poll.question) for poll in sent_polls], stopped=stopped)
 
 # --------------------------------------------------------------------------- #
 # Messages posted after the quizzes: tomorrow's schedule and the list of all quizzes

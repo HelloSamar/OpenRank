@@ -63,15 +63,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "00701f180fe7": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Name a common ingredient made from the starchy part of corn kernels used as a th",
-      "quiz": "Biology",
-      "skipped": 0,
-      "wrong": 1
-    },
     "007338d3b98f": {
       "asked": 2,
       "correct": 0,
@@ -127,13 +118,13 @@
       "wrong": 0
     },
     "00e7eb6a9bd4": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-28T06:30:00Z",
       "q": "Very dirty and unpleasant, immoral or dishonest",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 1
+      "wrong": 0
     },
     "010134c009ea": {
       "asked": 2,
@@ -268,15 +259,6 @@
       "q": "Helping you to remember something",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 0
-    },
-    "01e1afd7f67e": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "The _____ is an embryonic midline structure common to all members of the phylum ",
-      "quiz": "Biology",
-      "skipped": 1,
       "wrong": 0
     },
     "01e5ba09a856": {
@@ -1269,15 +1251,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "092291fa4c34": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Plants which are grown under shade are known as:",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
-    },
     "09233310577b": {
       "asked": 5,
       "correct": 0,
@@ -1378,9 +1351,9 @@
       "wrong": 0
     },
     "09b518e90ca2": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-12-06T06:30:00Z",
       "q": "Flowing out of something in a fast and forceful way",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
@@ -1441,12 +1414,12 @@
       "wrong": 0
     },
     "0a1c4d4eea7f": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-15T06:30:00Z",
       "q": "Rearing of silk worms",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "0a20144b65a7": {
@@ -1459,12 +1432,12 @@
       "wrong": 0
     },
     "0a2dff643231": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-12-02T06:30:00Z",
       "q": "Complete range of different opinions, people, etc",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "0a439cca1b84": {
@@ -1698,15 +1671,6 @@
       "last_asked": "2026-12-11T06:31:00Z",
       "q": "The cause of animosity or conflict.",
       "quiz": "Idioms_idm",
-      "skipped": 0,
-      "wrong": 0
-    },
-    "0bfeb9e60009": {
-      "asked": 1,
-      "correct": 2,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "In which year did E Gorter and F Grendel make a breakthrough by examining the su",
-      "quiz": "Biology",
       "skipped": 0,
       "wrong": 0
     },
@@ -2070,15 +2034,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "0ef37b53e13b": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "During which phase of the cell cycle does metabolic changes assemble the cytopla",
-      "quiz": "Biology",
-      "skipped": 0,
-      "wrong": 1
-    },
     "0efd128fa3d7": {
       "asked": 1,
       "correct": 0,
@@ -2104,15 +2059,6 @@
       "q": "A stoppered glass container into which wine or spirit is decanted",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 0
-    },
-    "0f1bd9794951": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which of the following articles guarantees the Right to Equality before the Law ",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
       "wrong": 0
     },
     "0f1da383a711": {
@@ -2485,12 +2431,12 @@
       "wrong": 0
     },
     "1156a4b9e8e8": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-12-02T06:30:00Z",
       "q": "A man who is controlled by his wife",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "11618a673d77": {
@@ -2818,12 +2764,12 @@
       "wrong": 0
     },
     "143826484620": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-29T06:30:00Z",
       "q": "One who sees the bright side of things",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 2,
+      "skipped": 1,
       "wrong": 0
     },
     "1449641df93f": {
@@ -3159,15 +3105,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "16166c73b2e4": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "As per Article ______ of the Constitution of India, English is the official lang",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 0,
-      "wrong": 0
-    },
     "161b15d16347": {
       "asked": 4,
       "correct": 0,
@@ -3223,13 +3160,13 @@
       "wrong": 0
     },
     "16982c028174": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-27T06:30:00Z",
       "q": "A song or music in praise of god",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 1
+      "wrong": 0
     },
     "169c23c1632d": {
       "asked": 1,
@@ -3268,12 +3205,12 @@
       "wrong": 0
     },
     "16ff2ce65b8f": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-03T06:30:00Z",
       "q": "Cry very loudly and noisily",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "17111ba21d3b": {
@@ -4186,12 +4123,12 @@
       "wrong": 0
     },
     "1e3d7e525689": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-03T06:30:00Z",
       "q": "A strong feeling of unhappiness because of something bad, hurtful, or morally wr",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "1e3df822da1d": {
@@ -4212,15 +4149,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "1e4e1b42e1fd": {
-      "asked": 1,
-      "correct": 2,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Muscles are of three types. Which of the following is NOT one of them ?",
-      "quiz": "Biology",
-      "skipped": 0,
-      "wrong": 0
-    },
     "1e5b413f5d18": {
       "asked": 1,
       "correct": 0,
@@ -4231,11 +4159,11 @@
       "wrong": 0
     },
     "1e642545b05c": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-11-25T06:30:00Z",
       "q": "Use of tricks especially to hide, avoid, or get something",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
       "wrong": 0
     },
@@ -5148,15 +5076,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "245af8ae94ad": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Sleeping sickness is a vector borne disease caused by the infection of which mic",
-      "quiz": "Biology",
-      "skipped": 0,
-      "wrong": 1
-    },
     "245d0603b4e1": {
       "asked": 5,
       "correct": 0,
@@ -5509,12 +5428,12 @@
       "wrong": 0
     },
     "269edf7586ea": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-14T06:30:00Z",
       "q": "To be more successful than someone",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "26bb05e30ad5": {
@@ -5696,15 +5615,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
       "wrong": 0
-    },
-    "27d3a03697fd": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "________is associated with the production and metabolism of fats and steroid hor",
-      "quiz": "Biology",
-      "skipped": 0,
-      "wrong": 1
     },
     "27e699f22ebd": {
       "asked": 1,
@@ -6148,11 +6058,11 @@
       "wrong": 0
     },
     "2becf60c2d97": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-11-29T06:30:00Z",
       "q": "A type of magic in which spirits, especially evil ones, are used to make things ",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -6454,21 +6364,21 @@
       "wrong": 0
     },
     "2e87769621b6": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-12-07T06:30:00Z",
       "q": "Defeating or tricking (someone) by being more intelligent or clever",
-      "quiz": "One‑Word Substitutions_15_O",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
     "2ea17fa496c4": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-28T06:30:00Z",
       "q": "Present everywhere",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "2ec79da7080a": {
@@ -6886,12 +6796,12 @@
       "wrong": 0
     },
     "31b7eece19fe": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-12-06T06:30:00Z",
       "q": "Long and complicated series of events",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "3212c26ff092": {
@@ -7246,12 +7156,12 @@
       "wrong": 0
     },
     "34557addca07": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-30T06:30:00Z",
       "q": "Two children born at the same birth",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "3456f8d28632": {
@@ -7462,13 +7372,13 @@
       "wrong": 0
     },
     "366d7d275469": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-21T06:30:00Z",
       "q": "Obsession for wine",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 1
+      "wrong": 0
     },
     "3680f69f7cc3": {
       "asked": 2,
@@ -7559,15 +7469,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
       "wrong": 0
-    },
-    "36d7f1c3e838": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "An excessive amount of cadmium in the human body causes :",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
     },
     "370b586fcaa0": {
       "asked": 2,
@@ -7903,12 +7804,12 @@
       "wrong": 0
     },
     "39b2cb3e9373": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-29T06:30:00Z",
       "q": "Study of snakes",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "39c596e65eda": {
@@ -8487,15 +8388,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "3ee0e8de5c7a": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which of the following Articles of the Constitution of India states that there w",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 0,
-      "wrong": 1
-    },
     "3ef09e4ea536": {
       "asked": 1,
       "correct": 0,
@@ -8920,12 +8812,12 @@
       "wrong": 0
     },
     "423b66ddb675": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-12-06T06:30:00Z",
       "q": "Written law of a legislative body",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "42417ab54bdc": {
@@ -9415,9 +9307,9 @@
       "wrong": 0
     },
     "46075bc84184": {
-      "asked": 2,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-07T06:30:00Z",
       "q": "One who believes that gaining pleasure is the most important thing in life",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
@@ -10432,12 +10324,12 @@
       "wrong": 0
     },
     "4d91b6e689e3": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-29T06:30:00Z",
       "q": "Being able to pay one's debt",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "4db9c87d772f": {
@@ -10585,12 +10477,12 @@
       "wrong": 0
     },
     "4e8cc84dc902": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-21T06:30:00Z",
       "q": "An area in a desert where there is water and plants",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "4e9b3a9893ed": {
@@ -10639,12 +10531,12 @@
       "wrong": 0
     },
     "4f2e4142e872": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-14T06:30:00Z",
       "q": "No longer used because something newer exists",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "4f2efdfb34b0": {
@@ -11005,15 +10897,6 @@
       "q": "Determine the nature of the disease",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 0
-    },
-    "51b679a1b6f3": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which Article provides that all minorities have the right to establish and admin",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
       "wrong": 0
     },
     "51bb5ea1a964": {
@@ -11386,13 +11269,13 @@
       "wrong": 0
     },
     "545f02eceb42": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-05T06:30:00Z",
       "q": "An act of going or travelling to a place along a way that is different from the ",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
-      "wrong": 1
+      "wrong": 0
     },
     "546d92c705d4": {
       "asked": 5,
@@ -11563,15 +11446,6 @@
       "q": "Having or showing prejudice",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 0
-    },
-    "55964e2ff1c9": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Constipation could be a sign that the person is suffering from a lack of________",
-      "quiz": "Biology",
-      "skipped": 1,
       "wrong": 0
     },
     "55a95b34d68d": {
@@ -12079,12 +11953,12 @@
       "wrong": 0
     },
     "5a0d2ff82954": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-27T06:30:00Z",
       "q": "Vivacious and lively; brilliantly exciting",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 2,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 1,
       "wrong": 0
     },
     "5a0d653282ba": {
@@ -12610,9 +12484,9 @@
       "wrong": 0
     },
     "5d44e86bfe98": {
-      "asked": 2,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-11-22T06:30:00Z",
       "q": "Defeating (someone or something) easily and thoroughly",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
@@ -12670,15 +12544,6 @@
       "q": "Which of the following was a small experimental machine based on Neumann’s store",
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
-      "wrong": 0
-    },
-    "5dd2b0e71508": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which Clause of Article 20 incorporates the doctrine of double jeopardy?",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
       "wrong": 0
     },
     "5ddc820092ee": {
@@ -12861,15 +12726,6 @@
       "skipped": 1,
       "wrong": 0
     },
-    "5f14b54e498c": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Select the INCORRECT statement with regards to vitamins.",
-      "quiz": "Biology",
-      "skipped": 0,
-      "wrong": 2
-    },
     "5f1634e46f95": {
       "asked": 1,
       "correct": 0,
@@ -13038,15 +12894,6 @@
       "last_asked": "2026-11-30T14:30:00Z",
       "q": "I must ___ you about the danger.",
       "quiz": "Homonyms_vcb",
-      "skipped": 0,
-      "wrong": 0
-    },
-    "605c2c8d6a52": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which is NOT correct about the powers of the Chief Minister?",
-      "quiz": "Polity_1_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -13275,15 +13122,6 @@
       "skipped": 1,
       "wrong": 0
     },
-    "618f98b64d75": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "How many Lok Sabha seats are there for the state of Meghalaya?",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 0,
-      "wrong": 1
-    },
     "6197fd13148e": {
       "asked": 1,
       "correct": 0,
@@ -13453,15 +13291,6 @@
       "q": "Use of force or threats to get someone to agree to something",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 0
-    },
-    "635944f121e2": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which of the following Amendment Acts of the Constitution of India abolished the",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
       "wrong": 0
     },
     "637739801594": {
@@ -13635,15 +13464,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "645c2b3f1a01": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which among the following constitutional amendments of the Indian Constitution d",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 0,
-      "wrong": 0
-    },
     "646f9516a07a": {
       "asked": 2,
       "correct": 0,
@@ -13699,9 +13519,9 @@
       "wrong": 0
     },
     "64d2e8f1848c": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-12-07T06:30:00Z",
       "q": "An act of ending the employment of a worker or group of workers",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
@@ -13735,12 +13555,12 @@
       "wrong": 0
     },
     "650491f6cfd1": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-26T06:30:00Z",
       "q": "Beginning to exist and evolve",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 2,
+      "skipped": 1,
       "wrong": 0
     },
     "653363dd29e4": {
@@ -14163,15 +13983,6 @@
       "last_asked": "2026-12-06T06:30:00Z",
       "q": "Quantities of work that should have been done already, but has not yet been done",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
-      "wrong": 0
-    },
-    "68641838c806": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "The concept of limited government is a major advancement to protect the _______ ",
-      "quiz": "Polity_1_All Chapters",
       "skipped": 1,
       "wrong": 0
     },
@@ -15535,12 +15346,12 @@
       "wrong": 0
     },
     "726202894893": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-30T06:30:00Z",
       "q": "One who helps a person in need",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "726c566b0349": {
@@ -15850,12 +15661,12 @@
       "wrong": 0
     },
     "748524324681": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-06T06:30:00Z",
       "q": "Suggesting that something unpleasant is likely to happen",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "7489dd8eb54d": {
@@ -15895,12 +15706,12 @@
       "wrong": 0
     },
     "74ade187090e": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-02T06:30:00Z",
       "q": "Annoyed or irritated and quick to take offence at petty things",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "74e44dfe06dc": {
@@ -16021,12 +15832,12 @@
       "wrong": 0
     },
     "76173410d102": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-16T06:30:00Z",
       "q": "A person who studies birds",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "761f803e7e87": {
@@ -16066,12 +15877,12 @@
       "wrong": 0
     },
     "765770713643": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-12-08T06:30:00Z",
       "q": "Motive or incitement to action",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "767ca7decea6": {
@@ -16084,11 +15895,11 @@
       "wrong": 0
     },
     "76983671e634": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-11-29T06:30:00Z",
       "q": "An edged, bladed weapon that is longer than a knife",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -16930,12 +16741,12 @@
       "wrong": 0
     },
     "7c016dc7c0f4": {
-      "asked": 2,
+      "asked": 1,
       "correct": 1,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-04T06:30:00Z",
       "q": "Eating both plants and animals",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "7c0c34c6ef04": {
@@ -17055,15 +16866,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "7c867d774218": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "When were the general elections to the Legislative Assembly of the National Capi",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
-      "wrong": 0
-    },
     "7c8b209974a4": {
       "asked": 1,
       "correct": 0,
@@ -17098,15 +16900,6 @@
       "q": "Regular, repeated patterns of sounds or movements",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 0
-    },
-    "7cb32d9a2d29": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which of the following is called 'the temple of the country's democracy'?",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
       "wrong": 0
     },
     "7cc3a31d0654": {
@@ -17308,13 +17101,13 @@
       "wrong": 0
     },
     "7e8f59bd6711": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-17T06:30:00Z",
       "q": "Saying or writing very harsh and critical things about (someone or something)",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 1
+      "wrong": 0
     },
     "7e9b3163f57a": {
       "asked": 2,
@@ -17531,15 +17324,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
-    },
-    "802fbc35a7b8": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "By which of the following methods do red algae reproduce?",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
     },
     "803bf49557b7": {
       "asked": 2,
@@ -17955,15 +17739,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "835895c41b88": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which Article of the Indian Constitution mentions about the salaries and allowan",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
-      "wrong": 0
-    },
     "8369cc5ff08a": {
       "asked": 4,
       "correct": 0,
@@ -18224,15 +17999,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
-    },
-    "8540ae79476d": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "How many arteries are there in an umbilical cord?",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
     },
     "854808c30702": {
       "asked": 2,
@@ -19351,12 +19117,12 @@
       "wrong": 0
     },
     "8d2e095781b5": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-26T06:30:00Z",
       "q": "Expressions of strong anger or disapproval by many people",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 2,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 1,
       "wrong": 0
     },
     "8d38f1e4eda1": {
@@ -19396,12 +19162,12 @@
       "wrong": 0
     },
     "8d6e3cd03f74": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-25T06:30:00Z",
       "q": "Level of respect that people have for a successful person, organisation, etc",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 2,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 1,
       "wrong": 0
     },
     "8d793da69ff2": {
@@ -19484,15 +19250,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
       "wrong": 0
-    },
-    "8ddf3569ab06": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Which component of the cell organelles principally performs the function of pack",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
     },
     "8de9cc0ca035": {
       "asked": 2,
@@ -19792,12 +19549,12 @@
       "wrong": 0
     },
     "901127d3b537": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-18T06:30:00Z",
       "q": "The way that a person thinks about things",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "9015d70e0458": {
@@ -19835,15 +19592,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
-    },
-    "905266cd1f5a": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which of the following Articles of the Indian Constitution mentions the fundamen",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 0,
-      "wrong": 1
     },
     "905e844c310a": {
       "asked": 4,
@@ -20232,15 +19980,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "92dfc3b00272": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Where are villi present in the human alimentary canal?",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
-    },
     "92e39e68c1df": {
       "asked": 5,
       "correct": 0,
@@ -20455,15 +20194,6 @@
       "q": "He is trying to lose ___.",
       "quiz": "Homonyms_vcb",
       "skipped": 0,
-      "wrong": 0
-    },
-    "944a541122bf": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "The Supreme Court of India comprises the Chief Justice and not more than ______ ",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
       "wrong": 0
     },
     "944a9fbbfe5a": {
@@ -20988,15 +20718,6 @@
       "skipped": 1,
       "wrong": 0
     },
-    "980225c15b51": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which of the following is NOT a feature of parliamentary government in India?",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
-      "wrong": 0
-    },
     "980d95e55bb8": {
       "asked": 1,
       "correct": 0,
@@ -21007,11 +20728,11 @@
       "wrong": 0
     },
     "9818719c5fbb": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-11-29T06:30:00Z",
       "q": "Forming an opinion about something without definitely knowing the truth",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -21592,13 +21313,13 @@
       "wrong": 0
     },
     "9c29e31b6d8c": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-30T06:30:00Z",
       "q": "Group of people working together in the same activity",
-      "quiz": "One‑Word Substitutions_15_O",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 1
+      "wrong": 0
     },
     "9c2a79ca4dd4": {
       "asked": 1,
@@ -22105,12 +21826,12 @@
       "wrong": 0
     },
     "9f48add3e3b7": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-30T06:30:00Z",
       "q": "Passing out of use",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "9f4caff26301": {
@@ -22159,12 +21880,12 @@
       "wrong": 0
     },
     "9f7d68301ca7": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-12-06T06:30:00Z",
       "q": "An amount of money that is spent",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "9f7e8b1fa5ae": {
@@ -22301,15 +22022,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
-    },
-    "a0a898c0847f": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "In which of the following plants do roots arise from parts of a plant other than",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
     },
     "a0b3ac123811": {
       "asked": 2,
@@ -22465,12 +22177,12 @@
       "wrong": 0
     },
     "a188bc844c64": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-12-07T06:30:00Z",
       "q": "A person regarded as arrogant and annoying",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "a19bb79d9fb3": {
@@ -22778,15 +22490,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
-    },
-    "a3c7b12d16d2": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Which of the following are situated in the nucleus of a cell?",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
     },
     "a3c88d31be3a": {
       "asked": 1,
@@ -23221,11 +22924,11 @@
       "wrong": 0
     },
     "a6fdb2671086": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-12-08T06:30:00Z",
       "q": "The killing of one's sister",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -23553,15 +23256,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "a9051c7cbac9": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Under which Schedule of the Indian Constitution is the form of oath or affirmati",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
-      "wrong": 0
-    },
     "a90bb5a3666a": {
       "asked": 1,
       "correct": 0,
@@ -23698,13 +23392,13 @@
       "wrong": 0
     },
     "aa1b7db3a544": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-12-07T06:30:00Z",
       "q": "An exact copy of handwriting or picture produced by a machine",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 1
+      "wrong": 0
     },
     "aa410da9401a": {
       "asked": 2,
@@ -23759,15 +23453,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
-    },
-    "aaa95a331c2f": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Which of the following diseases is NOT caused by a fla vivirus ?",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
     },
     "aaacd3cb8aa9": {
       "asked": 2,
@@ -24265,12 +23950,12 @@
       "wrong": 0
     },
     "ae5564686262": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-25T06:30:00Z",
       "q": "An amount of something that is produced by a person or thing",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 2,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 1,
       "wrong": 0
     },
     "ae5ab3bb2417": {
@@ -24634,12 +24319,12 @@
       "wrong": 0
     },
     "b08970310155": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-09T06:30:00Z",
       "q": "An act of treating a holy place or object in a way that does not show proper res",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "b09bfb5fb3d3": {
@@ -24832,12 +24517,12 @@
       "wrong": 0
     },
     "b1bf2c890b15": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-27T06:30:00Z",
       "q": "Laws or regulations made by a government",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 2,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 1,
       "wrong": 0
     },
     "b1c82a8baf67": {
@@ -25092,15 +24777,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "b3893c59b148": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Fundamental duties were not placed in Part III of the Indian Constitution becaus",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
-      "wrong": 0
-    },
     "b39043342696": {
       "asked": 4,
       "correct": 0,
@@ -25126,15 +24802,6 @@
       "q": "Someone who attacks cherished ideas or traditional institutions",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 0
-    },
-    "b3b83b2829c2": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Which of the following characteristics is NOT of Aves ?",
-      "quiz": "Biology",
-      "skipped": 1,
       "wrong": 0
     },
     "b3bb005a8ed0": {
@@ -25453,13 +25120,13 @@
       "wrong": 0
     },
     "b6703662745f": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-27T06:30:00Z",
       "q": "An opinion or conclusion formed on the basis of incomplete information",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 1
+      "wrong": 0
     },
     "b68e6fd0e956": {
       "asked": 1,
@@ -26488,12 +26155,12 @@
       "wrong": 0
     },
     "bed76b849309": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-12-06T06:30:00Z",
       "q": "A person or thing that brings bad luck",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 2,
+      "skipped": 1,
       "wrong": 0
     },
     "bee6595528b4": {
@@ -26641,11 +26308,11 @@
       "wrong": 0
     },
     "bfea266c97f7": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-11-29T06:30:00Z",
       "q": "Journalists who are not on the regular staff of a newspaper but who write storie",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -26829,15 +26496,6 @@
       "skipped": 1,
       "wrong": 0
     },
-    "c1b1dceece50": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Which of the following is considered unicellular green algae ?",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
-    },
     "c1b26103b389": {
       "asked": 2,
       "correct": 0,
@@ -26965,12 +26623,12 @@
       "wrong": 0
     },
     "c2ca4433ac7c": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-12-01T06:30:00Z",
       "q": "The arrangement or disposition of people or things in relation to each other acc",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "c2cdcd8a9811": {
@@ -27154,13 +26812,13 @@
       "wrong": 0
     },
     "c3cb881cd693": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-06T06:30:00Z",
       "q": "The state of being in short supply",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 1
+      "wrong": 0
     },
     "c3dcf18f99ec": {
       "asked": 2,
@@ -27208,12 +26866,12 @@
       "wrong": 0
     },
     "c43791e0361b": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-12-07T06:30:00Z",
       "q": "Rights or privileges",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "c442a2a2f8a1": {
@@ -27280,12 +26938,12 @@
       "wrong": 0
     },
     "c598ca91fa92": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-21T06:30:00Z",
       "q": "A period when something does not increase or advance any further",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "c5a6f243f55d": {
@@ -28081,12 +27739,12 @@
       "wrong": 0
     },
     "cc709bbbaf43": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-24T06:30:00Z",
       "q": "Very excited or upset",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 2,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 1,
       "wrong": 0
     },
     "cca3d51f2299": {
@@ -28225,12 +27883,12 @@
       "wrong": 0
     },
     "cdf869aaab1a": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-19T06:30:00Z",
       "q": "One who shows sustained enthusiastic action with unflagging vitality",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "ce156157a441": {
@@ -28252,12 +27910,12 @@
       "wrong": 0
     },
     "ce3655afeb28": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-18T06:30:00Z",
       "q": "An act of carefully watching someone or something especially in order to prevent",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "ce4e7aa238fd": {
@@ -28297,12 +27955,12 @@
       "wrong": 0
     },
     "ce8a78b20e07": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-09T06:30:00Z",
       "q": "A set of twenty",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "ce94c68b15f8": {
@@ -28468,12 +28126,12 @@
       "wrong": 0
     },
     "d03faf694e7f": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-29T06:30:00Z",
       "q": "A public institution for the care and protection of children without parents",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "d04e454b211f": {
@@ -28531,11 +28189,11 @@
       "wrong": 0
     },
     "d08a309f5e36": {
-      "asked": 3,
-      "correct": 1,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-12-02T06:30:00Z",
       "q": "One who talks in sleep",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
     },
@@ -28565,15 +28223,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
-    },
-    "d0ac8522f1e0": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which of the following statements is correct with respect to the political parti",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 0,
-      "wrong": 1
     },
     "d0dc51e96c72": {
       "asked": 5,
@@ -29052,15 +28701,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "d4d61f65b040": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Who was the first person to conduct a systematic study of chromosomes during div",
-      "quiz": "Biology",
-      "skipped": 0,
-      "wrong": 2
-    },
     "d4d8ae4ddae1": {
       "asked": 5,
       "correct": 0,
@@ -29322,15 +28962,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "d69386de5117": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "How many members (elected and nominated) were there in the Council of State unde",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 0,
-      "wrong": 1
-    },
     "d69abeb13eb4": {
       "asked": 1,
       "correct": 0,
@@ -29338,15 +28969,6 @@
       "q": "A person who compiles dictionaries",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 0
-    },
-    "d6a7dbe3af46": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Why are species of moss used as fuel?",
-      "quiz": "Biology",
-      "skipped": 1,
       "wrong": 0
     },
     "d6af7b29856a": {
@@ -29368,12 +28990,12 @@
       "wrong": 0
     },
     "d6e4f56a6eb1": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-24T06:30:00Z",
       "q": "A news article that reports the recent death of a person",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 1
     },
     "d6f81b4a2540": {
@@ -29719,12 +29341,12 @@
       "wrong": 0
     },
     "da16dc1d5c19": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-30T06:30:00Z",
       "q": "A proficient public speaker",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "da23943cac24": {
@@ -29853,15 +29475,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "db1db0f86247": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "What is the name of the inflammatory condition that causes cracks, crusting and ",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
-    },
     "db369662b987": {
       "asked": 1,
       "correct": 0,
@@ -29890,12 +29503,12 @@
       "wrong": 0
     },
     "db55b809e05c": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-12-02T06:30:00Z",
       "q": "An upright bar, post, or frame forming a support or barrier",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "db578223d3a8": {
@@ -30007,12 +29620,12 @@
       "wrong": 0
     },
     "dc493bed69c9": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-13T06:30:00Z",
       "q": "One who has fixed opinions and beliefs",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "dc576533c03f": {
@@ -30393,15 +30006,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "df69e1f3cdb1": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Which is a serious contagious bacterial infection that usually affects the mucou",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 0
-    },
     "df945c99fe09": {
       "asked": 2,
       "correct": 0,
@@ -30445,15 +30049,6 @@
       "q": "The medicine had an immediate ___ on the patient.",
       "quiz": "Homonyms_vcb",
       "skipped": 0,
-      "wrong": 0
-    },
-    "e034cecb39c3": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "India is a parliamentary democracy based on the Westminster model of _________ .",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
       "wrong": 0
     },
     "e0641e6f81df": {
@@ -30914,15 +30509,6 @@
       "quiz": "Idioms_idm",
       "skipped": 0,
       "wrong": 0
-    },
-    "e4b9d91e1c76": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:09:28Z",
-      "q": "Plants with green and tender stems are called .",
-      "quiz": "Biology",
-      "skipped": 1,
-      "wrong": 1
     },
     "e4e5cf9bd53d": {
       "asked": 2,
@@ -31393,12 +30979,12 @@
       "wrong": 0
     },
     "e7c6f8a6dcf7": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-23T06:30:00Z",
       "q": "The occurrence of events by chance in a happy or beneficial way",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "e7cb6a799b2c": {
@@ -31436,15 +31022,6 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
-    },
-    "e82a90d0e5cd": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which Article of the Indian Constitution empowers the Supreme Court to review it",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 0,
-      "wrong": 1
     },
     "e83c166e4bc5": {
       "asked": 2,
@@ -31573,21 +31150,21 @@
       "wrong": 0
     },
     "e8f59fece716": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-11-26T06:30:00Z",
       "q": "Willing to learn or be guided by another",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 2
+      "wrong": 1
     },
     "e90487e251c5": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-11-19T06:30:00Z",
       "q": "Not doing or involving much physical activity",
-      "quiz": "One‑Word Substitutions_19_S",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "e9099d7b8b4d": {
@@ -31771,13 +31348,13 @@
       "wrong": 0
     },
     "ea424ccfad73": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-16T02:51:04Z",
+      "last_asked": "2026-12-06T06:30:00Z",
       "q": "Secretly try to ruin or destroy a government, political system, etc",
-      "quiz": "One‑Word Substitutions_19_S",
+      "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
-      "wrong": 1
+      "wrong": 0
     },
     "ea56c565dc43": {
       "asked": 4,
@@ -31841,15 +31418,6 @@
       "quiz": "Idioms_idm",
       "skipped": 0,
       "wrong": 1
-    },
-    "ea8597d935db": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Certiorari comes under the:",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
-      "wrong": 0
     },
     "ea9aac01965d": {
       "asked": 1,
@@ -32554,12 +32122,12 @@
       "wrong": 0
     },
     "f072b18618b9": {
-      "asked": 2,
+      "asked": 1,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-13T06:30:00Z",
       "q": "Pertaining to sheep",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "f0c8b146b4a9": {
@@ -32644,12 +32212,12 @@
       "wrong": 0
     },
     "f16db0c726fb": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-12-08T06:30:00Z",
       "q": "An introductory statement",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "f19d13a722f5": {
@@ -33030,15 +32598,6 @@
       "skipped": 0,
       "wrong": 0
     },
-    "f4b948c4492a": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Article 323 of the Indian Constitution deals with __________ .",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
-      "wrong": 0
-    },
     "f4c8107314dd": {
       "asked": 2,
       "correct": 0,
@@ -33057,22 +32616,13 @@
       "skipped": 0,
       "wrong": 0
     },
-    "f4d54a9c27fe": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-15T20:44:45Z",
-      "q": "Which Article of the Constitution of India deals with the appointment of ad - ho",
-      "quiz": "Polity_1_All Chapters",
-      "skipped": 1,
-      "wrong": 0
-    },
     "f4d65fbf933d": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-28T06:30:00Z",
       "q": "A geometrical figure with eight sides",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 0
     },
     "f507ce17a930": {
@@ -33148,12 +32698,12 @@
       "wrong": 0
     },
     "f55c91733943": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T21:10:00Z",
+      "last_asked": "2026-11-26T06:30:00Z",
       "q": "Covered with decoration",
-      "quiz": "One‑Word Substitutions_15_O",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
       "wrong": 1
     },
     "f55e1bd5ced4": {
@@ -34174,12 +33724,12 @@
       "wrong": 0
     },
     "fd77342c9238": {
-      "asked": 3,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-15T20:19:49Z",
+      "last_asked": "2026-12-02T06:30:00Z",
       "q": "A phrase or form of words written in memory of a person who has died",
       "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "skipped": 0,
       "wrong": 0
     },
     "fd889cc14d58": {

@@ -25,6 +25,9 @@ Each question is a poll with a countdown; the next poll appears when the previou
 | `.github/workflows/validate.yml` | Checks your files whenever you edit them |
 | `.github/workflows/marathon.yml`, `marathon.py`, `marathon_schedule.py` | The marathon: plays quizzes in sessions that start at fixed IST times (`MARATHON_START_TIMES`). See `MARATHON.md` |
 | `.github/workflows/admin_bot.yml`, `admin_quiz.py` | Lets admins start a quiz from Telegram with `/startOpenRank` (subject, chapter, number of questions, time). See `ADMIN_QUIZ.md` |
+| `check_quizzes.py`, `migrate_question_ids.py` | Check quiz files before they go live; keep question history when wording is edited. See `CONTRIBUTING.md` |
+| `HOSTING.md`, `deploy/` | Run the admin bot on a server (systemd or Docker), backups, updates, heartbeat |
+| `CONTRIBUTING.md`, `RELEASE_CHECKLIST.md`, `.github/pull_request_template.md` | How to change quizzes and release safely |
 
 ## schedule.json
 
