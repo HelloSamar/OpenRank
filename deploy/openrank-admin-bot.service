@@ -1,0 +1,25 @@
+# systemd unit for a Linux server without Docker.
+#   sudo cp deploy/openrank-admin-bot.service /etc/systemd/system/
+#   sudo cp deploy/openrank.env.example /etc/openrank.env && sudo nano /etc/openrank.env && sudo chmod 600 /etc/openrank.env
+#   sudo systemctl daemon-reload && sudo systemctl enable --now openrank-admin-bot
+#   journalctl -u openrank-admin-bot -f
+# Change User and the two paths below to match your server.
+[Unit]
+Description=OpenRank admin quiz bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=openrank
+WorkingDirectory=/opt/openrank
+EnvironmentFile=/etc/openrank.env
+ExecStart=/usr/bin/python3 /opt/openrank/admin_quiz.py
+Restart=always
+RestartSec=5
+# SIGTERM lets a running quiz finish posting its results before the process ends.
+TimeoutStopSec=60
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target
