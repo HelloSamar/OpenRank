@@ -127,13 +127,13 @@
       "wrong": 0
     },
     "00e7eb6a9bd4": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-28T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Very dirty and unpleasant, immoral or dishonest",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 0,
-      "wrong": 0
+      "wrong": 1
     },
     "010134c009ea": {
       "asked": 2,
@@ -1441,12 +1441,12 @@
       "wrong": 0
     },
     "0a1c4d4eea7f": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-15T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Rearing of silk worms",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "0a20144b65a7": {
@@ -1459,12 +1459,12 @@
       "wrong": 0
     },
     "0a2dff643231": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-12-02T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Complete range of different opinions, people, etc",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "0a439cca1b84": {
@@ -3268,12 +3268,12 @@
       "wrong": 0
     },
     "16ff2ce65b8f": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-03T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Cry very loudly and noisily",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "17111ba21d3b": {
@@ -4231,11 +4231,11 @@
       "wrong": 0
     },
     "1e642545b05c": {
-      "asked": 2,
-      "correct": 0,
-      "last_asked": "2026-11-25T06:30:00Z",
+      "asked": 3,
+      "correct": 1,
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Use of tricks especially to hide, avoid, or get something",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 1,
       "wrong": 0
     },
@@ -6148,11 +6148,11 @@
       "wrong": 0
     },
     "2becf60c2d97": {
-      "asked": 2,
-      "correct": 0,
-      "last_asked": "2026-11-29T06:30:00Z",
+      "asked": 3,
+      "correct": 1,
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "A type of magic in which spirits, especially evil ones, are used to make things ",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 0,
       "wrong": 0
     },
@@ -6886,12 +6886,12 @@
       "wrong": 0
     },
     "31b7eece19fe": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-12-06T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Long and complicated series of events",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "3212c26ff092": {
@@ -8920,12 +8920,12 @@
       "wrong": 0
     },
     "423b66ddb675": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-12-06T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Written law of a legislative body",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "42417ab54bdc": {
@@ -10432,12 +10432,12 @@
       "wrong": 0
     },
     "4d91b6e689e3": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-29T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Being able to pay one's debt",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "4db9c87d772f": {
@@ -12079,12 +12079,12 @@
       "wrong": 0
     },
     "5a0d2ff82954": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-27T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Vivacious and lively; brilliantly exciting",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 2,
       "wrong": 0
     },
     "5a0d653282ba": {
@@ -15535,12 +15535,12 @@
       "wrong": 0
     },
     "726202894893": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-30T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "One who helps a person in need",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "726c566b0349": {
@@ -16084,11 +16084,11 @@
       "wrong": 0
     },
     "76983671e634": {
-      "asked": 2,
-      "correct": 0,
-      "last_asked": "2026-11-29T06:30:00Z",
+      "asked": 3,
+      "correct": 1,
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "An edged, bladed weapon that is longer than a knife",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 0,
       "wrong": 0
     },
@@ -19396,12 +19396,12 @@
       "wrong": 0
     },
     "8d6e3cd03f74": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-11-25T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Level of respect that people have for a successful person, organisation, etc",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 1,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 2,
       "wrong": 0
     },
     "8d793da69ff2": {
@@ -21007,11 +21007,11 @@
       "wrong": 0
     },
     "9818719c5fbb": {
-      "asked": 2,
-      "correct": 0,
-      "last_asked": "2026-11-29T06:30:00Z",
+      "asked": 3,
+      "correct": 1,
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Forming an opinion about something without definitely knowing the truth",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 0,
       "wrong": 0
     },
@@ -22465,12 +22465,12 @@
       "wrong": 0
     },
     "a188bc844c64": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-12-07T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "A person regarded as arrogant and annoying",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "a19bb79d9fb3": {
@@ -23221,11 +23221,11 @@
       "wrong": 0
     },
     "a6fdb2671086": {
-      "asked": 2,
-      "correct": 0,
-      "last_asked": "2026-12-08T06:30:00Z",
+      "asked": 3,
+      "correct": 1,
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "The killing of one's sister",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 0,
       "wrong": 0
     },
@@ -24634,12 +24634,12 @@
       "wrong": 0
     },
     "b08970310155": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-09T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "An act of treating a holy place or object in a way that does not show proper res",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "b09bfb5fb3d3": {
@@ -26641,11 +26641,11 @@
       "wrong": 0
     },
     "bfea266c97f7": {
-      "asked": 2,
-      "correct": 0,
-      "last_asked": "2026-11-29T06:30:00Z",
+      "asked": 3,
+      "correct": 1,
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Journalists who are not on the regular staff of a newspaper but who write storie",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 0,
       "wrong": 0
     },
@@ -27154,13 +27154,13 @@
       "wrong": 0
     },
     "c3cb881cd693": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-06T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "The state of being in short supply",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 0,
-      "wrong": 0
+      "wrong": 1
     },
     "c3dcf18f99ec": {
       "asked": 2,
@@ -28252,12 +28252,12 @@
       "wrong": 0
     },
     "ce3655afeb28": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-18T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "An act of carefully watching someone or something especially in order to prevent",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "ce4e7aa238fd": {
@@ -28297,12 +28297,12 @@
       "wrong": 0
     },
     "ce8a78b20e07": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-09T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "A set of twenty",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "ce94c68b15f8": {
@@ -28531,11 +28531,11 @@
       "wrong": 0
     },
     "d08a309f5e36": {
-      "asked": 2,
-      "correct": 0,
-      "last_asked": "2026-12-02T06:30:00Z",
+      "asked": 3,
+      "correct": 1,
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "One who talks in sleep",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 0,
       "wrong": 0
     },
@@ -31393,12 +31393,12 @@
       "wrong": 0
     },
     "e7c6f8a6dcf7": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-23T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "The occurrence of events by chance in a happy or beneficial way",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "e7cb6a799b2c": {
@@ -31582,12 +31582,12 @@
       "wrong": 2
     },
     "e90487e251c5": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-19T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Not doing or involving much physical activity",
-      "quiz": "One‑Word Substitutions_ows",
-      "skipped": 0,
+      "quiz": "One‑Word Substitutions_19_S",
+      "skipped": 1,
       "wrong": 0
     },
     "e9099d7b8b4d": {
@@ -31771,13 +31771,13 @@
       "wrong": 0
     },
     "ea424ccfad73": {
-      "asked": 2,
+      "asked": 3,
       "correct": 0,
-      "last_asked": "2026-12-06T06:30:00Z",
+      "last_asked": "2026-12-16T02:51:04Z",
       "q": "Secretly try to ruin or destroy a government, political system, etc",
-      "quiz": "One‑Word Substitutions_ows",
+      "quiz": "One‑Word Substitutions_19_S",
       "skipped": 0,
-      "wrong": 0
+      "wrong": 1
     },
     "ea56c565dc43": {
       "asked": 4,
