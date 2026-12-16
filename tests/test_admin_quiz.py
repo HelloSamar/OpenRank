@@ -164,7 +164,13 @@ class MenuFlowTests(unittest.TestCase):
         self.assertIn("Biology \u2013 Chapter 2: Genetics", edit["text"])
         self.assertIn("50 questions", edit["text"])
         self.assertEqual(names(edit["reply_markup"], "t"), ["10 s", "15 s", "20 s"])
-        request = menu.handle(press(f"aq:tok1:t:{BIO}:1:50:15"))
+        self.assertIsNone(menu.handle(press(f"aq:tok1:t:{BIO}:1:50:15")))               # step 5: the summary
+        summary = api.edits()[-1]
+        self.assertIn("50 questions \u00B7 15 s each \u00B7 about 14 min", summary["text"])
+        self.assertIn("Start this quiz now?", summary["text"])
+        self.assertEqual(names(summary["reply_markup"], "g"), ["\u25B6 Start"])
+        self.assertIsNotNone(menu.menu)                                                   # nothing has started yet
+        request = menu.handle(press(f"aq:tok1:g:{BIO}:1:50:15"))
         self.assertEqual((request.quiz_id, request.name, request.timer, request.questions, request.user_id),
                          ("Biology_2_Genetics", "Biology \u2013 Chapter 2: Genetics", 15, 50, ADMIN))
         self.assertIn("Starting Biology \u2013 Chapter 2: Genetics: 50 questions, 15 seconds", api.edits()[-1]["text"])
@@ -173,9 +179,9 @@ class MenuFlowTests(unittest.TestCase):
 
     def test_the_whole_walk_with_nothing_but_button_presses(self):
         menu, api, _ = self.open()
-        for data in (f"aq:tok1:u:{BIO}", f"aq:tok1:h:{BIO}:2", f"aq:tok1:n:{BIO}:2:100"):
+        for data in (f"aq:tok1:u:{BIO}", f"aq:tok1:h:{BIO}:2", f"aq:tok1:n:{BIO}:2:100", f"aq:tok1:t:{BIO}:2:100:20"):
             self.assertIsNone(menu.handle(press(data)))
-        request = menu.handle(press(f"aq:tok1:t:{BIO}:2:100:20"))
+        request = menu.handle(press(f"aq:tok1:g:{BIO}:2:100:20"))
         self.assertEqual((request.quiz_id, request.questions, request.timer), ("Biology_10_Ecology", 100, 20))
 
     def test_a_subject_with_one_chapter_skips_the_chapter_list(self):
@@ -186,7 +192,7 @@ class MenuFlowTests(unittest.TestCase):
         self.assertIn("Chemistry \u2013 Chapter 1: Atoms", edit["text"])
         self.assertEqual(names(edit["reply_markup"], "n"), ["25", "50", "75", "100"])
         menu.handle(press(f"aq:tok1:n:{CHEM}:0:25"))
-        request = menu.handle(press(f"aq:tok1:t:{CHEM}:0:25:10"))
+        request = menu.handle(press(f"aq:tok1:g:{CHEM}:0:25:10"))
         self.assertEqual((request.quiz_id, request.questions), ("Chemistry_1_Atoms", 25))
 
     def test_an_older_file_without_chapters_is_a_subject_of_its_own(self):
@@ -196,14 +202,14 @@ class MenuFlowTests(unittest.TestCase):
         self.assertIn("60 questions available", edit["text"])
         self.assertEqual(names(edit["reply_markup"], "n"), ["25", "50", "All 60"])
         menu.handle(press(f"aq:tok1:n:{POLITY}:0:60"))
-        self.assertEqual(menu.handle(press(f"aq:tok1:t:{POLITY}:0:60:15")).quiz_id, "Polity")
+        self.assertEqual(menu.handle(press(f"aq:tok1:g:{POLITY}:0:60:15")).quiz_id, "Polity")
 
     def test_a_tiny_chapter_offers_only_all(self):
         menu, api, _ = self.open()
         menu.handle(press(f"aq:tok1:u:{GK}"))
         self.assertEqual(names(api.edits()[-1]["reply_markup"], "n"), ["All 20"])
         menu.handle(press(f"aq:tok1:n:{GK}:0:20"))
-        request = menu.handle(press(f"aq:tok1:t:{GK}:0:20:10"))
+        request = menu.handle(press(f"aq:tok1:g:{GK}:0:20:10"))
         self.assertEqual(request.questions, 20)
 
     def test_a_number_the_chapter_cannot_fill_is_refused(self):
@@ -211,17 +217,19 @@ class MenuFlowTests(unittest.TestCase):
         menu.handle(press(f"aq:tok1:u:{BIO}"))
         self.assertIsNone(menu.handle(press(f"aq:tok1:n:{BIO}:1:100")))                 # Genetics has only 80
         self.assertIsNone(menu.handle(press(f"aq:tok1:t:{BIO}:1:100:15")))
+        self.assertIsNone(menu.handle(press(f"aq:tok1:g:{BIO}:1:100:15")))
         self.assertTrue(all("does not work" in a["text"] for a in api.answers() if a.get("text")))
         self.assertIsNotNone(menu.menu)                                                  # still open
 
     def test_the_time_must_be_one_of_the_choices(self):
         menu, api, _ = self.open()
         for bad in (f"aq:tok1:t:{BIO}:0:25:99", "aq:tok1:t:9:0:25:15", f"aq:tok1:t:{BIO}:9:25:15", "aq:tok1:t:x",
+                    f"aq:tok1:g:{BIO}:0:25:99", "aq:tok1:g:9:0:25:15", "aq:tok1:g:x",
                     "aq:tok1:u:9", f"aq:tok1:h:{BIO}:9", "aq:tok1:zzz", f"aq:tok1:n:{BIO}:0"):
             with self.subTest(bad=bad):
                 self.assertIsNone(menu.handle(press(bad)))
         self.assertIsNotNone(menu.menu)
-        self.assertEqual(sum(1 for a in api.answers() if a.get("text")), 8)
+        self.assertEqual(sum(1 for a in api.answers() if a.get("text")), 11)
 
     def test_back_buttons_and_cancel(self):
         menu, api, _ = self.open()
@@ -254,7 +262,7 @@ class MenuFlowTests(unittest.TestCase):
         self.assertEqual(names(api.edits()[-1]["reply_markup"], "n"), ["10", "20"])
         menu.handle(press(f"aq:tok1:n:{CHEM}:0:20"))
         self.assertEqual(names(api.edits()[-1]["reply_markup"], "t"), ["12 s", "30 s"])
-        self.assertEqual(menu.handle(press(f"aq:tok1:t:{CHEM}:0:20:30")).timer, 30)
+        self.assertEqual(menu.handle(press(f"aq:tok1:g:{CHEM}:0:20:30")).timer, 30)
 
     def test_a_newer_menu_replaces_the_old_one(self):
         tokens = iter(["old1", "new1"])
@@ -364,7 +372,7 @@ class WhoIsAllowedTests(unittest.TestCase):
     def test_a_second_admin_can_use_the_menu(self):
         menu, api, _ = make_menu()
         menu.handle(command())
-        self.assertEqual(menu.handle(press(f"aq:tok1:t:{CHEM}:0:25:15", user_id=ADMIN2)).user_id, ADMIN2)
+        self.assertEqual(menu.handle(press(f"aq:tok1:g:{CHEM}:0:25:15", user_id=ADMIN2)).user_id, ADMIN2)
 
     def test_membership_check_is_cached_for_a_minute(self):
         menu, api, clock = make_menu()
@@ -575,6 +583,7 @@ class ListenerTests(unittest.TestCase):
             [with_id(press(f"aq:tok1:u:{CHEM}"), 41)],                    # Chemistry has one chapter: no chapter step
             [with_id(press(f"aq:tok1:n:{CHEM}:0:50"), 42)],
             [with_id(press(f"aq:tok1:t:{CHEM}:0:50:15"), 43)],
+            [with_id(press(f"aq:tok1:g:{CHEM}:0:50:15"), 44)],
         ]
         started = []
         with mock.patch.object(listener, "start", side_effect=lambda r: (started.append(r),
@@ -583,10 +592,10 @@ class ListenerTests(unittest.TestCase):
         self.assertEqual(code, aq.EXIT_OK)
         self.assertEqual([(r.quiz_id, r.questions, r.timer) for r in started], [("Chemistry_1_Atoms", 50, 15)])
         self.assertEqual(listener.stop_reason, "time")
-        self.assertEqual(listener.offset, 44)
-        self.assertEqual(self.fetched_offsets[:4], [None, 41, 42, 43])
+        self.assertEqual(listener.offset, 45)
+        self.assertEqual(self.fetched_offsets[:5], [None, 41, 42, 43, 44])
         confirm = [p for m, p in self.api.calls if m == "getUpdates"][-1]
-        self.assertEqual((confirm["offset"], confirm["limit"]), (44, 1))
+        self.assertEqual((confirm["offset"], confirm["limit"]), (45, 1))
 
     def test_hook_and_callback_updates_are_active_only_while_listening(self):
         listener = self.listener(max_minutes=1)
@@ -680,8 +689,14 @@ class AdminFake(tc.FakeTelegram):
         if method in ("getChatMember", "editMessageText", "answerCallbackQuery"):
             self.calls.append((method, json))
         if method == "getChatMember":
-            status = "administrator" if json["user_id"] in self.admins else "member"
+            status = "administrator" if json["user_id"] in self.admins | {4242} else "member"
             return tq.FakeResponse({"ok": True, "result": {"status": status}})
+        if method == "getMe":
+            return tq.FakeResponse({"ok": True, "result": {"id": 4242, "username": "OpenRankBot"}})
+        if method == "getChat":
+            return tq.FakeResponse({"ok": True, "result": {"id": GROUP, "title": "OpenRank", "type": "supergroup"}})
+        if method == "getWebhookInfo":
+            return tq.FakeResponse({"ok": True, "result": {"url": ""}})
         if method == "editMessageText":
             self.edits.append(json)
             return tq.FakeResponse({"ok": True, "result": True})
@@ -706,8 +721,10 @@ class EndToEndTests(tc.CommandCase):
         api = lambda method, payload: qb.call_telegram(self.fake, "tok", method, payload)          # noqa: E731
         self.menu = aq.AdminMenu(api, GROUP, OWNER, wall=lambda: NOW, token_factory=lambda: "tok1")
         self.replier = responder.Responder(api, qb.quiz_list_text, OWNER)
+        ticks = iter(range(0, 10 ** 9))
         self.listener = aq.Listener("tok", str(GROUP), api, self.menu, self.replier, aq.real_fetch(self.fake, "tok"),
-                                    persist=True, strategy="random", poll_seconds=1, sleep=lambda s: None)
+                                    persist=True, strategy="random", poll_seconds=1, sleep=lambda s: None,
+                                    max_minutes=3, clock=lambda: float(next(ticks)))          # ends a stuck test
         original = self.listener.start
 
         def start_then_stop(request):
@@ -728,6 +745,7 @@ class EndToEndTests(tc.CommandCase):
         self.queue(press("aq:tok1:u:0"))                                      # subject Biology (one chapter)
         self.queue(press("aq:tok1:n:0:0:3"))                                  # "All 3" questions
         self.queue(press("aq:tok1:t:0:0:3:15"))                               # 15 seconds
+        self.queue(press("aq:tok1:g:0:0:3:15"))                               # Start
 
         def during_the_quiz(number):
             if number != 2:
@@ -752,6 +770,7 @@ class EndToEndTests(tc.CommandCase):
         edited = [e["text"] for e in self.fake.edits]
         self.assertTrue(any("How many questions" in t for t in edited))                  # step 3 was shown
         self.assertTrue(any("How much time" in t for t in edited))                       # step 4 was shown
+        self.assertTrue(any("Start this quiz now?" in t for t in edited))                # the summary was shown
         self.assertEqual(len(self.fake.polls), 3)
         self.assertTrue(all(poll["open_period"] == 15 for poll in self.fake.polls))
         self.assertLess(calls.index("editMessageText"), calls.index("sendPoll"))
