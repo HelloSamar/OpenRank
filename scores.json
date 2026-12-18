@@ -1,0 +1,119 @@
+{
+  "monthly_posted": [
+    "2026-10-31T14:30Z"
+  ],
+  "months": {
+    "2026-10-31T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 8,
+          "name": "samar",
+          "points": 3.0,
+          "quizzes": 9,
+          "seconds": 8003.4,
+          "skipped": 786,
+          "wrong": 26
+        }
+      }
+    },
+    "2026-11-30T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 31,
+          "name": "samar",
+          "points": 32.0,
+          "quizzes": 22,
+          "seconds": 31223.9,
+          "skipped": 2109,
+          "wrong": 60
+        }
+      }
+    }
+  },
+  "reminded": {
+    "Homonyms_vcb@2026-11-28T14:30Z": "2026-11-28T14:06:14Z",
+    "Homonyms_vcb@2026-11-30T14:30Z": "2026-11-30T14:05:21Z",
+    "Idioms_idm@2026-12-01T06:31Z": "2026-12-01T06:04:48Z",
+    "One‑Word Substitutions_ows@2026-12-01T06:30Z": "2026-12-01T06:04:48Z"
+  },
+  "streaks": {
+    "u23bf7a33a96f43dc": {
+      "best": 4,
+      "count": 2,
+      "last": "2026-12-13"
+    }
+  },
+  "weekly_posted": [
+    "2026-11-01T14:30Z",
+    "2026-11-22T14:30Z",
+    "2026-11-29T14:30Z",
+    "2026-12-06T14:30Z"
+  ],
+  "weeks": {
+    "2026-11-01T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 3,
+          "name": "samar",
+          "points": -4.0,
+          "quizzes": 7,
+          "seconds": 6060.4,
+          "skipped": 597,
+          "wrong": 20
+        }
+      }
+    },
+    "2026-11-22T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 5,
+          "name": "samar",
+          "points": 7.0,
+          "quizzes": 2,
+          "seconds": 1943.0,
+          "skipped": 189,
+          "wrong": 6
+        }
+      }
+    },
+    "2026-11-29T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 19,
+          "name": "samar",
+          "points": 20.0,
+          "quizzes": 8,
+          "seconds": 11010.9,
+          "skipped": 745,
+          "wrong": 36
+        }
+      }
+    },
+    "2026-12-06T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 11,
+          "name": "samar",
+          "points": 10.0,
+          "quizzes": 13,
+          "seconds": 18726.9,
+          "skipped": 1265,
+          "wrong": 24
+        }
+      }
+    },
+    "2026-12-13T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 1,
+          "name": "samar",
+          "points": 2.0,
+          "quizzes": 1,
+          "seconds": 1486.1,
+          "skipped": 99,
+          "wrong": 0
+        }
+      }
+    }
+  }
+}

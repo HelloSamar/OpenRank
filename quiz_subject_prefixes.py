@@ -1,0 +1,16 @@
+SUBJECT_BY_PREFIX = {
+    "ows": "One Word Substitution",
+    "idm": "Idioms",
+    "rsn": "Reasoning",
+    "mth": "Maths",
+    "cmp": "Computer Knowledge",
+    "bio": "Biology",
+    "chem": "Chemistry",
+    "ca": "Current Affairs",
+    "eco": "Economics",
+    "geo": "Geography",
+    "his": "History",
+    "phy": "Physics",
+    "pol": "Polity",
+    "gk": "Static GK",
+}
