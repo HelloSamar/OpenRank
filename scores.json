@@ -28,13 +28,13 @@
           "wrong": 60
         },
         "u42855314c4234a8f": {
-          "correct": 2,
+          "correct": 16,
           "name": ".....",
-          "points": 4.0,
-          "quizzes": 1,
-          "seconds": 43.6,
-          "skipped": 2,
-          "wrong": 0
+          "points": 31.0,
+          "quizzes": 2,
+          "seconds": 175.3,
+          "skipped": 3,
+          "wrong": 2
         }
       }
     }
@@ -128,13 +128,13 @@
           "wrong": 0
         },
         "u42855314c4234a8f": {
-          "correct": 2,
+          "correct": 16,
           "name": ".....",
-          "points": 4.0,
-          "quizzes": 1,
-          "seconds": 43.6,
-          "skipped": 2,
-          "wrong": 0
+          "points": 31.0,
+          "quizzes": 2,
+          "seconds": 175.3,
+          "skipped": 3,
+          "wrong": 2
         }
       }
     }

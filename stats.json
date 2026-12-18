@@ -685,11 +685,11 @@
       "wrong": 0
     },
     "052eb1253eae": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-11-24T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "We climbed over the ___ to enter the field.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -2949,6 +2949,15 @@
       "last_asked": "2026-11-29T06:30:00Z",
       "q": "An imaginary line drawn on the earth equidistant from the poles",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "152db5d71f83": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
+      "q": "The government issued an ___ on pollution.",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -5284,11 +5293,11 @@
       "wrong": 0
     },
     "259b09707c4f": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-11-08T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "The train passed ___ a tunnel.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -5986,11 +5995,11 @@
       "wrong": 0
     },
     "2b18a73d83bc": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-11-20T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "A ___ cannot sign a contract.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -7885,12 +7894,12 @@
       "wrong": 0
     },
     "3a10a99aa547": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-04T14:30:00Z",
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "Please ___ your hand if you know the answer.",
-      "quiz": "Homonyms_vcb",
-      "skipped": 0,
+      "quiz": "English Grammar/01_All Chapters",
+      "skipped": 1,
       "wrong": 0
     },
     "3a1f016647cb": {
@@ -8711,6 +8720,15 @@
       "quiz": "Homonyms_vcb",
       "skipped": 0,
       "wrong": 0
+    },
+    "411d0924dacc": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-18T19:12:10Z",
+      "q": "She will ___ her hand to say goodbye.",
+      "quiz": "English Grammar/01_All Chapters",
+      "skipped": 0,
+      "wrong": 1
     },
     "414a229480a1": {
       "asked": 2,
@@ -13536,6 +13554,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "64d8e236ee81": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
+      "q": "The editor was sued for ___.",
+      "quiz": "English Grammar/01_All Chapters",
+      "skipped": 0,
+      "wrong": 0
+    },
     "64dc15bcc0ff": {
       "asked": 4,
       "correct": 0,
@@ -16758,6 +16785,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "7c0896b9920c": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
+      "q": "Please ___ the bell twice.",
+      "quiz": "English Grammar/01_All Chapters",
+      "skipped": 0,
+      "wrong": 0
+    },
     "7c0c34c6ef04": {
       "asked": 1,
       "correct": 0,
@@ -17659,11 +17695,11 @@
       "wrong": 0
     },
     "829e65ca7459": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-11-20T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "A huge ___ blocked the road.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -26929,11 +26965,11 @@
       "wrong": 0
     },
     "c501fb874f34": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-10T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "He ate the ___ cake alone.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -27756,6 +27792,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "cc8e4449f661": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
+      "q": "Varanasi is a ___ city for Hindus.",
+      "quiz": "English Grammar/01_All Chapters",
+      "skipped": 0,
+      "wrong": 0
+    },
     "cca3d51f2299": {
       "asked": 2,
       "correct": 0,
@@ -27802,20 +27847,20 @@
       "wrong": 0
     },
     "cd29b48cac15": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-11-18T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "The children walked ___ foot on the sand.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
     "cd34d852fa0e": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-11-22T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "Smoke escaped through the ___ of the furnace.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -27847,11 +27892,11 @@
       "wrong": 0
     },
     "cdc9bac306f9": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-11-18T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "The ___ of an egg is yellow.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -29323,11 +29368,11 @@
       "wrong": 0
     },
     "d9d7751d0318": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-12-08T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "We ___ more time to complete the work.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -29674,11 +29719,11 @@
       "wrong": 0
     },
     "dc5b4587ec8d": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-11-22T14:30:00Z",
+      "asked": 2,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "I go for a walk every ___.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -33157,13 +33202,13 @@
       "wrong": 0
     },
     "f8b739b5c08f": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-12-08T14:30:00Z",
+      "last_asked": "2026-12-18T19:12:10Z",
       "q": "A bird sat on the ___ of the tree.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
-      "wrong": 0
+      "wrong": 1
     },
     "f8bfce62aff4": {
       "asked": 5,
