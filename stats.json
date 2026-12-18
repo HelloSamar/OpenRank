@@ -8641,11 +8641,11 @@
       "wrong": 0
     },
     "4082f4a79219": {
-      "asked": 1,
-      "correct": 0,
-      "last_asked": "2026-11-12T14:30:00Z",
+      "asked": 2,
+      "correct": 2,
+      "last_asked": "2026-12-18T19:06:52Z",
       "q": "There are ___ students in the room.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
       "wrong": 0
     },
@@ -12832,6 +12832,15 @@
       "q": "A controversial topic or situation that is difficult to handle.",
       "quiz": "Idioms_idm",
       "skipped": 0,
+      "wrong": 0
+    },
+    "5fd24d934f83": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-18T19:06:52Z",
+      "q": "The bike's ___ was punctured.",
+      "quiz": "English Grammar/01_All Chapters",
+      "skipped": 1,
       "wrong": 0
     },
     "5fd5559437ae": {
@@ -29061,6 +29070,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "d7633f4f55de": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-18T19:06:52Z",
+      "q": "The cat licked its ___.",
+      "quiz": "English Grammar/01_All Chapters",
+      "skipped": 2,
+      "wrong": 0
+    },
     "d76950cb8951": {
       "asked": 2,
       "correct": 0,
@@ -32077,12 +32095,12 @@
       "wrong": 0
     },
     "f032261c394c": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-14T14:30:00Z",
+      "last_asked": "2026-12-18T19:06:52Z",
       "q": "The government decided to ___ the illegal buildings.",
-      "quiz": "Homonyms_vcb",
-      "skipped": 0,
+      "quiz": "English Grammar/01_All Chapters",
+      "skipped": 2,
       "wrong": 0
     },
     "f03b6da18f62": {
