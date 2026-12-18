@@ -1,1 +1,47 @@
+name: Validate quiz files
 
+# Runs on every pull request (so it can be made a required check, see CONTRIBUTING.md) and, after a push
+# to main, whenever quizzes or code change. It shows a red cross if something is broken: a quiz file Telegram
+# would refuse, an exam-source tag left in a question, two files for one chapter, a failing test ...
+on:
+  pull_request:
+  push:
+    paths:
+      - "quizzes/**"
+      - "quiz_bot.py"
+      - "responder.py"
+      - "admin_quiz.py"
+      - "bot_hours.py"
+      - "check_quizzes.py"
+      - "migrate_question_ids.py"
+      - "quiz_subject_*.py"
+      - "tests/**"
+      - "requirements.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check the quiz files (folders, chapter numbers, exam tags, Telegram limits)
+        run: python check_quizzes.py
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
