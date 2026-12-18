@@ -1,0 +1,904 @@
+[
+  [
+    "A short story with a moral lesson",
+    [
+      "Anecdote",
+      "Legend",
+      "Epic",
+      "Fable"
+    ],
+    3,
+    "Fable = कल्पित कहानी. Anecdote = short amusing story; Legend = traditional story of heroes; Epic = long heroic poem."
+  ],
+  [
+    "Farmland ploughed and harrowed but left for a fallow period without being sown in order to restore its fertility",
+    [
+      "Verdant",
+      "Fallow",
+      "Fertile",
+      "Arid"
+    ],
+    1,
+    "Fallow = परती. Verdant = green with vegetation; Fertile = productive; Arid = very dry."
+  ],
+  [
+    "A lack of food over a long period of time in a region",
+    [
+      "Glut",
+      "Famine",
+      "Epidemic",
+      "Drought"
+    ],
+    1,
+    "Famine = अकाल. Glut = excess supply; Epidemic = widespread disease; Drought = long period without rain."
+  ],
+  [
+    "One who is filled with excessive enthusiasm in religious matters",
+    [
+      "Sceptic",
+      "Ascetic",
+      "Pagan",
+      "Fanatic"
+    ],
+    3,
+    "Fanatic = कट्टर. Sceptic = doubter; Ascetic = practises strict self-denial; Pagan = follower of an old polytheistic religion."
+  ],
+  [
+    "The animals living in an area or in a particular period of time",
+    [
+      "Habitat",
+      "Fawn",
+      "Fauna",
+      "Flora"
+    ],
+    2,
+    "Fauna = पशुवर्ग. Habitat = natural home of a species; Fawn = young deer; Flora = plant life."
+  ],
+  [
+    "Well chosen or suited to the circumstances",
+    [
+      "Felicitous",
+      "Ferocious",
+      "Fallacious",
+      "Facetious"
+    ],
+    0,
+    "Felicitous = उपयुक्त. Ferocious = savage; Fallacious = based on a mistake; Facetious = treating serious matters humorously."
+  ],
+  [
+    "Relating to or involved in a crime",
+    [
+      "Fictitious",
+      "Felonious",
+      "Ferocious",
+      "Felicitous"
+    ],
+    1,
+    "Felonious = आपराधिक. Fictitious = imagined; Ferocious = savage; Felicitous = well suited."
+  ],
+  [
+    "Relating to a festival",
+    [
+      "Festal",
+      "Foetal",
+      "Fiscal",
+      "Fatal"
+    ],
+    0,
+    "Festal = उत्सव-संबंधी. Foetal = relating to a foetus; Fiscal = relating to government revenue; Fatal = causing death."
+  ],
+  [
+    "Qualities of being faithful to one's husband, wife, or sexual partner",
+    [
+      "Fertility",
+      "Fidelity",
+      "Felicity",
+      "Frugality"
+    ],
+    1,
+    "Fidelity = निष्ठा. Fertility = ability to reproduce; Felicity = great happiness; Frugality = thrift."
+  ],
+  [
+    "A festival or festive celebration",
+    [
+      "Fiesta",
+      "Fiasco",
+      "Fiend",
+      "Fiat"
+    ],
+    0,
+    "Fiesta = पर्व. Fiasco = total failure; Fiend = wicked person; Fiat = official order."
+  ],
+  [
+    "A strong interest in something or someone",
+    [
+      "Fixture",
+      "Fission",
+      "Fixation",
+      "Flirtation"
+    ],
+    2,
+    "Fixation = जुनून. Fixture = thing fixed in place; Fission = splitting; Flirtation = playful romantic behaviour."
+  ],
+  [
+    "Having a very noticeable quality that attracts a lot of attention",
+    [
+      "Flagrant",
+      "Buoyant",
+      "Flamboyant",
+      "Flammable"
+    ],
+    2,
+    "Flamboyant = चमकीला. Flagrant = glaringly obvious; Buoyant = able to float; Flammable = easily set on fire."
+  ],
+  [
+    "Which can easily be bent without breaking",
+    [
+      "Brittle",
+      "Flexible",
+      "Taut",
+      "Flaccid"
+    ],
+    1,
+    "Flexible = लचीला. Brittle = breaks easily; Taut = pulled tight; Flaccid = limp."
+  ],
+  [
+    "A quick and sudden movement",
+    [
+      "Flinch",
+      "Fling",
+      "Flicker",
+      "Flick"
+    ],
+    3,
+    "Flick = झटका. Flinch = draw back in fear; Fling = throw forcefully; Flicker = shine unsteadily."
+  ],
+  [
+    "To struggle helplessly",
+    [
+      "Flaunt",
+      "Founder",
+      "Flounder",
+      "Flourish"
+    ],
+    2,
+    "Flounder = जूझना. Flaunt = display boastfully; Founder = collapse or sink; Flourish = thrive."
+  ],
+  [
+    "An accidental good fortune",
+    [
+      "Flake",
+      "Fluster",
+      "Flunk",
+      "Fluke"
+    ],
+    3,
+    "Fluke = संयोग से मिली सफलता. Flake = small flat piece; Fluster = confuse; Flunk = fail."
+  ],
+  [
+    "Chief of a group of workmen",
+    [
+      "Foreman",
+      "Forester",
+      "Forerunner",
+      "Foreword"
+    ],
+    0,
+    "Foreman = मज़दूरों का सरदार. Forester = manages forests; Forerunner = one who goes before; Foreword = introduction to a book."
+  ],
+  [
+    "Move ahead or forward steadily and gradually",
+    [
+      "Forgo",
+      "Forage",
+      "Forge",
+      "Falter"
+    ],
+    2,
+    "Forge = आगे बढ़ना. Forgo = do without; Forage = search for food; Falter = waver."
+  ],
+  [
+    "A period of two weeks",
+    [
+      "Fortnight",
+      "Semester",
+      "Quarter",
+      "Decade"
+    ],
+    0,
+    "Fortnight = पखवाड़ा. Semester = half of an academic year; Quarter = three months; Decade = ten years."
+  ],
+  [
+    "The hard remains of a prehistoric animal or plant found inside rock",
+    [
+      "Mineral",
+      "Ore",
+      "Fossil",
+      "Stalagmite"
+    ],
+    2,
+    "Fossil = जीवाश्म. Mineral = natural inorganic substance; Ore = rock containing metal; Stalagmite = rock growing up from a cave floor."
+  ],
+  [
+    "An abandoned child of unknown parents found by others",
+    [
+      "Changeling",
+      "Foundling",
+      "Heir",
+      "Ward"
+    ],
+    1,
+    "Foundling = त्यक्त शिशु. Changeling = child swapped by fairies; Heir = person inheriting; Ward = minor under a guardian."
+  ],
+  [
+    "An entrance hall in a building used by the public, especially a hotel or theatre",
+    [
+      "Foyer",
+      "Mezzanine",
+      "Balcony",
+      "Basement"
+    ],
+    0,
+    "Foyer = प्रवेश कक्ष. Mezzanine = floor between two main floors; Balcony = raised platform outside; Basement = floor below ground."
+  ],
+  [
+    "Something which can be easily broken",
+    [
+      "Flexible",
+      "Fragrant",
+      "Sturdy",
+      "Fragile"
+    ],
+    3,
+    "Fragile = नाज़ुक. Flexible = easily bent; Fragrant = sweet-smelling; Sturdy = strongly built."
+  ],
+  [
+    "An act of deceiving somebody in order to make money",
+    [
+      "Fracas",
+      "Fraud",
+      "Fracture",
+      "Larceny"
+    ],
+    1,
+    "Fraud = धोखा. Fracas = noisy fight; Fracture = a break; Larceny = theft."
+  ],
+  [
+    "The soft hair covering the body of some animals",
+    [
+      "Fur",
+      "Scales",
+      "Plumage",
+      "Bristle"
+    ],
+    0,
+    "Fur = समूर. Scales = small plates on reptiles; Plumage = bird's feathers; Bristle = short stiff hair."
+  ],
+  [
+    "Parts or elements of something",
+    [
+      "Facet",
+      "Facile",
+      "Facade",
+      "Faction"
+    ],
+    0,
+    "Facet = पहलू. Facile = easy; Facade = front of a building; Faction = group within a larger group."
+  ],
+  [
+    "Performing adroitly and without effort",
+    [
+      "Docile",
+      "Futile",
+      "Fragile",
+      "Facile"
+    ],
+    3,
+    "Facile = सुगम. Docile = easily taught; Futile = useless; Fragile = easily broken."
+  ],
+  [
+    "An exact copy of handwriting or picture produced by a machine",
+    [
+      "Facet",
+      "Simile",
+      "Fake",
+      "Facsimile"
+    ],
+    3,
+    "Facsimile = प्रतिकृति. Facet = side of something; Simile = figure of speech; Fake = not genuine."
+  ],
+  [
+    "Groups within a larger group that have different ideas and opinions than the rest of the group",
+    [
+      "Friction",
+      "Fraction",
+      "Fiction",
+      "Faction"
+    ],
+    3,
+    "Faction = गुट. Friction = rubbing; Fraction = part of a whole; Fiction = imaginary writing."
+  ],
+  [
+    "A thing that is not genuine",
+    [
+      "Fate",
+      "Fake",
+      "Flake",
+      "Fable"
+    ],
+    1,
+    "Fake = नकली. Fate = destiny; Flake = small flat piece; Fable = story with a moral."
+  ],
+  [
+    "One who is subject to failure",
+    [
+      "Fallible",
+      "Fallacious",
+      "Fallow",
+      "Feasible"
+    ],
+    0,
+    "Fallible = भूल करने योग्य. Fallacious = based on a mistake; Fallow = left unsown; Feasible = possible."
+  ],
+  [
+    "Marked by extreme enthusiasm",
+    [
+      "Fatalistic",
+      "Fanatical",
+      "Fastidious",
+      "Fantastic"
+    ],
+    1,
+    "Fanatical = कट्टर. Fatalistic = accepting events as fated; Fastidious = fussy about details; Fantastic = extraordinary."
+  ],
+  [
+    "Ideas about doing something that is far removed from normal reality",
+    [
+      "Farce",
+      "Fallacy",
+      "Fantasy",
+      "Fiasco"
+    ],
+    2,
+    "Fantasy = कल्पना. Farce = absurd comedy; Fallacy = false belief; Fiasco = complete failure."
+  ],
+  [
+    "Funny plays or movies about ridiculous situations",
+    [
+      "Fantasy",
+      "Tragedy",
+      "Farce",
+      "Satire"
+    ],
+    2,
+    "Farce = स्वांग. Fantasy = imaginary world; Tragedy = serious drama ending in disaster; Satire = ridicule exposing folly."
+  ],
+  [
+    "One who is much concerned about details and accuracy",
+    [
+      "Frivolous",
+      "Facetious",
+      "Fatuous",
+      "Fastidious"
+    ],
+    3,
+    "Fastidious = नकचढ़ा. Frivolous = not serious; Facetious = treating serious matters humorously; Fatuous = silly."
+  ],
+  [
+    "Causing or ending in a death",
+    [
+      "Fatuous",
+      "Fateful",
+      "Futile",
+      "Fatal"
+    ],
+    3,
+    "Fatal = घातक. Fatuous = silly; Fateful = having important consequences; Futile = useless."
+  ],
+  [
+    "The belief that events are decided by fate and you can not control them",
+    [
+      "Fatality",
+      "Fanaticism",
+      "Pessimism",
+      "Fatalism"
+    ],
+    3,
+    "Fatalism = नियतिवाद. Fatality = death in an accident; Fanaticism = extreme zeal; Pessimism = expecting the worst."
+  ],
+  [
+    "One who believes in fate",
+    [
+      "Optimist",
+      "Pessimist",
+      "Pragmatist",
+      "Fatalist"
+    ],
+    3,
+    "Fatalist = भाग्यवादी. Optimist = expects good outcomes; Pessimist = expects the worst; Pragmatist = practical person."
+  ],
+  [
+    "Embarrassing social mistake",
+    [
+      "Pas de deux",
+      "Bon mot",
+      "Faux Pas",
+      "Fait accompli"
+    ],
+    2,
+    "Faux Pas = सामाजिक चूक. Pas de deux = ballet duet; Bon mot = witty remark; Fait accompli = thing already done."
+  ],
+  [
+    "That is possible and likely to be achieved",
+    [
+      "Fallible",
+      "Feeble",
+      "Fusible",
+      "Feasible"
+    ],
+    3,
+    "Feasible = संभव. Fallible = capable of error; Feeble = weak; Fusible = able to be melted."
+  ],
+  [
+    "An act of committing a serious crime such as murder or rape",
+    [
+      "Felony",
+      "Felicity",
+      "Misdemeanour",
+      "Fellowship"
+    ],
+    0,
+    "Felony = घोर अपराध. Felicity = great happiness; Misdemeanour = minor offence; Fellowship = companionship."
+  ],
+  [
+    "One who believes in giving equal opportunity to women in all fields",
+    [
+      "Feminist",
+      "Feminine",
+      "Chauvinist",
+      "Misogynist"
+    ],
+    0,
+    "Feminist = नारीवादी. Feminine = womanly; Chauvinist = aggressively prejudiced person; Misogynist = hater of women."
+  ],
+  [
+    "A boat or ship for conveying passengers and goods",
+    [
+      "Fairy",
+      "Fury",
+      "Ferret",
+      "Ferry"
+    ],
+    3,
+    "Ferry = नौका. Fairy = imaginary being; Fury = wild anger; Ferret = small mammal."
+  ],
+  [
+    "Large parties or celebrations",
+    [
+      "Fete",
+      "Feat",
+      "Fate",
+      "Feint"
+    ],
+    0,
+    "Fete = उत्सव. Feat = remarkable achievement; Fate = destiny; Feint = pretended attack."
+  ],
+  [
+    "Destruction or abortion of a foetus",
+    [
+      "Fratricide",
+      "Filicide",
+      "Foeticide",
+      "Infanticide"
+    ],
+    2,
+    "Foeticide = भ्रूणहत्या. Fratricide = killing of one's brother; Filicide = killing of one's child; Infanticide = killing of a newborn."
+  ],
+  [
+    "Long and angry fights or quarrels between two people or two groups",
+    [
+      "Feud",
+      "Fiend",
+      "Feudal",
+      "Fuss"
+    ],
+    0,
+    "Feud = झगड़ा. Fiend = wicked person; Feudal = relating to the medieval system; Fuss = unnecessary excitement."
+  ],
+  [
+    "Imagined, not real",
+    [
+      "Felicitous",
+      "Fastidious",
+      "Fictitious",
+      "Felonious"
+    ],
+    2,
+    "Fictitious = काल्पनिक. Felicitous = well suited; Fastidious = fussy about details; Felonious = criminal."
+  ],
+  [
+    "Persons who are very enthusiastic about something",
+    [
+      "Fiend",
+      "Fiasco",
+      "Friend",
+      "Feud"
+    ],
+    0,
+    "Fiend = शौकीन. Fiasco = complete failure; Friend = trusted companion; Feud = long quarrel."
+  ],
+  [
+    "Something that is imagined but does not exist",
+    [
+      "Pigment",
+      "Figment",
+      "Filament",
+      "Fragment"
+    ],
+    1,
+    "Figment = मनगढ़ंत. Pigment = colouring matter; Filament = thin thread; Fragment = small part."
+  ],
+  [
+    "Killing of one's son or daughter",
+    [
+      "Sororicide",
+      "Fratricide",
+      "Filicide",
+      "Matricide"
+    ],
+    2,
+    "Filicide = संतान-हत्या. Sororicide = killing of a sister; Fratricide = killing of a brother; Matricide = killing of a mother."
+  ],
+  [
+    "Large and very unpleasant amount of dirt",
+    [
+      "Firth",
+      "Filch",
+      "Faith",
+      "Filth"
+    ],
+    3,
+    "Filth = गंदगी. Firth = narrow sea inlet; Filch = steal; Faith = trust."
+  ],
+  [
+    "Best or most important thing owned or produced by a particular organisation",
+    [
+      "Flagrant",
+      "Flagstaff",
+      "Flagship",
+      "Flotilla"
+    ],
+    2,
+    "Flagship = प्रमुख. Flagrant = glaringly obvious; Flagstaff = pole for a flag; Flotilla = small fleet."
+  ],
+  [
+    "Groups of military ships commanded by the same person",
+    [
+      "Flotsam",
+      "Fleet",
+      "Fleece",
+      "Flee"
+    ],
+    1,
+    "Fleet = बेड़ा. Flotsam = floating wreckage; Fleece = sheep's wool; Flee = run away."
+  ],
+  [
+    "Shine with a bright but brief or irregular light",
+    [
+      "Flick",
+      "Flutter",
+      "Flicker",
+      "Flinch"
+    ],
+    2,
+    "Flicker = झिलमिलाहट. Flick = quick sudden movement; Flutter = flap rapidly; Flinch = draw back in fear."
+  ],
+  [
+    "Unwelcome aspect of a situation",
+    [
+      "Backlog",
+      "Flip-flop",
+      "Flip side",
+      "Upside"
+    ],
+    2,
+    "Flip side = दूसरा पहलू. Backlog = pile of unfinished work; Flip-flop = reversal of opinion; Upside = positive aspect."
+  ],
+  [
+    "A group of birds of one kind",
+    [
+      "Pride",
+      "Pack",
+      "Herd",
+      "Flock"
+    ],
+    3,
+    "Flock = झुंड. Pride = group of lions; Pack = group of wolves; Herd = group of cattle."
+  ],
+  [
+    "Beat or whip (someone) severely",
+    [
+      "Fling",
+      "Flog",
+      "Flex",
+      "Flock"
+    ],
+    1,
+    "Flog = चाबुक से मारना. Fling = throw forcefully; Flex = bend; Flock = group of birds."
+  ],
+  [
+    "All the plants that live in a particular area, time, period, or environment",
+    [
+      "Fauna",
+      "Flora",
+      "Florist",
+      "Flotilla"
+    ],
+    1,
+    "Flora = वनस्पतिजात. Fauna = animal life; Florist = flower seller; Flotilla = small fleet."
+  ],
+  [
+    "A person who sells and arranges cut flowers",
+    [
+      "Florist",
+      "Forester",
+      "Flautist",
+      "Florid"
+    ],
+    0,
+    "Florist = फूलवाला. Forester = manages forests; Flautist = flute player; Florid = reddish or flowery."
+  ],
+  [
+    "A small fleet of ships or boats",
+    [
+      "Flotilla",
+      "Flotsam",
+      "Flounder",
+      "Flourish"
+    ],
+    0,
+    "Flotilla = छोटी नावों का बेड़ा. Flotsam = floating wreckage; Flounder = struggle helplessly; Flourish = thrive."
+  ],
+  [
+    "Series of changes",
+    [
+      "Flax",
+      "Flux",
+      "Fluke",
+      "Flak"
+    ],
+    1,
+    "Flux = प्रवाह. Flax = plant fibre; Fluke = lucky chance; Flak = heavy criticism."
+  ],
+  [
+    "Ideas or stories that are not true but that many people have heard or read",
+    [
+      "Fable",
+      "Folklore",
+      "Folio",
+      "Foray"
+    ],
+    1,
+    "Folklore = लोक-साहित्य. Fable = story with a moral; Folio = large sheet of paper; Foray = sudden raid."
+  ],
+  [
+    "Go or come after a person or thing proceeding ahead",
+    [
+      "Hollow",
+      "Follow",
+      "Fellow",
+      "Fallow"
+    ],
+    1,
+    "Follow = अनुसरण करना. Hollow = empty inside; Fellow = companion; Fallow = left unsown."
+  ],
+  [
+    "An ability to see what will or might happen in the future",
+    [
+      "Forensic",
+      "Insight",
+      "Hindsight",
+      "Foresight"
+    ],
+    3,
+    "Foresight = दूरदर्शिता. Forensic = relating to courts; Insight = deep understanding; Hindsight = understanding after the event."
+  ],
+  [
+    "Be deprived of a property or a right",
+    [
+      "Forgotten",
+      "Forgiven",
+      "Forfeited",
+      "Forged"
+    ],
+    2,
+    "Forfeited = जब्त. Forgotten = no longer remembered; Forgiven = pardoned; Forged = made fake."
+  ],
+  [
+    "Falsification of documents etc",
+    [
+      "Forgery",
+      "Fugitive",
+      "Forgiveness",
+      "Forage"
+    ],
+    0,
+    "Forgery = जालसाजी. Fugitive = one who flees; Forgiveness = pardon; Forage = search for food."
+  ],
+  [
+    "Appearing, happening, or arriving soon",
+    [
+      "Forthcoming",
+      "Fortunate",
+      "Forlorn",
+      "Forthright"
+    ],
+    0,
+    "Forthcoming = आगामी. Fortunate = lucky; Forlorn = sad and lonely; Forthright = direct and honest."
+  ],
+  [
+    "Something that is to your advantage but happened by chance",
+    [
+      "Fortuitous",
+      "Forthright",
+      "Fortitude",
+      "Fortified"
+    ],
+    0,
+    "Fortuitous = आकस्मिक. Forthright = direct and honest; Fortitude = courage; Fortified = strengthened."
+  ],
+  [
+    "Noisy arguments or fights",
+    [
+      "Fracas",
+      "Fraud",
+      "Fracture",
+      "Franchise"
+    ],
+    0,
+    "Fracas = हंगामा. Fraud = deception for gain; Fracture = a break; Franchise = right to vote."
+  ],
+  [
+    "Constitutional right to cast vote",
+    [
+      "Fraternity",
+      "Franchise",
+      "Francophile",
+      "Frank"
+    ],
+    1,
+    "Franchise = मताधिकार. Fraternity = group with shared interests; Francophile = lover of France; Frank = honest."
+  ],
+  [
+    "Groups of people who have the same job, interests, etc",
+    [
+      "Fratricide",
+      "Fraternity",
+      "Fraternal",
+      "Eternity"
+    ],
+    1,
+    "Fraternity = बिरादरी. Fratricide = killing of a brother; Fraternal = brotherly; Eternity = endless time."
+  ],
+  [
+    "The killing of one's brother",
+    [
+      "Sororicide",
+      "Matricide",
+      "Patricide",
+      "Fratricide"
+    ],
+    3,
+    "Fratricide = भ्रातृहत्या. Sororicide = killing of a sister; Matricide = killing of a mother; Patricide = killing of a father."
+  ],
+  [
+    "Great and often wild or uncontrolled activities",
+    [
+      "Fresco",
+      "Frenzy",
+      "Frugality",
+      "Frizzy"
+    ],
+    1,
+    "Frenzy = उन्माद. Fresco = painting on wet plaster; Frugality = thrift; Frizzy = tightly curled."
+  ],
+  [
+    "Not deserving serious attention",
+    [
+      "Fractious",
+      "Frugal",
+      "Frivolous",
+      "Furious"
+    ],
+    2,
+    "Frivolous = तुच्छ. Fractious = irritable; Frugal = careful with money; Furious = very angry."
+  ],
+  [
+    "The feeling of being upset or annoyed as a result of being unable to change or achieve something",
+    [
+      "Frustration",
+      "Fragmentation",
+      "Fruition",
+      "Fascination"
+    ],
+    0,
+    "Frustration = निराशा. Fragmentation = breaking into pieces; Fruition = fulfilment; Fascination = strong attraction."
+  ],
+  [
+    "One who runs away from justice",
+    [
+      "Fugue",
+      "Fugitive",
+      "Refugee",
+      "Vagrant"
+    ],
+    1,
+    "Fugitive = भगोड़ा. Fugue = musical composition; Refugee = person fleeing danger; Vagrant = homeless wanderer."
+  ],
+  [
+    "Doing something in clumsy manner",
+    [
+      "Tumbling",
+      "Mumbling",
+      "Fumbling",
+      "Fumigating"
+    ],
+    2,
+    "Fumbling = टटोलना. Tumbling = falling; Mumbling = speaking unclearly; Fumigating = disinfecting with smoke."
+  ],
+  [
+    "One who walks on ropes",
+    [
+      "Contortionist",
+      "Funambulist",
+      "Juggler",
+      "Fundamentalist"
+    ],
+    1,
+    "Funambulist = रस्सी पर चलनेवाला नट. Contortionist = bends the body unnaturally; Juggler = keeps objects in the air; Fundamentalist = strict adherent to basics."
+  ],
+  [
+    "Ceremony held for a dead person",
+    [
+      "Fundamental",
+      "Furlough",
+      "Funeral",
+      "Funereal"
+    ],
+    2,
+    "Funeral = अंतिम संस्कार. Fundamental = basic; Furlough = leave of absence; Funereal = gloomy."
+  ],
+  [
+    "Simple fast spreading plant without flowers or leaves which often can create disease",
+    [
+      "Orchid",
+      "Fern",
+      "Fungus",
+      "Cactus"
+    ],
+    2,
+    "Fungus = कुकुरमुत्ता. Orchid = showy flowering plant; Fern = feathery-leaved plant; Cactus = spiny desert plant."
+  ],
+  [
+    "The main body of an aircraft",
+    [
+      "Fuselage",
+      "Cockpit",
+      "Fuse",
+      "Fusillade"
+    ],
+    0,
+    "Fuselage = हवाई जहाज़ का ढांचा. Cockpit = pilot's compartment; Fuse = igniting cord; Fusillade = rapid outburst of gunfire."
+  ],
+  [
+    "An activity or excitement that is unusual and that often is not wanted or necessary",
+    [
+      "Fuse",
+      "Feud",
+      "Fuss",
+      "Fuzz"
+    ],
+    2,
+    "Fuss = गड़बड़. Fuse = igniting cord; Feud = long quarrel; Fuzz = fluffy mass."
+  ]
+]

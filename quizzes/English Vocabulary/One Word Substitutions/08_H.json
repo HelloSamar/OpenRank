@@ -1,0 +1,981 @@
+[
+  [
+    "Science of blood",
+    [
+      "Haemophilia",
+      "Histology",
+      "Dermatology",
+      "Haematology"
+    ],
+    3,
+    "Haematology = रुधिर विज्ञान. Haemophilia = bleeding disorder; Histology = study of tissues; Dermatology = study of skin."
+  ],
+  [
+    "A period of time in the past that was idyllically happy and peaceful",
+    [
+      "Hallowed",
+      "Hapless",
+      "Halcyon",
+      "Haughty"
+    ],
+    2,
+    "Halcyon = सुखद अतीत. Hallowed = made holy; Hapless = unlucky; Haughty = arrogantly proud."
+  ],
+  [
+    "A drug which makes one see things that are not really there",
+    [
+      "Stimulant",
+      "Antidote",
+      "Hallucinogen",
+      "Narcotic"
+    ],
+    2,
+    "Hallucinogen = मतिभ्रामक पदार्थ. Stimulant = raises activity; Antidote = cures a poison; Narcotic = drug causing sleep or stupor."
+  ],
+  [
+    "To hinder or obstruct the movement or progress of",
+    [
+      "Hamper",
+      "Abet",
+      "Foster",
+      "Expedite"
+    ],
+    0,
+    "Hamper = बाधा डालना. Abet = encourage wrongdoing; Foster = encourage; Expedite = speed up."
+  ],
+  [
+    "Behaviour, in particular sexual or legally dubious behaviour; considered improper but not seriously so",
+    [
+      "Hobnob",
+      "Hocus Pocus",
+      "Hanky Panky",
+      "Hullabaloo"
+    ],
+    2,
+    "Hanky Panky = गुप्त अनुचित व्यवहार. Hobnob = mix with important people; Hocus Pocus = deceptive nonsense; Hullabaloo = uproar."
+  ],
+  [
+    "Ritual suicide by cutting open one's stomach with a sword",
+    [
+      "Suttee",
+      "Euthanasia",
+      "Hara Kiri",
+      "Kamikaze"
+    ],
+    2,
+    "Hara Kiri = जापानी आत्महत्या की रस्म. Suttee = self-immolation of a widow; Euthanasia = mercy killing; Kamikaze = Japanese suicide pilot."
+  ],
+  [
+    "A forceful or angry speech",
+    [
+      "Eulogy",
+      "Soliloquy",
+      "Homily",
+      "Harangue"
+    ],
+    3,
+    "Harangue = उग्र भाषण. Eulogy = speech praising the dead; Soliloquy = speech to oneself; Homily = short sermon."
+  ],
+  [
+    "Trouble and annoy continually",
+    [
+      "Harass",
+      "Harness",
+      "Harangue",
+      "Harbour"
+    ],
+    0,
+    "Harass = परेशान करना. Harness = use for a purpose; Harangue = forceful angry speech; Harbour = give shelter."
+  ],
+  [
+    "Making one feel very sad",
+    [
+      "Heartfelt",
+      "Heart-warming",
+      "Heartless",
+      "Heart wrenching"
+    ],
+    3,
+    "Heart wrenching = हृदयविदारक. Heartfelt = sincere; Heart-warming = emotionally uplifting; Heartless = unkind."
+  ],
+  [
+    "Interrupt with derisive or aggressive comments",
+    [
+      "Hobnob",
+      "Hail",
+      "Hector",
+      "Heckle"
+    ],
+    3,
+    "Heckle = सवालों से बात काटना. Hobnob = mix with important people; Hail = greet; Hector = bully."
+  ],
+  [
+    "Pay attention",
+    [
+      "Hinder",
+      "Heed",
+      "Heal",
+      "Neglect"
+    ],
+    1,
+    "Heed = ध्यान देना. Hinder = obstruct; Heal = cure; Neglect = fail to care for."
+  ],
+  [
+    "The therapeutic use of sunlight",
+    [
+      "Hydrotherapy",
+      "Radiotherapy",
+      "Heliotherapy",
+      "Physiotherapy"
+    ],
+    2,
+    "Heliotherapy = सूर्य चिकित्सा. Hydrotherapy = treatment with water; Radiotherapy = treatment by radiation; Physiotherapy = treatment by exercise."
+  ],
+  [
+    "Bottom edge of a dress, skirt, or coat",
+    [
+      "Neckline",
+      "Hemline",
+      "Cuff",
+      "Waistline"
+    ],
+    1,
+    "Hemline = पोशाक का निचला किनारा. Neckline = edge at the neck; Cuff = end of a sleeve; Waistline = line at the waist."
+  ],
+  [
+    "The trusted follower or supporter who performs unpleasant, wrong, or illegal tasks for a powerful person",
+    [
+      "Herald",
+      "Henchman",
+      "Hermit",
+      "Hooligan"
+    ],
+    1,
+    "Henchman = गुर्गा. Herald = messenger; Hermit = person living alone; Hooligan = violent troublemaker."
+  ],
+  [
+    "Place for collection of dried plant specimens",
+    [
+      "Greenhouse",
+      "Herbarium",
+      "Aquarium",
+      "Arboretum"
+    ],
+    1,
+    "Herbarium = सूखे पौधों का संग्रह. Greenhouse = glass building for plants; Aquarium = tank for fish; Arboretum = garden of trees."
+  ],
+  [
+    "A person of intellectual or erudite tastes",
+    [
+      "Middlebrow",
+      "Lowbrow",
+      "Highbrow",
+      "Hoi polloi"
+    ],
+    2,
+    "Highbrow = बुद्धिजीवी. Middlebrow = conventional tastes; Lowbrow = unintellectual tastes; Hoi polloi = the masses."
+  ],
+  [
+    "An act of violence to take control of a plane",
+    [
+      "Hijack",
+      "Mutiny",
+      "Ambush",
+      "Sabotage"
+    ],
+    0,
+    "Hijack = विमान अपहरण करना. Mutiny = revolt by sailors; Ambush = surprise attack; Sabotage = deliberate damage."
+  ],
+  [
+    "To secretly store more than what is allowed",
+    [
+      "Horde",
+      "Squander",
+      "Hoard",
+      "Ration"
+    ],
+    2,
+    "Hoard = जमा करना. Horde = large crowd; Squander = waste; Ration = limit the supply."
+  ],
+  [
+    "Language or behaviour that is nonsense and is intended to hide the truth from people",
+    [
+      "Hobnob",
+      "Hullabaloo",
+      "Hubris",
+      "Hocus Pocus"
+    ],
+    3,
+    "Hocus Pocus = धोखा देना. Hobnob = mix with important people; Hullabaloo = uproar; Hubris = excessive pride."
+  ],
+  [
+    "The sound of penguins",
+    [
+      "Hiss",
+      "Honk",
+      "Quack",
+      "Chirp"
+    ],
+    1,
+    "Honk = ध्वनि. Hiss = sound of snakes; Quack = sound of ducks; Chirp = sound of small birds."
+  ],
+  [
+    "Conferred as an honour",
+    [
+      "Honourable",
+      "Honorary",
+      "Honorarium",
+      "Hereditary"
+    ],
+    1,
+    "Honorary = मानद. Honourable = deserving respect; Honorarium = payment for services; Hereditary = passed by inheritance."
+  ],
+  [
+    "The line where sky and land meet",
+    [
+      "Meridian",
+      "Nadir",
+      "Horizon",
+      "Zenith"
+    ],
+    2,
+    "Horizon = क्षितिज. Meridian = imaginary line through the poles; Nadir = lowest point; Zenith = highest point."
+  ],
+  [
+    "Something that is extremely unpleasant",
+    [
+      "Horrendous",
+      "Horizontal",
+      "Marvellous",
+      "Hilarious"
+    ],
+    0,
+    "Horrendous = भयानक. Horizontal = level; Marvellous = wonderful; Hilarious = extremely funny."
+  ],
+  [
+    "Someone taken prisoner to force others to meet demands",
+    [
+      "Ransom",
+      "Hostage",
+      "Captor",
+      "Convict"
+    ],
+    1,
+    "Hostage = बंधक. Ransom = money for release; Captor = one who holds a prisoner; Convict = imprisoned offender."
+  ],
+  [
+    "A woman who entertains guests",
+    [
+      "Hostel",
+      "Waitress",
+      "Hostess",
+      "Hostage"
+    ],
+    2,
+    "Hostess = मेज़बान. Hostel = cheap lodging; Waitress = woman serving food; Hostage = person held to force demands."
+  ],
+  [
+    "Annoyed or irritated and quick to take offence at petty things",
+    [
+      "Hefty",
+      "Haughty",
+      "Huffy",
+      "Hearty"
+    ],
+    2,
+    "Huffy = चिड़चिड़ा. Hefty = heavy; Haughty = arrogantly proud; Hearty = warm and cheerful."
+  ],
+  [
+    "Assembly or parliament in which no party has got a clear majority",
+    [
+      "Quorum",
+      "Hung",
+      "Filibuster",
+      "Coalition"
+    ],
+    1,
+    "Hung = त्रिशंकु. Quorum = minimum members needed; Filibuster = long speech to delay a vote; Coalition = alliance of parties."
+  ],
+  [
+    "A song or music in praise of god",
+    [
+      "Chant",
+      "Dirge",
+      "Hymn",
+      "Anthem"
+    ],
+    2,
+    "Hymn = भजन. Chant = repeated rhythmic phrase; Dirge = song of mourning; Anthem = song of national loyalty."
+  ],
+  [
+    "A person who suffers from imaginary illness",
+    [
+      "Hypocrite",
+      "Hypnotist",
+      "Invalid",
+      "Hypochondriac"
+    ],
+    3,
+    "Hypochondriac = रोगभ्रमी. Hypocrite = pretends to be virtuous; Hypnotist = induces a trance; Invalid = person weak from illness."
+  ],
+  [
+    "Behaviour in which somebody pretends to have moral standards or opinions that they do not actually have",
+    [
+      "Hypnosis",
+      "Hypochondria",
+      "Hypocrisy",
+      "Hypothesis"
+    ],
+    2,
+    "Hypocrisy = पाखंड. Hypnosis = trance state; Hypochondria = imaginary illness; Hypothesis = unproven proposition."
+  ],
+  [
+    "Not interesting, funny, etc., because of being used too often",
+    [
+      "Hackneyed",
+      "Harried",
+      "Haggard",
+      "Hapless"
+    ],
+    0,
+    "Hackneyed = घिसा-पिटा. Harried = harassed; Haggard = looking exhausted; Hapless = unlucky."
+  ],
+  [
+    "A perception without objective reality",
+    [
+      "Hallmark",
+      "Halo",
+      "Hallucination",
+      "Hallucinogen"
+    ],
+    2,
+    "Hallucination = भ्रम. Hallmark = sign of quality; Halo = ring of light; Hallucinogen = drug causing visions."
+  ],
+  [
+    "A community of people smaller than a village",
+    [
+      "Hovel",
+      "Hangar",
+      "Hamlet",
+      "Hammock"
+    ],
+    2,
+    "Hamlet = छोटा गांव. Hovel = small shabby dwelling; Hangar = aircraft shed; Hammock = hanging bed."
+  ],
+  [
+    "Activities such as sewing and making cloth that use skill with your hand and artistic ability to make things",
+    [
+      "Handwriting",
+      "Handicraft",
+      "Handicap",
+      "Haberdashery"
+    ],
+    1,
+    "Handicraft = हस्तशिल्प. Handwriting = style of writing; Handicap = disadvantage; Haberdashery = sewing goods."
+  ],
+  [
+    "A building in which aircraft are housed",
+    [
+      "Hanker",
+      "Harbour",
+      "Hangar",
+      "Garage"
+    ],
+    2,
+    "Hangar = विमान शेड. Hanker = long for; Harbour = place of shelter for ships; Garage = building for cars."
+  ],
+  [
+    "Somebody that foretells the coming of something",
+    [
+      "Harlequin",
+      "Hangman",
+      "Harbinger",
+      "Harbour"
+    ],
+    2,
+    "Harbinger = अग्र-दूत. Harlequin = comic pantomime character; Hangman = executioner; Harbour = place of shelter for ships."
+  ],
+  [
+    "A place of shelter for ships",
+    [
+      "Harbour",
+      "Hangar",
+      "Arbour",
+      "Harbinger"
+    ],
+    0,
+    "Harbour = बंदरगाह. Hangar = aircraft shed; Arbour = shady garden shelter; Harbinger = one who foretells."
+  ],
+  [
+    "Having very fixed beliefs and being unlikely or unwilling to change them",
+    [
+      "Hardship",
+      "Hardware",
+      "Moderate",
+      "Hardliner"
+    ],
+    3,
+    "Hardliner = कट्टरपंथी. Hardship = suffering; Hardware = tools and machinery; Moderate = avoiding extremes."
+  ],
+  [
+    "A house or part of a house in which the women of a Muslim household live",
+    [
+      "Hearth",
+      "Harem",
+      "Hermitage",
+      "Haven"
+    ],
+    1,
+    "Harem = जनानखाना. Hearth = fireplace area; Hermitage = hermit's dwelling; Haven = place of safety."
+  ],
+  [
+    "Acutely distressing",
+    [
+      "Harrowing",
+      "Narrowing",
+      "Hallowed",
+      "Harbouring"
+    ],
+    0,
+    "Harrowing = शोकजनक. Narrowing = becoming less wide; Hallowed = made holy; Harbouring = giving shelter."
+  ],
+  [
+    "Irritating inconvenience",
+    [
+      "Hustle",
+      "Hassock",
+      "Hassle",
+      "Tassel"
+    ],
+    2,
+    "Hassle = परेशानी. Hustle = hurry; Hassock = cushion for kneeling; Tassel = hanging bunch of threads."
+  ],
+  [
+    "Business of making fashionable and expensive clothes for women",
+    [
+      "Haute Couture",
+      "Boutique",
+      "Prêt-à-porter",
+      "Haute cuisine"
+    ],
+    0,
+    "Haute Couture = उत्कृष्ट फैशन. Boutique = small fashion shop; Prêt-à-porter = ready-to-wear clothes; Haute cuisine = high-class cooking."
+  ],
+  [
+    "A transport vehicle for conveying the coffin at funeral",
+    [
+      "Hearth",
+      "Ambulance",
+      "Hearse",
+      "Hearsay"
+    ],
+    2,
+    "Hearse = शववाहन. Hearth = fireplace area; Ambulance = vehicle for the sick; Hearsay = rumour."
+  ],
+  [
+    "In an enthusiastic way",
+    [
+      "Hastily",
+      "Heartily",
+      "Hardly",
+      "Heartlessly"
+    ],
+    1,
+    "Heartily = दिल से. Hastily = hurriedly; Hardly = scarcely; Heartlessly = cruelly."
+  ],
+  [
+    "Ways of protecting oneself against the loss of something",
+    [
+      "Ledge",
+      "Wedge",
+      "Pledge",
+      "Hedge"
+    ],
+    3,
+    "Hedge = बचाव का उपाय. Ledge = narrow shelf; Wedge = tapered piece; Pledge = solemn promise."
+  ],
+  [
+    "One who believes that gaining pleasure is the most important thing in life",
+    [
+      "Humanist",
+      "Hedonist",
+      "Ascetic",
+      "Stoic"
+    ],
+    1,
+    "Hedonist = सुखवादी. Humanist = follower of humanism; Ascetic = practising self-denial; Stoic = endures hardship calmly."
+  ],
+  [
+    "Influence or control over another country, a group of people",
+    [
+      "Harmony",
+      "Autonomy",
+      "Heresy",
+      "Hegemony"
+    ],
+    3,
+    "Hegemony = आधिपत्य. Harmony = agreement; Autonomy = self-government; Heresy = belief against orthodoxy."
+  ],
+  [
+    "Person who is the natural successor to ancestral property",
+    [
+      "Hair",
+      "Heir",
+      "Heirloom",
+      "Hare"
+    ],
+    1,
+    "Heir = वारिस. Hair = strands on the head; Heirloom = valued inherited item; Hare = fast mammal."
+  ],
+  [
+    "Preferring or attracted to sunlight",
+    [
+      "Heliophilous",
+      "Hydrophilic",
+      "Heliophobic",
+      "Heliocentric"
+    ],
+    0,
+    "Heliophilous = सूर्यभिमुख. Hydrophilic = attracted to water; Heliophobic = avoiding sunlight; Heliocentric = having the sun at the centre."
+  ],
+  [
+    "In a confused and careless way",
+    [
+      "Hocus-pocus",
+      "Hand-to-mouth",
+      "Helter Skelter",
+      "Head over heels"
+    ],
+    2,
+    "Helter Skelter = अस्त व्यस्त. Hocus-pocus = deceptive trickery; Hand-to-mouth = barely surviving; Head over heels = completely."
+  ],
+  [
+    "A man who is controlled by his wife",
+    [
+      "Househusband",
+      "Henchman",
+      "Henpeck",
+      "Hangdog"
+    ],
+    2,
+    "Henpeck = जोरू का ग़ुलाम. Househusband = man managing the home; Henchman = loyal follower of a boss; Hangdog = ashamed in look."
+  ],
+  [
+    "A seven sided figure",
+    [
+      "Heptagon",
+      "Pentagon",
+      "Octagon",
+      "Hexagon"
+    ],
+    0,
+    "Heptagon = सप्तभुज. Pentagon = five-sided figure; Octagon = eight-sided figure; Hexagon = six-sided figure."
+  ],
+  [
+    "Be a sign of (something that is beginning to happen or will happen soon)",
+    [
+      "Herald",
+      "Herd",
+      "Heroism",
+      "Hermit"
+    ],
+    0,
+    "Herald = सूचना देना. Herd = group of cattle; Heroism = great courage; Hermit = person living alone."
+  ],
+  [
+    "An animal that feeds on plants",
+    [
+      "Insectivorous",
+      "Herbivorous",
+      "Omnivorous",
+      "Carnivorous"
+    ],
+    1,
+    "Herbivorous = तृणभक्षी. Insectivorous = insect-eating; Omnivorous = eating everything; Carnivorous = meat-eating."
+  ],
+  [
+    "A group of cattle or sheep or other domestic mammals",
+    [
+      "Pride",
+      "Pack",
+      "Herd",
+      "Swarm"
+    ],
+    2,
+    "Herd = झुंड. Pride = group of lions; Pack = group of wolves; Swarm = group of insects."
+  ],
+  [
+    "Beliefs or opinions that do not agree with the official belief or opinion of a particular religion",
+    [
+      "Hearsay",
+      "Hypocrisy",
+      "Blasphemy",
+      "Heresy"
+    ],
+    3,
+    "Heresy = विधर्म. Hearsay = rumour; Hypocrisy = pretending to be virtuous; Blasphemy = insulting the sacred."
+  ],
+  [
+    "A person who acts against religion",
+    [
+      "Hermit",
+      "Heritage",
+      "Heretic",
+      "Hysteric"
+    ],
+    2,
+    "Heretic = विधर्मी. Hermit = person living alone; Heritage = inherited traditions; Hysteric = person prone to hysteria."
+  ],
+  [
+    "Made up of parts that are different",
+    [
+      "Heterogeneous",
+      "Homogeneous",
+      "Hereditary",
+      "Heterodox"
+    ],
+    0,
+    "Heterogeneous = विजातीय. Homogeneous = all of the same kind; Hereditary = passed by inheritance; Heterodox = holding unorthodox views."
+  ],
+  [
+    "A geometrical figure with six sides",
+    [
+      "Pentagon",
+      "Hexagon",
+      "Octagon",
+      "Heptagon"
+    ],
+    1,
+    "Hexagon = षट्भुज. Pentagon = five-sided figure; Octagon = eight-sided figure; Heptagon = seven-sided figure."
+  ],
+  [
+    "Periods of time when something (activities or programmes) are stopped",
+    [
+      "Hibernate",
+      "Hiccup",
+      "Hiatus",
+      "Hindrance"
+    ],
+    2,
+    "Hiatus = अंतराल. Hibernate = spend winter dormant; Hiccup = sudden involuntary breath; Hindrance = obstacle."
+  ],
+  [
+    "To spend winter in a dormant state",
+    [
+      "Hybridise",
+      "Aestivate",
+      "Migrate",
+      "Hibernate"
+    ],
+    3,
+    "Hibernate = शीतनिद्रा करना. Hybridise = cross-breed; Aestivate = spend summer dormant; Migrate = move seasonally."
+  ],
+  [
+    "The remote regions of a country which are far away from the rivers",
+    [
+      "Homeland",
+      "Hinterland",
+      "Highland",
+      "Heartland"
+    ],
+    1,
+    "Hinterland = आंतरिक इलाके. Homeland = native country; Highland = mountainous region; Heartland = central region."
+  ],
+  [
+    "The sound made by a snake",
+    [
+      "Hoot",
+      "Buzz",
+      "Hiss",
+      "Whine"
+    ],
+    2,
+    "Hiss = फुफकार. Hoot = sound of owls; Buzz = sound of bees; Whine = sound of mosquitoes."
+  ],
+  [
+    "Very dramatic",
+    [
+      "Historic",
+      "Historical",
+      "Histrionic",
+      "Hysterical"
+    ],
+    2,
+    "Histrionic = अभिनय-संबंधी. Historic = important in history; Historical = relating to history; Hysterical = uncontrollably emotional."
+  ],
+  [
+    "Events or situations in which many people are killed and many things are destroyed, especially by fire",
+    [
+      "Holocaust",
+      "Hologram",
+      "Holster",
+      "Holograph"
+    ],
+    0,
+    "Holocaust = प्रलय. Hologram = three-dimensional image; Holster = gun holder; Holograph = handwritten document."
+  ],
+  [
+    "The killing of a human being",
+    [
+      "Hospice",
+      "Homicide",
+      "Homily",
+      "Hominid"
+    ],
+    1,
+    "Homicide = मानव हत्या. Hospice = care for the dying; Homily = short sermon; Hominid = human-like primate."
+  ],
+  [
+    "Consisting of things or people that are all the same or all of the same type",
+    [
+      "Homosexual",
+      "Heterogeneous",
+      "Hormonal",
+      "Homogeneous"
+    ],
+    3,
+    "Homogeneous = सजातीय. Homosexual = attracted to the same sex; Heterogeneous = made of different parts; Hormonal = relating to hormones."
+  ],
+  [
+    "Sexually attracted to people of the same sex",
+    [
+      "Bisexual",
+      "Heterosexual",
+      "Homogeneous",
+      "Homosexual"
+    ],
+    3,
+    "Homosexual = समलैंगिक. Bisexual = attracted to both sexes; Heterosexual = attracted to the opposite sex; Homogeneous = all of the same kind."
+  ],
+  [
+    "A mass of wax cells built by honey bees to store honey",
+    [
+      "Honeydew",
+      "Cobweb",
+      "Honeymoon",
+      "Honeycomb"
+    ],
+    3,
+    "Honeycomb = मधुकोश. Honeydew = sweet secretion; Cobweb = spider's web; Honeymoon = holiday after a wedding."
+  ],
+  [
+    "An amount of money paid for a service",
+    [
+      "Hospitality",
+      "Honorific",
+      "Honorarium",
+      "Honorary"
+    ],
+    2,
+    "Honorarium = मानदेय. Hospitality = friendly treatment of guests; Honorific = title of respect; Honorary = conferred as an honour."
+  ],
+  [
+    "An alcoholic liquor especially when it is cheap or made illegally",
+    [
+      "Hoot",
+      "Hoax",
+      "Hooch",
+      "Hookah"
+    ],
+    2,
+    "Hooch = शराब. Hoot = sound of owls; Hoax = trick; Hookah = water pipe for smoking."
+  ],
+  [
+    "The sound of owls",
+    [
+      "Howl",
+      "Croak",
+      "Hoot",
+      "Hiss"
+    ],
+    2,
+    "Hoot = उल्लू की बोली. Howl = sound of wolves; Croak = sound of frogs; Hiss = sound of snakes."
+  ],
+  [
+    "A large group of people",
+    [
+      "Hoard",
+      "Hoarse",
+      "Horde",
+      "Herd"
+    ],
+    2,
+    "Horde = भीड़. Hoard = secret store; Hoarse = rough-voiced; Herd = group of cattle."
+  ],
+  [
+    "An advice and future prediction based on the date of a person's birth and the positions of the stars and planets",
+    [
+      "Horizon",
+      "Telescope",
+      "Stethoscope",
+      "Horoscope"
+    ],
+    3,
+    "Horoscope = राशिफल. Horizon = line where sky meets land; Telescope = instrument for viewing stars; Stethoscope = doctor's listening tool."
+  ],
+  [
+    "The art or practice of garden cultivation and management",
+    [
+      "Sericulture",
+      "Horticulture",
+      "Aquaculture",
+      "Apiculture"
+    ],
+    1,
+    "Horticulture = बागवानी. Sericulture = rearing silkworms; Aquaculture = farming of aquatic life; Apiculture = beekeeping."
+  ],
+  [
+    "One who studies the art of gardening",
+    [
+      "Horticulturist",
+      "Florist",
+      "Herbalist",
+      "Agriculturist"
+    ],
+    0,
+    "Horticulturist = बाग़बान. Florist = flower seller; Herbalist = practitioner of plant medicine; Agriculturist = farmer."
+  ],
+  [
+    "Friendly and welcoming to visitors",
+    [
+      "Hospitable",
+      "Humble",
+      "Hostile",
+      "Hospitalised"
+    ],
+    0,
+    "Hospitable = मेहमाननवाज़. Humble = modest; Hostile = unfriendly; Hospitalised = admitted to hospital."
+  ],
+  [
+    "Generous and friendly treatment of visitors and guests",
+    [
+      "Hostility",
+      "Hospitalisation",
+      "Hospice",
+      "Hospitality"
+    ],
+    3,
+    "Hospitality = मेहमाननवाज़ी. Hostility = unfriendliness; Hospitalisation = admission to hospital; Hospice = care for the dying."
+  ],
+  [
+    "One who loses his temper very quickly",
+    [
+      "Level-headed",
+      "Hot-Headed",
+      "Hard-headed",
+      "Cold-blooded"
+    ],
+    1,
+    "Hot-Headed = ग़ुस्सैल. Level-headed = calm and sensible; Hard-headed = practical; Cold-blooded = cruel and unfeeling."
+  ],
+  [
+    "The organic component of soil, formed by the decomposition of leaves and other plant material",
+    [
+      "Humerus",
+      "Humidity",
+      "Humus",
+      "Hummus"
+    ],
+    2,
+    "Humus = धरण. Humerus = upper arm bone; Humidity = dampness; Hummus = chickpea dip."
+  ],
+  [
+    "A back in which the spine is curved abnormally; a person with such a back",
+    [
+      "Hunter",
+      "Hunchback",
+      "Backbone",
+      "Humpback"
+    ],
+    1,
+    "Hunchback = कूबड़ा. Hunter = one who hunts; Backbone = spine; Humpback = whale with a hump."
+  ],
+  [
+    "A box or cage, typically with a wire mesh front, for keeping rabbits or other small domesticated animals",
+    [
+      "Hatch",
+      "Hutch",
+      "Hunch",
+      "Hatchet"
+    ],
+    1,
+    "Hutch = खरगोश का दड़बा. Hatch = opening in a floor; Hunch = feeling; Hatchet = small axe."
+  ],
+  [
+    "Study of the law of the flow of water and other liquids",
+    [
+      "Hydrography",
+      "Hydrology",
+      "Hydraulics",
+      "Hydroponics"
+    ],
+    2,
+    "Hydraulics = द्रवचालिकी. Hydrography = charting of waters; Hydrology = study of water on earth; Hydroponics = growing plants in water."
+  ],
+  [
+    "The science of surveying and charting bodies of water",
+    [
+      "Topography",
+      "Hydrology",
+      "Hydraulics",
+      "Hydrography"
+    ],
+    3,
+    "Hydrography = जल-सर्वेक्षण विज्ञान. Topography = physical features of an area; Hydrology = study of water on earth; Hydraulics = study of liquid flow."
+  ],
+  [
+    "Extreme fear of water",
+    [
+      "Acrophobia",
+      "Hydrophobia",
+      "Pyrophobia",
+      "Nyctophobia"
+    ],
+    1,
+    "Hydrophobia = जलातंक. Acrophobia = fear of heights; Pyrophobia = fear of fire; Nyctophobia = fear of darkness."
+  ],
+  [
+    "An action of marrying a person of a superior caste or class",
+    [
+      "Endogamy",
+      "Hypergamy",
+      "Exogamy",
+      "Monogamy"
+    ],
+    1,
+    "Hypergamy = उच्च कुल में विवाह. Endogamy = marriage within one's tribe; Exogamy = marriage outside the tribe; Monogamy = one spouse at a time."
+  ],
+  [
+    "Unusual or excessive concern about one's health",
+    [
+      "Hypochondria",
+      "Hypocrisy",
+      "Hypothermia",
+      "Hypertension"
+    ],
+    0,
+    "Hypochondria = रोगभ्रम. Hypocrisy = pretending to be virtuous; Hypothermia = dangerously low body temperature; Hypertension = high blood pressure."
+  ],
+  [
+    "A person who pretends to be what he or she is not",
+    [
+      "Hypnotist",
+      "Hyperbole",
+      "Hypochondriac",
+      "Hypocrite"
+    ],
+    3,
+    "Hypocrite = पाखंडी. Hypnotist = induces a trance; Hyperbole = deliberate exaggeration; Hypochondriac = imagines illness."
+  ],
+  [
+    "An idea or theory that is not proven but leads to further study or discussion",
+    [
+      "Hypotenuse",
+      "Thesis",
+      "Hypothesis",
+      "Hypocrisy"
+    ],
+    2,
+    "Hypothesis = परिकल्पना. Hypotenuse = longest side of a right triangle; Thesis = long research essay; Hypocrisy = pretending to be virtuous."
+  ]
+]
