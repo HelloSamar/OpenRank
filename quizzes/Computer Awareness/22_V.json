@@ -1,0 +1,816 @@
+[
+  [
+    "A person without a settled home or regular work who wanders from place to place and lives by begging",
+    [
+      "Fragrant",
+      "Valiant",
+      "Vagrant",
+      "Vagary"
+    ],
+    2,
+    "Vagrant = आवारा. Fragrant = sweet-smelling; Valiant = brave; Vagary = unpredictable change."
+  ],
+  [
+    "A woman who uses her sexual charm to make men do what she wants",
+    [
+      "Virago",
+      "Spinster",
+      "Vamp",
+      "Vampire"
+    ],
+    2,
+    "Vamp = छलिया स्त्री. Virago = domineering woman; Spinster = unmarried older woman; Vampire = blood-sucking creature."
+  ],
+  [
+    "A group of people who are leaders of an action or movement in society, politics, or art",
+    [
+      "Vanguard",
+      "Rearguard",
+      "Entourage",
+      "Retinue"
+    ],
+    0,
+    "Vanguard = हरावल. Rearguard = troops protecting the rear; Entourage = group of attendants; Retinue = attendants of an important person."
+  ],
+  [
+    "Changing the direction of one's path suddenly",
+    [
+      "Jeer",
+      "Sneer",
+      "Sheer",
+      "Veer"
+    ],
+    3,
+    "Veer = दिशा बदलना. Jeer = mock rudely; Sneer = smile contemptuously; Sheer = very steep."
+  ],
+  [
+    "Showing strong feeling",
+    [
+      "Vexatious",
+      "Vigilant",
+      "Vehement",
+      "Venomous"
+    ],
+    2,
+    "Vehement = प्रबल. Vexatious = annoying; Vigilant = watchful; Venomous = poisonous."
+  ],
+  [
+    "The speed of something in a particular direction",
+    [
+      "Velocity",
+      "Viscosity",
+      "Veracity",
+      "Momentum"
+    ],
+    0,
+    "Velocity = वेग. Viscosity = thickness of a liquid; Veracity = truthfulness; Momentum = force of motion."
+  ],
+  [
+    "An act of punishing or harming somebody in return for what they have done to you, your family, or friends",
+    [
+      "Valediction",
+      "Vexation",
+      "Veneration",
+      "Vengeance"
+    ],
+    3,
+    "Vengeance = प्रतिशोध. Valediction = farewell speech; Vexation = annoyance; Veneration = great respect."
+  ],
+  [
+    "Seeking to harm someone in return for perceived injury",
+    [
+      "Vexatious",
+      "Vengeance",
+      "Venomous",
+      "Vengeful"
+    ],
+    3,
+    "Vengeful = प्रतिशोधी. Vexatious = annoying; Vengeance = revenge; Venomous = poisonous."
+  ],
+  [
+    "One who has the art of speaking in such a way that the sound seems to come from another person",
+    [
+      "Ventriloquist",
+      "Contortionist",
+      "Elocutionist",
+      "Raconteur"
+    ],
+    0,
+    "Ventriloquist = उदरभाषी. Contortionist = bends the body unnaturally; Elocutionist = teacher of speech; Raconteur = skilled storyteller."
+  ],
+  [
+    "In exactly the same words as were used originally",
+    [
+      "Verbal",
+      "Verbatim",
+      "Verbose",
+      "Paraphrase"
+    ],
+    1,
+    "Verbatim = शब्दशः. Verbal = spoken; Verbose = using too many words; Paraphrase = restate in other words."
+  ],
+  [
+    "The use of too many words or more difficult words than are needed to express an idea",
+    [
+      "Vestige",
+      "Verbatim",
+      "Verbiage",
+      "Vernacular"
+    ],
+    2,
+    "Verbiage = शब्दाडंबर. Vestige = trace of something; Verbatim = word for word; Vernacular = everyday local language."
+  ],
+  [
+    "Using or containing more words than are needed",
+    [
+      "Vitality",
+      "Verbosity",
+      "Verbatim",
+      "Veracity"
+    ],
+    1,
+    "Verbosity = शब्दबाहुल्य. Vitality = energy; Verbatim = word for word; Veracity = truthfulness."
+  ],
+  [
+    "A person who is long experienced or practiced",
+    [
+      "Veterinarian",
+      "Veteran",
+      "Vegetarian",
+      "Volunteer"
+    ],
+    1,
+    "Veteran = अनुभवी. Veterinarian = animal doctor; Vegetarian = eats no meat; Volunteer = one who offers freely."
+  ],
+  [
+    "Experienced or felt by watching, hearing about, or reading about someone else rather than by doing something yourself",
+    [
+      "Vindictive",
+      "Various",
+      "Vicarious",
+      "Vicarage"
+    ],
+    2,
+    "Vicarious = परोक्ष. Vindictive = vengeful; Various = of different kinds; Vicarage = house of a vicar."
+  ],
+  [
+    "Bad or immoral behaviour or habits",
+    [
+      "Vicious",
+      "Vise",
+      "Vice",
+      "Vigil"
+    ],
+    2,
+    "Vice = दुर्गुण. Vicious = cruel; Vise = clamping tool; Vigil = night-time watch."
+  ],
+  [
+    "Many changes or problems that happen over time",
+    [
+      "Vicissitude",
+      "Vigilance",
+      "Servitude",
+      "Aptitude"
+    ],
+    0,
+    "Vicissitude = उतार-चढ़ाव. Vigilance = watchfulness; Servitude = state of slavery; Aptitude = natural ability."
+  ],
+  [
+    "Periods of time when people stay awake, especially at night, in order to watch a sick person, say prayers, protest, etc",
+    [
+      "Vespers",
+      "Siesta",
+      "Insomnia",
+      "Vigil"
+    ],
+    3,
+    "Vigil = रात्रि-जागरण. Vespers = evening prayers; Siesta = afternoon rest; Insomnia = inability to sleep."
+  ],
+  [
+    "The time that something of quality was produced",
+    [
+      "Vintage",
+      "Vantage",
+      "Epoch",
+      "Vintner"
+    ],
+    0,
+    "Vintage = पुराना उत्कृष्ट. Vantage = advantageous position; Epoch = long period of time; Vintner = wine merchant."
+  ],
+  [
+    "An angry woman who often complains about and criticises other people",
+    [
+      "Matriarch",
+      "Vamp",
+      "Maiden",
+      "Virago"
+    ],
+    3,
+    "Virago = झगड़ालू स्त्री. Matriarch = woman ruling a family; Vamp = seductive woman; Maiden = young unmarried woman."
+  ],
+  [
+    "Ethically good behaviour one has",
+    [
+      "Vigour",
+      "Vertex",
+      "Virtue",
+      "Virtuoso"
+    ],
+    2,
+    "Virtue = गुण. Vigour = strength; Vertex = highest point; Virtuoso = highly skilled performer."
+  ],
+  [
+    "One who can think about the future with imagination and wisdom",
+    [
+      "Idealist",
+      "Visionary",
+      "Fantasist",
+      "Pragmatist"
+    ],
+    1,
+    "Visionary = दूरदर्शी. Idealist = guided by ideals; Fantasist = indulges in fantasies; Pragmatist = practical person."
+  ],
+  [
+    "Lively or energetic quality",
+    [
+      "Virility",
+      "Vulnerability",
+      "Vitality",
+      "Viability"
+    ],
+    2,
+    "Vitality = जीवन-शक्ति. Virility = manliness; Vulnerability = openness to harm; Viability = capacity to survive."
+  ],
+  [
+    "Happy and lively in a way that is attractive",
+    [
+      "Vivacious",
+      "Vicious",
+      "Voracious",
+      "Vexatious"
+    ],
+    0,
+    "Vivacious = प्रफुल्ल. Vicious = cruel; Voracious = greedy; Vexatious = annoying."
+  ],
+  [
+    "Seeming like real life because it is very clear, bright, or detailed, very bright in colour",
+    [
+      "Vivid",
+      "Livid",
+      "Vapid",
+      "Vague"
+    ],
+    0,
+    "Vivid = जीवंत. Livid = furiously angry; Vapid = lacking flavour; Vague = unclear."
+  ],
+  [
+    "A female fox; or a quarrelsome woman",
+    [
+      "Vixen",
+      "Vamp",
+      "Mare",
+      "Doe"
+    ],
+    0,
+    "Vixen = लोमड़ी. Vamp = seductive woman; Mare = female horse; Doe = female deer."
+  ],
+  [
+    "A simultaneous discharge of bullets, arrows, or other missiles",
+    [
+      "Valley",
+      "Vole",
+      "Volt",
+      "Volley"
+    ],
+    3,
+    "Volley = बौछार. Valley = low land between hills; Vole = small rodent; Volt = unit of electric force."
+  ],
+  [
+    "One who offers to do something of his or her own free will",
+    [
+      "Volunteer",
+      "Conscript",
+      "Mercenary",
+      "Recruit"
+    ],
+    0,
+    "Volunteer = स्वयंसेवक. Conscript = compulsorily enlisted person; Mercenary = hired soldier; Recruit = newly enlisted person."
+  ],
+  [
+    "Opinions or beliefs of the majority",
+    [
+      "Persona non grata",
+      "Status quo",
+      "Carte blanche",
+      "Vox Populi"
+    ],
+    3,
+    "Vox Populi = जनता की आवाज़. Persona non grata = unwelcome person; Status quo = existing state of affairs; Carte blanche = complete freedom."
+  ],
+  [
+    "A person who gains pleasure from watching others in their private moments",
+    [
+      "Spectator",
+      "Voyager",
+      "Vandal",
+      "Voyeur"
+    ],
+    3,
+    "Voyeur = दृश्यरतिक. Spectator = onlooker; Voyager = person on a long journey; Vandal = destroys property."
+  ],
+  [
+    "Stated in a way that is general and not specific",
+    [
+      "Vain",
+      "Vapid",
+      "Vague",
+      "Vogue"
+    ],
+    2,
+    "Vague = अस्पष्ट. Vain = conceited; Vapid = dull; Vogue = current fashion."
+  ],
+  [
+    "A person who is unduly anxious about his health",
+    [
+      "Vegetarian",
+      "Valedictorian",
+      "Veterinarian",
+      "Valetudinarian"
+    ],
+    3,
+    "Valetudinarian = वहमी. Vegetarian = eats no meat; Valedictorian = student giving a farewell speech; Veterinarian = animal doctor."
+  ],
+  [
+    "Very brave or courageous",
+    [
+      "Valid",
+      "Variant",
+      "Valiant",
+      "Vagrant"
+    ],
+    2,
+    "Valiant = बहादुर. Valid = acceptable by law; Variant = different form; Vagrant = homeless wanderer."
+  ],
+  [
+    "Acceptable according to the law, fair or reasonable",
+    [
+      "Valet",
+      "Valid",
+      "Valiant",
+      "Vapid"
+    ],
+    1,
+    "Valid = वैध. Valet = personal attendant; Valiant = very brave; Vapid = dull."
+  ],
+  [
+    "Courage or bravery",
+    [
+      "Velour",
+      "Vapour",
+      "Valour",
+      "Valuer"
+    ],
+    2,
+    "Valour = वीरता. Velour = soft fabric; Vapour = mist or steam; Valuer = assesses worth."
+  ],
+  [
+    "A dead person who leaves the grave at night to bite and suck the blood of living people",
+    [
+      "Vamp",
+      "Vandal",
+      "Vampire",
+      "Vagrant"
+    ],
+    2,
+    "Vampire = पिशाच. Vamp = seductive woman; Vandal = destroys property; Vagrant = homeless wanderer."
+  ],
+  [
+    "One who damages public property",
+    [
+      "Vampire",
+      "Vanguard",
+      "Vandal",
+      "Vagrant"
+    ],
+    2,
+    "Vandal = तोड़-फोड़ करने वाला. Vampire = blood-sucking creature; Vanguard = leading group; Vagrant = homeless wanderer."
+  ],
+  [
+    "Dull or boring",
+    [
+      "Vivid",
+      "Valid",
+      "Vapid",
+      "Vague"
+    ],
+    2,
+    "Vapid = नीरस. Vivid = bright and lively; Valid = acceptable by law; Vague = unclear."
+  ],
+  [
+    "Including many different things",
+    [
+      "Variegated",
+      "Vehement",
+      "Variable",
+      "Variant"
+    ],
+    0,
+    "Variegated = रंग-बिरंगा. Vehement = showing strong feeling; Variable = changeable; Variant = different form."
+  ],
+  [
+    "Killer of prophet",
+    [
+      "Deicide",
+      "Fratricide",
+      "Vaticide",
+      "Regicide"
+    ],
+    2,
+    "Vaticide = पैगम्बर का हत्यारा. Deicide = killing of a god; Fratricide = killing of a brother; Regicide = killing of a king."
+  ],
+  [
+    "Willing to do dishonest things in return for money",
+    [
+      "Venal",
+      "Penal",
+      "Vernal",
+      "Venial"
+    ],
+    0,
+    "Venal = रिश्वतखोर. Penal = relating to punishment; Vernal = relating to spring; Venial = minor and forgivable."
+  ],
+  [
+    "A prolonged feud, especially one involving revenge killings",
+    [
+      "Vendor",
+      "Vendetta",
+      "Vignette",
+      "Veneer"
+    ],
+    1,
+    "Vendetta = खानदानी दुश्मनी. Vendor = seller; Vignette = short description; Veneer = thin decorative layer."
+  ],
+  [
+    "A person who is greatly respected because of wisdom",
+    [
+      "Venal",
+      "Vulgar",
+      "Vulnerable",
+      "Venerable"
+    ],
+    3,
+    "Venerable = पूज्य. Venal = open to bribery; Vulgar = lacking good manners; Vulnerable = open to attack."
+  ],
+  [
+    "Regard with great respect",
+    [
+      "Generate",
+      "Vegetate",
+      "Venture",
+      "Venerate"
+    ],
+    3,
+    "Venerate = श्रद्धा करना. Generate = produce; Vegetate = live a dull life; Venture = risky undertaking."
+  ],
+  [
+    "Denoting a sin that is not regarded as depriving the soul of divine grace",
+    [
+      "Venial",
+      "Penal",
+      "Vernal",
+      "Venal"
+    ],
+    0,
+    "Venial = क्षम्य. Penal = relating to punishment; Vernal = relating to spring; Venal = open to bribery."
+  ],
+  [
+    "New activities, projects, business, etc., that typically involve risk",
+    [
+      "Denture",
+      "Vendetta",
+      "Vulture",
+      "Venture"
+    ],
+    3,
+    "Venture = उद्यम. Denture = false teeth; Vendetta = prolonged feud; Vulture = scavenging bird."
+  ],
+  [
+    "Conformity to facts",
+    [
+      "Vivacity",
+      "Verbosity",
+      "Voracity",
+      "Veracity"
+    ],
+    3,
+    "Veracity = सच्चाई. Vivacity = liveliness; Verbosity = wordiness; Voracity = greed for food."
+  ],
+  [
+    "A decision that is made by a jury in court",
+    [
+      "Dictum",
+      "Vertex",
+      "Verdict",
+      "Verdure"
+    ],
+    2,
+    "Verdict = निर्णय. Dictum = formal statement; Vertex = highest point; Verdure = green vegetation."
+  ],
+  [
+    "Language of ordinary speech rather than formal writing",
+    [
+      "Vestibule",
+      "Verbatim",
+      "Vernacular",
+      "Verbiage"
+    ],
+    2,
+    "Vernacular = स्थानीय भाषा. Vestibule = entrance hall; Verbatim = word for word; Verbiage = excess of words."
+  ],
+  [
+    "Able to do many different things",
+    [
+      "Versatile",
+      "Vertical",
+      "Volatile",
+      "Verbal"
+    ],
+    0,
+    "Versatile = बहुमुखी. Vertical = upright; Volatile = likely to change suddenly; Verbal = spoken."
+  ],
+  [
+    "Evening prayer in church",
+    [
+      "Vespers",
+      "Vestry",
+      "Verger",
+      "Matins"
+    ],
+    0,
+    "Vespers = गिरजा में सायंकालीन उपासना. Vestry = room for church vestments; Verger = church caretaker; Matins = morning prayer service."
+  ],
+  [
+    "That will be successful",
+    [
+      "Viable",
+      "Vital",
+      "Viaduct",
+      "Liable"
+    ],
+    0,
+    "Viable = व्यवहार्य. Vital = essential; Viaduct = bridge carrying a road; Liable = legally responsible."
+  ],
+  [
+    "Feelings that someone or something gives you",
+    [
+      "Bribe",
+      "Vibe",
+      "Tribe",
+      "Vice"
+    ],
+    1,
+    "Vibe = अनुभूति. Bribe = illegal payment; Tribe = social group; Vice = immoral habit."
+  ],
+  [
+    "An area around or near a particular place",
+    [
+      "Divinity",
+      "Vicissitude",
+      "Vicinity",
+      "Virility"
+    ],
+    2,
+    "Vicinity = आस-पास. Divinity = state of being divine; Vicissitude = change of fortune; Virility = manliness."
+  ],
+  [
+    "Saying or writing very harsh and critical things about (someone or something)",
+    [
+      "Verify",
+      "Vitrify",
+      "Vilify",
+      "Vindicate"
+    ],
+    2,
+    "Vilify = बदनाम करना. Verify = check the truth of; Vitrify = turn to glass; Vindicate = clear of blame."
+  ],
+  [
+    "Person who portrays bad character roles in cinema",
+    [
+      "Villa",
+      "Veteran",
+      "Villain",
+      "Vilify"
+    ],
+    2,
+    "Villain = खलनायक. Villa = country house; Veteran = long-experienced person; Vilify = speak ill of."
+  ],
+  [
+    "To show or state that someone or something is not guilty of something",
+    [
+      "Vindicate",
+      "Vindictive",
+      "Indicate",
+      "Vilify"
+    ],
+    0,
+    "Vindicate = निर्दोष सिद्ध करना. Vindictive = vengeful; Indicate = point out; Vilify = speak ill of."
+  ],
+  [
+    "Having or showing a desire to hurt someone who has hurt or caused problems for you",
+    [
+      "Vigilant",
+      "Vicarious",
+      "Vindictive",
+      "Vindicate"
+    ],
+    2,
+    "Vindictive = प्रतिशोधी. Vigilant = watchful; Vicarious = experienced through another; Vindicate = clear of blame."
+  ],
+  [
+    "Very close to being something without actually being it",
+    [
+      "Virtuous",
+      "Visual",
+      "Virtual",
+      "Virtue"
+    ],
+    2,
+    "Virtual = आभासी. Virtuous = morally good; Visual = relating to sight; Virtue = moral goodness."
+  ],
+  [
+    "One who possesses outstanding technical ability in a particular art or field",
+    [
+      "Virtue",
+      "Visionary",
+      "Virtuoso",
+      "Virtuous"
+    ],
+    2,
+    "Virtuoso = कलाप्रवीण व्यक्ति. Virtue = moral goodness; Visionary = person with foresight; Virtuous = morally good."
+  ],
+  [
+    "Full of hate or anger, extremely or excessively harsh or strong",
+    [
+      "Valiant",
+      "Violent",
+      "Virile",
+      "Virulent"
+    ],
+    3,
+    "Virulent = विषैला. Valiant = very brave; Violent = using force; Virile = manly."
+  ],
+  [
+    "The cultivation of grapes",
+    [
+      "Viticulture",
+      "Floriculture",
+      "Vermiculture",
+      "Sericulture"
+    ],
+    0,
+    "Viticulture = अंगूर की खेती. Floriculture = flower growing; Vermiculture = rearing earthworms; Sericulture = rearing silkworms."
+  ],
+  [
+    "Full of bitter, harsh and angry criticism",
+    [
+      "Vitreous",
+      "Vitiated",
+      "Vitriolic",
+      "Vivacious"
+    ],
+    2,
+    "Vitriolic = कटु. Vitreous = glass-like; Vitiated = spoilt; Vivacious = lively."
+  ],
+  [
+    "Blaming or insulting (someone) in strong or violent language",
+    [
+      "Vituperate",
+      "Vitiate",
+      "Vacillate",
+      "Vindicate"
+    ],
+    0,
+    "Vituperate = निंदा करना. Vitiate = spoil; Vacillate = waver; Vindicate = clear of blame."
+  ],
+  [
+    "Expressing feelings or opinions in a very loud or forceful way",
+    [
+      "Ferocious",
+      "Vociferous",
+      "Voracious",
+      "Verbose"
+    ],
+    1,
+    "Vociferous = मुखर. Ferocious = savage; Voracious = greedy; Verbose = using too many words."
+  ],
+  [
+    "Having no legal power",
+    [
+      "Void",
+      "Valid",
+      "Avoid",
+      "Viable"
+    ],
+    0,
+    "Void = अमान्य. Valid = acceptable by law; Avoid = keep away from; Viable = able to succeed."
+  ],
+  [
+    "Likely to change in a very sudden or extreme way; likely to become dangerous or out of control",
+    [
+      "Volatile",
+      "Versatile",
+      "Violent",
+      "Vulnerable"
+    ],
+    0,
+    "Volatile = परिवर्तनशील. Versatile = able to do many things; Violent = using force; Vulnerable = open to attack."
+  ],
+  [
+    "The faculty or power of using one's will",
+    [
+      "Ambition",
+      "Condition",
+      "Vocation",
+      "Volition"
+    ],
+    3,
+    "Volition = इच्छाशक्ति. Ambition = strong desire to succeed; Condition = state; Vocation = calling."
+  ],
+  [
+    "Complete change of attitude or opinion",
+    [
+      "Volte Face",
+      "Veto",
+      "Vice versa",
+      "Vox populi"
+    ],
+    0,
+    "Volte Face = पूरी तरह पलट जाना. Veto = right to reject; Vice versa = the other way round; Vox populi = voice of the people."
+  ],
+  [
+    "Done or given because one wants to and not because one is forced to",
+    [
+      "Voluptuous",
+      "Voluminous",
+      "Voluntary",
+      "Involuntary"
+    ],
+    2,
+    "Voluntary = स्वैच्छिक. Voluptuous = full-figured and sensual; Voluminous = large in volume; Involuntary = not controlled."
+  ],
+  [
+    "Attractive in a sensual way; having a full, curvy figure (of a woman)",
+    [
+      "Voluptuous",
+      "Voracious",
+      "Vociferous",
+      "Voluminous"
+    ],
+    0,
+    "Voluptuous = कामुक. Voracious = greedy; Vociferous = loud; Voluminous = large in volume."
+  ],
+  [
+    "Having a very eager appetite; greedy",
+    [
+      "Vivacious",
+      "Voracious",
+      "Voluptuous",
+      "Vociferous"
+    ],
+    1,
+    "Voracious = पेटू. Vivacious = lively; Voluptuous = full-figured and sensual; Vociferous = loud."
+  ],
+  [
+    "Long journeys to a distant or unknown place especially over water or through outer space",
+    [
+      "Vintage",
+      "Voyeur",
+      "Vogue",
+      "Voyage"
+    ],
+    3,
+    "Voyage = जलयात्रा. Vintage = wine from a particular year; Voyeur = one who spies on others; Vogue = current fashion."
+  ],
+  [
+    "Not having or showing good manners, good taste, or politeness",
+    [
+      "Vulpine",
+      "Vocal",
+      "Vulgar",
+      "Vulnerable"
+    ],
+    2,
+    "Vulgar = अशिष्ट. Vulpine = like a fox; Vocal = relating to the voice; Vulnerable = open to attack."
+  ],
+  [
+    "Open to attack, harm, or damage",
+    [
+      "Valuable",
+      "Volatile",
+      "Vulnerable",
+      "Venerable"
+    ],
+    2,
+    "Vulnerable = असुरक्षित. Valuable = worth a lot; Volatile = likely to change suddenly; Venerable = greatly respected."
+  ]
+]

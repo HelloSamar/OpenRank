@@ -1,0 +1,585 @@
+[
+  [
+    "A deep cut or tear in skin or flesh",
+    [
+      "Abrasion",
+      "Laceration",
+      "Fracture",
+      "Contusion"
+    ],
+    1,
+    "Laceration = गहरा घाव. Abrasion = scrape; Fracture = broken bone; Contusion = bruise."
+  ],
+  [
+    "A place where clothes are washed and pressed",
+    [
+      "Lavatory",
+      "Laundry",
+      "Foundry",
+      "Larder"
+    ],
+    1,
+    "Laundry = धुलाईघर. Lavatory = toilet; Foundry = place for casting metal; Larder = food store."
+  ],
+  [
+    "An accolade or honour bestowed in recognition for an achievement",
+    [
+      "Lavish",
+      "Lament",
+      "Laurel",
+      "Lurid"
+    ],
+    2,
+    "Laurel = यश. Lavish = extravagant; Lament = expression of grief; Lurid = shocking in detail."
+  ],
+  [
+    "Grant use or occupation of property to another, usually in return for rent",
+    [
+      "Lien",
+      "Bequeath",
+      "Lease",
+      "Mortgage"
+    ],
+    2,
+    "Lease = पट्टा. Lien = right to hold property for a debt; Bequeath = leave in a will; Mortgage = loan to buy property."
+  ],
+  [
+    "Looking at someone in an unpleasantly sexual way",
+    [
+      "Leer",
+      "Squint",
+      "Gawk",
+      "Glimpse"
+    ],
+    0,
+    "Leer = कुदृष्टि से देखना. Squint = look with half-closed eyes; Gawk = stare stupidly; Glimpse = brief look."
+  ],
+  [
+    "Money or property that is given to you by somebody when they die",
+    [
+      "Dowry",
+      "Gratuity",
+      "Alimony",
+      "Legacy"
+    ],
+    3,
+    "Legacy = विरासत. Dowry = property given at marriage; Gratuity = money given on retirement; Alimony = payment to an ex-spouse."
+  ],
+  [
+    "In an uncertain or undecided state or condition",
+    [
+      "Impasse",
+      "Limpid",
+      "Limbo",
+      "Lull"
+    ],
+    2,
+    "Limbo = दुविधा की स्थिति. Impasse = deadlock; Limpid = clear; Lull = temporary calm."
+  ],
+  [
+    "Centre of public attention",
+    [
+      "Footlights",
+      "Backdrop",
+      "Backstage",
+      "Limelight"
+    ],
+    3,
+    "Limelight = लोक-प्रसिद्धि. Footlights = lights at the stage front; Backdrop = scenery at the stage back; Backstage = area behind the stage."
+  ],
+  [
+    "Humorous rhyming poem of five lines",
+    [
+      "Limerick",
+      "Couplet",
+      "Haiku",
+      "Sonnet"
+    ],
+    0,
+    "Limerick = पाँच-पंक्तियों की हास्य कविता. Couplet = two rhyming lines; Haiku = Japanese three-line poem; Sonnet = fourteen-line poem."
+  ],
+  [
+    "Those who eat mud or soil",
+    [
+      "Frugivore",
+      "Limnivores",
+      "Insectivore",
+      "Piscivore"
+    ],
+    1,
+    "Limnivores = कीचड़ खाने वाले जीव. Frugivore = fruit eater; Insectivore = insect eater; Piscivore = fish eater."
+  ],
+  [
+    "The traditional knowledge, beliefs, and stories that relate to a particular place, subject, or group",
+    [
+      "Lyric",
+      "Lore",
+      "Lure",
+      "Liturgy"
+    ],
+    1,
+    "Lore = पौराणिक ज्ञान. Lyric = song-like poem; Lure = attract; Liturgy = set form of public worship."
+  ],
+  [
+    "A very famous or successful person",
+    [
+      "Luminary",
+      "Pariah",
+      "Luminous",
+      "Nonentity"
+    ],
+    0,
+    "Luminary = प्रख्यात व्यक्ति. Pariah = social outcast; Luminous = giving off light; Nonentity = unimportant person."
+  ],
+  [
+    "Using few words; concise",
+    [
+      "Loquacious",
+      "Lackadaisical",
+      "Laconic",
+      "Lugubrious"
+    ],
+    2,
+    "Laconic = संक्षिप्त. Loquacious = talkative; Lackadaisical = lacking enthusiasm; Lugubrious = mournful."
+  ],
+  [
+    "Two lengths of rope, bamboo or wood with rungs used for climbing up and down walls, sides of ships etc",
+    [
+      "Lather",
+      "Ladle",
+      "Ladder",
+      "Latter"
+    ],
+    2,
+    "Ladder = सीढ़ी. Lather = foam; Ladle = large serving spoon; Latter = second of two."
+  ],
+  [
+    "Persons or things that do not go or move as quickly as others",
+    [
+      "Lagoon",
+      "Vanguard",
+      "Laggard",
+      "Braggart"
+    ],
+    2,
+    "Laggard = सुस्त. Lagoon = shallow sea water; Vanguard = leading group; Braggart = boaster."
+  ],
+  [
+    "An area of sea water that is separated from the ocean by a reef or sandbar",
+    [
+      "Lagoon",
+      "Atoll",
+      "Estuary",
+      "Laggard"
+    ],
+    0,
+    "Lagoon = लैगून. Atoll = ring-shaped coral island; Estuary = tidal river mouth; Laggard = slow mover."
+  ],
+  [
+    "A place where wild animals live",
+    [
+      "Layer",
+      "Lyre",
+      "Liar",
+      "Lair"
+    ],
+    3,
+    "Lair = मांद. Layer = level; Lyre = stringed instrument; Liar = one who lies."
+  ],
+  [
+    "An area of land that has a particular quality or appearance",
+    [
+      "Landmark",
+      "Landslide",
+      "Landscape",
+      "Landlord"
+    ],
+    2,
+    "Landscape = परिदृश्य. Landmark = prominent object; Landslide = slipping of earth; Landlord = owner of property."
+  ],
+  [
+    "Filled with or showing sexual desire",
+    [
+      "Lugubrious",
+      "Lascivious",
+      "Lavish",
+      "Luscious"
+    ],
+    1,
+    "Lascivious = कामुक. Lugubrious = mournful; Lavish = extravagant; Luscious = appealing in taste."
+  ],
+  [
+    "Existing, but not yet very noticeable, active or well developed",
+    [
+      "Lateral",
+      "Blatant",
+      "Latent",
+      "Patent"
+    ],
+    2,
+    "Latent = अव्यक्त. Lateral = on the side; Blatant = glaringly obvious; Patent = obvious."
+  ],
+  [
+    "Distance of a place north or south of the equator",
+    [
+      "Longitude",
+      "Attitude",
+      "Altitude",
+      "Latitude"
+    ],
+    3,
+    "Latitude = अक्षांश. Longitude = distance east or west; Attitude = way of thinking; Altitude = height above sea level."
+  ],
+  [
+    "Worthy of high praise",
+    [
+      "Lamentable",
+      "Laudable",
+      "Audible",
+      "Laughable"
+    ],
+    1,
+    "Laudable = प्रशंसनीय. Lamentable = regrettable; Audible = able to be heard; Laughable = ridiculous."
+  ],
+  [
+    "A medicine that softens the bowels",
+    [
+      "Diuretic",
+      "Antacid",
+      "Emetic",
+      "Laxative"
+    ],
+    3,
+    "Laxative = रेचक. Diuretic = increases urine; Antacid = neutralises stomach acid; Emetic = causes vomiting."
+  ],
+  [
+    "An act of ending the employment of a worker or group of workers",
+    [
+      "Lapse",
+      "Layoff",
+      "Lay-by",
+      "Layout"
+    ],
+    1,
+    "Layoff = छंटनी. Lapse = temporary failure; Lay-by = roadside parking area; Layout = arrangement."
+  ],
+  [
+    "Unwilling to work or use energy",
+    [
+      "Lacy",
+      "Lazy",
+      "Lousy",
+      "Hazy"
+    ],
+    1,
+    "Lazy = आलसी. Lacy = made of lace; Lousy = very bad; Hazy = unclear."
+  ],
+  [
+    "Groups or organisation of nations or people united for a purpose",
+    [
+      "Colleague",
+      "League",
+      "Legion",
+      "Legate"
+    ],
+    1,
+    "League = संघ. Colleague = co-worker; Legion = large military unit; Legate = papal envoy."
+  ],
+  [
+    "Freedom to do something the way you want to do it",
+    [
+      "Freeway",
+      "Leeward",
+      "Leave",
+      "Leeway"
+    ],
+    3,
+    "Leeway = छूट. Freeway = expressway; Leeward = sheltered side; Leave = permission to be absent."
+  ],
+  [
+    "That which is lawful",
+    [
+      "Regal",
+      "Legal",
+      "Loyal",
+      "Legible"
+    ],
+    1,
+    "Legal = कानूनी. Regal = royal; Loyal = faithful; Legible = readable."
+  ],
+  [
+    "Lack of seriousness",
+    [
+      "Levy",
+      "Liberty",
+      "Levity",
+      "Lethargy"
+    ],
+    2,
+    "Levity = हल्कापन. Levy = compulsory payment; Liberty = freedom; Lethargy = sluggishness."
+  ],
+  [
+    "An amount of money that must be paid and that is collected by a government or other authority",
+    [
+      "Levity",
+      "Lien",
+      "Levee",
+      "Levy"
+    ],
+    3,
+    "Levy = कर. Levity = lack of seriousness; Lien = right to hold property for a debt; Levee = embankment."
+  ],
+  [
+    "A person who compiles dictionaries",
+    [
+      "Lexicographer",
+      "Lithographer",
+      "Cartographer",
+      "Calligrapher"
+    ],
+    0,
+    "Lexicographer = कोशकार. Lithographer = prints from stone; Cartographer = map maker; Calligrapher = beautiful handwriting person."
+  ],
+  [
+    "The practice of writing dictionaries",
+    [
+      "Calligraphy",
+      "Cartography",
+      "Lithography",
+      "Lexicography"
+    ],
+    3,
+    "Lexicography = कोशरचना. Calligraphy = decorative handwriting; Cartography = map-making; Lithography = printing from stone."
+  ],
+  [
+    "A list of words on a particular subject or in a language in alphabetical order",
+    [
+      "Lectionary",
+      "Lexicon",
+      "Syllabus",
+      "Libretto"
+    ],
+    1,
+    "Lexicon = शब्दकोश. Lectionary = book of readings; Syllabus = outline of a course; Libretto = text of an opera."
+  ],
+  [
+    "Responsible according to law",
+    [
+      "Viable",
+      "Liaison",
+      "Reliable",
+      "Liable"
+    ],
+    3,
+    "Liable = उत्तरदायी. Viable = able to work; Liaison = link; Reliable = dependable."
+  ],
+  [
+    "An act of printing a statement about somebody that is not true and that gives people a bad opinion of them",
+    [
+      "Libel",
+      "Liable",
+      "Label",
+      "Slander"
+    ],
+    0,
+    "Libel = मानहानि. Liable = legally responsible; Label = tag; Slander = spoken false statement."
+  ],
+  [
+    "A person who strongly believes that people should have the freedom to do and think as they like",
+    [
+      "Libertarian",
+      "Librarian",
+      "Liberal",
+      "Libertine"
+    ],
+    0,
+    "Libertarian = मुक्तिवादी. Librarian = keeper of books; Liberal = open to new ideas; Libertine = immoral person."
+  ],
+  [
+    "Strong bands of tissue that connect bones",
+    [
+      "Ligaments",
+      "Cartilage",
+      "Ligatures",
+      "Tendons"
+    ],
+    0,
+    "Ligaments = स्नायुबंधन. Cartilage = flexible tissue; Ligatures = ties; Tendons = join muscle to bone."
+  ],
+  [
+    "A person or thing vital to an enterprise or organisation",
+    [
+      "Pinnacle",
+      "Lineage",
+      "Linoleum",
+      "Linchpin"
+    ],
+    3,
+    "Linchpin = सर्वाधिक महत्वपूर्ण व्यक्ति. Pinnacle = highest point; Lineage = line of descent; Linoleum = floor covering."
+  ],
+  [
+    "Direct descent from an ancestor; ancestry or pedigree",
+    [
+      "Lineage",
+      "Linkage",
+      "Lineament",
+      "Linchpin"
+    ],
+    0,
+    "Lineage = वंशावली. Linkage = connection; Lineament = distinctive feature; Linchpin = vital part."
+  ],
+  [
+    "Language that is used among people who speak various different languages",
+    [
+      "Vernacular",
+      "Lingua Franca",
+      "Jargon",
+      "Dialect"
+    ],
+    1,
+    "Lingua Franca = सामान्य भाषा. Vernacular = local everyday language; Jargon = language of a profession; Dialect = regional form of a language."
+  ],
+  [
+    "A person who knows several foreign languages well",
+    [
+      "Librettist",
+      "Lexicographer",
+      "Lyricist",
+      "Linguist"
+    ],
+    3,
+    "Linguist = भाषाविद्. Librettist = writer of opera text; Lexicographer = dictionary compiler; Lyricist = writer of song words."
+  ],
+  [
+    "Selling (a business, property, etc.) especially to pay off debt",
+    [
+      "Evaporate",
+      "Liquidate",
+      "Liquefy",
+      "Eliminate"
+    ],
+    1,
+    "Liquidate = परिसमापन करना. Evaporate = turn to vapour; Liquefy = make liquid; Eliminate = remove."
+  ],
+  [
+    "Distance of a place east or west of the Greenwich meridian, measured in degrees",
+    [
+      "Altitude",
+      "Latitude",
+      "Longevity",
+      "Longitude"
+    ],
+    3,
+    "Longitude = देशान्तर. Altitude = height above sea level; Latitude = distance north or south; Longevity = long life."
+  ],
+  [
+    "Error in the way a law, rule, or contract is written that makes it possible for some people to legally avoid obeying it",
+    [
+      "Lockout",
+      "Loophole",
+      "Lampoon",
+      "Lapse"
+    ],
+    1,
+    "Loophole = बचाव का रास्ता. Lockout = employer's exclusion of workers; Lampoon = satirical attack; Lapse = temporary failure."
+  ],
+  [
+    "One who loves to speak",
+    [
+      "Loquacious",
+      "Lugubrious",
+      "Luscious",
+      "Laconic"
+    ],
+    0,
+    "Loquacious = बातूनी. Lugubrious = mournful; Luscious = appealing in taste; Laconic = using few words."
+  ],
+  [
+    "Brief time when an action or activity stops",
+    [
+      "Lull",
+      "Lunge",
+      "Lure",
+      "Lurk"
+    ],
+    0,
+    "Lull = शांति काल. Lunge = sudden forward thrust; Lure = attract; Lurk = wait in hiding."
+  ],
+  [
+    "A soft gentle song sung to make a child go to sleep",
+    [
+      "Lament",
+      "Lullaby",
+      "Lull",
+      "Dirge"
+    ],
+    1,
+    "Lullaby = लोरी. Lament = expression of grief; Lull = temporary calm; Dirge = song of mourning."
+  ],
+  [
+    "An amount of money that is paid at one time",
+    [
+      "Lump Sum",
+      "Premium",
+      "Instalment",
+      "Annuity"
+    ],
+    0,
+    "Lump Sum = एकमुश्त. Premium = insurance payment; Instalment = part payment; Annuity = fixed yearly payment."
+  ],
+  [
+    "Related to the moon",
+    [
+      "Solar",
+      "Lunatic",
+      "Lunar",
+      "Polar"
+    ],
+    2,
+    "Lunar = चांद्र. Solar = relating to the sun; Lunatic = mentally ill person; Polar = relating to the poles."
+  ],
+  [
+    "A person who is mentally ill",
+    [
+      "Lucid",
+      "Lucrative",
+      "Lunar",
+      "Lunatic"
+    ],
+    3,
+    "Lunatic = पागल मनुष्य. Lucid = clear in thought; Lucrative = profitable; Lunar = relating to the moon."
+  ],
+  [
+    "Having a very appealing taste or smell",
+    [
+      "Luscious",
+      "Lascivious",
+      "Lustrous",
+      "Luxurious"
+    ],
+    0,
+    "Luscious = सुस्वादु. Lascivious = filled with desire; Lustrous = shining; Luxurious = extremely comfortable."
+  ],
+  [
+    "Shiny quality of a surface that reflects light",
+    [
+      "Lustre",
+      "Lust",
+      "Lustrum",
+      "Lucre"
+    ],
+    0,
+    "Lustre = आभा. Lust = strong desire; Lustrum = period of five years; Lucre = money."
+  ],
+  [
+    "Killing (someone) illegally as punishment for a crime",
+    [
+      "Launch",
+      "Lunge",
+      "Lynch",
+      "Lurch"
+    ],
+    2,
+    "Lynch = भीड़ द्वारा मार डालना. Launch = set afloat; Lunge = sudden forward thrust; Lurch = stagger."
+  ]
+]

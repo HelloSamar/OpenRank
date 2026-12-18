@@ -1,0 +1,585 @@
+[
+  [
+    "Annoy (someone) by often complaining about his or her behaviour, appearance",
+    [
+      "Natter",
+      "Nudge",
+      "Snub",
+      "Nag"
+    ],
+    3,
+    "Nag = बार-बार टोकना. Natter = chat idly; Nudge = push gently; Snub = insult by ignoring."
+  ],
+  [
+    "Feeling nervous because the ending is not known until the final moment",
+    [
+      "Heart-warming",
+      "Nail-Biting",
+      "Breathtaking",
+      "Mind-numbing"
+    ],
+    1,
+    "Nail-Biting = सांस रोक देने वाला. Heart-warming = emotionally uplifting; Breathtaking = astonishingly beautiful; Mind-numbing = extremely boring."
+  ],
+  [
+    "An act of trying to impress someone by saying the names of well known people that one knows or has met",
+    [
+      "Eponym",
+      "Name Dropping",
+      "Namesake",
+      "Name-calling"
+    ],
+    1,
+    "Name Dropping = प्रसिद्ध लोगों का नाम लेकर प्रभाव जमाना. Eponym = person after whom something is named; Namesake = person sharing another's name; Name-calling = insulting labels."
+  ],
+  [
+    "Loving and admiring oneself and especially one's own appearance too much",
+    [
+      "Altruism",
+      "Hedonism",
+      "Masochism",
+      "Narcissism"
+    ],
+    3,
+    "Narcissism = आत्ममोह. Altruism = selfless concern for others; Hedonism = pursuit of pleasure; Masochism = pleasure from pain."
+  ],
+  [
+    "Guide the course of a ship especially by using instruments or maps",
+    [
+      "Negotiate",
+      "Navigate",
+      "Moor",
+      "Narrate"
+    ],
+    1,
+    "Navigate = नौवहन करना. Negotiate = discuss to reach agreement; Moor = tie up a boat; Narrate = tell a story."
+  ],
+  [
+    "An act, activity, or process of finding the way to get to a place when one is travelling in a ship, aeroplane, car",
+    [
+      "Navigation",
+      "Narration",
+      "Nomination",
+      "Negotiation"
+    ],
+    0,
+    "Navigation = नौवहन. Narration = telling of a story; Nomination = formal proposal as a candidate; Negotiation = talks to reach agreement."
+  ],
+  [
+    "Opponents or enemies that are very difficult to defeat",
+    [
+      "Nepotism",
+      "Nirvana",
+      "Neophyte",
+      "Nemesis"
+    ],
+    3,
+    "Nemesis = कट्टर प्रतिद्वंद्वी. Nepotism = favouring relatives; Nirvana = state of perfect peace; Neophyte = beginner or new convert."
+  ],
+  [
+    "Movies about crime that use dark shadows and lighting to show the complicated moral nature of the subject",
+    [
+      "Western",
+      "Slapstick",
+      "Musical",
+      "Noir"
+    ],
+    3,
+    "Noir = अपराध फ़िल्म शैली. Western = film genre of cowboys; Slapstick = comedy with physical action; Musical = film with songs."
+  ],
+  [
+    "Formally choosing (someone) as a candidate for a job, position, office, etc",
+    [
+      "Nominate",
+      "Nullify",
+      "Notify",
+      "Nurture"
+    ],
+    0,
+    "Nominate = नामांकित करना. Nullify = make void; Notify = inform formally; Nurture = care for and encourage."
+  ],
+  [
+    "Having no distinctive or interesting features",
+    [
+      "Notorious",
+      "Nonplussed",
+      "Nondescript",
+      "Nonchalant"
+    ],
+    2,
+    "Nondescript = साधारण. Notorious = famous for being bad; Nonplussed = confused; Nonchalant = casually calm."
+  ],
+  [
+    "An unimportant person",
+    [
+      "Nonentity",
+      "Nuisance",
+      "Nonagenarian",
+      "Nonconformist"
+    ],
+    0,
+    "Nonentity = तुच्छ व्यक्ति. Nuisance = annoying thing; Nonagenarian = person in their nineties; Nonconformist = refuses to follow norms."
+  ],
+  [
+    "A loop with a running knot that tightens as it is pulled, used for hanging or capturing",
+    [
+      "Shackle",
+      "Leash",
+      "Halter",
+      "Noose"
+    ],
+    3,
+    "Noose = फंदा. Shackle = metal fastening for wrists; Leash = lead for a dog; Halter = rope for leading a horse."
+  ],
+  [
+    "Delusion of suffering from a disease",
+    [
+      "Nostalgia",
+      "Nosomania",
+      "Nosophobia",
+      "Mythomania"
+    ],
+    1,
+    "Nosomania = रोग भ्रम. Nostalgia = longing for the past; Nosophobia = fear of disease; Mythomania = compulsive lying."
+  ],
+  [
+    "A sentimental longing or wistful affection for a period in the past",
+    [
+      "Neuralgia",
+      "Nirvana",
+      "Nostalgia",
+      "Wanderlust"
+    ],
+    2,
+    "Nostalgia = विगत का सुखद स्मरण. Neuralgia = nerve pain; Nirvana = state of perfect peace; Wanderlust = strong desire to travel."
+  ],
+  [
+    "Well known for being bad or with evil reputation",
+    [
+      "Famous",
+      "Noxious",
+      "Notorious",
+      "Nocturnal"
+    ],
+    2,
+    "Notorious = कुख्यात. Famous = well known for good things; Noxious = harmful; Nocturnal = active at night."
+  ],
+  [
+    "A person who is new to a profession without training or experience",
+    [
+      "Novelist",
+      "Novice",
+      "Nominee",
+      "Novelty"
+    ],
+    1,
+    "Novice = नौसिखिया. Novelist = writer of novels; Nominee = person proposed for office; Novelty = quality of being new."
+  ],
+  [
+    "Morbid, uncontrollable sexual desire on the part of a woman",
+    [
+      "Dipsomania",
+      "Kleptomania",
+      "Nymphomania",
+      "Pyromania"
+    ],
+    2,
+    "Nymphomania = स्त्री में अत्यधिक यौन इच्छा. Dipsomania = craving for alcohol; Kleptomania = compulsive stealing; Pyromania = urge to start fires."
+  ],
+  [
+    "A person or thing that has the same name as another",
+    [
+      "Pseudonym",
+      "Nickname",
+      "Nameplate",
+      "Namesake"
+    ],
+    3,
+    "Namesake = हमनाम. Pseudonym = false name; Nickname = familiar name; Nameplate = plate bearing a name."
+  ],
+  [
+    "A woman who is paid to care for a young child, usually in the child's home",
+    [
+      "Nanny",
+      "Midwife",
+      "Granny",
+      "Nun"
+    ],
+    0,
+    "Nanny = दाई. Midwife = assists in childbirth; Granny = grandmother; Nun = woman in a convent."
+  ],
+  [
+    "Someone in love with himself",
+    [
+      "Naturalist",
+      "Nihilist",
+      "Nationalist",
+      "Narcissist"
+    ],
+    3,
+    "Narcissist = आत्ममुग्ध. Naturalist = studies nature; Nihilist = rejects all principles; Nationalist = devoted to one's nation."
+  ],
+  [
+    "Beginning to exist and evolve",
+    [
+      "Nocturnal",
+      "Nauseous",
+      "Nascent",
+      "Naive"
+    ],
+    2,
+    "Nascent = नवजात. Nocturnal = active at night; Nauseous = causing sickness; Naive = lacking experience."
+  ],
+  [
+    "Connected with the place where one was born; a person, animal or plant belonging originally to a place",
+    [
+      "Native",
+      "Naive",
+      "Nation",
+      "Negative"
+    ],
+    0,
+    "Native = देशी. Naive = lacking experience; Nation = country; Negative = expressing denial."
+  ],
+  [
+    "Fear of dead body",
+    [
+      "Necrophobia",
+      "Nosophobia",
+      "Nyctophobia",
+      "Technophobia"
+    ],
+    0,
+    "Necrophobia = शवभीति. Nosophobia = fear of disease; Nyctophobia = fear of darkness; Technophobia = fear of technology."
+  ],
+  [
+    "Fluid secreted by flowers which is collected by bees for making honey",
+    [
+      "Nectar",
+      "Nettle",
+      "Nectarine",
+      "Pollen"
+    ],
+    0,
+    "Nectar = अमृत. Nettle = stinging plant; Nectarine = smooth-skinned fruit; Pollen = powder from flowers."
+  ],
+  [
+    "So small or unimportant as to be not worth considering",
+    [
+      "Eligible",
+      "Negligent",
+      "Negotiable",
+      "Negligible"
+    ],
+    3,
+    "Negligible = नगण्य. Eligible = qualified; Negligent = careless; Negotiable = open to discussion."
+  ],
+  [
+    "The sound of horses",
+    [
+      "Bleat",
+      "Bray",
+      "Neigh",
+      "Bark"
+    ],
+    2,
+    "Neigh = हिनहिनाना. Bleat = cry of sheep; Bray = donkey's cry; Bark = dog's cry."
+  ],
+  [
+    "Group of people living together in the same locality",
+    [
+      "Neighbourliness",
+      "Township",
+      "Neighbourhood",
+      "Brotherhood"
+    ],
+    2,
+    "Neighbourhood = अड़ोस-पड़ोस. Neighbourliness = friendly behaviour; Township = small town; Brotherhood = fellowship."
+  ],
+  [
+    "Government by new or inexperienced hands",
+    [
+      "Neocracy",
+      "Meritocracy",
+      "Neophyte",
+      "Neologism"
+    ],
+    0,
+    "Neocracy = नवतंत्र. Meritocracy = rule by the able; Neophyte = beginner; Neologism = newly coined word."
+  ],
+  [
+    "A new word coined by an author",
+    [
+      "Misnomer",
+      "Nomenclature",
+      "Neocracy",
+      "Neologism"
+    ],
+    3,
+    "Neologism = नवनिर्मित शब्द. Misnomer = wrong name; Nomenclature = system of naming; Neocracy = rule by novices."
+  ],
+  [
+    "A person who has recently started an activity",
+    [
+      "Neologism",
+      "Nephew",
+      "Neophyte",
+      "Nomad"
+    ],
+    2,
+    "Neophyte = नौसिखिया. Neologism = newly coined word; Nephew = brother's son; Nomad = wanderer."
+  ],
+  [
+    "Giving undue favours to one's own kith and kin",
+    [
+      "Plagiarism",
+      "Absenteeism",
+      "Nepotism",
+      "Cronyism"
+    ],
+    2,
+    "Nepotism = भाई-भतीजावाद. Plagiarism = copying another's work; Absenteeism = habitual absence from work; Cronyism = favouring friends."
+  ],
+  [
+    "Rules about the proper and polite way to communicate with other people when one is using the internet",
+    [
+      "Netiquette",
+      "Netizen",
+      "Network",
+      "Notation"
+    ],
+    0,
+    "Netiquette = नेट शिष्टाचार. Netizen = active internet user; Network = system of connections; Notation = system of symbols."
+  ],
+  [
+    "A person who actively uses the internet, especially in a proper and responsible way",
+    [
+      "Netiquette",
+      "Citizen",
+      "Netizen",
+      "Denizen"
+    ],
+    2,
+    "Netizen = नेटिज़न. Netiquette = online manners; Citizen = legal member of a state; Denizen = inhabitant."
+  ],
+  [
+    "A doctor who studies and treats diseases of nerves",
+    [
+      "Urologist",
+      "Neonatologist",
+      "Neurologist",
+      "Nephrologist"
+    ],
+    2,
+    "Neurologist = तंत्रिका-विशेषज्ञ. Urologist = urinary specialist; Neonatologist = newborn specialist; Nephrologist = kidney specialist."
+  ],
+  [
+    "The study of nerves",
+    [
+      "Neurology",
+      "Neonatology",
+      "Numerology",
+      "Nephrology"
+    ],
+    0,
+    "Neurology = तंत्रिका-विज्ञान. Neonatology = study of newborns; Numerology = occult study of numbers; Nephrology = study of the kidneys."
+  ],
+  [
+    "Scientific study of the nervous system and brain",
+    [
+      "Neurosis",
+      "Nutrition",
+      "Neutron",
+      "Neuroscience"
+    ],
+    3,
+    "Neuroscience = तंत्रिका विज्ञान. Neurosis = mental disorder; Nutrition = study of food and growth; Neutron = atomic particle."
+  ],
+  [
+    "A job, activity, etc., that is very suitable for someone",
+    [
+      "Niece",
+      "Nick",
+      "Nicety",
+      "Niche"
+    ],
+    3,
+    "Niche = उपयुक्त स्थान. Niece = brother's daughter; Nick = small cut; Nicety = fine detail."
+  ],
+  [
+    "Familiar or humorous names given to a person or thing instead of the real name",
+    [
+      "Pseudonym",
+      "Namesake",
+      "Nickel",
+      "Nickname"
+    ],
+    3,
+    "Nickname = उपनाम. Pseudonym = false name; Namesake = person with the same name; Nickel = coin."
+  ],
+  [
+    "Very bad or frightening experience or situation",
+    [
+      "Nightmare",
+      "Nightingale",
+      "Daydream",
+      "Nightfall"
+    ],
+    0,
+    "Nightmare = बुरा अनुभव. Nightingale = songbird; Daydream = waking fantasy; Nightfall = dusk."
+  ],
+  [
+    "The rejection of all religious and moral principles, in the belief that life is meaningless",
+    [
+      "Nationalism",
+      "Pessimism",
+      "Hedonism",
+      "Nihilism"
+    ],
+    3,
+    "Nihilism = शून्यवाद. Nationalism = devotion to one's nation; Pessimism = expecting the worst; Hedonism = pursuit of pleasure."
+  ],
+  [
+    "A transcendent state in which there is neither suffering, desire, nor sense of self",
+    [
+      "Narcosis",
+      "Nirvana",
+      "Nostalgia",
+      "Nemesis"
+    ],
+    1,
+    "Nirvana = निर्वाण. Narcosis = drugged state; Nostalgia = longing for the past; Nemesis = powerful rival."
+  ],
+  [
+    "Most important and basic facts or details about something",
+    [
+      "Nitty Gritty",
+      "Nitwit",
+      "Grit",
+      "Nit-picking"
+    ],
+    0,
+    "Nitty Gritty = मूल बिंदु. Nitwit = stupid person; Grit = courage; Nit-picking = petty fault-finding."
+  ],
+  [
+    "Occurring at night",
+    [
+      "Diurnal",
+      "Nocuous",
+      "Nocturne",
+      "Nocturnal"
+    ],
+    3,
+    "Nocturnal = रात का. Diurnal = active by day; Nocuous = harmful; Nocturne = musical piece for night."
+  ],
+  [
+    "Members of a group of people who move from place to place instead of living in one place all the time",
+    [
+      "Nominee",
+      "Nomenclature",
+      "Nonconformist",
+      "Nomad"
+    ],
+    3,
+    "Nomad = बंजारा. Nominee = person proposed for office; Nomenclature = system of naming; Nonconformist = refuses to follow norms."
+  ],
+  [
+    "A system of naming things",
+    [
+      "Nomenclature",
+      "Nomad",
+      "Neologism",
+      "Nomination"
+    ],
+    0,
+    "Nomenclature = नामपद्धति. Nomad = wanderer; Neologism = newly coined word; Nomination = formal proposal."
+  ],
+  [
+    "Fear of being without your mobile phone",
+    [
+      "Nomophobia",
+      "Necrophobia",
+      "Nyctophobia",
+      "Nosophobia"
+    ],
+    0,
+    "Nomophobia = मोबाइल फोन से अलग होने का डर. Necrophobia = fear of dead bodies; Nyctophobia = fear of darkness; Nosophobia = fear of disease."
+  ],
+  [
+    "To reduce to nothing",
+    [
+      "Null",
+      "Nip",
+      "Dull",
+      "Numb"
+    ],
+    0,
+    "Null = व्यर्थ. Nip = pinch; Dull = lacking brightness; Numb = unable to feel."
+  ],
+  [
+    "Best or most important person or thing",
+    [
+      "Numero Uno",
+      "Persona non grata",
+      "Alter ego",
+      "Bête noire"
+    ],
+    0,
+    "Numero Uno = सबसे ऊपर. Persona non grata = unwelcome person; Alter ego = second self; Bête noire = person or thing disliked."
+  ],
+  [
+    "One who studies the occult meanings of numbers and their supposed influence on human life",
+    [
+      "Mathematician",
+      "Numerologist",
+      "Numismatist",
+      "Astrologer"
+    ],
+    1,
+    "Numerologist = अंक विशेषज्ञ. Mathematician = expert in mathematics; Numismatist = coin collector; Astrologer = predicts from the stars."
+  ],
+  [
+    "The study or collection of coins, tokens, paper money, etc",
+    [
+      "Numismatics",
+      "Numerology",
+      "Heraldry",
+      "Philately"
+    ],
+    0,
+    "Numismatics = सिक्कों का विज्ञान. Numerology = occult study of numbers; Heraldry = study of coats of arms; Philately = stamp collecting."
+  ],
+  [
+    "One who collects coins as a hobby",
+    [
+      "Numismatist",
+      "Numerologist",
+      "Nonagenarian",
+      "Philatelist"
+    ],
+    0,
+    "Numismatist = मुद्राशास्त्री. Numerologist = studies numbers' occult meanings; Nonagenarian = person in their nineties; Philatelist = stamp collector."
+  ],
+  [
+    "A place where young plants are grown for either sale or for planting somewhere else",
+    [
+      "Nursery",
+      "Arboretum",
+      "Orchard",
+      "Nunnery"
+    ],
+    0,
+    "Nursery = नर्सरी. Arboretum = garden of trees; Orchard = garden of fruit trees; Nunnery = convent."
+  ],
+  [
+    "An extreme fear of darkness",
+    [
+      "Nyctophobia",
+      "Photophobia",
+      "Acrophobia",
+      "Necrophobia"
+    ],
+    0,
+    "Nyctophobia = निशाभीति. Photophobia = fear of light; Acrophobia = fear of heights; Necrophobia = fear of dead bodies."
+  ]
+]
