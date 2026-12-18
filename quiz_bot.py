@@ -144,21 +144,72 @@ STATS_FILE = BASE_DIR / "stats.json"
 UPDATES_OFFSET_FILE = BASE_DIR / ".updates_offset"
 ALERTS_FILE = BASE_DIR / "alerts.json"      # when each problem was last reported to the owner
 
-MAX_QUIZ_ID_LENGTH = 100
+MAX_QUIZ_ID_LENGTH = 150
 
 
 def valid_quiz_id(quiz_id: Any) -> bool:
-    """A quiz id is the file name without '.json', for example 'Synonyms Set 1_ows'.
+    """A quiz id is the path of the file inside quizzes/, without '.json'.
 
-    Spaces and special characters are fine. Not allowed: nothing at all, more than 100
-    characters, '/' or '\\', control characters (a line break, for example), a space at the
-    start or end, or a dot at the start.
+    A file straight in quizzes/ has an id like 'Synonyms Set 1_ows'. A file inside folders has an id like
+    'General Studies/Biology/01_Cell': the folders, then the file name, separated by '/'.
+    Spaces and special characters are fine. Not allowed: nothing at all, more than 150 characters, '\\',
+    control characters (a line break, for example), an empty part ('a//b'), a part that starts with a dot
+    (this also rules out '..'), or a space at the start or end of the id or of a part.
     """
     if not isinstance(quiz_id, str) or not 1 <= len(quiz_id) <= MAX_QUIZ_ID_LENGTH:
         return False
-    if quiz_id != quiz_id.strip() or quiz_id.startswith("."):
+    if quiz_id != quiz_id.strip() or "\\" in quiz_id:
         return False
-    return not any(ch in "/\\" or unicodedata.category(ch) == "Cc" for ch in quiz_id)
+    if any(unicodedata.category(ch) == "Cc" for ch in quiz_id):
+        return False
+    for part in quiz_id.split("/"):
+        if not part or part != part.strip() or part.startswith("."):
+            return False
+    return True
+
+
+def quiz_ids() -> List[str]:
+    """Every quiz file under quizzes/, folders included, as an id ('General Studies/Biology/01_Cell').
+
+    Files and folders whose name starts with a dot are ignored. Sorted so that 'Chapter 2' comes before 'Chapter 10'.
+    """
+    found: List[str] = []
+    try:
+        for path in QUIZ_DIR.rglob("*.json"):
+            relative = path.relative_to(QUIZ_DIR)
+            if path.is_file() and not any(part.startswith(".") for part in relative.parts):
+                found.append(relative.with_suffix("").as_posix())
+    except OSError:
+        return []
+    return sorted(found, key=natural_key)
+
+
+COMBINED_NUMBER = 0
+COMBINED_NAME = "All chapters combined"
+_CHAPTER_STEM = re.compile(r"^(\d{1,3})_(.*)$")
+
+
+def combined_id(folder: str) -> str:
+    """The id of the virtual quiz that holds every chapter of a subject folder: 'General Studies/Biology/00_All ...'."""
+    return f"{folder}/{COMBINED_NUMBER:02d}_{COMBINED_NAME}"
+
+
+def is_combined_id(quiz_id: str) -> bool:
+    """Chapter number 00 of a subject folder means 'all its chapters together' (there is no file for it)."""
+    folder, slash, stem = quiz_id.rpartition("/")
+    match = _CHAPTER_STEM.match(stem)
+    return bool(slash and folder and match and int(match.group(1)) == COMBINED_NUMBER)
+
+
+def chapter_ids_in(folder: str) -> List[str]:
+    """The numbered chapter files (01, 02 ...) directly inside a folder, in order."""
+    found = []
+    for quiz_id in quiz_ids():
+        parent, _slash, stem = quiz_id.rpartition("/")
+        match = _CHAPTER_STEM.match(stem)
+        if parent == folder and match and int(match.group(1)) != COMBINED_NUMBER:
+            found.append((int(match.group(1)), natural_key(stem), quiz_id))
+    return [quiz_id for _number, _key, quiz_id in sorted(found)]
 
 Question = Tuple[str, List[str], int, str]
 
@@ -468,6 +519,17 @@ def split_quiz_id(quiz_id: str) -> Tuple[str, str]:
     subject = subject_for_quiz_id(quiz_id)
     if subject:
         return subject
+    folder, slash, stem = quiz_id.rpartition("/")
+    in_folder = _CHAPTER_STEM.match(stem) if slash and folder.rpartition("/")[2] else None
+    if in_folder:                                              # 'General Studies/Biology/01_Cell'
+        subject_name = folder.rpartition("/")[2]
+        number, chapter_name = int(in_folder.group(1)), in_folder.group(2).strip()
+        known = subject_for_quiz_id(subject_name)
+        prefix = known[1] if known else _PREFIX_BY_SUBJECT_NAME.get(subject_name.casefold(), "")
+        shown = known[0] if known else subject_name
+        if number == COMBINED_NUMBER:
+            return f"{shown} \u2013 {COMBINED_NAME}", prefix
+        return f"{shown} \u2013 Chapter {number}: {chapter_name}", prefix
     chapter = parse_chapter_id(quiz_id)
     if chapter:
         subject_name, number, chapter_name = chapter
@@ -577,11 +639,7 @@ def _match_key(name: str) -> str:
 def similar_quiz_ids(quiz_id: str) -> List[str]:
     """Quiz files whose name only differs in letter case or look-alike characters."""
     key = _match_key(quiz_id)
-    try:
-        names = sorted(path.stem for path in QUIZ_DIR.glob("*.json"))
-    except OSError:
-        return []
-    return [name for name in names if name != quiz_id and _match_key(name) == key]
+    return [name for name in quiz_ids() if name != quiz_id and _match_key(name) == key]
 
 
 def lookalike_characters(name: str) -> List[str]:
@@ -594,19 +652,34 @@ def lookalike_characters(name: str) -> List[str]:
 def load_quiz(quiz_id: str) -> List[Any]:
     if not valid_quiz_id(quiz_id):
         raise ValueError(
-            f"invalid quiz id {quiz_id!r} (use the file name without .json; no '/' or '\\', "
-            "no line breaks, no space or dot at the start or a space at the end)"
+            f"invalid quiz id {quiz_id!r} (use the path of the file inside quizzes/ without .json; no backslash, "
+            "no line breaks, no empty part, no space or dot at the start of a part, no space at its end)"
         )
+    if is_combined_id(quiz_id):
+        folder = quiz_id.rpartition("/")[0]
+        chapters = chapter_ids_in(folder)
+        if not chapters:
+            raise ValueError(f"cannot load {quiz_id}: quizzes/{folder} has no numbered chapter file (01_..., 02_...)")
+        combined: List[Any] = []
+        for chapter in chapters:
+            try:
+                combined.extend(load_quiz(chapter))
+            except ValueError as exc:                      # one broken chapter must not take the others down
+                logger.warning("Skipping %s in the combined quiz: %s", chapter, exc)
+        if not combined:
+            raise ValueError(f"cannot load {quiz_id}: none of the chapters in quizzes/{folder} could be read")
+        return combined
     path = QUIZ_DIR / f"{quiz_id}.json"
+    shown = path.relative_to(QUIZ_DIR).as_posix()
     try:
         data = read_json(path)
     except (OSError, ValueError) as exc:
         hint = similar_quiz_ids(quiz_id)
         extra = (f" (a file with a similar name exists: {', '.join(hint)}; names must match "
                  "exactly, including letter case)") if hint else ""
-        raise ValueError(f"cannot load quizzes/{path.name}: {exc}{extra}") from exc
+        raise ValueError(f"cannot load quizzes/{shown}: {exc}{extra}") from exc
     if not isinstance(data, list):
-        raise ValueError(f"quizzes/{path.name} must contain a JSON list of questions")
+        raise ValueError(f"quizzes/{shown} must contain a JSON list of questions")
     return data
 
 # --------------------------------------------------------------------------- #
@@ -1992,7 +2065,7 @@ def dry_run_report(schedule: List[ScheduleEntry], sent_record: Dict[str, Any],
                    now: datetime) -> int:
     problems = 0
     scheduled_ids = {entry.quiz_id for entry in schedule}
-    quiz_files = {path.stem for path in QUIZ_DIR.glob("*.json")}
+    quiz_files = set(quiz_ids())
     checked = {quiz_id: inspect_quiz(quiz_id) for quiz_id in sorted(quiz_files | scheduled_ids)}
 
     by_case: Dict[str, List[str]] = {}
@@ -2399,12 +2472,26 @@ def quiz_display_name(quiz_id: str) -> str:
 
 
 def quiz_list_text() -> str:
-    """The /quizlists reply: one line per stored quiz, with only its name and question count."""
+    """The /quizlists reply: one line per subject (or per older single quiz file) with its question count."""
     rows = [r for r in quiz_catalog() if not r["error"] and r["questions"] > 0]
     if not rows:
         return "No quizzes are stored yet."
-    lines = [f"\u2022 {quiz_display_name(r['id'])} \u2013 {r['questions']} "
-             f"question{'' if r['questions'] == 1 else 's'}" for r in rows]
+    folders: Dict[str, List[Dict[str, Any]]] = {}
+    for row in rows:
+        folder = row["id"].rpartition("/")[0]
+        if folder and _CHAPTER_STEM.match(row["id"].rpartition("/")[2]):
+            folders.setdefault(folder, []).append(row)
+        else:
+            folders[row["id"]] = [row]                       # an older single file: its own line
+    lines = []
+    for key, members in folders.items():
+        total = sum(r["questions"] for r in members)
+        questions = f"{total} question{'' if total == 1 else 's'}"
+        if key == members[0]["id"]:
+            lines.append(f"\u2022 {quiz_display_name(key)} \u2013 {questions}")
+        else:
+            chapters = f"{len(members)} chapter{'' if len(members) == 1 else 's'}"
+            lines.append(f"\u2022 {' \u203A '.join(key.split('/'))} \u2013 {chapters}, {questions}")
     shown = lines
     while len("\n".join(shown)) + 40 > MAX_MESSAGE_LENGTH and len(shown) > 1:
         shown = shown[:-1]
@@ -2510,7 +2597,7 @@ def quiz_catalog(now: Optional[datetime] = None) -> List[Dict[str, Any]]:
             upcoming[entry.quiz_id] = upcoming.get(entry.quiz_id, 0) + 1
 
     rows: List[Dict[str, Any]] = []
-    for quiz_id in sorted((path.stem for path in QUIZ_DIR.glob("*.json")), key=natural_key):
+    for quiz_id in quiz_ids():
         valid, invalid, error = inspect_quiz(quiz_id)
         rows.append({
             "id": quiz_id,
@@ -2602,7 +2689,7 @@ def rename_quiz(old_id: str, new_id: str, apply: bool = True) -> List[str]:
     if old_id == new_id:
         raise ValueError("the old and the new name are the same")
     old_path, new_path = QUIZ_DIR / f"{old_id}.json", QUIZ_DIR / f"{new_id}.json"
-    existing = [path.stem for path in QUIZ_DIR.glob("*.json")]
+    existing = quiz_ids()
     clash = [name for name in existing
              if name.casefold() == new_id.casefold() and name not in (old_id, new_id)]
     if clash:

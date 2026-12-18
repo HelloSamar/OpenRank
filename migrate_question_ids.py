@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Keep a question's history when you edit its wording.
 
-The bot remembers each question by a fingerprint of its text and correct answer: how often it was asked,
-how many people got it right (stats.json) and where it is in the marathon's queue (marathon_state.json). If
-you fix a typo, the fingerprint changes and the question looks brand new. Run this tool after editing:
+The bot remembers each question by a fingerprint of its text and correct answer: how often it was asked and
+how many people got it right (stats.json). If you fix a typo, the fingerprint changes and the question looks
+brand new. Run this tool after editing:
 
     python migrate_question_ids.py                  preview, comparing with the last commit (git HEAD)
     python migrate_question_ids.py --apply          do it
@@ -12,7 +12,7 @@ you fix a typo, the fingerprint changes and the question looks brand new. Run th
 
 For every quiz file that changed it pairs each edited question with its old version (the most similar one,
 at least 80% alike) and moves the history across. Questions that were really replaced, or removed, are left
-alone. If you also renamed a file, use  python quiz_bot.py --rename OLD NEW  for that part.
+alone. Moving or renaming a file needs nothing: the history belongs to the question, not to the file.
 """
 
 import argparse
@@ -24,7 +24,6 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 import check_quizzes
-import marathon
 import quiz_bot as qb
 
 THRESHOLD = 0.8                 # how alike two questions must be to count as "the same question, edited"
@@ -37,10 +36,6 @@ Match = Tuple[Item, Item, float]
 
 def stats_id(item: Item) -> str:
     return qb.question_id(item[0], item[1][item[2]])
-
-
-def queue_id(item: Item) -> str:
-    return marathon.own_question_id(item)
 
 
 def _norm(text: str) -> str:
@@ -85,33 +80,26 @@ def match_questions(old: List[Item], new: List[Item], threshold: float = THRESHO
     return matches
 
 
-def apply_matches(quiz_id: str, matches: List[Match], stats: Dict[str, Any],
-                  state: Optional[Dict[str, Any]]) -> Dict[str, int]:
-    """Move statistics and queue positions from the old fingerprints to the new ones."""
-    moved = merged = queued = 0
+def apply_matches(matches: List[Match], stats: Dict[str, Any]) -> Dict[str, int]:
+    """Move the statistics from the old fingerprints to the new ones."""
+    moved = merged = 0
     questions = stats.setdefault("questions", {})
-    queues = state.get("queues") if isinstance(state, dict) else None
-    queue = queues.get(quiz_id) if isinstance(queues, dict) else None
     for old_item, new_item, _ratio in matches:
         old_sid, new_sid = stats_id(old_item), stats_id(new_item)
         entry = questions.pop(old_sid, None)
-        if isinstance(entry, dict):
-            target = questions.get(new_sid)
-            if isinstance(target, dict):                                 # the new text already has a history
-                for field in ("asked", "correct", "wrong", "skipped"):
-                    target[field] = qb.count_of(target, field) + qb.count_of(entry, field)
-                target["last_asked"] = max(str(target.get("last_asked", "")), str(entry.get("last_asked", "")))
-                merged += 1
-            else:
-                entry["q"] = new_item[0][:80]
-                questions[new_sid] = entry
-                moved += 1
-        if isinstance(queue, list):
-            old_qid, new_qid = queue_id(old_item), queue_id(new_item)
-            if old_qid in queue:
-                queue[queue.index(old_qid)] = new_qid
-                queued += 1
-    return {"moved": moved, "merged": merged, "queued": queued}
+        if not isinstance(entry, dict):
+            continue
+        target = questions.get(new_sid)
+        if isinstance(target, dict):                                 # the new text already has a history
+            for field in ("asked", "correct", "wrong", "skipped"):
+                target[field] = qb.count_of(target, field) + qb.count_of(entry, field)
+            target["last_asked"] = max(str(target.get("last_asked", "")), str(entry.get("last_asked", "")))
+            merged += 1
+        else:
+            entry["q"] = new_item[0][:80]
+            questions[new_sid] = entry
+            moved += 1
+    return {"moved": moved, "merged": merged}
 
 
 def load_questions(text: str) -> List[Item]:
@@ -129,12 +117,13 @@ def git_output(args: List[str], cwd: Path) -> Optional[str]:
 
 
 def old_versions(ref: Optional[str], old_dir: Optional[Path]) -> Dict[str, str]:
-    """{file name: old text} for the quiz files that exist in both the old version and now."""
+    """{path inside quizzes/: old text} for the quiz files that exist in both the old version and now."""
     found: Dict[str, str] = {}
     if old_dir is not None:
-        for path in sorted(old_dir.glob("*.json")):
-            if (qb.QUIZ_DIR / path.name).exists():
-                found[path.name] = path.read_text(encoding="utf-8")
+        for path in sorted(old_dir.rglob("*.json")):
+            name = path.relative_to(old_dir).as_posix()
+            if (qb.QUIZ_DIR / name).exists():
+                found[name] = path.read_text(encoding="utf-8")
         return found
     repo = qb.QUIZ_DIR.parent
     listing = git_output(["diff", "--name-only", ref or "HEAD", "--", qb.QUIZ_DIR.name], repo)
@@ -142,9 +131,10 @@ def old_versions(ref: Optional[str], old_dir: Optional[Path]) -> Dict[str, str]:
         raise RuntimeError("could not read the git history: run this inside the repository "
                            "(or use --old-dir with the folder of old quiz files)")
     for line in listing.splitlines():
-        name = Path(line).name
+        parts = Path(line).parts
+        name = Path(*parts[1:]).as_posix() if len(parts) > 1 else ""
         if not name.endswith(".json") or not (qb.QUIZ_DIR / name).exists():
-            continue                                                     # deleted or renamed away
+            continue                                                     # deleted, moved or renamed away
         text = git_output(["show", f"{ref or 'HEAD'}:{qb.QUIZ_DIR.name}/{name}"], repo)
         if text is not None:
             found[name] = text
@@ -154,13 +144,10 @@ def old_versions(ref: Optional[str], old_dir: Optional[Path]) -> Dict[str, str]:
 def run(ref: Optional[str], old_dir: Optional[Path], apply: bool, threshold: float = THRESHOLD) -> int:
     versions = old_versions(ref, old_dir)
     stats = qb.read_json_object(qb.STATS_FILE, "question statistics") or {}
-    state_path = marathon.STATE_FILE
-    state = qb.read_json_object(state_path, "marathon state") if state_path.exists() else None
-    total = {"moved": 0, "merged": 0, "queued": 0}
+    total = {"moved": 0, "merged": 0}
     low: List[str] = []
     files = 0
     for name, old_text in sorted(versions.items()):
-        quiz_id = name[:-5]
         try:
             old = load_questions(old_text)
             new = load_questions((qb.QUIZ_DIR / name).read_text(encoding="utf-8"))
@@ -171,15 +158,14 @@ def run(ref: Optional[str], old_dir: Optional[Path], apply: bool, threshold: flo
         if not matches:
             continue
         files += 1
-        done = apply_matches(quiz_id, matches, stats, state)
+        done = apply_matches(matches, stats)
         for key in total:
             total[key] += done[key]
         low += [f"  {name}: {o[0][:60]!r} -> {n[0][:60]!r} ({ratio:.0%})" for o, n, ratio in matches
                 if ratio < LOW_CONFIDENCE]
         print(f"{name}: {len(matches)} edited question(s) matched ({done['moved']} histories moved, "
-              f"{done['merged']} merged, {done['queued']} queue positions kept)")
-    print(f"\n{files} file(s) with edited questions; {total['moved']} histories moved, {total['merged']} merged, "
-          f"{total['queued']} queue positions kept.")
+              f"{done['merged']} merged)")
+    print(f"\n{files} file(s) with edited questions; {total['moved']} histories moved, {total['merged']} merged.")
     if low:
         print(f"Please check these {len(low)} lower-confidence match(es):")
         print("\n".join(low))
@@ -190,8 +176,6 @@ def run(ref: Optional[str], old_dir: Optional[Path], apply: bool, threshold: flo
         print("\nThis was only a preview. Run again with --apply to save the changes.")
         return 0
     ok = qb.save_data(qb.STATS_FILE, stats, "The question statistics were not migrated.")
-    if state is not None:
-        ok = qb.save_data(state_path, state, "The marathon queue was not migrated.") and ok
     print("Saved." if ok else "Saving failed.")
     return 0 if ok else 1
 

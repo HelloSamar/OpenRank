@@ -26,8 +26,7 @@ second, and a button within a few seconds), so this is a long-running program. I
 - on GitHub Actions (.github/workflows/admin_bot.yml): a job that listens for about 5.5 hours and then
   starts the next job, or
 - on any computer or server:  python admin_quiz.py
-While it runs, the scheduler (quiz.yml) and the marathon (marathon.yml) must be off: Telegram allows
-only ONE program per bot to read the incoming messages.
+Never run two copies at once: Telegram allows only ONE program per bot to read the incoming messages.
 
 It also answers /start, /quizlists and /contact (see responder.py) - now within seconds - and posts
 the weekly and monthly leaderboards when they are due.
@@ -71,7 +70,7 @@ from typing import Any, Callable, Dict, List, Optional, Tuple
 
 import requests
 
-import marathon_schedule as sched
+import bot_hours as sched
 import quiz_bot as qb
 import responder
 
@@ -156,44 +155,83 @@ def env_strategy() -> str:
 
 
 def estimate_seconds(count: int, timer: int) -> int:
-    """About how long a quiz of `count` questions takes (the same formula as the marathon's)."""
+    """About how long a quiz of `count` questions takes (the poll time plus the gaps and the result)."""
     gap = timer + qb.POLL_GAP_SECONDS
     return int(count * (gap + 1) + timer + qb.RESULT_GRACE_SECONDS + 20)
 
 
 def default_catalog() -> List[Dict[str, Any]]:
-    """Every quiz that can be played, as menu rows.
+    """Every quiz that can be played, as menu rows. The folders under quizzes/ are the menu:
 
-    A file named  Subject Name_Chapter No_Chapter Name  becomes a chapter of that subject. Any other
-    file (an older name such as 'Biology' or 'Idioms_idm') is a subject of its own with one entry,
-    'All questions'.
+        quizzes/General Studies/Biology/01_Cell.json     group "General Studies", subject "Biology", chapter 1
+        quizzes/Computer Awareness/01_Input Output.json  subject "Computer Awareness", chapter 1
+
+    Each subject also gets a virtual chapter 00, "All chapters combined", made of all its chapter files.
+    A file straight in quizzes/ (no folder, an older name such as 'Biology') is a subject of its own with
+    one entry, 'All questions'.
     """
     rows: List[Dict[str, Any]] = []
+    folders: Dict[str, List[Dict[str, Any]]] = {}
     for row in qb.quiz_catalog():
         if row["error"] or row["questions"] <= 0:
             continue
-        parsed = qb.parse_chapter_id(row["id"])
-        if parsed:
-            subject, number, chapter = parsed
-            known = qb.subject_for_quiz_id(subject)
-            subject = known[0] if known else subject
-        else:
-            subject, number, chapter = qb.quiz_display_name(row["id"]), None, ALL_QUESTIONS
-        rows.append({"id": row["id"], "subject": subject, "number": number, "chapter": chapter,
-                     "name": qb.quiz_display_name(row["id"]), "questions": row["questions"]})
+        quiz_id = row["id"]
+        folder, _slash, stem = quiz_id.rpartition("/")
+        parts = folder.split("/") if folder else []
+        match = qb._CHAPTER_STEM.match(stem)
+        if parts and match and int(match.group(1)) != qb.COMBINED_NUMBER:
+            known = qb.subject_for_quiz_id(parts[-1])
+            subject = known[0] if known else parts[-1]
+            entry = {"id": quiz_id, "path": parts[:-1] + [subject], "subject": subject,
+                     "number": int(match.group(1)), "chapter": match.group(2).strip() or stem,
+                     "name": qb.quiz_display_name(quiz_id), "questions": row["questions"]}
+            folders.setdefault(folder, []).append(entry)
+        else:                                          # an older file, or a file without a chapter number
+            subject = qb.quiz_display_name(quiz_id) if not parts else stem
+            entry = {"id": quiz_id, "path": parts + [subject] if parts else [subject], "subject": subject,
+                     "number": None, "chapter": ALL_QUESTIONS, "name": qb.quiz_display_name(quiz_id),
+                     "questions": row["questions"]}
+        rows.append(entry)
+    for folder, chapters in folders.items():          # chapter 00 of every subject folder
+        virtual = qb.combined_id(folder)
+        valid, _invalid, error = qb.inspect_quiz(virtual)
+        if error or valid <= 0:
+            continue
+        rows.append({"id": virtual, "path": chapters[0]["path"], "subject": chapters[0]["subject"],
+                     "number": qb.COMBINED_NUMBER, "chapter": qb.COMBINED_NAME,
+                     "name": qb.quiz_display_name(virtual), "questions": valid})
     return rows
 
 
-def group_by_subject(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    """[{'name': 'Biology', 'chapters': [row, ...]}, ...]: subjects A-Z, chapters by number (2 before 10)."""
-    grouped: Dict[str, Dict[str, Any]] = {}
+def _chapter_order(row: Dict[str, Any]) -> Tuple[Any, ...]:
+    return (row["number"] is None, row["number"] or 0, qb.natural_key(row["chapter"]))
+
+
+def build_tree(rows: List[Dict[str, Any]]) -> Dict[int, Dict[str, Any]]:
+    """The menu as a tree: {node id: {"id", "name", "parent", "children": [ids], "chapters": [rows]}}.
+
+    Node 0 is the top. A node with chapters is a subject; a node with children is a group of subjects.
+    Groups, subjects A-Z; chapters 00 first, then by number (2 before 10).
+    """
+    nodes: Dict[int, Dict[str, Any]] = {0: {"id": 0, "name": "", "parent": 0, "children": [], "chapters": []}}
+    known: Dict[Tuple[str, ...], int] = {(): 0}
+
+    def node_for(parts: List[str]) -> int:
+        key = tuple(part.casefold() for part in parts)
+        if key not in known:
+            parent = node_for(parts[:-1])
+            node_id = len(nodes)
+            nodes[node_id] = {"id": node_id, "name": parts[-1], "parent": parent, "children": [], "chapters": []}
+            nodes[parent]["children"].append(node_id)
+            known[key] = node_id
+        return known[key]
+
     for row in rows:
-        entry = grouped.setdefault(row["subject"].casefold(), {"name": row["subject"], "chapters": []})
-        entry["chapters"].append(row)
-    subjects = sorted(grouped.values(), key=lambda item: qb.natural_key(item["name"]))
-    for item in subjects:
-        item["chapters"].sort(key=lambda r: (r["number"] is None, r["number"] or 0, qb.natural_key(r["chapter"])))
-    return subjects
+        nodes[node_for(row["path"])]["chapters"].append(row)
+    for node in nodes.values():
+        node["children"].sort(key=lambda i: qb.natural_key(nodes[i]["name"]))
+        node["chapters"].sort(key=_chapter_order)
+    return nodes
 
 
 # --------------------------------------------------------------------------- #
@@ -219,7 +257,7 @@ class _Menu:
     chat_id: int
     message_id: int
     user_id: int
-    subjects: List[Dict[str, Any]]
+    nodes: Dict[int, Dict[str, Any]]
     touched: float
 
 
@@ -357,14 +395,14 @@ class AdminMenu:
             self._notice(chat_id, user_id, f"\u23F3 A quiz is running right now ({busy}). "
                                            f"Wait until it ends, or send {STOP_COMMAND_DISPLAY} to stop it.")
             return None
-        subjects = group_by_subject(self.catalog())
-        if not subjects:
+        nodes = build_tree(self.catalog())
+        if len(nodes) == 1:
             self._notice(chat_id, user_id, "No quiz is available right now.")
             return None
         self._close_old("This menu was replaced by a newer one.")
         menu = _Menu(token=self.token_factory(), chat_id=chat_id, message_id=0, user_id=user_id,
-                     subjects=subjects, touched=self.clock())
-        text, markup = self._subjects_view(menu, 0)
+                     nodes=nodes, touched=self.clock())
+        text, markup = self._list_view(menu, 0, 0)
         result = self.api("sendMessage", {"chat_id": chat_id, "text": text, "reply_markup": markup})
         message_data = result.data.get("result") if result.ok else None
         if not isinstance(message_data, dict) or not isinstance(message_data.get("message_id"), int):
@@ -423,14 +461,16 @@ class AdminMenu:
             if action == "x":                                           # cancel
                 self.menu = None
                 self._edit(menu, f"Cancelled. Send {COMMAND_DISPLAY} to start again.", None)
-            elif action == "s":                                         # the subject list (a page of it)
-                self._edit(menu, *self._subjects_view(menu, int(args[0])))
-            elif action == "u":                                         # a subject was chosen
-                subject = self._subject(menu, int(args[0]))
-                if len(subject["chapters"]) == 1:                       # nothing to choose: go on
-                    self._edit(menu, *self._count_view(menu, int(args[0]), 0))
+            elif action == "s":                                         # a list of folders (a page of it)
+                self._edit(menu, *self._list_view(menu, int(args[0]), int(args[1])))
+            elif action == "u":                                         # a folder was chosen
+                node = self._node(menu, int(args[0]))
+                if node["children"]:                                    # a group: show its subjects
+                    self._edit(menu, *self._list_view(menu, node["id"], 0))
+                elif len(node["chapters"]) == 1:                        # nothing to choose: go on
+                    self._edit(menu, *self._count_view(menu, node["id"], 0))
                 else:
-                    self._edit(menu, *self._chapters_view(menu, int(args[0]), 0))
+                    self._edit(menu, *self._chapters_view(menu, node["id"], 0))
             elif action == "c":                                         # the chapter list (a page of it)
                 self._edit(menu, *self._chapters_view(menu, int(args[0]), int(args[1])))
             elif action == "h":                                         # a chapter was chosen
@@ -468,16 +508,25 @@ class AdminMenu:
 
     # ----- looking things up ------------------------------------------------------- #
     @staticmethod
-    def _subject(menu: _Menu, index: int) -> Dict[str, Any]:
-        if not 0 <= index < len(menu.subjects):
-            raise ValueError("no such subject")
-        return menu.subjects[index]
+    def _node(menu: _Menu, node_id: int) -> Dict[str, Any]:
+        if node_id not in menu.nodes or node_id == 0:
+            raise ValueError("no such folder")
+        return menu.nodes[node_id]
 
-    def _chapter(self, menu: _Menu, subject_index: int, chapter_index: int) -> Dict[str, Any]:
-        chapters = self._subject(menu, subject_index)["chapters"]
+    def _chapter(self, menu: _Menu, node_id: int, chapter_index: int) -> Dict[str, Any]:
+        chapters = self._node(menu, node_id)["chapters"]
         if not 0 <= chapter_index < len(chapters):
             raise ValueError("no such chapter")
         return chapters[chapter_index]
+
+    @staticmethod
+    def _path_name(menu: _Menu, node_id: int) -> str:
+        """'General Studies \u203A Biology' for a subject inside a group."""
+        names = []
+        while node_id:
+            names.append(menu.nodes[node_id]["name"])
+            node_id = menu.nodes[node_id]["parent"]
+        return " \u203A ".join(reversed(names))
 
     def _check_choice(self, menu: _Menu, subject_index: int, chapter_index: int, count: int,
                       seconds: int) -> Dict[str, Any]:
@@ -492,11 +541,11 @@ class AdminMenu:
         last = self.last
         if not last:
             raise ValueError("nothing to repeat")
-        for subject_index, subject in enumerate(menu.subjects):
-            for chapter_index, row in enumerate(subject["chapters"]):
+        for node_id, node in menu.nodes.items():
+            for chapter_index, row in enumerate(node["chapters"]):
                 if row["id"] == last["quiz_id"]:
-                    self._check_choice(menu, subject_index, chapter_index, last["questions"], last["timer"])
-                    return subject_index, chapter_index, last["questions"], last["timer"]
+                    self._check_choice(menu, node_id, chapter_index, last["questions"], last["timer"])
+                    return node_id, chapter_index, last["questions"], last["timer"]
         raise ValueError("that quiz is gone")
 
     def _count_choices(self, available: int) -> List[Tuple[int, str]]:
@@ -511,48 +560,61 @@ class AdminMenu:
         return sorted(choices)
 
     # ----- what the menu looks like ------------------------------------------------ #
-    def _subjects_view(self, menu: _Menu, page: int) -> Tuple[str, Dict[str, Any]]:
-        pages = _pages(len(menu.subjects), SUBJECT_PAGE_SIZE)
+    def _list_view(self, menu: _Menu, parent_id: int, page: int) -> Tuple[str, Dict[str, Any]]:
+        """The subjects and groups inside one folder (parent 0 is the top)."""
+        parent = menu.nodes.get(parent_id) or menu.nodes[0]
+        parent_id = parent["id"]
+        children = parent["children"]
+        pages = _pages(len(children), SUBJECT_PAGE_SIZE)
         page = min(max(page, 0), pages - 1)
         first = page * SUBJECT_PAGE_SIZE
-        buttons = [{"text": _label(item["name"]), "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:u:{first + i}"}
-                   for i, item in enumerate(menu.subjects[first:first + SUBJECT_PAGE_SIZE])]
+        buttons = []
+        for node_id in children[first:first + SUBJECT_PAGE_SIZE]:
+            node = menu.nodes[node_id]
+            label = node["name"] + (" \u203A" if node["children"] else "")        # a group opens another list
+            buttons.append({"text": _label(label), "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:u:{node_id}"})
         keyboard = [buttons[i:i + 2] for i in range(0, len(buttons), 2)]
-        if self.last and page == 0:
+        if self.last and page == 0 and parent_id == 0:
             last = self.last
             again = f"\U0001F501 Repeat last: {last['name']} \u00B7 {last['questions']} Q \u00B7 {last['timer']} s"
             keyboard.insert(0, [{"text": _label(again, CHAPTER_LABEL_LENGTH + 12),
                                  "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:r"}])
-        nav = self._nav(menu, "s", "", page, pages)
+        nav = self._nav(menu, "s", f"{parent_id}:", page, pages)
         if nav:
             keyboard.append(nav)
-        keyboard.append([self._cancel(menu)])
+        bottom = [self._cancel(menu)]
+        if parent_id:
+            bottom.insert(0, {"text": "\u2B05 Back",
+                              "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:s:{parent['parent']}:0"})
+        keyboard.append(bottom)
         suffix = f"  (page {page + 1} of {pages})" if pages > 1 else ""
-        return f"\U0001F3AF Start a quiz{suffix}\n\nChoose the subject:", {"inline_keyboard": keyboard}
+        heading = "Start a quiz" if not parent_id else self._path_name(menu, parent_id)
+        return f"\U0001F3AF {heading}{suffix}\n\nChoose the subject:", {"inline_keyboard": keyboard}
 
-    def _chapters_view(self, menu: _Menu, subject_index: int, page: int) -> Tuple[str, Dict[str, Any]]:
-        subject = self._subject(menu, subject_index)
-        chapters = subject["chapters"]
+    def _chapters_view(self, menu: _Menu, node_id: int, page: int) -> Tuple[str, Dict[str, Any]]:
+        node = self._node(menu, node_id)
+        chapters = node["chapters"]
         pages = _pages(len(chapters), CHAPTER_PAGE_SIZE)
         page = min(max(page, 0), pages - 1)
         first = page * CHAPTER_PAGE_SIZE
         keyboard = []
         for i, row in enumerate(chapters[first:first + CHAPTER_PAGE_SIZE]):
-            label = row["chapter"] if row["number"] is None else f"{row['number']}. {row['chapter']}"
+            label = row["chapter"] if row["number"] is None else f"{row['number']:02d}. {row['chapter']}"
             keyboard.append([{"text": _label(label, CHAPTER_LABEL_LENGTH),
-                              "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:h:{subject_index}:{first + i}"}])
-        nav = self._nav(menu, "c", f"{subject_index}:", page, pages)
+                              "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:h:{node_id}:{first + i}"}])
+        nav = self._nav(menu, "c", f"{node_id}:", page, pages)
         if nav:
             keyboard.append(nav)
-        keyboard.append([{"text": "\u2B05 Subjects", "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:s:0"},
-                         self._cancel(menu)])
+        keyboard.append([{"text": "\u2B05 Back",
+                          "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:s:{node['parent']}:0"}, self._cancel(menu)])
         suffix = f"  (page {page + 1} of {pages})" if pages > 1 else ""
-        return f"\U0001F3AF {subject['name']}{suffix}\n\nChoose the chapter:", {"inline_keyboard": keyboard}
+        return (f"\U0001F3AF {self._path_name(menu, node_id)}{suffix}\n\nChoose the chapter:",
+                {"inline_keyboard": keyboard})
 
     def _count_view(self, menu: _Menu, subject_index: int, chapter_index: int) -> Tuple[str, Dict[str, Any]]:
         row = self._chapter(menu, subject_index, chapter_index)
-        back = ("s:0" if len(self._subject(menu, subject_index)["chapters"]) == 1
-                else f"c:{subject_index}:0")
+        node = self._node(menu, subject_index)
+        back = (f"s:{node['parent']}:0" if len(node["chapters"]) == 1 else f"c:{subject_index}:0")
         keyboard = [[{"text": label, "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:n:{subject_index}:"
                                                       f"{chapter_index}:{value}"}
                      for value, label in self._count_choices(row["questions"])],
@@ -1102,12 +1164,12 @@ class Listener:
                 if status == 409:
                     conflicts += 1
                     logger.warning("Another program is reading this bot's messages (%d/%d). Is the scheduler "
-                                   "or the marathon still switched on?", conflicts, MAX_CONFLICTS)
+                                   "or an old copy of the bot still running?", conflicts, MAX_CONFLICTS)
                     if conflicts >= MAX_CONFLICTS:
                         qb.owner_alert(self.token, "admin-conflict",
                                        "The admin quiz bot cannot read messages because another program "
-                                       "uses this bot's token (the Quiz Scheduler or the Quiz Marathon "
-                                       "workflow, or a webhook). Switch it off.", repeat_hours=12)
+                                       "uses this bot's token (another copy of the bot, or a webhook). "
+                                       "Switch it off.", repeat_hours=12)
                         return EXIT_FAILED
                     self.sleep(10)
                     continue
@@ -1207,16 +1269,18 @@ def preflight(api: Api, chat_id: str) -> List[Check]:
         add("ok", "No webhook is set.")
         reader = api("getUpdates", {"timeout": 0, "limit": 1, "allowed_updates": []})
         if reader.status == 409:
-            add("fail", "Another program is reading this bot's messages (the Quiz Scheduler or Quiz Marathon "
-                        "workflow is still on, or another copy of this bot runs). Switch it off. "
+            add("fail", "Another program is reading this bot's messages (another copy of this bot, or an old "
+                        "workflow, is still running). Switch it off. "
                         "(If this very bot is already running and listening, this is expected.)")
         elif reader.ok:
             add("ok", "Nothing else is reading the bot's messages.")
 
-    subjects = group_by_subject(default_catalog())
-    files = sum(len(item["chapters"]) for item in subjects)
+    rows = default_catalog()
+    subjects = [node for node in build_tree(rows).values() if node["chapters"]]
+    files = sum(1 for row in rows if row["number"] != qb.COMBINED_NUMBER)
     if subjects:
-        add("ok", f"The menu will list {len(subjects)} subject(s) and {files} quiz file(s).")
+        add("ok", f"The menu will list {len(subjects)} subject(s) and {files} chapter file(s) "
+                  "(each subject also has 00, all chapters combined).")
     else:
         add("fail", "No quiz with valid questions was found in quizzes/.")
     try:
@@ -1244,7 +1308,7 @@ def preflight(api: Api, chat_id: str) -> List[Check]:
     if not os.access(qb.BASE_DIR, os.W_OK):
         add("fail", f"The folder {qb.BASE_DIR} is not writable: scores cannot be saved.")
     if not os.environ.get("HEARTBEAT_URL") and not os.environ.get("GITHUB_ACTIONS"):
-        add("warn", "HEARTBEAT_URL is not set: you will not hear if the bot dies (see HOSTING.md).")
+        add("warn", "HEARTBEAT_URL is not set: you will not hear if the bot dies (see SETUP.md, Heartbeat).")
     return checks
 
 
@@ -1300,16 +1364,24 @@ def dry_run() -> int:
     except sched.ScheduleError as exc:
         print(f"ADMIN_BOT_HOURS is not valid: {exc}")
         return EXIT_CONFIG
-    subjects = group_by_subject(default_catalog())
+    nodes = build_tree(default_catalog())
+    subjects = [node for node in nodes.values() if node["chapters"]]
     print(f"Number of questions: {', '.join(map(str, counts))} | time per question: "
           f"{', '.join(f'{t} s' for t in timers)} | strategy: {strategy} | "
           f"listening hours: {hours or 'all day'} (India time)")
     print(f"{len(subjects)} subject(s) in the menu:")
-    for subject in subjects:
-        print(f"  {subject['name']}")
-        for row in subject["chapters"]:
-            label = row["chapter"] if row["number"] is None else f"{row['number']}. {row['chapter']}"
-            print(f"      {label:<44} {row['questions']:>5} questions   [{row['id']}]")
+
+    def show(node_id: int, depth: int) -> None:
+        node = nodes[node_id]
+        if node_id:
+            print(f"{'  ' * depth}{node['name']}" + (" \u203A" if node["children"] else ""))
+        for row in node["chapters"]:
+            label = row["chapter"] if row["number"] is None else f"{row['number']:02d}. {row['chapter']}"
+            print(f"{'  ' * (depth + 2)}{label:<46} {row['questions']:>5} questions")
+        for child in node["children"]:
+            show(child, depth + 1)
+
+    show(0, 0)
     return EXIT_OK if subjects else EXIT_CONFIG
 
 
