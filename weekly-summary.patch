@@ -1,5 +1,5 @@
 diff --git a/admin_quiz.py b/admin_quiz.py
-index 0e6056d..9a95873 100644
+index 0e6056d..95f2d40 100644
 --- a/admin_quiz.py
 +++ b/admin_quiz.py
 @@ -985,10 +985,11 @@ class Listener:
@@ -15,11 +15,102 @@ index 0e6056d..9a95873 100644
              if stats is not None and outcome.stats:
                  qb.record_question_stats(stats, outcome.stats, quiz_id, when)
                  qb.save_data(qb.STATS_FILE, stats, "Question statistics for this quiz were not saved.")
+@@ -1260,6 +1261,12 @@ def preflight(api: Api, chat_id: str) -> List[Check]:
+     else:
+         add("warn", "The owner cannot be reached: open the bot in a private chat and press START once.")
+ 
++    link_problem = qb.invite_link_problem()
++    if link_problem:
++        add("warn", link_problem)
++    else:
++        add("ok", "The invite link (GROUP_LINK) is set: results and boards say \u201cInvite a friend\u201d.")
++
+     webhook = api("getWebhookInfo", {})
+     webhook_url = (webhook.data.get("result") or {}).get("url") if webhook.ok else ""
+     if webhook_url:
 diff --git a/quiz_bot.py b/quiz_bot.py
-index caafa4f..92e6c55 100644
+index caafa4f..f9620a2 100644
 --- a/quiz_bot.py
 +++ b/quiz_bot.py
-@@ -1654,6 +1654,122 @@ def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime
+@@ -1162,7 +1162,8 @@ def build_scoreboard(polls: List[SentPoll],
+ def build_results_message(title: str, polls: List[SentPoll], board: List[Scorecard],
+                           scores_available: bool, reason: str,
+                           counts_toward_leaderboards: bool = False,
+-                          streak_of: Optional[Callable[[Scorecard], int]] = None) -> str:
++                          streak_of: Optional[Callable[[Scorecard], int]] = None,
++                          new_player_of: Optional[Callable[[Scorecard], bool]] = None) -> str:
+     total = len(polls)
+     if scores_available:
+         lines = [f"\U0001F3C6 {title} - Final Result", ""]
+@@ -1179,6 +1180,9 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
+                 )
+             if len(board) > RESULTS_MAX_ROWS:
+                 lines += ["", f"...and {len(board) - RESULTS_MAX_ROWS} more"]
++            newcomers = [card.name for card in board if new_player_of and new_player_of(card)]
++            if newcomers:
++                lines += ["", welcome_line(newcomers)]
+             if counts_toward_leaderboards:
+                 lines += ["", LEADERBOARD_NOTE]
+             invite = invite_line()
+@@ -1198,7 +1202,8 @@ def post_results(session: requests.Session, token: str, chat_id: str, title: str
+                  polls: List[SentPoll], collector: AnswerCollector,
+                  anonymous: bool, timer: Optional[int] = None,
+                  counts_toward_leaderboards: bool = False,
+-                 streak_of: Optional[Callable[[Scorecard], int]] = None
++                 streak_of: Optional[Callable[[Scorecard], int]] = None,
++                 new_player_of: Optional[Callable[[Scorecard], bool]] = None
+                  ) -> Tuple[bool, List[Scorecard]]:
+     if anonymous:
+         scores_available = False
+@@ -1215,7 +1220,7 @@ def post_results(session: requests.Session, token: str, chat_id: str, title: str
+         logger.info("Collected answers from %d participant(s).", len(board))
+ 
+     text = build_results_message(title, polls, board, scores_available, reason,
+-                                 counts_toward_leaderboards, streak_of)
++                                 counts_toward_leaderboards, streak_of, new_player_of)
+     posted = send_text(token, chat_id, text, session)
+     if posted:
+         logger.info("SUCCESS: result message posted.")
+@@ -1271,10 +1276,12 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
+     # Scheduled quizzes are added to the weekly and monthly totals; manual runs are not.
+     counts_toward_leaderboards = entry is not None and not entry.key.endswith("@manual")
+     streak_of: Optional[Callable[[Scorecard], int]] = None
++    new_player_of: Optional[Callable[[Scorecard], bool]] = None
+     if counts_toward_leaderboards and scores is not None and entry is not None:
+         quiz_day = _day(entry.when)
+         streak_of = lambda card: projected_streak(                       # noqa: E731
+             _streak_record(scores.get("streaks"), user_key(card.user_id)), quiz_day)
++        new_player_of = lambda card: is_new_player(scores, card.user_id)  # noqa: E731
+ 
+     with requests.Session() as session:
+         collector = AnswerCollector(session, token, enabled=POST_RESULTS and not anonymous,
+@@ -1367,7 +1374,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
+                 try:
+                     _posted, board = post_results(session, token, chat_id, title,
+                                                   sent_polls, collector, anonymous, timer,
+-                                                  counts_toward_leaderboards, streak_of)
++                                                  counts_toward_leaderboards, streak_of, new_player_of)
+                     results_posted = True
+                 except Exception as exc:
+                     logger.error("Could not post the result: %s", redact(exc, token))
+@@ -1385,7 +1392,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
+                     try:
+                         _posted, board = post_results(session, token, chat_id, title,
+                                                       sent_polls, collector, anonymous, timer,
+-                                                      counts_toward_leaderboards, streak_of)
++                                                      counts_toward_leaderboards, streak_of, new_player_of)
+                     except Exception as exc:
+                         logger.error("Could not post partial results: %s", redact(exc, token))
+                 except Exception:
+@@ -1644,6 +1651,7 @@ def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime
+     """Add one quiz's results to both the weekly and the monthly totals."""
+     scores.setdefault("months", {})
+     scores.setdefault("monthly_posted", [])
++    register_players(scores, board, when)
+     _add_board(scores["weeks"].setdefault(week_key(week_start_for(when)), {})
+                .setdefault("users", {}), board)
+     _add_board(scores["months"].setdefault(month_key(month_start_for(when)), {})
+@@ -1654,6 +1662,195 @@ def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime
          del scores["months"][old_key]
  
  
@@ -77,7 +168,8 @@ index caafa4f..92e6c55 100644
 +def build_week_summary(users: Dict[str, Any], activity: Optional[Dict[str, Any]],
 +                       previous_users: Optional[Dict[str, Any]] = None,
 +                       previous_activity: Optional[Dict[str, Any]] = None,
-+                       top_chapters: int = 5) -> List[str]:
++                       top_chapters: int = 5,
++                       new_players: Optional[int] = None) -> List[str]:
 +    """'Week at a glance' lines for the weekly board.
 +
 +    Quizzes run, players, average players per quiz, answers, skipped, correct ratio, the
@@ -97,6 +189,9 @@ index caafa4f..92e6c55 100644
 +                            if previous_activity is not None and before is not None else "")
 +        lines.append(f"Quizzes run: {quizzes}{previous_quizzes}")
 +    lines.append(f"Players: {now_totals['players']}{last(before['players'] if before else '')}")
++    if new_players is not None:
++        new_players = max(0, min(new_players, now_totals["players"]))
++        lines.append(f"New players: {new_players}, returning: {now_totals['players'] - new_players}")
 +    if activity is not None and count_of(activity, "quizzes"):
 +        average = now_totals["plays"] / count_of(activity, "quizzes")
 +        lines.append(f"Average players per quiz: {average:.1f}")
@@ -139,10 +234,79 @@ index caafa4f..92e6c55 100644
 +    return lines
 +
 +
++def backfill_players(scores: Dict[str, Any]) -> None:
++    """Make sure every person already in the stored weeks and months is in scores['players'].
++
++    A person's 'first' is the week they first appear in. Someone found only in an older month
++    (outside the weeks still kept) is marked 'before:<month>', so they are never called new.
++    """
++    players = scores.setdefault("players", {})
++    if not isinstance(players, dict):
++        players = scores["players"] = {}
++    for week_id in sorted(scores.get("weeks", {})):
++        week = scores["weeks"][week_id]
++        users = week.get("users") if isinstance(week, dict) else None
++        for key in (users if isinstance(users, dict) else {}):
++            players.setdefault(key, {"first": week_id})
++    for month_id in sorted(scores.get("months", {})):
++        month = scores["months"][month_id]
++        users = month.get("users") if isinstance(month, dict) else None
++        for key in (users if isinstance(users, dict) else {}):
++            players.setdefault(key, {"first": f"before:{month_id}"})
++
++
++def register_players(scores: Dict[str, Any], board: List[Scorecard], when: datetime) -> None:
++    """Remember the week each person first played (kept for good; only hashed keys are stored)."""
++    backfill_players(scores)                         # first, so nobody already known looks new
++    first = week_key(week_start_for(when))
++    for card in board:
++        scores["players"].setdefault(user_key(card.user_id), {"first": first})
++
++
++def is_new_player(scores: Dict[str, Any], user_id: int) -> bool:
++    """True if this person has never been scored before."""
++    key = user_key(user_id)
++    if key in (scores.get("players") or {}) or key in (scores.get("streaks") or {}):
++        return False
++    for group in ("weeks", "months"):
++        for period in (scores.get(group) or {}).values():
++            users = period.get("users") if isinstance(period, dict) else None
++            if isinstance(users, dict) and key in users:
++                return False
++    return True
++
++
++def count_new_players(scores: Dict[str, Any], start: datetime) -> int:
++    """How many people in the week starting at `start` played for the first time that week."""
++    backfill_players(scores)
++    this_week = week_key(start)
++    return sum(1 for key in week_users(scores, start)
++               if (scores["players"].get(key) or {}).get("first") == this_week)
++
++
++def welcome_line(names: List[str]) -> str:
++    shown = names[:5]
++    who = ", ".join(shown) + (f" and {len(names) - 5} more" if len(names) > 5 else "")
++    return (f"\U0001F44B Welcome to OpenRank, {who}! Every correct answer is +{format_marks(MARKS_CORRECT)}, "
++            f"every wrong one -{format_marks(MARKS_WRONG)}, and skipping costs nothing. "
++            "Play again tomorrow to start a streak.")
++
++
++def invite_link_problem() -> str:
++    """Why the 'Invite a friend' line is missing, or '' when it is switched on."""
++    if invite_line():
++        return ""
++    if os.environ.get("GROUP_LINK", "").strip():
++        return ("GROUP_LINK is set but is not a Telegram link (it must look like "
++                "https://t.me/yourgroup), so the 'Invite a friend' line is switched off.")
++    return ("GROUP_LINK is not set, so the 'Invite a friend' line is missing from the results and "
++            "boards. Add your group's invite link as the secret or variable GROUP_LINK.")
++
++
  def invite_line() -> str:
      """'Invite a friend' line from GROUP_LINK (secret or variable); empty when not set/valid."""
      link = os.environ.get("GROUP_LINK", "").strip()
-@@ -1767,7 +1883,8 @@ def build_awards(users: Dict[str, Any], previous: Optional[Dict[str, Any]] = Non
+@@ -1767,7 +1964,8 @@ def build_awards(users: Dict[str, Any], previous: Optional[Dict[str, Any]] = Non
  def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str, Any],
                     now: datetime, max_rows: int, new_period_text: str,
                     streaks: Optional[Dict[str, Any]] = None,
@@ -152,7 +316,7 @@ index caafa4f..92e6c55 100644
      keyed = [(key, entry) for key, entry in users.items() if isinstance(entry, dict)]
      keyed.sort(key=lambda ke: (-number_of(ke[1], "points"), round(number_of(ke[1], "seconds")),
                                 str(ke[1].get("name", "")).lower()))
-@@ -1798,6 +1915,8 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
+@@ -1798,6 +1996,8 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
      if len(rows) > max_rows:
          lines += ["", f"...and {len(rows) - max_rows} more"]
  
@@ -161,34 +325,47 @@ index caafa4f..92e6c55 100644
      if awards:
          lines += [""] + awards
      lines.append("")
-@@ -1813,10 +1932,13 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
+@@ -1813,10 +2013,15 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
  
  def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datetime,
                           streaks: Optional[Dict[str, Any]] = None,
 -                         previous_users: Optional[Dict[str, Any]] = None) -> str:
 +                         previous_users: Optional[Dict[str, Any]] = None,
 +                         activity: Optional[Dict[str, Any]] = None,
-+                         previous_activity: Optional[Dict[str, Any]] = None) -> str:
++                         previous_activity: Optional[Dict[str, Any]] = None,
++                         new_players: Optional[int] = None) -> str:
      return _board_message("\U0001F3C6 Weekly Leaderboard", week_start,
                            week_start + timedelta(days=7), users, now, WEEKLY_MAX_ROWS,
 -                          "A new week has started.", streaks, build_awards(users, previous_users))
 +                          "A new week has started.", streaks, build_awards(users, previous_users),
-+                          build_week_summary(users, activity, previous_users, previous_activity))
++                          build_week_summary(users, activity, previous_users, previous_activity,
++                                             new_players=new_players))
  
  
  def build_monthly_message(month_start: datetime, users: Dict[str, Any], now: datetime,
-@@ -1861,7 +1983,9 @@ def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
+@@ -1861,7 +2066,10 @@ def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
          logger.info("=== Posting the weekly leaderboard ===")
          posted = send_message(token, chat_id, build_weekly_message(
              start, users, now, scores.get("streaks"),
 -            week_users(scores, start - timedelta(days=7))))
 +            week_users(scores, start - timedelta(days=7)),
 +            week_activity(scores, start),
-+            week_activity(scores, start - timedelta(days=7))))
++            week_activity(scores, start - timedelta(days=7)),
++            count_new_players(scores, start)))
          if not posted.ok:
              logger.error("The weekly leaderboard could not be posted; it will be "
                           "retried on the next run.")
-@@ -2293,9 +2417,11 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
+@@ -1870,6 +2078,9 @@ def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
+                         "next check.")
+             return False
+         logger.info("SUCCESS: weekly leaderboard posted.")
++        problem = invite_link_problem()
++        if problem:                                   # tell the owner once a week
++            owner_alert(token, "invite-link", problem, repeat_hours=24 * 7)
+         if PIN_WEEKLY_LEADERBOARD:
+             pin_message(token, chat_id, posted)
+ 
+@@ -2293,9 +2504,11 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
                              "posted twice. Check the Actions log.", repeat_hours=1)
                  return 1
  
@@ -203,26 +380,56 @@ index caafa4f..92e6c55 100644
                  if not save_data(SCORES_FILE, scores,
                                   "This quiz was not added to the weekly and monthly totals."):
                      exit_code = 1
-@@ -2777,7 +2903,9 @@ def run_weekly_preview(token: str, chat_id: str, dry_run: bool) -> int:
+@@ -2777,7 +2990,10 @@ def run_weekly_preview(token: str, chat_id: str, dry_run: bool) -> int:
          return 0
  
      text = build_weekly_message(start, users, now, scores.get("streaks"),
 -                                week_users(scores, start - timedelta(days=7)))
 +                                week_users(scores, start - timedelta(days=7)),
 +                                week_activity(scores, start),
-+                                week_activity(scores, start - timedelta(days=7)))
++                                week_activity(scores, start - timedelta(days=7)),
++                                count_new_players(scores, start))
      if dry_run:
          logger.info("Weekly leaderboard preview:\n%s", text)
          return 0
+diff --git a/tests/test_admin_extras.py b/tests/test_admin_extras.py
+index ed08fd2..2d050e0 100644
+--- a/tests/test_admin_extras.py
++++ b/tests/test_admin_extras.py
+@@ -496,7 +496,9 @@ class PreflightApi:
+ 
+ class PreflightTests(unittest.TestCase):
+     def run_it(self, **overrides):
+-        env = {"OWNER_CHAT_ID": "777", "SCORES_SALT": "salt", "HEARTBEAT_URL": "https://hc.example/x"}
++        env = {"OWNER_CHAT_ID": "777", "SCORES_SALT": "salt", "HEARTBEAT_URL": "https://hc.example/x",
++               "GROUP_LINK": "https://t.me/OpenRank"}
++        env.update(overrides.pop("env", {}))
+         with mock.patch.dict(os.environ, env), mock.patch.object(aq, "default_catalog", return_value=ta.ROWS), \
+                 mock.patch.object(cq, "check", return_value=[]):
+             return aq.preflight(PreflightApi(**overrides), str(GROUP))
+@@ -509,6 +511,11 @@ class PreflightTests(unittest.TestCase):
+         self.assertEqual(set(self.levels(checks)), {"ok"}, checks)
+         self.assertEqual(aq.print_preflight(checks), aq.EXIT_OK)
+ 
++    def test_a_missing_invite_link_is_a_warning(self):
++        checks = self.run_it(env={"GROUP_LINK": ""})
++        self.assertTrue(any(level == "warn" and "GROUP_LINK" in text for level, text in checks), checks)
++        self.assertEqual(aq.print_preflight(checks), aq.EXIT_OK)         # a warning, not a failure
++
+     def test_a_bad_token_stops_early(self):
+         checks = self.run_it(getMe=(False, {}, 401))
+         self.assertEqual(self.levels(checks), ["fail"])
 diff --git a/tests/test_week_summary.py b/tests/test_week_summary.py
 new file mode 100644
-index 0000000..f2a6a60
+index 0000000..fb5c0bb
 --- /dev/null
 +++ b/tests/test_week_summary.py
-@@ -0,0 +1,114 @@
+@@ -0,0 +1,204 @@
 +"""Tests for the 'Week at a glance' block of the weekly leaderboard."""
++import os
 +import sys
 +import unittest
++from unittest import mock
 +from datetime import datetime, timedelta, timezone
 +from pathlib import Path
 +
@@ -330,6 +537,94 @@ index 0000000..f2a6a60
 +        qb.add_week_activity(scores, "Idioms_idm", 2, when, results)
 +        act = qb.week_activity(scores, qb.week_start_for(when))
 +        self.assertEqual(act["answers"]["Idioms_idm"], {"correct": 10, "wrong": 6})
++
++
++def card(uid, name, correct=3, wrong=1):
++    return qb.Scorecard(uid, name, correct, wrong, 0, correct * 2 - wrong * 0.5, 30.0)
++
++
++class PlayerRegistryTests(unittest.TestCase):
++    def setUp(self):
++        self.when = datetime(2026, 12, 15, 10, tzinfo=IST)
++        self.start = qb.week_start_for(self.when)
++
++    def test_existing_players_are_backfilled_and_not_new(self):
++        old_week = qb.week_key(self.start - timedelta(days=7))
++        scores = {"weeks": {old_week: {"users": {qb.user_key(1): person("Asha", 5)}}}, "months": {}}
++        qb.add_to_scores(scores, [card(1, "Asha"), card(2, "Bala")], self.when)
++        self.assertEqual(qb.count_new_players(scores, self.start), 1)      # only Bala
++        self.assertEqual(scores["players"][qb.user_key(1)]["first"], old_week)
++
++    def test_first_week_counts_everyone_as_new_only_once(self):
++        scores = {"weeks": {}, "months": {}}
++        qb.add_to_scores(scores, [card(1, "Asha")], self.when)
++        qb.add_to_scores(scores, [card(1, "Asha")], self.when + timedelta(hours=3))
++        self.assertEqual(qb.count_new_players(scores, self.start), 1)
++        self.assertEqual(qb.week_users(scores, self.start)[qb.user_key(1)]["quizzes"], 2)
++
++    def test_someone_only_in_an_old_month_is_never_new(self):
++        scores = {"weeks": {}, "months": {"2026-03-31T14:30Z": {"users": {qb.user_key(7): person("Old", 5)}}}}
++        self.assertFalse(qb.is_new_player(scores, 7))
++        qb.add_to_scores(scores, [card(7, "Old")], self.when)
++        self.assertEqual(qb.count_new_players(scores, self.start), 0)
++
++    def test_is_new_player(self):
++        scores = {"weeks": {}, "months": {}}
++        self.assertTrue(qb.is_new_player(scores, 5))
++        qb.add_to_scores(scores, [card(5, "Eve")], self.when)
++        self.assertFalse(qb.is_new_player(scores, 5))
++        self.assertTrue(qb.is_new_player(scores, 6))
++
++    def test_summary_shows_new_and_returning(self):
++        users = {"a": person("A", 3), "b": person("B", 3), "c": person("C", 3)}
++        text = "\n".join(qb.build_week_summary(users, None, new_players=1))
++        self.assertIn("New players: 1, returning: 2", text)
++        self.assertNotIn("New players", "\n".join(qb.build_week_summary(users, None)))
++
++
++class WelcomeAndInviteTests(unittest.TestCase):
++    def results(self, new_ids):
++        polls = [qb.SentPoll("p", "q", 0, "a", 0.0, "id")] * 4
++        board = [card(1, "Asha"), card(2, "Bala")]
++        return qb.build_results_message("T", polls, board, True, "", True, None,
++                                        lambda c: c.user_id in new_ids)
++
++    def test_new_players_are_welcomed_by_name(self):
++        text = self.results({2})
++        self.assertIn("Welcome to OpenRank, Bala!", text)
++        self.assertNotIn("Asha!", text)
++        self.assertIn("+2", text)
++
++    def test_no_welcome_when_nobody_is_new(self):
++        self.assertNotIn("Welcome", self.results(set()))
++
++    def test_many_newcomers_are_shortened(self):
++        line = qb.welcome_line([f"P{n}" for n in range(8)])
++        self.assertIn("P4 and 3 more", line)
++        self.assertNotIn("P5", line)
++
++    def test_owner_is_told_once_a_week_after_the_post_when_the_link_is_missing(self):
++        now = datetime(2026, 10, 25, 13, 45, tzinfo=timezone.utc)
++        start = qb.week_start_for(now)
++        scores = {"weekly_posted": [], "months": {}, "weeks": {qb.week_key(start): {
++            "users": {"u1": person("Ravi", 3)}}}}
++        ok = qb.TelegramResult(ok=True, data={}, status=200)
++        for link, expected in (("", 1), ("https://t.me/OpenRank", 0)):
++            scores["weekly_posted"] = []
++            with mock.patch.dict(os.environ, {"GROUP_LINK": link}), \
++                    mock.patch.object(qb, "send_message", return_value=ok), \
++                    mock.patch.object(qb, "save_data", return_value=True), \
++                    mock.patch.object(qb, "owner_alert") as alert:
++                self.assertTrue(qb.post_weekly_if_due("tok", "-100", scores, now))
++            self.assertEqual(alert.call_count, expected, link)
++
++    def test_invite_link_problem(self):
++        with mock.patch.dict(os.environ, {"GROUP_LINK": ""}):
++            self.assertIn("not set", qb.invite_link_problem())
++        with mock.patch.dict(os.environ, {"GROUP_LINK": "example.com/x"}):
++            self.assertIn("not a Telegram link", qb.invite_link_problem())
++        with mock.patch.dict(os.environ, {"GROUP_LINK": "https://t.me/OpenRank"}):
++            self.assertEqual(qb.invite_link_problem(), "")
 +
 +
 +if __name__ == "__main__":
