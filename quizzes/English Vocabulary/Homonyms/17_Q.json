@@ -1,0 +1,7 @@
+[
+["The ship docked at the ___.", ["quail", "keen", "quay", "key"], 2, "quay = a wharf where ships load; key = an opener for a lock."],
+["Please keep ___ in the library.", ["quit", "quilt", "quiet", "quite"], 2, "quiet = silent; quite = completely, fairly; quit = to leave or stop."],
+["The film was ___ interesting.", ["quit", "quiet", "quite", "quilt"], 2, "quiet = silent; quite = completely, fairly; quit = to leave or stop."],
+["He decided to ___ smoking.", ["quilt", "quite", "quiet", "quit"], 3, "quiet = silent; quite = completely, fairly; quit = to leave or stop."],
+["People stood in a long ___ at the bank.", ["cue", "queue", "cure", "quiz"], 1, "cue = a signal to act; queue = a line of people waiting."]
+]

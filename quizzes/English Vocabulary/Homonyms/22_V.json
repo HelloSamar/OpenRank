@@ -1,0 +1,9 @@
+[
+["He is too ___ about his looks.", ["vine", "vane", "vain", "vein"], 2, "vain = conceited, useless; vane = a wind direction indicator; vein = a blood vessel."],
+["The weather ___ turned with the wind.", ["vine", "vein", "vane", "vain"], 2, "vain = conceited, useless; vane = a wind direction indicator; vein = a blood vessel."],
+["Blood flows through a ___.", ["vein", "vine", "vain", "vane"], 0, "vain = conceited, useless; vane = a wind direction indicator; vein = a blood vessel."],
+["The village lay in a green ___.", ["veal", "vial", "vale", "veil"], 2, "vale = a valley; veil = a face covering."],
+["The bride wore a thin ___.", ["vial", "vale", "veal", "veil"], 3, "vale = a valley; veil = a face covering."],
+["The doctor held a ___ of medicine.", ["viol", "vigil", "vial", "vile"], 2, "vial = a small glass bottle; vile = disgusting."],
+["The smell was ___.", ["vile", "vial", "viol", "vigil"], 0, "vial = a small glass bottle; vile = disgusting."]
+]

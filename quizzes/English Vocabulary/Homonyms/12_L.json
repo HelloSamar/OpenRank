@@ -1,0 +1,22 @@
+[
+["A good captain will ___ his team to victory.", ["led", "lead", "lid", "lied"], 1, "lead = to guide; led = past tense of lead."],
+["The guide ___ us to the temple.", ["lid", "lied", "lead", "led"], 3, "lead = to guide; led = past tense of lead."],
+["This medicine will ___ the pain.", ["loosen", "lessen", "listen", "lesson"], 1, "lessen = to reduce; lesson = a unit of teaching."],
+["Today's ___ was about the solar system.", ["lessen", "lesson", "loosen", "listen"], 1, "lessen = to reduce; lesson = a unit of teaching."],
+["Nobody trusts a ___.", ["lyre", "liar", "lier", "lair"], 1, "liar = one who tells lies; lyre = a stringed instrument."],
+["He plucked the strings of a ___.", ["lair", "lier", "lyre", "liar"], 2, "liar = one who tells lies; lyre = a stringed instrument."],
+["She is ___ the load by giving away some luggage.", ["lighting", "lightening", "lightning", "tightening"], 1, "lightening = making lighter; lightning = a flash in the sky."],
+["A flash of ___ struck the old tree.", ["lighting", "lightening", "tightening", "lightning"], 3, "lightening = making lighter; lightning = a flash in the sky."],
+["He took a ___ from the bank to buy a house.", ["loon", "loan", "lone", "lane"], 1, "loan = borrowed money; lone = single, solitary."],
+["A ___ traveller walked across the desert.", ["lone", "loon", "lane", "loan"], 0, "loan = borrowed money; lone = single, solitary."],
+["His shirt is too ___ for him.", ["loose", "loss", "lose", "lows"], 0, "loose = not tight; lose = to misplace, to be defeated."],
+["Don't ___ hope in difficult times.", ["loose", "lose", "loss", "lows"], 1, "loose = not tight; lose = to misplace, to be defeated."],
+["Choose the ___ of the two evils.", ["lesson", "lessen", "lessor", "lesser"], 3, "lesser = smaller or less important; lessor = one who leases property to another."],
+["The ___ rented out the flat to a student.", ["lesson", "lesser", "lessen", "lessor"], 3, "lesser = smaller or less important; lessor = one who leases property to another."],
+["The editor was sued for ___.", ["liable", "lively", "label", "libel"], 3, "libel = a false written statement that harms; liable = legally responsible."],
+["You will be ___ for the damage.", ["libel", "lively", "label", "liable"], 3, "libel = a false written statement that harms; liable = legally responsible."],
+["I am ___ to leave without meeting him.", ["loath", "loathe", "loaf", "lathe"], 0, "loath = unwilling; loathe = to hate."],
+["I ___ cockroaches.", ["loaf", "lathe", "loath", "loathe"], 3, "loath = unwilling; loathe = to hate."],
+["There is a ___ in the roof.", ["leak", "leek", "lake", "leaf"], 0, "leak = an accidental hole or escape; leek = an onion-like vegetable."],
+["The soup had onions and ___.", ["leak", "lake", "leaf", "leek"], 3, "leak = an accidental hole or escape; leek = an onion-like vegetable."]
+]

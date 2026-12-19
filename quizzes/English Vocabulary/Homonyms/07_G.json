@@ -1,0 +1,21 @@
+[
+["The old man walked with a slow ___.", ["gain", "grate", "gait", "gate"], 2, "gait = a manner of walking; gate = an entrance door in a fence."],
+["Please close the ___ behind you.", ["gate", "gait", "grate", "gain"], 0, "gait = a manner of walking; gate = an entrance door in a fence."],
+["He lost all his money in a ___.", ["ramble", "humble", "gambol", "gamble"], 3, "gamble = to bet money; gambol = to frolic."],
+["Lambs ___ in the green meadow.", ["ramble", "humble", "gamble", "gambol"], 3, "gamble = to bet money; gambol = to frolic."],
+["Eye colour is passed on through ___.", ["genius", "jeans", "genes", "gene"], 2, "genes = units of heredity; jeans = denim trousers."],
+["The ___ beat its chest at the zoo.", ["grille", "gurgle", "guerrilla", "gorilla"], 3, "gorilla = a large ape; guerrilla = an irregular fighter."],
+["The ___ fighters hid in the forest.", ["guerrilla", "grille", "gorilla", "gurgle"], 0, "gorilla = a large ape; guerrilla = an irregular fighter."],
+["___ some carrots for the salad.", ["grape", "grate", "gate", "great"], 1, "grate = to rub into small pieces; great = very large, excellent."],
+["Gandhi was a ___ leader of India.", ["great", "gate", "grape", "grate"], 0, "grate = to rub into small pieces; great = very large, excellent."],
+["The injured man gave a ___ of pain.", ["grown", "groin", "groan", "grain"], 2, "groan = a low sound of pain; grown = increased in size."],
+["The plant has ___ very tall.", ["groan", "groin", "grown", "grain"], 2, "groan = a low sound of pain; grown = increased in size."],
+["He ___ the answer correctly.", ["quest", "guest", "guessed", "gust"], 2, "guessed = estimated without knowing; guest = a visitor."],
+["The chief ___ lit the lamp.", ["gust", "quest", "guessed", "guest"], 3, "guessed = estimated without knowing; guest = a visitor."],
+["The frame was decorated with ___ edges.", ["quilt", "guilt", "gift", "gilt"], 3, "gilt = covered with a thin layer of gold; guilt = the feeling of having done wrong."],
+["He felt deep ___ after telling the lie.", ["guilt", "gift", "quilt", "gilt"], 0, "gilt = covered with a thin layer of gold; guilt = the feeling of having done wrong."],
+["Apply a little ___ to the wheels.", ["grace", "grease", "Greece", "grass"], 1, "grease = thick oily fat; Greece = a country in Europe."],
+["Athens is the capital of ___.", ["Greece", "grace", "grass", "grease"], 0, "grease = thick oily fat; Greece = a country in Europe."],
+["The thief entered in the ___ of a salesman.", ["guise", "guide", "guys", "guess"], 0, "guise = outward appearance; guys = boys or men."],
+["The ___ are playing cricket in the park.", ["guise", "guys", "guide", "guess"], 1, "guise = outward appearance; guys = boys or men."]
+]
