@@ -1,12 +1,12 @@
 diff --git a/admin_quiz.py b/admin_quiz.py
-index 0e6056d..c881ca8 100644
+index 0e6056d..9a95873 100644
 --- a/admin_quiz.py
 +++ b/admin_quiz.py
 @@ -985,10 +985,11 @@ class Listener:
          """Add a finished quiz to the weekly / monthly totals and the question statistics."""
          if self.persist and scores is not None:
              qb.anonymise_scores(scores)                   # the same one-time tidy-up the other modes do
-+            qb.add_week_activity(scores, quiz_id, outcome.sent, when)
++            qb.add_week_activity(scores, quiz_id, outcome.sent, when, outcome.stats)
              if outcome.board:
                  qb.add_to_scores(scores, outcome.board, when)
                  qb.update_streaks(scores, outcome.board, when)
@@ -16,16 +16,17 @@ index 0e6056d..c881ca8 100644
                  qb.record_question_stats(stats, outcome.stats, quiz_id, when)
                  qb.save_data(qb.STATS_FILE, stats, "Question statistics for this quiz were not saved.")
 diff --git a/quiz_bot.py b/quiz_bot.py
-index caafa4f..c4b1abb 100644
+index caafa4f..92e6c55 100644
 --- a/quiz_bot.py
 +++ b/quiz_bot.py
-@@ -1654,6 +1654,61 @@ def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime
+@@ -1654,6 +1654,122 @@ def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime
          del scores["months"][old_key]
  
  
 +def add_week_activity(scores: Dict[str, Any], quiz_id: str, questions_posted: int,
-+                      when: datetime) -> None:
-+    """Count one posted quiz, and its questions, in the week's activity record."""
++                      when: datetime,
++                      results: Optional[Dict[str, "QuestionResult"]] = None) -> None:
++    """Count one posted quiz, its questions and (if given) its right/wrong answers in the week."""
 +    week = scores["weeks"].setdefault(week_key(week_start_for(when)), {})
 +    activity = week.get("activity")
 +    if not isinstance(activity, dict):
@@ -35,6 +36,15 @@ index caafa4f..c4b1abb 100644
 +    if not isinstance(chapters, dict):
 +        chapters = activity["chapters"] = {}
 +    chapters[quiz_id] = count_of(chapters, quiz_id) + max(0, questions_posted)
++    if results:
++        answers = activity.get("answers")
++        if not isinstance(answers, dict):
++            answers = activity["answers"] = {}
++        record = answers.get(quiz_id)
++        if not isinstance(record, dict):
++            record = answers[quiz_id] = {}
++        record["correct"] = count_of(record, "correct") + sum(r.correct for r in results.values())
++        record["wrong"] = count_of(record, "wrong") + sum(r.wrong for r in results.values())
 +
 +
 +def week_activity(scores: Dict[str, Any], start: datetime) -> Optional[Dict[str, Any]]:
@@ -47,23 +57,59 @@ index caafa4f..c4b1abb 100644
 +    return activity if isinstance(activity, dict) else None
 +
 +
-+def build_week_summary(users: Dict[str, Any], activity: Optional[Dict[str, Any]],
-+                       top_chapters: int = 5) -> List[str]:
-+    """'Week at a glance' lines: quizzes run, players, answers, accuracy, top chapters."""
-+    people = [entry for entry in users.values() if isinstance(entry, dict)]
++MIN_ANSWERS_FOR_CHAPTER_RATE = 10
++
++
++def _week_totals(users: Optional[Dict[str, Any]]) -> Dict[str, int]:
++    people = [entry for entry in (users or {}).values() if isinstance(entry, dict)]
 +    correct = sum(count_of(entry, "correct") for entry in people)
 +    wrong = sum(count_of(entry, "wrong") for entry in people)
-+    answered = correct + wrong
++    return {"players": len(people), "correct": correct, "wrong": wrong,
++            "answered": correct + wrong,
++            "skipped": sum(count_of(entry, "skipped") for entry in people),
++            "plays": sum(count_of(entry, "quizzes") for entry in people)}
++
++
++def _percent(correct: int, answered: int) -> Optional[int]:
++    return round(100 * correct / answered) if answered else None
++
++
++def build_week_summary(users: Dict[str, Any], activity: Optional[Dict[str, Any]],
++                       previous_users: Optional[Dict[str, Any]] = None,
++                       previous_activity: Optional[Dict[str, Any]] = None,
++                       top_chapters: int = 5) -> List[str]:
++    """'Week at a glance' lines for the weekly board.
++
++    Quizzes run, players, average players per quiz, answers, skipped, correct ratio, the
++    top chapters by questions asked and the hardest / easiest chapter, with last week's
++    figures beside the totals when last week has any.
++    """
++    now_totals = _week_totals(users)
++    before = _week_totals(previous_users) if previous_users else None
++
++    def last(value: Any) -> str:
++        return f" (last week: {value})" if before is not None else ""
 +
 +    lines = ["\U0001F4CA Week at a glance"]
 +    if activity is not None:
-+        lines.append(f"Quizzes run: {count_of(activity, 'quizzes')}")
-+    lines.append(f"Players: {len(people)}")
-+    lines.append(f"Questions answered: {answered} (\u2705 {correct} correct, \u274C {wrong} wrong)")
-+    if answered:
-+        lines.append(f"Correct ratio: {correct}/{answered} = {round(100 * correct / answered)}%")
-+    else:
++        quizzes = count_of(activity, "quizzes")
++        previous_quizzes = (f" (last week: {count_of(previous_activity, 'quizzes')})"
++                            if previous_activity is not None and before is not None else "")
++        lines.append(f"Quizzes run: {quizzes}{previous_quizzes}")
++    lines.append(f"Players: {now_totals['players']}{last(before['players'] if before else '')}")
++    if activity is not None and count_of(activity, "quizzes"):
++        average = now_totals["plays"] / count_of(activity, "quizzes")
++        lines.append(f"Average players per quiz: {average:.1f}")
++    lines.append(f"Questions answered: {now_totals['answered']} (\u2705 {now_totals['correct']} correct, "
++                 f"\u274C {now_totals['wrong']} wrong){last(before['answered'] if before else '')}")
++    lines.append(f"Skipped: {now_totals['skipped']}{last(before['skipped'] if before else '')}")
++    rate = _percent(now_totals["correct"], now_totals["answered"])
++    if rate is None:
 +        lines.append("Correct ratio: no answers yet")
++    else:
++        before_rate = _percent(before["correct"], before["answered"]) if before else None
++        lines.append(f"Correct ratio: {now_totals['correct']}/{now_totals['answered']} = {rate}%"
++                     + (f" (last week: {before_rate}%)" if before_rate is not None else ""))
 +
 +    chapters = activity.get("chapters") if activity is not None else None
 +    if isinstance(chapters, dict):
@@ -75,13 +121,28 @@ index caafa4f..c4b1abb 100644
 +            lines += ["", f"Top {len(ranked_chapters)} chapters by questions asked:"]
 +            lines += [f"{place}. {quiz_title(quiz_id)} - {count}"
 +                      for place, (quiz_id, count) in enumerate(ranked_chapters, start=1)]
++
++    answers = activity.get("answers") if activity is not None else None
++    if isinstance(answers, dict):
++        rated = []
++        for quiz_id, record in answers.items():
++            if not isinstance(record, dict):
++                continue
++            right, wrong = count_of(record, "correct"), count_of(record, "wrong")
++            if right + wrong >= MIN_ANSWERS_FOR_CHAPTER_RATE:
++                rated.append((right / (right + wrong), quiz_title(quiz_id).casefold(), quiz_id))
++        if len(rated) >= 2:
++            rated.sort()
++            hardest, easiest = rated[0], rated[-1]
++            lines += ["", f"Hardest chapter: {quiz_title(hardest[2])} ({round(100 * hardest[0])}% correct)",
++                      f"Easiest chapter: {quiz_title(easiest[2])} ({round(100 * easiest[0])}% correct)"]
 +    return lines
 +
 +
  def invite_line() -> str:
      """'Invite a friend' line from GROUP_LINK (secret or variable); empty when not set/valid."""
      link = os.environ.get("GROUP_LINK", "").strip()
-@@ -1767,7 +1822,8 @@ def build_awards(users: Dict[str, Any], previous: Optional[Dict[str, Any]] = Non
+@@ -1767,7 +1883,8 @@ def build_awards(users: Dict[str, Any], previous: Optional[Dict[str, Any]] = Non
  def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str, Any],
                     now: datetime, max_rows: int, new_period_text: str,
                     streaks: Optional[Dict[str, Any]] = None,
@@ -91,7 +152,7 @@ index caafa4f..c4b1abb 100644
      keyed = [(key, entry) for key, entry in users.items() if isinstance(entry, dict)]
      keyed.sort(key=lambda ke: (-number_of(ke[1], "points"), round(number_of(ke[1], "seconds")),
                                 str(ke[1].get("name", "")).lower()))
-@@ -1798,6 +1854,8 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
+@@ -1798,6 +1915,8 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
      if len(rows) > max_rows:
          lines += ["", f"...and {len(rows) - max_rows} more"]
  
@@ -100,32 +161,34 @@ index caafa4f..c4b1abb 100644
      if awards:
          lines += [""] + awards
      lines.append("")
-@@ -1813,10 +1871,12 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
+@@ -1813,10 +1932,13 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
  
  def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datetime,
                           streaks: Optional[Dict[str, Any]] = None,
 -                         previous_users: Optional[Dict[str, Any]] = None) -> str:
 +                         previous_users: Optional[Dict[str, Any]] = None,
-+                         activity: Optional[Dict[str, Any]] = None) -> str:
++                         activity: Optional[Dict[str, Any]] = None,
++                         previous_activity: Optional[Dict[str, Any]] = None) -> str:
      return _board_message("\U0001F3C6 Weekly Leaderboard", week_start,
                            week_start + timedelta(days=7), users, now, WEEKLY_MAX_ROWS,
 -                          "A new week has started.", streaks, build_awards(users, previous_users))
 +                          "A new week has started.", streaks, build_awards(users, previous_users),
-+                          build_week_summary(users, activity))
++                          build_week_summary(users, activity, previous_users, previous_activity))
  
  
  def build_monthly_message(month_start: datetime, users: Dict[str, Any], now: datetime,
-@@ -1861,7 +1921,8 @@ def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
+@@ -1861,7 +1983,9 @@ def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
          logger.info("=== Posting the weekly leaderboard ===")
          posted = send_message(token, chat_id, build_weekly_message(
              start, users, now, scores.get("streaks"),
 -            week_users(scores, start - timedelta(days=7))))
 +            week_users(scores, start - timedelta(days=7)),
-+            week_activity(scores, start)))
++            week_activity(scores, start),
++            week_activity(scores, start - timedelta(days=7))))
          if not posted.ok:
              logger.error("The weekly leaderboard could not be posted; it will be "
                           "retried on the next run.")
-@@ -2293,9 +2354,11 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
+@@ -2293,9 +2417,11 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
                              "posted twice. Check the Actions log.", repeat_hours=1)
                  return 1
  
@@ -133,29 +196,30 @@ index caafa4f..c4b1abb 100644
 -                add_to_scores(scores, outcome.board, entry.when)
 -                update_streaks(scores, outcome.board, entry.when)
 +            if scores is not None:
-+                add_week_activity(scores, entry.quiz_id, outcome.sent, entry.when)
++                add_week_activity(scores, entry.quiz_id, outcome.sent, entry.when, outcome.stats)
 +                if outcome.board:
 +                    add_to_scores(scores, outcome.board, entry.when)
 +                    update_streaks(scores, outcome.board, entry.when)
                  if not save_data(SCORES_FILE, scores,
                                   "This quiz was not added to the weekly and monthly totals."):
                      exit_code = 1
-@@ -2777,7 +2840,8 @@ def run_weekly_preview(token: str, chat_id: str, dry_run: bool) -> int:
+@@ -2777,7 +2903,9 @@ def run_weekly_preview(token: str, chat_id: str, dry_run: bool) -> int:
          return 0
  
      text = build_weekly_message(start, users, now, scores.get("streaks"),
 -                                week_users(scores, start - timedelta(days=7)))
 +                                week_users(scores, start - timedelta(days=7)),
-+                                week_activity(scores, start))
++                                week_activity(scores, start),
++                                week_activity(scores, start - timedelta(days=7)))
      if dry_run:
          logger.info("Weekly leaderboard preview:\n%s", text)
          return 0
 diff --git a/tests/test_week_summary.py b/tests/test_week_summary.py
 new file mode 100644
-index 0000000..ba21262
+index 0000000..f2a6a60
 --- /dev/null
 +++ b/tests/test_week_summary.py
-@@ -0,0 +1,71 @@
+@@ -0,0 +1,114 @@
 +"""Tests for the 'Week at a glance' block of the weekly leaderboard."""
 +import sys
 +import unittest
@@ -223,6 +287,49 @@ index 0000000..ba21262
 +        self.assertIn("Week at a glance", text)
 +        self.assertIn("Quizzes run: 2", text)
 +        self.assertIn("1. Idioms - 40", text)
++
++
++class ExtraSummaryTests(unittest.TestCase):
++    def test_skipped_and_average_players_per_quiz(self):
++        users = {"a": {**person("Asha", 5, 1, 4), "quizzes": 3}, "b": {**person("Bala", 5, 1, 2), "quizzes": 1}}
++        text = "\n".join(qb.build_week_summary(users, {"quizzes": 2}))
++        self.assertIn("Skipped: 6", text)
++        self.assertIn("Average players per quiz: 2.0", text)       # 4 plays / 2 quizzes
++
++    def test_last_week_comparison(self):
++        now = {"a": person("Asha", 21, 4)}
++        before = {"a": person("Asha", 10, 10), "b": person("Bala", 10, 10)}
++        text = "\n".join(qb.build_week_summary(now, {"quizzes": 3}, before, {"quizzes": 5}))
++        self.assertIn("Quizzes run: 3 (last week: 5)", text)
++        self.assertIn("Players: 1 (last week: 2)", text)
++        self.assertIn("Questions answered: 25 (\u2705 21 correct, \u274C 4 wrong) (last week: 40)", text)
++        self.assertIn("Correct ratio: 21/25 = 84% (last week: 50%)", text)
++
++    def test_no_comparison_when_last_week_is_empty(self):
++        text = "\n".join(qb.build_week_summary({"a": person("A", 3, 1)}, {"quizzes": 1}, {}, None))
++        self.assertNotIn("last week", text)
++
++    def test_hardest_and_easiest_chapter(self):
++        activity = {"quizzes": 3, "answers": {
++            "English Vocabulary/Idioms/01_A": {"correct": 9, "wrong": 1},       # 90%
++            "English Vocabulary/Homonyms/01_A": {"correct": 4, "wrong": 8},     # 33%
++            "Idioms_idm": {"correct": 1, "wrong": 2}}}                          # too few answers
++        text = "\n".join(qb.build_week_summary({"a": person("A", 14, 11)}, activity))
++        self.assertIn("Hardest chapter: Homonyms \u2013 Chapter 1: A (33% correct)", text)
++        self.assertIn("Easiest chapter: Idioms \u2013 Chapter 1: A (90% correct)", text)
++
++    def test_no_hardest_easiest_with_fewer_than_two_chapters(self):
++        activity = {"quizzes": 1, "answers": {"Idioms_idm": {"correct": 9, "wrong": 1}}}
++        self.assertNotIn("Hardest", "\n".join(qb.build_week_summary({"a": person("A", 9, 1)}, activity)))
++
++    def test_add_week_activity_records_right_and_wrong_per_chapter(self):
++        scores = {"weeks": {}}
++        when = datetime(2026, 12, 15, 10, tzinfo=IST)
++        results = {"q1": qb.QuestionResult("q1", 3, 1, 0), "q2": qb.QuestionResult("q2", 2, 2, 1)}
++        qb.add_week_activity(scores, "Idioms_idm", 2, when, results)
++        qb.add_week_activity(scores, "Idioms_idm", 2, when, results)
++        act = qb.week_activity(scores, qb.week_start_for(when))
++        self.assertEqual(act["answers"]["Idioms_idm"], {"correct": 10, "wrong": 6})
 +
 +
 +if __name__ == "__main__":
