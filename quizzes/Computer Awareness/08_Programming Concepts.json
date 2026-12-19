@@ -1,0 +1,11 @@
+[
+["Which language was used to program Second Generation computers?", ["Binary Coded language", "Assembly language", "Machine language", "None of the Above"], 1, "Second generation machines were programmed in assembly language, which uses mnemonics instead of binary code."],
+["The first computer language developed was______", ["COBOL", "PASCAL", "BASIC", "FORTRAN"], 3, "FORTRAN (1957) was the first high-level computer language."],
+["Which of the following is an example for fourth generation language(4GL)?", ["COBOL", "PowerBuilder", "FORTRAN", "None of the Above"], 1, "PowerBuilder is a fourth-generation language (4GL) used for building database applications."],
+["Which language is directly understood by the computer without translation program?", ["BASIC", "Assembly language", "Machine language", "C language"], 2, "Machine language (binary) is the only language a computer understands directly, with no translator."],
+["A _________ helps in converting programming languages to machine language.", ["Operating system", "System Utilities", "Language translator", "Application software"], 2, "A language translator converts programming languages into machine language."],
+["Language Translators can be divided into three major categories.They are _________", ["Compiler, Operating System and Assembler", "Compiler, Device Driver and Assembler", "Compiler, Interpreter and System Utility", "Compiler, Interpreter and Assembler"], 3, "Language translators are of three kinds: compilers, interpreters and assemblers."],
+["Which of the following language is the closest to the machine code?", ["Compiler", "Interpreter", "Assembler", "None of the above"], 2, "An assembler translates assembly language, which is the closest to machine code."],
+["Which analyses and executes the source code in line-by-line manner, without looking at the entire program?", ["Compiler", "Interpreter", "Assembler", "None of the above"], 1, "An interpreter translates and executes source code line by line."],
+["A ________ is a special program that processes statements written in a particular programming language and turns them into machine language.", ["Compiler", "Device Driver", "Assembler", "None of the above"], 0, "A compiler translates a whole program written in a programming language into machine language."]
+]

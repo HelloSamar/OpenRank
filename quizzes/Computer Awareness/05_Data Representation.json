@@ -1,0 +1,8 @@
+[
+["A nibble is equal to _______", ["4 bits", "8 bits", "16 bits", "32 bits"], 0, "A nibble is 4 bits (half a byte)."],
+["A byte can represent any number between 0 and _______", ["312", "255", "1024", "1025"], 1, "A byte (8 bits) can represent values from 0 to 255."],
+["The term ‘giga byte’ equals to ________", ["1024 byte", "1024 KB", "1024 GB", "1024 MB"], 3, "1 GB = 1024 MB."],
+["A byte is a collection of _______", ["4 bits", "12 bits", "6 bits", "8 bits"], 3, "A byte is a group of 8 bits."],
+["Which of the following is the smallest measure of storage?", ["KB", "MB", "TB", "Byte"], 3, "Among these options, a byte is the smallest unit of storage (a bit is smaller still)."],
+["Kilobyte equals to how many bytes?", ["1000", "1064", "1024", "None of the above"], 2, "1 KB = 1024 bytes."]
+]
