@@ -487,6 +487,13 @@ class WhoIsAllowedTests(unittest.TestCase):
         self.assertTrue(menu.handles(press("aq:tok1:x")))
         self.assertFalse(menu.handles(press("something-else")))
 
+    def test_both_menu_names_reach_the_bot_in_any_spelling(self):
+        menu, _api, _ = make_menu(bot_username="MyQuizBot")
+        for text in ("/startopenrank", "/startOpenRank", "/startopenrank@OpenRankBot".replace("OpenRankBot", "MyQuizBot"),
+                     "/stopopenrank", "/stopOpenRank", "/stopopenrank@MyQuizBot", "/STOPOPENRANK"):
+            self.assertTrue(menu.handles(command(text=text)), text)
+        self.assertFalse(menu.handles(command(text="/stopopenrank@OtherBot")))
+
     def test_nothing_starts_while_a_quiz_is_running(self):
         menu, api, _ = make_menu()
         self.assertIsNone(menu.handle(command(), busy="Biology"))
@@ -608,6 +615,24 @@ class ListenerTests(unittest.TestCase):
         self.assertTrue(calls[0][4]["entry"].key.endswith("@manual"))
         self.assertIsNone(calls[0][4]["scores"])
         self.assertFalse(qb.SCORES_FILE.exists())
+
+    def test_a_finished_quiz_ends_with_the_start_command_for_the_next_one(self):
+        listener = self.listener()
+        self.run_start(listener, self.request())
+        last = self.api.sent()[-1]
+        self.assertEqual(last["chat_id"], GROUP)
+        self.assertIn("/startOpenRank", last["text"])
+
+    def test_the_reminder_can_be_switched_off(self):
+        listener = self.listener()
+        with mock.patch.object(aq, "NEXT_QUIZ_HINT", False):
+            self.run_start(listener, self.request())
+        self.assertTrue(all("/startOpenRank" not in m["text"] for m in self.api.sent()))
+
+    def test_no_reminder_when_nothing_was_posted(self):
+        listener = self.listener()
+        self.run_start(listener, self.request(), outcome=Outcome(sent=0, board=[]))
+        self.assertTrue(all("Want another round" not in m["text"] for m in self.api.sent()))
 
     def test_nothing_posted_tells_the_admin_and_the_owner(self):
         listener = self.listener()

@@ -21,7 +21,7 @@ class MedalTests(unittest.TestCase):
     def lines(self, users):
         start = datetime(2026, 10, 26, tzinfo=IST)
         text = qb.build_weekly_message(start, users, start)
-        return [line for line in text.splitlines() if " - " in line and "/" in line]
+        return [line for line in text.splitlines() if " : " in line and "/" in line]
 
     def test_top_three_get_medals_and_the_rest_get_numbers(self):
         users = {str(i): user(f"P{i}", 10 - i) for i in range(5)}

@@ -14,6 +14,8 @@ import responder
 import test_safety as ts
 
 WANTED = [{"command": c, "description": d} for c, d in responder.COMMANDS]
+ADMIN_WANTED = [{"command": c, "description": d} for c, d in qb.ADMIN_COMMANDS]
+ADMIN = "all_chat_administrators"
 
 
 class MenuCase(ts.SafetyCase):
@@ -36,7 +38,7 @@ class RepairTests(MenuCase):
         self.assertEqual(len(self.restored_alerts()), 1)
         self.assertIn("restored it", self.restored_alerts()[0])
         self.run_it(ts.NOW + timedelta(minutes=15))
-        self.assertEqual(self.calls("setMyCommands"), ["default"])         # only the first time
+        self.assertEqual(self.calls("setMyCommands"), ["default", ADMIN])  # only the first time
         self.assertEqual(len(self.restored_alerts()), 1)
 
     def test_a_menu_with_wrong_text_is_corrected(self):
@@ -57,6 +59,7 @@ class RepairTests(MenuCase):
 
     def test_a_correct_menu_is_left_alone_without_any_alert(self):
         self.fake.menus["default"] = list(WANTED)
+        self.fake.menus[ADMIN] = list(ADMIN_WANTED)
         self.run_it()
         self.assertEqual(self.calls("setMyCommands") + self.calls("deleteMyCommands"), [])
         self.assertEqual(self.restored_alerts(), [])
@@ -76,8 +79,10 @@ class ScopeOverrideTests(MenuCase):
             self.fake.menus[scope] = [{"command": "x", "description": "Something else"}]
         self.fake.menus["default"] = list(WANTED)
         self.run_it()
-        self.assertEqual(sorted(self.calls("deleteMyCommands")), sorted(qb.COMMAND_SCOPES))
-        self.assertEqual(list(self.fake.menus), ["default"])
+        others = [scope for scope in qb.COMMAND_SCOPES if scope != ADMIN]
+        self.assertEqual(sorted(self.calls("deleteMyCommands")), sorted(others))
+        self.assertEqual(sorted(self.fake.menus), sorted(["default", ADMIN]))
+        self.assertEqual(self.fake.menus[ADMIN], ADMIN_WANTED)             # the admins' list is the exception
 
     def test_an_override_that_is_already_right_is_kept(self):
         self.fake.menus["default"] = list(WANTED)
@@ -91,6 +96,36 @@ class ScopeOverrideTests(MenuCase):
         self.fake.menus["all_group_chats"] = []
         self.run_it()
         self.assertEqual(self.calls("deleteMyCommands"), [])
+
+
+class AdminMenuTests(MenuCase):
+    def test_group_admins_get_the_start_and_stop_commands(self):
+        self.fake.menus["default"] = list(WANTED)
+        self.run_it()
+        self.assertEqual(self.fake.menus[ADMIN], ADMIN_WANTED)
+        self.assertEqual([c["command"] for c in self.fake.menus[ADMIN]], ["startopenrank", "stopopenrank"])
+        self.assertEqual(self.fake.menus["default"], WANTED)               # everyone else keeps the normal menu
+        self.assertEqual(self.restored_alerts(), [])                       # a new feature, not a fault: no alert
+
+    def test_menu_names_are_valid_for_telegram(self):
+        for command, description in qb.ADMIN_COMMANDS:
+            self.assertRegex(command, r"^[a-z0-9_]{1,32}$")
+            self.assertTrue(3 <= len(description) <= 256)
+
+    def test_a_wrong_admin_list_is_corrected_and_a_right_one_is_left(self):
+        self.fake.menus["default"] = list(WANTED)
+        self.fake.menus[ADMIN] = [{"command": "old", "description": "Old thing"}]
+        self.run_it()
+        self.assertEqual(self.fake.menus[ADMIN], ADMIN_WANTED)
+        self.run_it(ts.NOW + timedelta(minutes=15))
+        self.assertEqual(self.calls("setMyCommands"), [ADMIN])             # set once, not on every check
+
+    def test_the_admin_list_can_be_switched_off(self):
+        self.fake.menus["default"] = list(WANTED)
+        self.fake.menus[ADMIN] = list(ADMIN_WANTED)
+        with mock.patch.object(qb, "ADMIN_MENU", False):
+            self.run_it()
+        self.assertNotIn(ADMIN, self.fake.menus)
 
 
 class SafetyOfTheRepairTests(MenuCase):

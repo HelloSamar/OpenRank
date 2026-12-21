@@ -59,8 +59,8 @@ class StreakTests(unittest.TestCase):
         streaks = {"a": {"last": "2026-11-03", "count": 5, "best": 5},
                    "b": {"last": "2026-11-03", "count": 1, "best": 1}}
         text = qb.build_weekly_message(start, users, now, streaks)
-        self.assertIn("Asha \U0001F5255 - ", text)
-        self.assertIn("Bala - ", text)
+        self.assertIn("Asha \U0001F5255 : ", text)
+        self.assertIn("Bala : ", text)
 
     def test_final_result_shows_the_streak(self):
         cards = [qb.Scorecard(1, "Asha", 3, 3, 0, 0, 5.0)]
