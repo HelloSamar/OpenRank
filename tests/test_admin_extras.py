@@ -496,7 +496,9 @@ class PreflightApi:
 
 class PreflightTests(unittest.TestCase):
     def run_it(self, **overrides):
-        env = {"OWNER_CHAT_ID": "777", "SCORES_SALT": "salt", "HEARTBEAT_URL": "https://hc.example/x"}
+        env = {"OWNER_CHAT_ID": "777", "SCORES_SALT": "salt", "HEARTBEAT_URL": "https://hc.example/x",
+               "GROUP_LINK": "https://t.me/OpenRank"}
+        env.update(overrides.pop("env", {}))
         with mock.patch.dict(os.environ, env), mock.patch.object(aq, "default_catalog", return_value=ta.ROWS), \
                 mock.patch.object(cq, "check", return_value=[]):
             return aq.preflight(PreflightApi(**overrides), str(GROUP))
@@ -508,6 +510,11 @@ class PreflightTests(unittest.TestCase):
         checks = self.run_it()
         self.assertEqual(set(self.levels(checks)), {"ok"}, checks)
         self.assertEqual(aq.print_preflight(checks), aq.EXIT_OK)
+
+    def test_a_missing_invite_link_is_a_warning(self):
+        checks = self.run_it(env={"GROUP_LINK": ""})
+        self.assertTrue(any(level == "warn" and "GROUP_LINK" in text for level, text in checks), checks)
+        self.assertEqual(aq.print_preflight(checks), aq.EXIT_OK)         # a warning, not a failure
 
     def test_a_bad_token_stops_early(self):
         checks = self.run_it(getMe=(False, {}, 401))
