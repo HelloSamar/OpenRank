@@ -2624,6 +2624,16 @@ def check_schedule_end(token: str, schedule: List[ScheduleEntry], now: datetime)
 
 COMMAND_SCOPES = ("all_private_chats", "all_group_chats", "all_chat_administrators")
 
+# What a group admin sees after typing "/" in the group. Only admins see this list, so ordinary members
+# are not shown commands that do nothing for them. Telegram menu names must be lower case; the bot
+# itself accepts /startOpenRank, /startopenrank and /startOpenRank@OpenRankBot alike.
+ADMIN_SCOPE = "all_chat_administrators"
+ADMIN_COMMANDS: List[Tuple[str, str]] = [
+    ("startopenrank", "Start a quiz (admins only)"),
+    ("stopopenrank", "Stop the running quiz (admins only)"),
+]
+ADMIN_MENU = True               # show ADMIN_COMMANDS to the admins of the group; False removes that list
+
 
 def sync_bot_commands(token: str) -> bool:
     """Make sure the bot's command menu shows exactly COMMANDS from responder.py.
@@ -2667,8 +2677,20 @@ def _sync_bot_commands(token: str) -> bool:
             else:
                 logger.warning("Could not set the bot's command menu.")
                 return False
+        admin_wanted = list(ADMIN_COMMANDS)
+        admin_payload = [{"command": c, "description": d} for c, d in admin_wanted]
         for scope in COMMAND_SCOPES:
             extra = current(scope)
+            if scope == ADMIN_SCOPE:                     # the one list that is meant to differ
+                if ADMIN_MENU and pairs(extra or []) != admin_wanted:
+                    if call_telegram(session, token, "setMyCommands",
+                                     {"commands": admin_payload, "scope": {"type": scope}}).ok:
+                        logger.info("Set the command menu for group admins (/startopenrank, /stopopenrank).")
+                    else:
+                        logger.warning("Could not set the command menu for group admins.")
+                elif not ADMIN_MENU and extra:
+                    call_telegram(session, token, "deleteMyCommands", {"scope": {"type": scope}})
+                continue
             # A separate list for one kind of chat hides the main one there: remove it.
             if extra and pairs(extra) != wanted:
                 if call_telegram(session, token, "deleteMyCommands",

@@ -80,6 +80,8 @@ COMMAND = "startopenrank"               # compared without upper/lower case: /st
 COMMAND_DISPLAY = "/startOpenRank"
 STOP_COMMAND = "stopopenrank"
 STOP_COMMAND_DISPLAY = "/stopOpenRank"
+NEXT_QUIZ_HINT = True                    # after every finished quiz, remind the group how to start the next one
+NEXT_QUIZ_TEXT = (f"\U0001F501 Want another round? Admins, tap {COMMAND_DISPLAY} to start the next quiz.")
 CALLBACK_PREFIX = "aq"                  # callback data: aq:<menu token>:<action>[:args]
 DEFAULT_TIMERS: Tuple[int, ...] = (10, 15, 20)
 DEFAULT_COUNTS: Tuple[int, ...] = (25, 50, 75, 100)
@@ -976,6 +978,8 @@ class Listener:
                            f"out, {outcome.failed} failed.")
         self._record_outcome(request.quiz_id, outcome, when, scores, stats,
                              f"Admin quiz: {request.name} ({request.timer} s)")
+        if NEXT_QUIZ_HINT:
+            self._say(request.chat_id, NEXT_QUIZ_TEXT)    # last message of the quiz: tap to start the next one
         leftovers, qb.COMMAND_INBOX[:] = list(qb.COMMAND_INBOX), []
         for update in leftovers:                      # anything the hook did not take
             self.route(update)
