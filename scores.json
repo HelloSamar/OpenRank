@@ -19,22 +19,22 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 39,
+          "correct": 42,
           "name": "Samar",
-          "points": 43.5,
-          "quizzes": 26,
-          "seconds": 31820.6,
-          "skipped": 2141,
-          "wrong": 69
+          "points": 46.0,
+          "quizzes": 27,
+          "seconds": 32121.1,
+          "skipped": 2156,
+          "wrong": 76
         },
         "u42855314c4234a8f": {
-          "correct": 24,
+          "correct": 33,
           "name": ".....",
-          "points": 44.0,
-          "quizzes": 3,
-          "seconds": 354.5,
-          "skipped": 6,
-          "wrong": 8
+          "points": 60.5,
+          "quizzes": 4,
+          "seconds": 670.4,
+          "skipped": 19,
+          "wrong": 11
         }
       }
     }
@@ -142,22 +142,22 @@
     "2026-12-20T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 4,
+          "correct": 7,
           "name": "Samar",
-          "points": 4.5,
-          "quizzes": 1,
-          "seconds": 179.6,
-          "skipped": 6,
-          "wrong": 7
+          "points": 7.0,
+          "quizzes": 2,
+          "seconds": 480.1,
+          "skipped": 21,
+          "wrong": 14
         },
         "u42855314c4234a8f": {
-          "correct": 8,
+          "correct": 17,
           "name": ".....",
-          "points": 13.0,
-          "quizzes": 1,
-          "seconds": 179.2,
-          "skipped": 3,
-          "wrong": 6
+          "points": 29.5,
+          "quizzes": 2,
+          "seconds": 495.1,
+          "skipped": 16,
+          "wrong": 9
         }
       }
     }

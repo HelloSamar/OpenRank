@@ -981,6 +981,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "07352946369c": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "What is the maximum number of electrons that the third orbit or M-shell can have",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 0,
+      "wrong": 1
+    },
     "0738d79ae3b1": {
       "asked": 1,
       "correct": 0,
@@ -3168,6 +3177,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "16863ddab056": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "What is the characteristic of isotopes ?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 1,
+      "wrong": 0
+    },
     "168a08e4fc37": {
       "asked": 1,
       "correct": 0,
@@ -4363,6 +4381,15 @@
       "q": "To stop working and finish for the day.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "1fbfa4293a9f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "The signs of charges of electron, proton and neutron are_____, respectively.",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
       "wrong": 0
     },
     "1fd0cc1db325": {
@@ -6038,6 +6065,15 @@
       "quiz": "Homonyms_vcb",
       "skipped": 0,
       "wrong": 0
+    },
+    "2b82fce0f750": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "How many electrons does a hydrogen molecule have in its K shell?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 0,
+      "wrong": 1
     },
     "2ba339e820b1": {
       "asked": 2,
@@ -8856,6 +8892,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "422411924fad": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Which Nobel Laureate conducted an experiment in the late 19th century and observ",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 1,
+      "wrong": 1
+    },
     "422e38c1af01": {
       "asked": 4,
       "correct": 0,
@@ -9522,6 +9567,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "46ec52b69488": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "What is the number of protons present in beryllium?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
+      "wrong": 0
+    },
     "46efeb441a9f": {
       "asked": 2,
       "correct": 0,
@@ -9873,6 +9927,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "493e8f10d575": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Which are the four quantum numbers for an electron present in 4f orbital ?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 1,
+      "wrong": 1
+    },
     "494b84e48b7f": {
       "asked": 2,
       "correct": 0,
@@ -10051,6 +10114,15 @@
       "q": "Which of the following memories uses a MOS capacitor as its memory cell?",
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
+      "wrong": 0
+    },
+    "4a64221cf8cf": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "The British physicist named Paul Dirac was known to have introduced the concept ",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
       "wrong": 0
     },
     "4a9430968fdd": {
@@ -11212,6 +11284,15 @@
       "q": "To appear; to arrive.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "534418807da8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Which of the following pairs of 'number - composition' is correct? I. Atomic num",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
       "wrong": 0
     },
     "535563841aa4": {
@@ -12708,6 +12789,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "5e4933c46180": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "According to Dalton, which of the following represents the Phosphorus element ?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 0,
+      "wrong": 1
+    },
     "5e5675c9bb76": {
       "asked": 2,
       "correct": 0,
@@ -13219,6 +13309,15 @@
       "q": "Palm reading",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "61a037cde67a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "JJ Thomson is known for developing which model in 1898?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
       "wrong": 0
     },
     "61ae329eb470": {
@@ -17586,6 +17685,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "8160a0516e3c": {
+      "asked": 1,
+      "correct": 2,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "An isotope of which of the following is used in the treatment of cancer?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 0,
+      "wrong": 0
+    },
     "816a0e92d32f": {
       "asked": 2,
       "correct": 0,
@@ -21285,6 +21393,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "9acfedcff28a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "What is the meaning of the Greek origin word, 'Elektron' ?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 0,
+      "wrong": 2
+    },
     "9b064c95d622": {
       "asked": 2,
       "correct": 0,
@@ -22174,6 +22291,15 @@
       "q": "The thing that hides or covers somebody",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "a0a41bd1a8cf": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "In which year did Carl Anderson discover a positively charged particle called \"p",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
       "wrong": 0
     },
     "a0b3ac123811": {
@@ -27054,6 +27180,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "c4932ad27a19": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Identify the element with an electronic configuration 2,8,1 from among the follo",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 1,
+      "wrong": 0
+    },
     "c49572a1b59f": {
       "asked": 1,
       "correct": 0,
@@ -28096,6 +28231,15 @@
       "q": "An act of carefully watching someone or something especially in order to prevent",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "ce4b660fa8f9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Who was credited with discovering the hydrogen isotope, or heavy hydrogen, for w",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
       "wrong": 0
     },
     "ce4e7aa238fd": {
@@ -29268,6 +29412,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "d77ea664cfe5": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Who co-invented the device called Cyclotron in 1934 along with Ernest Lawrence t",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
+      "wrong": 0
+    },
     "d78d334c96c3": {
       "asked": 2,
       "correct": 0,
@@ -29529,6 +29682,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "d9f7bc3ecb17": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "What does it mean when an object has a positive charge ?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 1,
+      "wrong": 0
+    },
     "da16dc1d5c19": {
       "asked": 2,
       "correct": 0,
@@ -29537,6 +29699,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "da17d857eeb2": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "The correct electronic configuration of Cu is :",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 1,
+      "wrong": 1
     },
     "da23943cac24": {
       "asked": 2,
@@ -30159,6 +30330,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "debeeb2545db": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Which radioactive isotope has a half-life of 5770 years, which is commonly used ",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 0,
+      "wrong": 2
+    },
     "deeb7b454473": {
       "asked": 2,
       "correct": 0,
@@ -30220,6 +30400,15 @@
       "q": "Gratify an immoral or distasteful desire",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "dfe2f716662c": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Which theory was published by John Dalton in 1808 to explain chemical reactions ",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 1,
       "wrong": 0
     },
     "dff0f18d5fe9": {
@@ -30328,6 +30517,15 @@
       "q": "Which of the following memory is capable of operating at electronics speed?",
       "quiz": "Computer Awareness_cmp",
       "skipped": 0,
+      "wrong": 0
+    },
+    "e16420457c67": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Who found an empirical relationship between the half-life of alpha decay and the",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
       "wrong": 0
     },
     "e172722c8d28": {
@@ -30445,6 +30643,15 @@
       "q": "One who believes in the presence of god",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "e2d28a448411": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Which element of Group 17 has two isotopes of masses 35 and 37 amu with average ",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 1,
       "wrong": 0
     },
     "e2f40e00e21c": {
@@ -31660,6 +31867,15 @@
       "q": "A child who is believed to have been secretly left in exchange for another",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "eaf1e7ad12c2": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "Ernest Rutherford used about ______ thick gold foil for alpha scattering experim",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
+      "skipped": 2,
       "wrong": 0
     },
     "eaf7f34f0d7c": {
@@ -33450,6 +33666,15 @@
       "last_asked": "2026-11-24T06:30:00Z",
       "q": "Something that is extremely unpleasant",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f99074d55e0c": {
+      "asked": 1,
+      "correct": 2,
+      "last_asked": "2026-12-21T07:49:56Z",
+      "q": "What is the atomicity of Chlorine?",
+      "quiz": "General Studies/Chemistry/01_Atomic Structure",
       "skipped": 0,
       "wrong": 0
     },
