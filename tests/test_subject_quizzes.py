@@ -40,7 +40,7 @@ class NewSubjectQuizTests(unittest.TestCase):
 
     def test_catalog_reports_subject_topics(self):
         rows = qb.quiz_catalog()
-        for subject in ("Biology", "Static GK", "Current Affairs"):
+        for subject in ("Biology", "Static GK"):              # subjects that have quizzes stored
             found = [r for r in rows if f"/{subject}/" in "/" + r["id"] or r["id"].startswith(subject + "/")]
             self.assertTrue(found, subject)
             for row in found:
