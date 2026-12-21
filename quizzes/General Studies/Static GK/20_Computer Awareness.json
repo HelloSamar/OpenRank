@@ -1,0 +1,1179 @@
+[
+ [
+  "Which of the following protocols is commonly used for data encapsulation in WANs ?",
+  [
+   "High-Level Data Link Control",
+   "TCP/IP",
+   "Ethernet",
+   "Wi-Fi"
+  ],
+  0,
+  "HDLC (High-Level Data Link Control) is a group of data link layer communication protocols that transmit data between network nodes."
+ ],
+ [
+  "What does QR in 'QR code' stand for?",
+  [
+   "Quick Response",
+   "Quick Resolution",
+   "Quantum Read",
+   "Query Response"
+  ],
+  0,
+  "Quick Response. A QR code is a type of barcode that can be read easily by a digital device and which stores information as a series of pixels in a square-shaped grid."
+ ],
+ [
+  "Which browser extension could be used to download an entire web page for offline use?",
+  [
+   "Grammarly",
+   "Evernote",
+   "AdBlock",
+   "Web ScrapBook"
+  ],
+  3,
+  "Web ScrapBook. It captures web pages to local devices or backend servers for future retrieval, organization, annotation, and editing."
+ ],
+ [
+  "Which of the following is considered the first mechanical computer designed by Charles Babbage?",
+  [
+   "ENIAC",
+   "Analytical Engine",
+   "Abacus",
+   "UNIVAC"
+  ],
+  1,
+  "Analytical Engine. It was proposed in 1837. It featured an Arithmetic Logic Unit (ALU), programmatic flow control (like loops and conditional branching), and used punched cards for programmability."
+ ],
+ [
+  "Which of the following keyboard shortcuts is commonly used to rename a file or folder in Windows OS?",
+  [
+   "F2",
+   "Alt + Enter",
+   "Ctrl + R",
+   "Ctrl + F5"
+  ],
+  0,
+  "F2. A standard PC keyboard has 12 function keys, labeled F1 through F12, in the top row of the keyboard."
+ ],
+ [
+  "Keyboard shortcut to Save as document in MS Word 2019 is:",
+  [
+   "F10",
+   "F11",
+   "F12",
+   "F9"
+  ],
+  2,
+  "F12. Shortcut Keys in MS Word 2019: F1: Opens Help, F2: Moves text or objects (similar to Cut), F3: Inserts the AutoText entry, F4: Repeats the last action, F5: Opens the Find and Replace dialog box…"
+ ],
+ [
+  "What application software is utilised for managing extensive data collections and executing queries?",
+  [
+   "Antivirus software",
+   "Database management system software",
+   "Word processing software",
+   "Paint"
+  ],
+  1,
+  "Popular DBMS Software: Relational DBMS (RDBMS) - Oracle Database, MySQL, PostgreSQL, Microsoft SQL Server. NoSQL DBMS (Non-Relational Databases) - MongoDB, Cassandra, Redis."
+ ],
+ [
+  "In symmetric encryption, how many keys are used to encrypt and decrypt data?",
+  [
+   "Three Keys",
+   "No Key",
+   "One Key",
+   "Two Keys"
+  ],
+  2,
+  "One Key. Symmetric encryption (or \"private key\" encryption) is called \"private key\" because the use of a single encryption key necessitates that the key is always kept private."
+ ],
+ [
+  "What is the function of the CPU after the DMA transfer starts?",
+  [
+   "As long as the transfer is handled by the DMA controller, it is free to perform other tasks.",
+   "It plays a role in the entire data transfer.",
+   "It remains inactive until the DMA transfer is completed.",
+   "It actively manages each byte transferred."
+  ],
+  0,
+  "Direct Memory Access (DMA) is a technique that allows data to be transferred between memory and input/output devices without involving the processor."
+ ],
+ [
+  "Which of the following best describes the primary difference between broadband and dial-up Internet connections?",
+  [
+   "Dial-up requires a cable connection, while broadband does not.",
+   "Broadband is only available in urban areas, while dial-up is available everywhere.",
+   "Dial-up uses a telephone line, while broadband uses various technologies for higher speeds.",
+   "Broadband is slower than dial-up."
+  ],
+  2,
+  "Dial-up: Uses a traditional telephone line to connect to the internet. This method is slow and can be interrupted by phone calls."
+ ],
+ [
+  "Average function is listed in the drop - down menu of which of the following tools?",
+  [
+   "Move function",
+   "Insert function",
+   "Financial function",
+   "Auto Sum function"
+  ],
+  3,
+  "Auto Sum function. The Average function is typically listed in the AutoSum function drop-down menu in spreadsheet software like Microsoft Excel."
+ ],
+ [
+  "Which of the following are needed for Skype to function on a computer? 1) A web cam 2) A microphone 3) A speaker",
+  [
+   "Only 1 and 2",
+   "Only 2 and 3",
+   "1, 2 and 3",
+   "Only 1 and 3"
+  ],
+  2,
+  "1, 2 and 3. Skype is a communication platform that allows users to make voice and video calls, send instant messages, and share files o ver the internet."
+ ],
+ [
+  "The default width of a column in MS-Excel is:",
+  [
+   "6 characters",
+   "7 characters",
+   "9 characters",
+   "8 characters"
+  ],
+  3,
+  "8 characters. In Microsoft Excel, the default width of a column is set to accommodate 8.43 characters, which is approximately 64 pixels."
+ ],
+ [
+  "In MS Word, which option allows you to align text in a way that it appears vertically at the bottom of a cell or text box?",
+  [
+   "Center Alignment",
+   "Justify Alignment",
+   "Bottom Alignment",
+   "Distributed Alignment"
+  ],
+  2,
+  "Bottom Alignment. This option ensures that the text is positioned at the bottom edge, leaving space above it. Center Alignment: Centers text horizontally in the cell or text box."
+ ],
+ [
+  "Symmetric encryption is also known as:",
+  [
+   "public-key encryption",
+   "hybrid encryption",
+   "conventional encryption",
+   "asymmetric encryption"
+  ],
+  2,
+  "conventional encryption. Public key encryption, also known as public key cryptography."
+ ],
+ [
+  "Which kind of computer security requires verifying the genuineness of the individuals or organisations that want to access a system?",
+  [
+   "Authentication",
+   "Non-repudiation",
+   "Availability",
+   "Confidentiality"
+  ],
+  0,
+  "Authentication. Computer security (Cybersecurity), is the protection of computer systems and information from harm, theft, and unauthorized use."
+ ],
+ [
+  "In MS Word, which feature allows you to create different headers and footers for odd and even pages in a document?",
+  [
+   "Different Odd & Even Pages",
+   "Page Breaks",
+   "Section Breaks",
+   "Different First Page"
+  ],
+  0,
+  "Different Odd & Even Pages. Microsoft Word is a word processor program developed by Microsoft. It was first released on October 25, 1983, under the name Multi-Tool Word for Xenix systems."
+ ],
+ [
+  "On what type of data can MS Excel functions operate?",
+  [
+   "External data sources only",
+   "Entire worksheets only",
+   "Range of cells or groups of cells",
+   "Individual cells only"
+  ],
+  2,
+  "Range of cells or groups of cells. MS Excel, a worksheet, also known as a spreadsheet, is a table into which you enter data and data label."
+ ],
+ [
+  "What will happen when you select the cell contents of a particular row in MS-Excel and then click the Delete button?",
+  [
+   "First fiv e cell entries will be deleted",
+   "Only first three cells will be deleted",
+   "Entire row will be deleted",
+   "Entries in all the selected cells will be deleted"
+  ],
+  3,
+  "Microsoft Excel is a spreadsheet editor developed by Microsoft for Windows, macOS, Android, iOS and iPadOS."
+ ],
+ [
+  "Which of the following is the maximum file size that can be attached to an email message in Gmail?",
+  [
+   "100 MB",
+   "200 MB",
+   "25 MB",
+   "50 MB"
+  ],
+  2,
+  "25 MB. Email (electronic mail) is the exchange of computer-stored messages from one user to one or more recipients via the internet."
+ ],
+ [
+  "In Microsoft PowerPoint, what is the shortcut key combination to insert a new slide in a presentation?",
+  [
+   "Ctrl + I",
+   "Ctrl + N",
+   "Ctrl + D",
+   "Ctrl + M"
+  ],
+  3,
+  "Ctrl + M. Microsoft PowerPoint is a presentation program, created by Robert Gaskins, Tom Rudkin and Dennis Austin at a software company named Forethought, Inc. Shortcut keys in Microsoft Powerpoint…"
+ ],
+ [
+  "In MS-Word, a number printed above the base line is called ___________ .",
+  [
+   "superscript",
+   "strikethrough",
+   "subscript",
+   "above BL"
+  ],
+  0,
+  "superscript. In Microsoft Word, a superscript is a number or text that is printed above the baseline, smaller than the regular text. It is often used to represent exponents, footnotes, or endnotes."
+ ],
+ [
+  "The moderate margin of a page in MS Word can be applied to the page from which of the following?",
+  [
+   "View Tab",
+   "Page Layout Tab",
+   "Review tab",
+   "Design Tab"
+  ],
+  1,
+  "Page Layout Tab : This is where you adjust the layout settings of your page, including margins, orientation, and size."
+ ],
+ [
+  "In Microsoft Excel, which chart type is best suited for comparing proportions or percentages of a whole?",
+  [
+   "Line Chart",
+   "Bar Chart",
+   "Scatter Chart",
+   "Pie Chart"
+  ],
+  3,
+  "Pie Chart: A circular chart divided into sectors, each representing a proportion or percentage of the whole."
+ ],
+ [
+  "Which of the following occupies less memory when saving an MS-Word file? (1st shift)",
+  [
+   ".docx",
+   ".docm",
+   ".doc",
+   ".docc"
+  ],
+  0,
+  ".docx file is a Microsoft Word document saved in the Open XML format. The .docx file extension is a combination of the words \"doc\" and \"xml\" and is an evolution of the older .doc format."
+ ],
+ [
+  "Which was the first pr ogrammable general purpose computer in the world ?",
+  [
+   "ENIAC",
+   "Mark I",
+   "Napier's bones",
+   "Pascaline"
+  ],
+  0,
+  "ENIAC. Designed by John Mauchly and J. Presper Eckert. Mark I was designed in 1937 by Harvard graduate student Howard H. Aiken to solve advanced mathematical physics problems."
+ ],
+ [
+  "Which feature in MS Word allows you to see a document's layout and formatting as it will appear when printed?",
+  [
+   "Screen View",
+   "Draft View",
+   "Print Preview",
+   "Reading View"
+  ],
+  2,
+  "Print Preview. Draft View: Simplified view for editing, without layout details. Reading View: Optimized for on-screen reading, not editing."
+ ],
+ [
+  "In a spreadsheet, page orientation is changed through ___________.",
+  [
+   "paper dialog box",
+   "print dialog box",
+   "page setup dialog box",
+   "format dialogue box"
+  ],
+  2,
+  "page setup dialog box. This dialog box allows you to adjust various page settings, including: Page orientation (landscape or portrait), Paper size, Margins, Headers and footers, Print area."
+ ],
+ [
+  "Which of the following steps is used to format a cell in an MS Excel Spreadsheet?",
+  [
+   "Select cell → Right click → Format cell",
+   "View Select cell → Format",
+   "Select cell → View → Format cell",
+   "Menu → Select cell → Format"
+  ],
+  0,
+  "In Excel, cell alignment is how your text or numbers are positioned in the cell. You can align vertically, meaning towards the top, the middle or the bottom."
+ ],
+ [
+  "Which of the following is NOT an alignment option for text in a cell ?",
+  [
+   "Justified",
+   "Center",
+   "Left",
+   "Right"
+  ],
+  0,
+  "Justified alignment is typically used in paragraph formatting to align text to both the left and right margins."
+ ],
+ [
+  "How can we add text to a slide in MS-PowerPoint ?",
+  [
+   "Note box",
+   "Dialogue box",
+   "Notes page",
+   "Textbox"
+  ],
+  3,
+  "Textbox. In Microsoft PowerPoint, a Text Box is a graphical element that allows you to add text to a slide. It's a container that holds text, and you can position it anywhere on the slide."
+ ],
+ [
+  "Rows in MS-Excel are identified by:",
+  [
+   "timings",
+   "letters",
+   "numbers",
+   "numbers with letters"
+  ],
+  2,
+  "Numbers. In MS Excel, rows are named after numbers like 1, 2, 3, 4 etc. and the columns are named with capital letters A, B, C etc."
+ ],
+ [
+  "In Microsoft Word, which option allows you to exclude specific sections or types of text from the spelling and grammar check?",
+  [
+   "spell check",
+   "Thesaurus",
+   "Exclusion Dictionary",
+   "AutoCorrect"
+  ],
+  2,
+  "Exclusion Dictionary. MS-WORD: It is an application component of MS-Office which is used to do document, brochure, invitation and book preparation."
+ ],
+ [
+  "Which MS Excel function can be used to sum up the numbers entered in a group of cells?",
+  [
+   "AVERAGE",
+   "COUNT",
+   "SUM",
+   "MAX"
+  ],
+  2,
+  "SUM. Example of SUM function: =SUM(A1:A10) adds up the values in cells A1 through A10."
+ ],
+ [
+  "The process of merging data from a data source into a main document in a word-processing application is called:",
+  [
+   "data accumulation",
+   "mail merge",
+   "data concatenation",
+   "data integration"
+  ],
+  1,
+  "Mail Merge . Data Accumulation: Refers to the process of collecting and storing data. Data Concatenation: Means linking or combining data from multiple sources into a single sequence."
+ ],
+ [
+  "Which view in MS PowerPoint is useful for editing or formatting a single slide at a time?",
+  [
+   "Normal view",
+   "Reading view",
+   "Outline view",
+   "Slide Sorter view"
+  ],
+  0,
+  "Normal view: Allows you to edit text and images, format slide elements, add animations and transitions, and focus on a single slide without distractions."
+ ],
+ [
+  "Which of the following represents the Two - Factor Authentication (2FA)?",
+  [
+   "The use of two different credentials to verify identity",
+   "A tool for optimising system resources",
+   "A security measure to prevent physical damage to a PC",
+   "A technique for organising files and folders on a PC"
+  ],
+  0,
+  "Two-Factor Authentication (2FA) is a security process that requires two different credentials to verify an individual's identity."
+ ],
+ [
+  "What enables IoT devices to gather data and exchange it over the network?",
+  [
+   "Biochip transponders",
+   "Data encryption techniques",
+   "Human interaction",
+   "Actuators and sensors"
+  ],
+  3,
+  "Actuators and sensors. The Internet of Things (IoT) refers to the interconnected network of physical devices, vehicles, appliances, and other objects embedded with sensors, software, and connectivity…"
+ ],
+ [
+  "Which of the following extensions is used to save MS-Power Point applications?",
+  [
+   ".doc",
+   ".docx",
+   ".txt",
+   ".ppt"
+  ],
+  3,
+  ".ppt. Microsoft PowerPoint is a presentation program that allows users to create slideshows and presentations using slides, images, videos, animations, and other features."
+ ],
+ [
+  "Which of the following is an example of system software ?",
+  [
+   "Microsoft Word",
+   "Adobe Photoshop",
+   "Windows operating system",
+   "Google Chrome"
+  ],
+  2,
+  "Windows operating system. Some examples of operating systems include Apple macOS, Microsoft Windows, Google's Android OS, Linux OS, and Apple iOS."
+ ],
+ [
+  "In MS Word, which option allows you to insert a new column in a table while simultaneously shifting the existing columns to the right ?",
+  [
+   "Insert Table",
+   "Insert Column to the Right",
+   "Insert Columns",
+   "Insert Column to the Left"
+  ],
+  1,
+  "Insert Column to the Right. In Microsoft Word: To add a column to the left of the cell, click Insert Left in the Rows and Columns group."
+ ],
+ [
+  "When a new text document is created in MS-Office 2016, the default text size of the document is _____.",
+  [
+   "14 points",
+   "10 points",
+   "12 points",
+   "11 points"
+  ],
+  3,
+  "11 points. 11 point size means it is approximately 0.152778 inches. 72 points size means the text size equals 1 inch. The default font style in MS Word 2016 is Calibri."
+ ],
+ [
+  "Which of the following is an input device?",
+  [
+   "Keyboard",
+   "Speaker",
+   "Monitor",
+   "Printer"
+  ],
+  0,
+  "Keyboard. Input devices provide data to the computer, while output devices receive data from the computer and present it to the user."
+ ],
+ [
+  "How can you access the Step by Step Mail Merge Wizard in Microsoft Word?",
+  [
+   "Clicking on the Mailings tab",
+   "Pressing Ctrl + M",
+   "Pressing F12",
+   "Clicking on the File menu"
+  ],
+  0,
+  "Ctrl + M in Microsoft Word is used to indent a paragraph, not to start the Mail Merge Wizard. F12 opens the \"Save As\" dialog box in Microsoft Word, not developer tools (which happens in web browsers)."
+ ],
+ [
+  "In MS-Word, a document may be printed using ______________.",
+  [
+   "Ctrl+X",
+   "Ctrl+P",
+   "Ctrl+V",
+   "Ctrl+C"
+  ],
+  1,
+  "Ctrl + P . Other important shortcut keys: Ctrl + X - Cuts selected text or files and copies them. Ctrl + V - Pastes the contents of your clipboard into the current cursor location on a PC."
+ ],
+ [
+  "To create a new MS Word document, which of the following steps is correct?",
+  [
+   "File Tab → Start",
+   "File Tab → Recent",
+   "File Tab → Open",
+   "File Tab → New"
+  ],
+  3,
+  "File Tab → New. Some Microsoft Word keyboard shortcuts: Ctrl + O - Opens a document, Ctrl + W - Closes a document, Ctrl + B - Applies or removes bold formatting, Ctrl + I - Applies or removes italic…"
+ ],
+ [
+  "Application software includes a variety of programs that are designed to meet the information processing needs of _____________.",
+  [
+   "customers",
+   "programmers",
+   "team leaders",
+   "end users"
+  ],
+  3,
+  "End users. Application software is a term used for software created for a specific purpose."
+ ],
+ [
+  "Where can you find the options 'From Beginning' and 'From Current Slide' to run a slide show in MS PowerPoint?",
+  [
+   "Slide Show tab",
+   "Home tab",
+   "View tab",
+   "Slide Sorter tab"
+  ],
+  0,
+  "Slide Show tab. Microsoft PowerPoint is a presentation program, created by Robert Gaskins and Dennis Austin. It was released on April 20, 1987."
+ ],
+ [
+  "What should you click to choose the date for sorting in Gmail?",
+  [
+   "The filter icon",
+   "The 'Date within' field",
+   "The '1 Day' dropdown menu",
+   "The calendar icon"
+  ],
+  1,
+  "The 'Date within' field. Gmail is the email service provided by Google. Created by - Paul Buchheit. Launched - April 1, 2004."
+ ],
+ [
+  "Which keyboard key is used to jump the cursor to the next cell of the table in MS Word?",
+  [
+   "Tab",
+   "Home",
+   "Ctrl",
+   "Shift"
+  ],
+  0,
+  "Tab. In MS Word, pressing Tab moves the cursor to the next cell in the row, while pressing Shift+Tab moves the cursor to the previous cell."
+ ],
+ [
+  "Which Excel feature allows you to simultaneously edit the same cell or range of cells with multiple users in real-time?",
+  [
+   "co-authoring",
+   "Track Changes",
+   "Conditional Formatting",
+   "Data Validation"
+  ],
+  0,
+  "Co-authoring. Microsoft Excel is a spreadsheet editor developed by Microsoft for Windows, macOS, Android, iOS and iPadOS."
+ ],
+ [
+  "Which key can be pressed to initiate a slide show in MS PowerPoint ?",
+  [
+   "Function key F2",
+   "Function key F8",
+   "Function key F4",
+   "Function key F5"
+  ],
+  3,
+  "Function key F5. Some other function keys: F2 - Selects the text box that contains an object or text, F3 - When used with Shift, toggles between lower case, sentence case, and upper case for selected…"
+ ],
+ [
+  "How does the CPU distinguish between each memory cell ?",
+  [
+   "By its byte size",
+   "By its capacity",
+   "By its address",
+   "By its data item"
+  ],
+  2,
+  "By its address. The Central Processing Unit (CPU) is the primary component of a computer that acts as its \"control center.\" It has three main parts: Arithmetic logic unit (ALU), control unit (CU)…"
+ ],
+ [
+  "In PPT What method can be used to move among slides if your hands are already on the keyboard ?",
+  [
+   "Scrolling with the mouse wheel",
+   "Using the keyboard directional keys",
+   "Clicking on the slide thumbnail in the Slides tab",
+   "Pressing the Esc key to exit the presentation"
+  ],
+  1,
+  "PowerPoint (PPT) is a presentation program that allows users to create, edit, and share multimedia presentations on their computer or mobile device."
+ ],
+ [
+  "In MS Word, which icon from the icons below the Menu Bar is commonly used to save the current document?",
+  [
+   "The undo icon",
+   "The envelope icon",
+   "The printer icon",
+   "The flopp y disk icon"
+  ],
+  3,
+  "The flopp y disk icon. It is on the upper-left corner of the Word app is the Save As button. It will open a file location tab where we can select and save our documents."
+ ],
+ [
+  "In addition to using the arrow keys and mouse clicks, what other method can be used to move around a table in Microsoft Word?",
+  [
+   "Pressing the 'Ctrl' key and clicking on the cell",
+   "Pressing the 'Enter' key or using the scroll wheel",
+   "Using the Tab key or double-clicking on the cell",
+   "Right-clicking on the cell and selecting 'Move to Next Cell'"
+  ],
+  1,
+  "Some commonly used shortcuts in Microsoft Word for navigating the document: Ctrl + Left Arrow: Move the cursor one word to the left. Ctrl + Right Arrow: Move the cursor one word to the right."
+ ],
+ [
+  "What function does the public key serve in digital signature verification?",
+  [
+   "To encrypt the digital signature",
+   "To decrypt the digital signature",
+   "To ensure confidentiality during transmission",
+   "To calculate the hash value of the message or file content"
+  ],
+  1,
+  "In digital signature verification, the sender encrypts the hash of the message with their private key to create the digital signature."
+ ],
+ [
+  "Which of the following is an example of multi-factor authentication for PC security?",
+  [
+   "Firewall protection",
+   "Fingerprint scan",
+   "Antivirus software",
+   "OS protection"
+  ],
+  1,
+  "Fingerprint scan . Multi-factor authentication (MFA) involves using two or more authentication methods to verify a user's identity."
+ ],
+ [
+  "In MS Word, which option allows you to quickly remove all formatting from selected text while retaining the underlying text content ?",
+  [
+   "Clear Formatting",
+   "Paste Special",
+   "Format Painter",
+   "Cut"
+  ],
+  0,
+  "Clear Formatting. Paste Special: It lets us paste content with source formatting, destination formatting, or as plain text."
+ ],
+ [
+  "In Microsoft Office, how is the font size determined?",
+  [
+   "Pixels",
+   "Points",
+   "Inches",
+   "Centimetres"
+  ],
+  1,
+  "Points. Microsoft Office was Initial release - October 1, 1990. It featured Word, Excel, and PowerPoint."
+ ],
+ [
+  "The slide number can be added to each slide of the MS PowerPoint presentation from which of the following?",
+  [
+   "Footer",
+   "Page Formatting",
+   "View",
+   "Table Design"
+  ],
+  0,
+  "Footer. Microsoft Power Point is a presentation program, created by Robert Gaskins, Tom Rudkin and Dennis Austin at a software company named Forethought, Inc. It was released on April 20, 1987…"
+ ],
+ [
+  "Formulas in MS-Excel always start with which of the following symbols?",
+  [
+   "!",
+   "-",
+   "=",
+   "=="
+  ],
+  2,
+  "=."
+ ],
+ [
+  "In Microsoft Word, the Mail Merge Wizard is located under the _________ tab.",
+  [
+   "Review",
+   "Home",
+   "Mailings",
+   "Insert"
+  ],
+  2,
+  "Mailings. In MS Word, Mailings tab, manage mail merges with options to select recipients, insert fields, pr eview, and finish merges."
+ ],
+ [
+  "Which of the following is the fastest way to open the Help window in Microsoft Word?",
+  [
+   "Click the Help button on the ribbon",
+   "Click the Microsoft Office button and then, click Help",
+   "Type 'help' in the search bar and then, press Enter",
+   "Press F1"
+  ],
+  3,
+  "Press F1. Function keys in Microsoft Word: F2 - Moves selected text or object to another location. F3 - Toggles the \"AutoText\" feature on/off. F4: Repeat last action."
+ ],
+ [
+  "Which function is used to calculate the maximum value in a selected column in MS Excel?",
+  [
+   "Auto max",
+   "Max",
+   "Auto high",
+   "High"
+  ],
+  1,
+  "Max."
+ ],
+ [
+  "What is 'Phishing' in the context of network security?",
+  [
+   "A type of computer worm that spreads through email attachments.",
+   "An attack that floods a network with excessive traffic to disrupt its operation.",
+   "A social engineering attack that tricks users into revealing sensitive information.",
+   "A type of malware that spreads through infected USB drives."
+  ],
+  2,
+  "Four types of phishing : Spear Phishing, Whaling, Vishing, Email Phishing."
+ ],
+ [
+  "What protocol is commonly used for sending and receiving emails?",
+  [
+   "SSH (Secure Shell Protocol)",
+   "SMTP (Simple Mail Transfer Protocol)",
+   "FTP (File Transfer Protocol)",
+   "HTTP (Hypertext Transfer Protocol)"
+  ],
+  1,
+  "The Secure Shell (SSH) protocol is a method for securely sending commands to a computer over an unsecured network."
+ ],
+ [
+  "What is the purpose of the Arithmetic Logic Unit (ALU) in a Central Processing Unit (CPU)?",
+  [
+   "It executes program instructions by performing calculations and logical comparisons.",
+   "It manages the data flow between the CPU fan.",
+   "It controls the speed of the CPU fan.",
+   "It connects the CPU to peripheral devices."
+  ],
+  0,
+  "Logical operations: comparisons (greater than, less than, equal to), AND, OR, NOT. The primary function of an ALU is to store and retrieve data from memory. There can be more than one ALU in a CPU."
+ ],
+ [
+  "Which keyboard shortcut opens File Explorer (previously known as Windows Explorer) in Windows 10?",
+  [
+   "Ctrl + P",
+   "Win + E",
+   "Ctrl + C",
+   "Alt + Tab"
+  ],
+  1,
+  "Win + E. File explorer shortcuts in Windows 11: Alt + D: Select the address bar. Ctrl + E: Select the search box. Ctrl + N: Open a new window."
+ ],
+ [
+  "Which networking protocol is used to assign IP addresses dynamically to devices on a network?",
+  [
+   "FTP (File Transfer Protocol)",
+   "HTTP (Hypertext Transfer Protocol)",
+   "SMPT (Simple Mail Transfer Protocol)",
+   "DHCP (Dynamic Host Configuration Protocol)"
+  ],
+  3,
+  "DHCP . It is a network protocol that is used to configure network devices to communicate on an IP network."
+ ],
+ [
+  "In MS-Excel 365, you can use _________ when you want to change a cell reference within a formula without changing the formula itself.",
+  [
+   "INDIRECT",
+   "VLOOKUP",
+   "TRANSPOSE",
+   "MATCH"
+  ],
+  0,
+  "INDIRECT . Other functions: VLOOKUP - Looks for a value in the leftmost column of a table, and then returns a value in the same row from the column we specify."
+ ],
+ [
+  "In computer memory __________ bus is used to transfer addresses between CPU and the main memory.",
+  [
+   "status",
+   "control",
+   "data",
+   "address"
+  ],
+  3,
+  "address bus. A computer bus is a set of conductors that enable information to be transmitted between computer components, such as printers, modems, and monitors."
+ ],
+ [
+  "Which of the following parts of given URL is a 'domain name' ? http://www.india.in/tallybook/tallybook.x yz",
+  [
+   "http:",
+   "www.india.in",
+   "tallybook",
+   "tallybook.xyz"
+  ],
+  1,
+  "www.india.in. A URL (Uniform Resource Locator) is a unique identifier used to locate a resource on the Internet."
+ ],
+ [
+  "Which of the following types of fir ewall operates at the Network layer to examine incoming and outgoing packets?",
+  [
+   "Packet filtering",
+   "Application - level gateway",
+   "Circuit - level gateway",
+   "Network filtering"
+  ],
+  0,
+  "packet filtering. It is a powerful security technique against intrusions from external networks."
+ ],
+ [
+  "Which of the following statements is/are correct for email ? I. A user can check the email header prior to downloading. II. A user can partially download an email.",
+  [
+   "Only II",
+   "Only I",
+   "Neither I nor II",
+   "Both I and II"
+  ],
+  3,
+  "Both I and II. Different Parts of Email: Sender/from, subject line, pre-header, salutation, email body, Closing line, Signature, Call to Action (CTA), Attachments."
+ ],
+ [
+  "In File Explorer of Windows 11, to reduce the space between files, select view > _________ view.",
+  [
+   "Cloud",
+   "Wide",
+   "Compact",
+   "Stretch"
+  ],
+  2,
+  "Compact. In Windows 11 under View menu (Tiles, content, details pane, preview pane, show). Under Show menu (Navigation pane, compact view, item check boxes, file name extensions, hidden items)."
+ ],
+ [
+  "A _________ is a program that can self - replicate and propagate over the network.",
+  [
+   "worm",
+   "trojan horse",
+   "boot sector virus",
+   "macro virus"
+  ],
+  0,
+  "Worm. A boot sector virus is a type of malware that infects a system's boot partition or the Master Boot Record (MBR) of a hard disk."
+ ],
+ [
+  "When the sender and receiver of an email are on the same system, we need only ______ user agents.",
+  [
+   "two",
+   "three",
+   "four",
+   "six"
+  ],
+  0,
+  "two. When the sender and the receiver of an e-mail are on different systems, we need two UAs (User Agents) and a pair of MTAs (client and server). MTAs- Message transfer agents."
+ ],
+ [
+  "What is the primary purpose of RAM (Random Access Memory) in a computer?",
+  [
+   "Storing permanent data and files",
+   "Providing long-term storage for programs",
+   "Providing temporary storage for data that the CPU is currently processing",
+   "Managing peripheral devices"
+  ],
+  2,
+  "RAM is a computer or laptop's short-term memory. It's where the data is stored that the computer processor needs to run applications and open files."
+ ],
+ [
+  "What is a cell in Microsoft Excel?",
+  [
+   "A separate file used to store data.",
+   "A single worksheet within a workbook.",
+   "The intersection of a row and a column in a worksheet.",
+   "A small diagram or chart."
+  ],
+  2,
+  "Cells are the basic building blocks of a worksheet. A worksheet (also known as a spreadsheet) consists of cells in which we can enter and calculate data."
+ ],
+ [
+  "Which networking device operates at Layer 2 of the OSI model and forwards data based on MAC addresses?",
+  [
+   "Switch",
+   "Hub",
+   "Firewall",
+   "Router"
+  ],
+  0,
+  "Switch. A network switch connects devices in a network to each other, enabling them to talk by exchanging data packets. A hub is a device that links multiple computers and devices together."
+ ],
+ [
+  "Which backup device provides a convenient way to create system images and complete backups, but may require a lengthy restoration process?",
+  [
+   "Tape drive",
+   "Network-attached storage (NAS)",
+   "Solid-state drive (SSD)",
+   "DVD-RW disc"
+  ],
+  0,
+  "A tape drive is a device that stores computer data on magnetic tape, especially for backup and archiving purposes."
+ ],
+ [
+  "Which of the following is not an example of a web browser?",
+  [
+   "Facebook",
+   "Apple Safari",
+   "Google Chrome",
+   "Opera"
+  ],
+  0,
+  "Facebook (social networking site). Examples of social networking sites: Twitter, Instagram, Linkedin, Snapchat, Google meet. A web browser is an application for accessing websites and the Internet."
+ ],
+ [
+  "What is the function of the cache memory in a computer's memory hierarchy?",
+  [
+   "To provide permanent storage for data and files.",
+   "To store frequently used data for faster access by the CPU.",
+   "To control the flow of data between the CPU and memory.",
+   "To manage the allocation of memory resources to different programs."
+  ],
+  1,
+  "Cache memory is a chip - based computer component that makes retrieving data from the computer's memory more efficient."
+ ],
+ [
+  "What is a 'Firewall' in the context of network security?",
+  [
+   "A software application for managing files and folders.",
+   "A type of malware that spreads through email attachments.",
+   "A security mechanism that filters and controls network traffic.",
+   "A hardware device used to boost network performance."
+  ],
+  2,
+  "A fir ewall is defined as the system which analyzes and filters incoming or outgoing data packets based on predefined rules."
+ ],
+ [
+  "In computer registers, MAR stands for ______.",
+  [
+   "Main Access Register",
+   "Memory Access Register",
+   "Memory Address Register",
+   "Main Address Register"
+  ],
+  2,
+  "MAR (Memory Address Registers). It holds the address of the location to be accessed from memory."
+ ],
+ [
+  "What is a 'Trojan' in the context of network security?",
+  [
+   "A protocol used for secure communication between devices on a network.",
+   "A program that monitors network traffic for security breaches.",
+   "A type of fir ewall that protects against viruses and malware.",
+   "Malicious software disguised as legitimate software to gain unauthorised access."
+  ],
+  3,
+  "A Trojan virus spreads through legitimate-looking emails and files attached to emails, which are spammed to reach the inboxes of as many people as possible."
+ ],
+ [
+  "In File Explorer of Window 10, the keyboard shortcut 'Num Lock + Asterisk sign (*)' is used to ______.",
+  [
+   "display all subfolders under the selected folder",
+   "open the properties dialog box for the selected item",
+   "display the contents of the selected folder",
+   "collapse the selected folder"
+  ],
+  0,
+  "File explorer keyboard shortcuts: Num Lock + plus (+): Display the contents of the selected folder. Num Lock + minus (-) : Collapse the selected folder."
+ ],
+ [
+  "In Windows 10, which of the following keyboard shortcuts is used to display and hide the desktop?",
+  [
+   "Windows logo key + D",
+   "Windows logo key + H",
+   "Windows logo key + C",
+   "Windows logo key + G"
+  ],
+  0,
+  "Windows logo key + D. Windows logo key + G - It is used to open Xbox Game Bar when a game is open. Windows logo key + C - It is used to open chat from Microsoft Teams."
+ ],
+ [
+  "Which of the following is NOT a part of an email address?",
+  [
+   "Email service provider's domain",
+   "'@' symbol",
+   "Username",
+   "Photo"
+  ],
+  3,
+  "Photo. Parts of an email address are :- Username- The username is the name we choose to be identified with for e-mail purposes and that we have provided to the email host to create our email…"
+ ],
+ [
+  "Identify whether the following statements are true or false with reference to MS-Word 2010. (i) A template can be selected while creating a new document. (ii) The keyboard shortcut for going to the end of a document is Shift + End.",
+  [
+   "(i) False (ii) False",
+   "(i) True (ii) True",
+   "(i) True (ii) False",
+   "(i) False (ii) True"
+  ],
+  2,
+  "(i) True (ii) False. In Microsoft Word, templates are pre -designed documents. The template could be for a business card, brochure, resume, presentation."
+ ],
+ [
+  "Which of the following types of hackers, also known as crackers, hack to gain unauthorised access to a system and harm its operations or steal sensitive information?",
+  [
+   "White hat",
+   "Black hat",
+   "Red hat",
+   "Gray hat"
+  ],
+  1,
+  "Black Hat. A white hat (ethical hacker) is an individual who uses hacking skills to identify security vulnerabilities in hardware, software or networks."
+ ],
+ [
+  "Which of the following is a mini - DIN connector used to connect a keyboard and mouse to a PC compatible computer ?",
+  [
+   "Ethernet port",
+   "VGA port",
+   "PS/2 port",
+   "RS232 port"
+  ],
+  2,
+  "PS/2 port:- The PS/2 port is a 6-pin mini-DIN connector used for connecting keyboards and mice to a PC compatible computer system. It is also called a mouse port."
+ ],
+ [
+  "What is the diameter of a Blu-ray Disc?",
+  [
+   "115 mm",
+   "100 mm",
+   "110 mm",
+   "120 mm"
+  ],
+  3,
+  "120 mm. Blu-ray Disc is 120 mm in diameter and 1.2 mm thick, the same size as DVDs (digital versatile/video disks) and CDs (Compact disks)."
+ ],
+ [
+  "The _______ unit is that part of the CPU which controls or directs the operations of the processor.",
+  [
+   "control",
+   "memory",
+   "arithmetic logic",
+   "data"
+  ],
+  0,
+  "Control. A control unit handles all processor control signals."
+ ],
+ [
+  "A ___________ is an electronic device that receives a weak signal and regenerates it.",
+  [
+   "hub",
+   "router",
+   "repeater",
+   "switch"
+  ],
+  2,
+  "Repeater operates at the physical layer. It is a powerful network hardware device that regenerates an incoming signal from the sender before retransmitting it to the receiver."
+ ],
+ [
+  "Which of the following shortcut keys is used to make the contents of a cell underlined in MS-Excel 365?",
+  [
+   "Ctrl + 6",
+   "Ctrl + 3",
+   "Ctrl + 2",
+   "Ctrl + 4"
+  ],
+  3,
+  "Ctrl + 4. Some other shortcut key in MS-Excel 365 : Ctrl + 0 - To hide the selected column, Ctrl + 1 - Open the Format Cells dialog box, Ctrl + 2 - Bold text or remove bold formatting, Ctrl + 3…"
+ ],
+ [
+  "In a star network, how many lines are required for connecting N nodes to the host node?",
+  [
+   "N+1",
+   "N/2",
+   "(N/2) - 1",
+   "N-1"
+  ],
+  3,
+  "N-1. Network topology - Arrangement of a network, comprising nodes and connecting lines."
+ ],
+ [
+  "Which of the following shortcut keys is used to move the cursor one word to the left in MS-Word 365 ?",
+  [
+   "Ctrl + PageUp",
+   "Ctrl + Left arrow key",
+   "Shift + Left arrow key",
+   "Shift + PageUp"
+  ],
+  1,
+  "Ctrl + Left arrow key. Ctrl + Page Up - Moves the cursor one Line Up."
+ ],
+ [
+  "Sam wants to share his presentation with larger audience via emails. Which feature of MS PowerPoint 365 can he use for it?",
+  [
+   "Save As",
+   "Print",
+   "Share",
+   "Info"
+  ],
+  2,
+  "Share. Features of Microsoft Powerpoint 365 - Designer, Smart Lookup, QuickStarter, New charts, Morphing, Real-time collab, Version History, Zoom for non-sequential presentations."
+ ],
+ [
+  "Natural language processing (NLP) is a branch of artificial intelligence that helps computers _______ human language. I. understand II. Interpret III. manipulate",
+  [
+   "I, II and III",
+   "only I and III",
+   "only I and II",
+   "only II and III"
+  ],
+  0,
+  "I, II and III. Natural Language Processing (NLP) refers to the branch of Artificial Intelligence that gives the machines the ability to read, understand and derive meaning from human languages."
+ ],
+ [
+  "Which of the following is NOT an application software ?",
+  [
+   "Entertainment software",
+   "Education software",
+   "Programming language translator software",
+   "Personal assistance software"
+  ],
+  2,
+  "Programming language translator software. Software is a set of instructions. Softwares are majorly classified into two categories: System Software and Application Software."
+ ],
+ [
+  "Sheetal wants to create financial statements for her business. Which among the following software should she use for the same ?",
+  [
+   "Presentation software",
+   "System software",
+   "Multimedia software",
+   "Spreadsheet software"
+  ],
+  3,
+  "Spreadsheet software. It helps a user perform numerical functions and analyze numbers through a computerized version of an accounting worksheet. An Example - Excel."
+ ],
+ [
+  "IBM 360 was developed in which of the following generations of computer ?",
+  [
+   "Second Generation",
+   "First Generation",
+   "Third Generation",
+   "Fourth Generation"
+  ],
+  2,
+  "Third generation. First Generation (1940 - 56): Vacuum tubes were used."
+ ],
+ [
+  "When was WhatsApp incorporated?",
+  [
+   "2008",
+   "2007",
+   "2009",
+   "2010"
+  ],
+  2,
+  "2009. WhatsApp was founded by Brian Acton and Jan Koum ."
+ ],
+ [
+  "When was Safari first released by Apple?",
+  [
+   "1998",
+   "2003",
+   "2001",
+   "2002"
+  ],
+  1,
+  "2003 . A mobile version has been bundled with iOS devices since the iPhone's introduction in 2007."
+ ],
+ [
+  "Unique Transaction Reference number is a ______ character code used to uniquely identify a transaction in the RTGS system.",
+  [
+   "17",
+   "34",
+   "22",
+   "45"
+  ],
+  2,
+  "22. Unique Transaction Reference number used to uniquely identify a transaction in the RTGS system. It is used to identify a specific bank transaction in India."
+ ]
+]
