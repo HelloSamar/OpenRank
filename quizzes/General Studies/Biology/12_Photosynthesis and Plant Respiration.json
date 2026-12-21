@@ -1,0 +1,14 @@
+[
+  ["Photosynthesis mainly takes place in:", ["Mitochondria", "Chloroplasts", "Golgi bodies", "Ribosomes"], 1, "Chloroplasts. They contain chlorophyll and the machinery needed for photosynthesis."],
+  ["Which of the following is a photosynthetic pigment?", ["Haemoglobin", "Chlorophyll", "Myoglobin", "Melanin"], 1, "Chlorophyll. It absorbs light energy for photosynthesis."],
+  ["The first stable product of C3 photosynthesis is:", ["Oxaloacetic acid", "3-phosphoglyceric acid", "Pyruvic acid", "Malic acid"], 1, "3-phosphoglyceric acid. It is the first stable compound in the C3 pathway."],
+  ["The first stable product of C4 photosynthesis is:", ["3-phosphoglyceric acid", "Oxaloacetic acid", "Glucose", "Ribulose bisphosphate"], 1, "Oxaloacetic acid. It is the first stable compound formed in the C4 pathway."],
+  ["The process by which plants prepare glucose using sunlight is:", ["Respiration", "Photosynthesis", "Glycolysis", "Fermentation"], 1, "Photosynthesis. Green plants convert light energy into chemical energy in the form of glucose."],
+  ["The site of the light reaction of photosynthesis is the:", ["Stroma", "Thylakoid membrane", "Nucleus", "Matrix"], 1, "Thylakoid membrane. Light-dependent reactions occur there."],
+  ["The site of the Calvin cycle is the:", ["Stroma", "Thylakoid membrane", "Cytoplasm", "Nucleoplasm"], 0, "Stroma. Carbon fixation occurs in the stroma of chloroplasts."],
+  ["The gas released during photosynthesis comes from:", ["Carbon dioxide", "Water", "Glucose", "Chlorophyll"], 1, "Water. Oxygen released in photosynthesis comes from splitting water molecules."],
+  ["The carbon atoms incorporated into glucose during photosynthesis are obtained mainly from:", ["Oxygen", "Carbon dioxide", "Water", "Mineral salts"], 1, "Carbon dioxide. Carbon dioxide supplies the carbon atoms that are fixed during the Calvin cycle and used to form carbohydrates."],
+  ["Which pigment is the primary photosynthetic pigment in higher plants?", ["Chlorophyll a", "Chlorophyll b", "Carotene", "Xanthophyll"], 0, "Chlorophyll a. It is the primary photosynthetic pigment and plays a central role in the conversion of light energy into chemical energy."],
+  ["Kranz anatomy is characteristically associated with:", ["C3 plants", "C4 plants", "Fungi", "Bryophytes"], 1, "C4 plants. Kranz anatomy involves specialised bundle sheath cells arranged around vascular bundles and is associated with the C4 photosynthetic pathway."],
+  ["The mode of nutrition in which organisms make food themselves from simple substances is called ________.", ["Heterotrophic nutrition", "Autotrophic nutrition", "Saprotrophic nutrition", "Phototrophic nutrition"], 1, "Autotrophic nutrition. Autotrophs make their own food from simple substances."]
+]

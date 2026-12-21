@@ -1,0 +1,8 @@
+[
+  ["Which plant hormone is mainly associated with fruit ripening?", ["Auxin", "Ethylene", "Cytokinin", "Abscisic acid"], 1, "Ethylene. It is a gaseous hormone that promotes ripening."],
+  ["Which plant hormone mainly promotes cell elongation?", ["Auxin", "Cytokinin", "Abscisic acid", "Gibberellin"], 0, "Auxin. It is important in cell elongation and apical dominance."],
+  ["Which plant hormone helps in breaking seed dormancy and stem elongation?", ["Auxin", "Gibberellin", "Ethylene", "ABA"], 1, "Gibberellin. It promotes germination and elongation in many plants."],
+  ["Which plant hormone primarily promotes cell division?", ["Cytokinin", "Auxin", "Abscisic acid", "Ethylene"], 0, "Cytokinin. It stimulates cell division and delays senescence."],
+  ["Which hormone is often called the stress hormone in plants?", ["Auxin", "Gibberellin", "Abscisic acid", "Cytokinin"], 2, "Abscisic acid. It helps plants respond to stress, especially drought."],
+  ["Plants that are adapted to live under plenty of sunlight are called:", ["Xerophytes", "Heliophytes", "Neophytes", "Protophytes"], 1, "Heliophytes are sun-loving plants."]
+]

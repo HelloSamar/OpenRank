@@ -1,0 +1,11 @@
+[
+  ["A group of ribosomes attached to mRNA is known as __________.", ["Polypeptide", "Polysomes", "Polymer", "Monomer"], 1, "Polysomes. Several ribosomes on one mRNA strand form a polysome."],
+  ["Identify the function of plasmid DNA.", ["None of the given options are correct", "To form blood cells", "To confer certain unique phenotypic characters to bacteria", "To help in the formation of rRNA"], 2, "To confer certain unique phenotypic characters to bacteria. Plasmids may give bacteria traits such as resistance to antibiotics."],
+  ["What is the role of ribosomes of a polysome?", ["The ribosomes synthesise the fats", "The ribosomes of a polysome translate the mRNA into proteins.", "The ribosomes of a polysome translate the rRNA into proteins.", "The ribosomes of a monosome translate the rRNA into proteins."], 1, "The ribosomes of a polysome translate the mRNA into proteins. Ribosomes of a polysome translate one mRNA into many copies of a protein."],
+  ["______ is known as the energy currency of the cell.", ["DNA", "ADP", "ATP", "RNA"], 2, "ATP stores and supplies energy for cellular work."],
+  ["What is the function of cytochrome P450?", ["Detoxification of xenobiotics", "Hydrolysis of glucose", "ATP synthesis", "Storage of xenobiotics"], 0, "Detoxification of xenobiotics. Cytochrome P450 enzymes help to detoxify foreign chemicals."],
+  ["Which non-essential amino acid is synthesised by the hydroxylation of phenylalanine in a reaction catalysed by phenylalanine hydroxylase?", ["Cysteine", "Glycine", "Tyrosine", "Glutamine"], 2, "Tyrosine is made from phenylalanine."],
+  ["Which of the following groups represents essential amino acids?", ["Histidine, isoleucine, leucine, lysine", "Alanine, arginine, asparagine, aspartic acid", "Alanine, isoleucine, leucine, lysine", "Glycine, proline, serine, and tyrosine"], 0, "Histidine, isoleucine, leucine, lysine. Essential amino acids must be obtained from food."],
+  ["What is the monomer unit of glycogen?", ["Fructose", "Glucose", "Galactose", "Mannose"], 1, "Glucose. Glycogen is a polymer of glucose."],
+  ["Identify the carbohydrate that does not fit the general formula Cx(H2O)y.", ["Maltose", "Sucrose", "Fructose", "Rhamnose"], 3, "Rhamnose is a carbohydrate with the formula C6H12O5."]
+]
