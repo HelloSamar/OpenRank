@@ -19,13 +19,13 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 42,
+          "correct": 48,
           "name": "Samar",
-          "points": 46.0,
-          "quizzes": 27,
-          "seconds": 32121.1,
-          "skipped": 2156,
-          "wrong": 76
+          "points": 53.5,
+          "quizzes": 28,
+          "seconds": 32387.4,
+          "skipped": 2165,
+          "wrong": 85
         },
         "u42855314c4234a8f": {
           "correct": 33,
@@ -37,6 +37,14 @@
           "wrong": 11
         }
       }
+    }
+  },
+  "players": {
+    "u23bf7a33a96f43dc": {
+      "first": "2026-11-01T14:30Z"
+    },
+    "u42855314c4234a8f": {
+      "first": "2026-12-13T14:30Z"
     }
   },
   "reminded": {
@@ -140,15 +148,27 @@
       }
     },
     "2026-12-20T14:30Z": {
+      "activity": {
+        "answers": {
+          "General Studies/Economics/06_Five-Year Plans and Planning": {
+            "correct": 6,
+            "wrong": 9
+          }
+        },
+        "chapters": {
+          "General Studies/Economics/06_Five-Year Plans and Planning": 24
+        },
+        "quizzes": 1
+      },
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 7,
+          "correct": 13,
           "name": "Samar",
-          "points": 7.0,
-          "quizzes": 2,
-          "seconds": 480.1,
-          "skipped": 21,
-          "wrong": 14
+          "points": 14.5,
+          "quizzes": 3,
+          "seconds": 746.4,
+          "skipped": 30,
+          "wrong": 23
         },
         "u42855314c4234a8f": {
           "correct": 17,
