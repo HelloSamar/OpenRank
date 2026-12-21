@@ -1162,7 +1162,8 @@ def build_scoreboard(polls: List[SentPoll],
 def build_results_message(title: str, polls: List[SentPoll], board: List[Scorecard],
                           scores_available: bool, reason: str,
                           counts_toward_leaderboards: bool = False,
-                          streak_of: Optional[Callable[[Scorecard], int]] = None) -> str:
+                          streak_of: Optional[Callable[[Scorecard], int]] = None,
+                          new_player_of: Optional[Callable[[Scorecard], bool]] = None) -> str:
     total = len(polls)
     if scores_available:
         lines = [f"\U0001F3C6 {title} - Final Result", ""]
@@ -1179,6 +1180,9 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
                 )
             if len(board) > RESULTS_MAX_ROWS:
                 lines += ["", f"...and {len(board) - RESULTS_MAX_ROWS} more"]
+            newcomers = [card.name for card in board if new_player_of and new_player_of(card)]
+            if newcomers:
+                lines += ["", welcome_line(newcomers)]
             if counts_toward_leaderboards:
                 lines += ["", LEADERBOARD_NOTE]
             invite = invite_line()
@@ -1198,7 +1202,8 @@ def post_results(session: requests.Session, token: str, chat_id: str, title: str
                  polls: List[SentPoll], collector: AnswerCollector,
                  anonymous: bool, timer: Optional[int] = None,
                  counts_toward_leaderboards: bool = False,
-                 streak_of: Optional[Callable[[Scorecard], int]] = None
+                 streak_of: Optional[Callable[[Scorecard], int]] = None,
+                 new_player_of: Optional[Callable[[Scorecard], bool]] = None
                  ) -> Tuple[bool, List[Scorecard]]:
     if anonymous:
         scores_available = False
@@ -1215,7 +1220,7 @@ def post_results(session: requests.Session, token: str, chat_id: str, title: str
         logger.info("Collected answers from %d participant(s).", len(board))
 
     text = build_results_message(title, polls, board, scores_available, reason,
-                                 counts_toward_leaderboards, streak_of)
+                                 counts_toward_leaderboards, streak_of, new_player_of)
     posted = send_text(token, chat_id, text, session)
     if posted:
         logger.info("SUCCESS: result message posted.")
@@ -1271,10 +1276,12 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
     # Scheduled quizzes are added to the weekly and monthly totals; manual runs are not.
     counts_toward_leaderboards = entry is not None and not entry.key.endswith("@manual")
     streak_of: Optional[Callable[[Scorecard], int]] = None
+    new_player_of: Optional[Callable[[Scorecard], bool]] = None
     if counts_toward_leaderboards and scores is not None and entry is not None:
         quiz_day = _day(entry.when)
         streak_of = lambda card: projected_streak(                       # noqa: E731
             _streak_record(scores.get("streaks"), user_key(card.user_id)), quiz_day)
+        new_player_of = lambda card: is_new_player(scores, card.user_id)  # noqa: E731
 
     with requests.Session() as session:
         collector = AnswerCollector(session, token, enabled=POST_RESULTS and not anonymous,
@@ -1367,7 +1374,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                 try:
                     _posted, board = post_results(session, token, chat_id, title,
                                                   sent_polls, collector, anonymous, timer,
-                                                  counts_toward_leaderboards, streak_of)
+                                                  counts_toward_leaderboards, streak_of, new_player_of)
                     results_posted = True
                 except Exception as exc:
                     logger.error("Could not post the result: %s", redact(exc, token))
@@ -1385,7 +1392,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                     try:
                         _posted, board = post_results(session, token, chat_id, title,
                                                       sent_polls, collector, anonymous, timer,
-                                                      counts_toward_leaderboards, streak_of)
+                                                      counts_toward_leaderboards, streak_of, new_player_of)
                     except Exception as exc:
                         logger.error("Could not post partial results: %s", redact(exc, token))
                 except Exception:
@@ -1644,6 +1651,7 @@ def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime
     """Add one quiz's results to both the weekly and the monthly totals."""
     scores.setdefault("months", {})
     scores.setdefault("monthly_posted", [])
+    register_players(scores, board, when)
     _add_board(scores["weeks"].setdefault(week_key(week_start_for(when)), {})
                .setdefault("users", {}), board)
     _add_board(scores["months"].setdefault(month_key(month_start_for(when)), {})
@@ -1652,6 +1660,195 @@ def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime
         del scores["weeks"][old_key]
     for old_key in sorted(scores["months"])[:-MONTHS_TO_KEEP]:
         del scores["months"][old_key]
+
+
+def add_week_activity(scores: Dict[str, Any], quiz_id: str, questions_posted: int,
+                      when: datetime,
+                      results: Optional[Dict[str, "QuestionResult"]] = None) -> None:
+    """Count one posted quiz, its questions and (if given) its right/wrong answers in the week."""
+    week = scores["weeks"].setdefault(week_key(week_start_for(when)), {})
+    activity = week.get("activity")
+    if not isinstance(activity, dict):
+        activity = week["activity"] = {}
+    activity["quizzes"] = count_of(activity, "quizzes") + 1
+    chapters = activity.get("chapters")
+    if not isinstance(chapters, dict):
+        chapters = activity["chapters"] = {}
+    chapters[quiz_id] = count_of(chapters, quiz_id) + max(0, questions_posted)
+    if results:
+        answers = activity.get("answers")
+        if not isinstance(answers, dict):
+            answers = activity["answers"] = {}
+        record = answers.get(quiz_id)
+        if not isinstance(record, dict):
+            record = answers[quiz_id] = {}
+        record["correct"] = count_of(record, "correct") + sum(r.correct for r in results.values())
+        record["wrong"] = count_of(record, "wrong") + sum(r.wrong for r in results.values())
+
+
+def week_activity(scores: Dict[str, Any], start: datetime) -> Optional[Dict[str, Any]]:
+    """The quiz and chapter counts stored for the week starting at `start`.
+
+    None for a week that was recorded before these counts were kept.
+    """
+    week = scores["weeks"].get(week_key(start))
+    activity = week.get("activity") if isinstance(week, dict) else None
+    return activity if isinstance(activity, dict) else None
+
+
+MIN_ANSWERS_FOR_CHAPTER_RATE = 10
+
+
+def _week_totals(users: Optional[Dict[str, Any]]) -> Dict[str, int]:
+    people = [entry for entry in (users or {}).values() if isinstance(entry, dict)]
+    correct = sum(count_of(entry, "correct") for entry in people)
+    wrong = sum(count_of(entry, "wrong") for entry in people)
+    return {"players": len(people), "correct": correct, "wrong": wrong,
+            "answered": correct + wrong,
+            "skipped": sum(count_of(entry, "skipped") for entry in people),
+            "plays": sum(count_of(entry, "quizzes") for entry in people)}
+
+
+def _percent(correct: int, answered: int) -> Optional[int]:
+    return round(100 * correct / answered) if answered else None
+
+
+def build_week_summary(users: Dict[str, Any], activity: Optional[Dict[str, Any]],
+                       previous_users: Optional[Dict[str, Any]] = None,
+                       previous_activity: Optional[Dict[str, Any]] = None,
+                       top_chapters: int = 5,
+                       new_players: Optional[int] = None) -> List[str]:
+    """'Week at a glance' lines for the weekly board.
+
+    Quizzes run, players, average players per quiz, answers, skipped, correct ratio, the
+    top chapters by questions asked and the hardest / easiest chapter, with last week's
+    figures beside the totals when last week has any.
+    """
+    now_totals = _week_totals(users)
+    before = _week_totals(previous_users) if previous_users else None
+
+    def last(value: Any) -> str:
+        return f" (last week: {value})" if before is not None else ""
+
+    lines = ["\U0001F4CA Week at a glance"]
+    if activity is not None:
+        quizzes = count_of(activity, "quizzes")
+        previous_quizzes = (f" (last week: {count_of(previous_activity, 'quizzes')})"
+                            if previous_activity is not None and before is not None else "")
+        lines.append(f"Quizzes run: {quizzes}{previous_quizzes}")
+    lines.append(f"Players: {now_totals['players']}{last(before['players'] if before else '')}")
+    if new_players is not None:
+        new_players = max(0, min(new_players, now_totals["players"]))
+        lines.append(f"New players: {new_players}, returning: {now_totals['players'] - new_players}")
+    if activity is not None and count_of(activity, "quizzes"):
+        average = now_totals["plays"] / count_of(activity, "quizzes")
+        lines.append(f"Average players per quiz: {average:.1f}")
+    lines.append(f"Questions answered: {now_totals['answered']} (\u2705 {now_totals['correct']} correct, "
+                 f"\u274C {now_totals['wrong']} wrong){last(before['answered'] if before else '')}")
+    lines.append(f"Skipped: {now_totals['skipped']}{last(before['skipped'] if before else '')}")
+    rate = _percent(now_totals["correct"], now_totals["answered"])
+    if rate is None:
+        lines.append("Correct ratio: no answers yet")
+    else:
+        before_rate = _percent(before["correct"], before["answered"]) if before else None
+        lines.append(f"Correct ratio: {now_totals['correct']}/{now_totals['answered']} = {rate}%"
+                     + (f" (last week: {before_rate}%)" if before_rate is not None else ""))
+
+    chapters = activity.get("chapters") if activity is not None else None
+    if isinstance(chapters, dict):
+        ranked_chapters = sorted(
+            ((quiz_id, count_of(chapters, quiz_id)) for quiz_id in chapters),
+            key=lambda item: (-item[1], quiz_title(item[0]).casefold()))
+        ranked_chapters = [item for item in ranked_chapters if item[1] > 0][:top_chapters]
+        if ranked_chapters:
+            lines += ["", f"Top {len(ranked_chapters)} chapters by questions asked:"]
+            lines += [f"{place}. {quiz_title(quiz_id)} - {count}"
+                      for place, (quiz_id, count) in enumerate(ranked_chapters, start=1)]
+
+    answers = activity.get("answers") if activity is not None else None
+    if isinstance(answers, dict):
+        rated = []
+        for quiz_id, record in answers.items():
+            if not isinstance(record, dict):
+                continue
+            right, wrong = count_of(record, "correct"), count_of(record, "wrong")
+            if right + wrong >= MIN_ANSWERS_FOR_CHAPTER_RATE:
+                rated.append((right / (right + wrong), quiz_title(quiz_id).casefold(), quiz_id))
+        if len(rated) >= 2:
+            rated.sort()
+            hardest, easiest = rated[0], rated[-1]
+            lines += ["", f"Hardest chapter: {quiz_title(hardest[2])} ({round(100 * hardest[0])}% correct)",
+                      f"Easiest chapter: {quiz_title(easiest[2])} ({round(100 * easiest[0])}% correct)"]
+    return lines
+
+
+def backfill_players(scores: Dict[str, Any]) -> None:
+    """Make sure every person already in the stored weeks and months is in scores['players'].
+
+    A person's 'first' is the week they first appear in. Someone found only in an older month
+    (outside the weeks still kept) is marked 'before:<month>', so they are never called new.
+    """
+    players = scores.setdefault("players", {})
+    if not isinstance(players, dict):
+        players = scores["players"] = {}
+    for week_id in sorted(scores.get("weeks", {})):
+        week = scores["weeks"][week_id]
+        users = week.get("users") if isinstance(week, dict) else None
+        for key in (users if isinstance(users, dict) else {}):
+            players.setdefault(key, {"first": week_id})
+    for month_id in sorted(scores.get("months", {})):
+        month = scores["months"][month_id]
+        users = month.get("users") if isinstance(month, dict) else None
+        for key in (users if isinstance(users, dict) else {}):
+            players.setdefault(key, {"first": f"before:{month_id}"})
+
+
+def register_players(scores: Dict[str, Any], board: List[Scorecard], when: datetime) -> None:
+    """Remember the week each person first played (kept for good; only hashed keys are stored)."""
+    backfill_players(scores)                         # first, so nobody already known looks new
+    first = week_key(week_start_for(when))
+    for card in board:
+        scores["players"].setdefault(user_key(card.user_id), {"first": first})
+
+
+def is_new_player(scores: Dict[str, Any], user_id: int) -> bool:
+    """True if this person has never been scored before."""
+    key = user_key(user_id)
+    if key in (scores.get("players") or {}) or key in (scores.get("streaks") or {}):
+        return False
+    for group in ("weeks", "months"):
+        for period in (scores.get(group) or {}).values():
+            users = period.get("users") if isinstance(period, dict) else None
+            if isinstance(users, dict) and key in users:
+                return False
+    return True
+
+
+def count_new_players(scores: Dict[str, Any], start: datetime) -> int:
+    """How many people in the week starting at `start` played for the first time that week."""
+    backfill_players(scores)
+    this_week = week_key(start)
+    return sum(1 for key in week_users(scores, start)
+               if (scores["players"].get(key) or {}).get("first") == this_week)
+
+
+def welcome_line(names: List[str]) -> str:
+    shown = names[:5]
+    who = ", ".join(shown) + (f" and {len(names) - 5} more" if len(names) > 5 else "")
+    return (f"\U0001F44B Welcome to OpenRank, {who}! Every correct answer is +{format_marks(MARKS_CORRECT)}, "
+            f"every wrong one -{format_marks(MARKS_WRONG)}, and skipping costs nothing. "
+            "Play again tomorrow to start a streak.")
+
+
+def invite_link_problem() -> str:
+    """Why the 'Invite a friend' line is missing, or '' when it is switched on."""
+    if invite_line():
+        return ""
+    if os.environ.get("GROUP_LINK", "").strip():
+        return ("GROUP_LINK is set but is not a Telegram link (it must look like "
+                "https://t.me/yourgroup), so the 'Invite a friend' line is switched off.")
+    return ("GROUP_LINK is not set, so the 'Invite a friend' line is missing from the results and "
+            "boards. Add your group's invite link as the secret or variable GROUP_LINK.")
 
 
 def invite_line() -> str:
@@ -1767,7 +1964,9 @@ def build_awards(users: Dict[str, Any], previous: Optional[Dict[str, Any]] = Non
 def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str, Any],
                    now: datetime, max_rows: int, new_period_text: str,
                    streaks: Optional[Dict[str, Any]] = None,
-                   awards: Optional[List[str]] = None) -> str:
+                   awards: Optional[List[str]] = None,
+                   summary: Optional[List[str]] = None,
+                   short_rows: bool = False) -> str:
     keyed = [(key, entry) for key, entry in users.items() if isinstance(entry, dict)]
     keyed.sort(key=lambda ke: (-number_of(ke[1], "points"), round(number_of(ke[1], "seconds")),
                                str(ke[1].get("name", "")).lower()))
@@ -1789,6 +1988,13 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
         max_score = format_marks((correct + wrong + skipped) * MARKS_CORRECT)
         marker = rank_marker(rank)
         streak = streak_text(current_streak(_streak_record(streaks, keys[id(entry)]), today))
+        if short_rows:                                 # "name : score, right, wrong, skipped" (no time)
+            lines.append(
+                f"{marker} {entry.get('name', 'Unknown')}{streak} : "
+                f"{format_marks(number_of(entry, 'points'))}/{max_score}, "
+                f"\u2705 {correct}, \u274C {wrong}, \u23ED {skipped}"
+            )
+            continue
         lines.append(
             f"{marker} {entry.get('name', 'Unknown')}{streak} - "
             f"{format_marks(number_of(entry, 'points'))}/{max_score}, "
@@ -1798,6 +2004,8 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
     if len(rows) > max_rows:
         lines += ["", f"...and {len(rows) - max_rows} more"]
 
+    if summary:
+        lines += [""] + summary
     if awards:
         lines += [""] + awards
     lines.append("")
@@ -1813,10 +2021,16 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
 
 def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datetime,
                          streaks: Optional[Dict[str, Any]] = None,
-                         previous_users: Optional[Dict[str, Any]] = None) -> str:
+                         previous_users: Optional[Dict[str, Any]] = None,
+                         activity: Optional[Dict[str, Any]] = None,
+                         previous_activity: Optional[Dict[str, Any]] = None,
+                         new_players: Optional[int] = None) -> str:
     return _board_message("\U0001F3C6 Weekly Leaderboard", week_start,
                           week_start + timedelta(days=7), users, now, WEEKLY_MAX_ROWS,
-                          "A new week has started.", streaks, build_awards(users, previous_users))
+                          "A new week has started.", streaks, build_awards(users, previous_users),
+                          build_week_summary(users, activity, previous_users, previous_activity,
+                                             new_players=new_players),
+                          short_rows=True)
 
 
 def build_monthly_message(month_start: datetime, users: Dict[str, Any], now: datetime,
@@ -1861,7 +2075,10 @@ def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
         logger.info("=== Posting the weekly leaderboard ===")
         posted = send_message(token, chat_id, build_weekly_message(
             start, users, now, scores.get("streaks"),
-            week_users(scores, start - timedelta(days=7))))
+            week_users(scores, start - timedelta(days=7)),
+            week_activity(scores, start),
+            week_activity(scores, start - timedelta(days=7)),
+            count_new_players(scores, start)))
         if not posted.ok:
             logger.error("The weekly leaderboard could not be posted; it will be "
                          "retried on the next run.")
@@ -1870,6 +2087,9 @@ def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
                         "next check.")
             return False
         logger.info("SUCCESS: weekly leaderboard posted.")
+        problem = invite_link_problem()
+        if problem:                                   # tell the owner once a week
+            owner_alert(token, "invite-link", problem, repeat_hours=24 * 7)
         if PIN_WEEKLY_LEADERBOARD:
             pin_message(token, chat_id, posted)
 
@@ -2293,9 +2513,11 @@ def run_scheduled(token: str, chat_id: str, dry_run: bool,
                             "posted twice. Check the Actions log.", repeat_hours=1)
                 return 1
 
-            if scores is not None and outcome.board:
-                add_to_scores(scores, outcome.board, entry.when)
-                update_streaks(scores, outcome.board, entry.when)
+            if scores is not None:
+                add_week_activity(scores, entry.quiz_id, outcome.sent, entry.when, outcome.stats)
+                if outcome.board:
+                    add_to_scores(scores, outcome.board, entry.when)
+                    update_streaks(scores, outcome.board, entry.when)
                 if not save_data(SCORES_FILE, scores,
                                  "This quiz was not added to the weekly and monthly totals."):
                     exit_code = 1
@@ -2777,7 +2999,10 @@ def run_weekly_preview(token: str, chat_id: str, dry_run: bool) -> int:
         return 0
 
     text = build_weekly_message(start, users, now, scores.get("streaks"),
-                                week_users(scores, start - timedelta(days=7)))
+                                week_users(scores, start - timedelta(days=7)),
+                                week_activity(scores, start),
+                                week_activity(scores, start - timedelta(days=7)),
+                                count_new_players(scores, start))
     if dry_run:
         logger.info("Weekly leaderboard preview:\n%s", text)
         return 0

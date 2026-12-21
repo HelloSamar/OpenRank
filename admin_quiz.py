@@ -985,10 +985,11 @@ class Listener:
         """Add a finished quiz to the weekly / monthly totals and the question statistics."""
         if self.persist and scores is not None:
             qb.anonymise_scores(scores)                   # the same one-time tidy-up the other modes do
+            qb.add_week_activity(scores, quiz_id, outcome.sent, when, outcome.stats)
             if outcome.board:
                 qb.add_to_scores(scores, outcome.board, when)
                 qb.update_streaks(scores, outcome.board, when)
-                qb.save_data(qb.SCORES_FILE, scores, "This quiz was not added to the weekly and monthly totals.")
+            qb.save_data(qb.SCORES_FILE, scores, "This quiz was not added to the weekly and monthly totals.")
             if stats is not None and outcome.stats:
                 qb.record_question_stats(stats, outcome.stats, quiz_id, when)
                 qb.save_data(qb.STATS_FILE, stats, "Question statistics for this quiz were not saved.")
@@ -1259,6 +1260,12 @@ def preflight(api: Api, chat_id: str) -> List[Check]:
         add("ok", "The owner can be reached for alerts.")
     else:
         add("warn", "The owner cannot be reached: open the bot in a private chat and press START once.")
+
+    link_problem = qb.invite_link_problem()
+    if link_problem:
+        add("warn", link_problem)
+    else:
+        add("ok", "The invite link (GROUP_LINK) is set: results and boards say \u201cInvite a friend\u201d.")
 
     webhook = api("getWebhookInfo", {})
     webhook_url = (webhook.data.get("result") or {}).get("url") if webhook.ok else ""
