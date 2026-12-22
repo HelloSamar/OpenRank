@@ -175,11 +175,11 @@ class MenuFlowTests(unittest.TestCase):
         menu.handle(press(f"aq:tok1:h:{BIO}:{CELL}"))                                          # 539 questions
         edit = api.edits()[-1]
         self.assertIn("539 questions available", edit["text"])
-        self.assertEqual(names(edit["reply_markup"], "n"), ["25", "50", "75", "100"])
+        self.assertEqual(names(edit["reply_markup"], "n"), ["10", "25", "50", "75", "100"])
         menu.handle(press(f"aq:tok1:h:{BIO}:{GENETICS}"))                                      # 80 questions
-        self.assertEqual(names(api.edits()[-1]["reply_markup"], "n"), ["25", "50", "75", "All 80"])
+        self.assertEqual(names(api.edits()[-1]["reply_markup"], "n"), ["10", "25", "50", "75", "All 80"])
         menu.handle(press(f"aq:tok1:h:{BIO}:{ECOLOGY}"))                                       # 300 questions
-        self.assertEqual(names(api.edits()[-1]["reply_markup"], "n"), ["25", "50", "75", "100"])
+        self.assertEqual(names(api.edits()[-1]["reply_markup"], "n"), ["10", "25", "50", "75", "100"])
 
     def test_step_4_then_the_time_the_summary_and_the_quiz_starts(self):
         menu, api, _ = self.open()
@@ -210,7 +210,7 @@ class MenuFlowTests(unittest.TestCase):
         edit = api.edits()[-1]
         self.assertIn("Biology \u2013 All chapters combined", edit["text"])
         self.assertIn("919 questions available", edit["text"])
-        self.assertEqual(names(edit["reply_markup"], "n"), ["25", "50", "75", "100"])
+        self.assertEqual(names(edit["reply_markup"], "n"), ["10", "25", "50", "75", "100"])
         menu.handle(press(f"aq:tok1:n:{BIO}:{COMBINED}:100"))
         menu.handle(press(f"aq:tok1:t:{BIO}:{COMBINED}:100:20"))
         request = menu.handle(press(f"aq:tok1:g:{BIO}:{COMBINED}:100:20"))
@@ -228,7 +228,7 @@ class MenuFlowTests(unittest.TestCase):
         menu.handle(press(f"aq:tok1:u:{POLITY}"))                                                # no chapter step
         edit = api.edits()[-1]
         self.assertIn("60 questions available", edit["text"])
-        self.assertEqual(names(edit["reply_markup"], "n"), ["25", "50", "All 60"])
+        self.assertEqual(names(edit["reply_markup"], "n"), ["10", "25", "50", "All 60"])
         back = [b["callback_data"] for b in buttons(edit["reply_markup"])]
         self.assertIn("aq:tok1:s:0:0", back)
         menu.handle(press(f"aq:tok1:n:{POLITY}:0:60"))
@@ -239,7 +239,7 @@ class MenuFlowTests(unittest.TestCase):
         menu, api, _ = self.open()
         menu.handle(press(f"aq:tok1:u:{GK}"))
         menu.handle(press(f"aq:tok1:h:{GK}:1"))                                                  # 04 Ancient India
-        self.assertEqual(names(api.edits()[-1]["reply_markup"], "n"), ["All 20"])
+        self.assertEqual(names(api.edits()[-1]["reply_markup"], "n"), ["10", "All 20"])
         menu.handle(press(f"aq:tok1:n:{GK}:1:20"))
         menu.handle(press(f"aq:tok1:t:{GK}:1:20:10"))
         request = menu.handle(press(f"aq:tok1:g:{GK}:1:20:10"))
@@ -1013,13 +1013,13 @@ class SettingsAndGitTests(unittest.TestCase):
 
     def test_counts_and_strategy(self):
         self.env(ADMIN_COUNTS="", ADMIN_QUIZ_STRATEGY="")
-        self.assertEqual((aq.env_counts(), aq.env_strategy()), ((25, 50, 75, 100), "random"))
+        self.assertEqual((aq.env_counts(), aq.env_strategy()), ((10, 25, 50, 75, 100), "random"))
         self.env(ADMIN_COUNTS="50, 10 ,50", ADMIN_QUIZ_STRATEGY="Hardest")
         self.assertEqual((aq.env_counts(), aq.env_strategy()), ((10, 50), "hardest"))
         self.env(ADMIN_COUNTS="lots", ADMIN_QUIZ_STRATEGY="weird")
-        self.assertEqual((aq.env_counts(), aq.env_strategy()), ((25, 50, 75, 100), "random"))
+        self.assertEqual((aq.env_counts(), aq.env_strategy()), ((10, 25, 50, 75, 100), "random"))
         self.env(ADMIN_COUNTS="0,25")
-        self.assertEqual(aq.env_counts(), (25, 50, 75, 100))
+        self.assertEqual(aq.env_counts(), (10, 25, 50, 75, 100))
 
     def test_the_estimate_is_the_documented_formula(self):
         expected = 100 * (15 + qb.POLL_GAP_SECONDS + 1) + 15 + qb.RESULT_GRACE_SECONDS + 20

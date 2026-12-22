@@ -50,7 +50,7 @@ class RepairTests(MenuCase):
         self.fake.menus["default"] = [{"command": "quiz", "description": "Start a practice quiz"}]
         self.run_it()
         self.assertEqual([c["command"] for c in self.fake.menus["default"]],
-                         ["start", "quizlists", "contact"])
+                         ["start", "mystats", "mistakes", "quizlists", "contact"])
 
     def test_the_command_order_matters_and_is_restored(self):
         self.fake.menus["default"] = list(reversed(WANTED))

@@ -642,8 +642,8 @@ class QuizFileCheckTests(unittest.TestCase):
         self.assertEqual(found, [("warn", "Biology/Notes.json"), ("warn", "Polity.json")])
 
     def test_small_chapters_are_warnings(self):
-        found = self.problems({"Biology/01_Cells": self.many(10)})
-        self.assertEqual([(level, "All 10" in msg) for level, _f, msg in found], [("warn", True)])
+        found = self.problems({"Biology/01_Cells": self.many(9)})
+        self.assertEqual([(level, "All 9" in msg) for level, _f, msg in found], [("warn", True)])
 
     def test_a_folder_with_files_and_subfolders_is_a_warning(self):
         found = self.problems({"Science/01_Intro": self.many(30), "Science/Physics/01_Light": self.many(30, "L")})
@@ -665,7 +665,7 @@ class QuizFileCheckTests(unittest.TestCase):
         self.assertEqual([(level, "question #1" in msg) for level, _f, msg in found], [("warn", True)])
 
     def test_the_command_line(self):
-        folder = self.folder({"Biology/01_Cells": self.many(10)})
+        folder = self.folder({"Biology/01_Cells": self.many(9)})
         with mock.patch.object(qb, "QUIZ_DIR", folder):
             self.assertEqual(cq.main([]), 0)                                            # a warning only
             self.assertEqual(cq.main(["--strict"]), 1)

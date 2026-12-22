@@ -58,7 +58,7 @@ class StartTests(unittest.TestCase):
         bot.handle(msg("/start"))
         payload = api.sent(42)[0]
         self.assertEqual(payload["parse_mode"], "HTML")
-        self.assertIn(f'<a href="{rs.GROUP_URL}">join our group</a>', payload["text"])
+        self.assertIn(f'<a href="{rs.GROUP_URL}">Join the group</a>', payload["text"])
         self.assertIn("Hi Asha!", payload["text"])
         self.assertTrue(payload["link_preview_options"]["is_disabled"])
 
@@ -94,7 +94,7 @@ class BasicCommandTests(unittest.TestCase):
         self.assertNotIn("/request", rs.HINT_TEXT)
 
     def test_command_list_is_valid_for_botfather(self):
-        self.assertEqual([c for c, _ in rs.COMMANDS], ["start", "quizlists", "contact"])
+        self.assertEqual([c for c, _ in rs.COMMANDS], ["start", "mystats", "mistakes", "quizlists", "contact"])
         for command, description in rs.COMMANDS:
             self.assertRegex(command, r"^[a-z0-9_]{1,32}$")
             self.assertTrue(3 <= len(description) <= 256)
