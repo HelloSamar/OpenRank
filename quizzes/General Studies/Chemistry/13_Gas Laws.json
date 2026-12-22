@@ -1,0 +1,20 @@
+[
+  ["Who, in the 1860s, thoroughly investigated the relationship between the pressure, temperature and volume of carbon dioxide?", ["Thomas Andrews", "Giulio Natta", "John Dalton", "Marguerite Perey"], 0, "Thomas Andrews. Andrews studied the liquefaction of carbon dioxide."],
+  ["According to which of the following laws, the pressure of a mixture of gases is equal to the sum of the partial pressures of the component gases?", ["Charles' Law", "Boyle's Law", "Dalton's Law", "Graham's Law"], 2, "Dalton's Law. Each gas contributes its own partial pressure."],
+  ["In 1662, who described the equation P1V1 = P2V2, where P1 and V1 are the initial pressure and volume values, and P 2 and V 2 are the pressure and volume values of the gas after the transformation?", ["Robert Boyle", "Amedeo Avogadro", "Joseph Gay Lussac", "John Dalton"], 0, "Robert Boyle. This is Boyle's law at constant temperature."],
+  ["By whom was the equation C = KPgas formulated in 1803?", ["Edme Mariotte", "Jacques Charles", "William Henry", "Robert Boyle"], 2, "William Henry. This is Henry's law."],
+  ["According to Boyle's law, at constant temperature the volume of a given mass of gas is:", ["Independent of its pressure", "Directly proportional to its pressure", "Proportional to the square of its pressure", "Inversely proportional to its pressure"], 3, "Inversely proportional to its pressure. PV remains constant."],
+  ["According to Charles's law, at constant pressure the volume of a gas is directly proportional to its:", ["Pressure", "Density", "Molar mass", "Absolute temperature"], 3, "Absolute temperature. V/T remains constant."],
+  ["The relation between pressure and temperature at constant volume is known as:", ["Gay-Lussac's law", "Boyle's law", "Henry's law", "Graham's law"], 0, "Gay-Lussac's law. P/T remains constant."],
+  ["Which is the ideal gas equation?", ["PV = nRT", "P = VRT", "PT = nRV", "PV = nT"], 0, "PV = nRT. R is the gas constant."],
+  ["According to Graham's law, the rate of diffusion of a gas is inversely proportional to the square root of its:", ["Density", "Temperature", "Pressure", "Volume"], 0, "Density. Lighter gases diffuse faster."],
+  ["Which of the following gases diffuses the fastest?", ["Nitrogen", "Carbon dioxide", "Oxygen", "Hydrogen"], 3, "Hydrogen. It has the lowest molar mass."],
+  ["A gas occupies 4 L at 1 atm. What is its volume at 2 atm and the same temperature?", ["8 L", "4 L", "1 L", "2 L"], 3, "2 L. P1V1 = P2V2."],
+  ["A gas occupies 300 mL at 300 K. What is its volume at 600 K and the same pressure?", ["300 mL", "150 mL", "600 mL", "900 mL"], 2, "600 mL. Volume doubles when absolute temperature doubles."],
+  ["The theoretical temperature at which the volume of an ideal gas would become zero is:", ["-373 °C", "0 °C", "-100 °C", "-273.15 °C"], 3, "-273.15 °C. This is absolute zero."],
+  ["A real gas behaves most like an ideal gas at:", ["Low pressure and high temperature", "High pressure and low temperature", "High pressure and high density", "Very low temperature only"], 0, "Low pressure and high temperature. Intermolecular effects are then small."],
+  ["The value of the gas constant R is about:", ["9.8 J K⁻¹ mol⁻¹", "8.314 J K⁻¹ mol⁻¹", "6.6 J K⁻¹ mol⁻¹", "3.0 J K⁻¹ mol⁻¹"], 1, "8.314 J K⁻¹ mol⁻¹. This is its value in SI units."],
+  ["A balloon expands when warmed because:", ["Each particle grows larger", "Gas particles move faster and take up more space", "The gas turns into liquid", "The number of particles increases"], 1, "Gas particles move faster and take up more space. This agrees with Charles's law."],
+  ["Equal volumes of all gases at the same temperature and pressure contain equal numbers of:", ["Molecules", "Protons", "Atoms in every case", "Grams"], 0, "Molecules. This is Avogadro's law."],
+  ["The pressure of a gas arises from:", ["The mass of the container", "Attraction of the walls for heat", "Particles remaining at rest", "Collisions of its particles with the container walls"], 3, "Collisions of its particles with the container walls. Frequent collisions exert a force."]
+]

@@ -1,0 +1,19 @@
+[
+  ["Which of the following is NOT a physical change?", ["Heating of iron rod to red hot", "Curdling of milk", "Evaporation of diesel", "Sublimation of NH4Cl"], 1, "Curdling of milk. Curdling produces new substances."],
+  ["Which of the following is a physical change?", ["Melting of wax", "Rusting of iron", "Burning of wood", "Digestion of food"], 0, "Melting of wax. No new substance is formed."],
+  ["Which of the following is a chemical change?", ["Dissolving sugar in water", "Breaking of glass", "Boiling of water", "Ripening of a mango"], 3, "Ripening of a mango. New substances are formed during ripening."],
+  ["Burning of a candle involves:", ["Only a physical change", "Only a chemical change", "No change", "Both physical and chemical changes"], 3, "Both physical and chemical changes. Wax melts and its vapour burns."],
+  ["Cutting a log of wood into pieces is:", ["A nuclear change", "A physical change", "An oxidation reaction", "A chemical change"], 1, "A physical change. Only the size and shape change."],
+  ["Formation of curd from milk is:", ["A change of state only", "A reversible mixing", "A physical change", "A chemical change"], 3, "A chemical change. Bacteria convert lactose into lactic acid."],
+  ["Souring of milk is mainly due to the formation of:", ["Acetic acid", "Citric acid", "Oxalic acid", "Lactic acid"], 3, "Lactic acid. Bacteria ferment milk sugar."],
+  ["Which of the following is a reversible change?", ["Burning of paper", "Rusting of a nail", "Cooking of an egg", "Freezing of water"], 3, "Freezing of water. Ice can melt back into water."],
+  ["Which of these is a sign that a chemical reaction may have taken place?", ["Change in the shape of a solid", "Change in the size of a solid", "Mixing of sand and salt", "Evolution of a gas with a new substance"], 3, "Evolution of a gas with a new substance. Gas formation is a common indication."],
+  ["Magnesium ribbon burns in air to form:", ["Magnesium oxide", "Magnesium sulphate", "Magnesium chloride", "Magnesium carbonate"], 0, "Magnesium oxide. A white powder is left behind."],
+  ["Which of the following is needed for iron to rust?", ["Both oxygen and water", "Only nitrogen", "Only hydrogen", "Only carbon dioxide"], 0, "Both oxygen and water. Rusting does not occur in dry, air-free conditions."],
+  ["Which of the following prevents rusting?", ["Keeping iron in moist air", "Dipping iron in salt water", "Painting the iron surface", "Scratching off the zinc coating"], 2, "Painting the iron surface. Paint keeps out air and water."],
+  ["Dissolving common salt in water is considered a physical change because:", ["The salt can be recovered by evaporation", "The salt is burnt", "A new gas is formed", "The water turns into another element"], 0, "The salt can be recovered by evaporation. The chemical identity of salt is retained."],
+  ["The green coating that forms on copper in moist air is mainly:", ["Copper nitrate", "Basic copper carbonate", "Copper chloride", "Cuprous iodide"], 1, "Basic copper carbonate. Copper reacts with moist carbon dioxide and oxygen."],
+  ["The black coating on silver articles is due to the formation of:", ["Silver nitrate", "Silver bromide", "Silver sulphide", "Silver oxide"], 2, "Silver sulphide. Silver reacts with sulphur compounds in air."],
+  ["Cut apples turn brown mainly because of:", ["Neutralisation", "Oxidation", "Sublimation", "Condensation"], 1, "Oxidation. Enzymes help phenolic compounds react with oxygen."],
+  ["Crystallisation of salt from its solution is:", ["A nuclear reaction", "A chemical change", "A displacement reaction", "A physical change"], 3, "A physical change. The substance remains the same."]
+]

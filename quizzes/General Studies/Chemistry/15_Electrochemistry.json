@@ -1,0 +1,23 @@
+[
+  ["According to a law postulated by ______, the amounts of different substances liberated by the same quantity of electricity passing through the electrolytic solution are proportional to their chemical equivalent weights.", ["Joseph Fourier", "John Dalton", "Michael Faraday", "Alfred Nobel"], 2, "Michael Faraday. This is Faraday's second law of electrolysis."],
+  ["A galvanic cell converts chemical energy into electrical energy through a/an ______.", ["Oxidation reaction", "Reduction reaction", "Indirect redox reaction", "Direct redox reaction"], 2, "Indirect redox reaction. Oxidation and reduction occur in separate half-cells."],
+  ["The dry cell is made up of an outer___container that acts as the anode.", ["Manganese", "Lead", "Nickel", "Zinc"], 3, "Zinc. The zinc container is slowly used up."],
+  ["________ Law of independent migration of ions states that limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte.", ["Dirac", "Feynman", "Schrodinger", "Kohlrausch"], 3, "Kohlrausch. This is Kohlrausch's law."],
+  ["Which of the following is a weak electrolyte?", ["Sodium chloride", "Calcium chloride", "Ethanoic acid", "Magnesium sulphate"], 2, "Ethanoic acid ionises only partly."],
+  ["In a galvanic cell, the half-cell in which oxidation takes place is called ______ and it has a negative potential with respect to the solution.", ["Cathode", "Anode", "Diode", "Triode"], 1, "Anode. Oxidation always occurs at the anode."],
+  ["The breaking down of a compound by passing electricity through it is called:", ["Hydrolysis", "Electrolysis", "Photolysis", "Pyrolysis"], 1, "Electrolysis. It occurs in an electrolytic cell."],
+  ["In electrolysis, the positive electrode is called the:", ["Cathode", "Salt bridge", "Electrolyte", "Anode"], 3, "Anode. Anions move towards it."],
+  ["During electrolysis of acidified water, the gas collected at the cathode is:", ["Hydrogen", "Chlorine", "Oxygen", "Nitrogen"], 0, "Hydrogen. Its volume is twice that of oxygen."],
+  ["In electroplating, the article to be plated is made the:", ["Electrolyte", "Cathode", "Insulator", "Anode"], 1, "Cathode. Metal ions deposit on it."],
+  ["Which metal is commonly plated on car parts to give a shiny, scratch-resistant surface?", ["Lead", "Sodium", "Potassium", "Chromium"], 3, "Chromium. Chromium resists corrosion."],
+  ["Which of the following conducts electricity?", ["Kerosene", "Common salt solution", "Distilled water", "Sugar solution"], 1, "Common salt solution. It contains free ions."],
+  ["Which device converts chemical energy directly into electrical energy with a continuous supply of fuel?", ["Electrolytic cell", "Electric motor", "Fuel cell", "Transformer"], 2, "Fuel cell. Hydrogen and oxygen are common reactants."],
+  ["The lead storage battery used in vehicles contains which acid?", ["Nitric acid", "Hydrochloric acid", "Acetic acid", "Sulphuric acid"], 3, "Sulphuric acid. It serves as the electrolyte."],
+  ["Which of the following is a rechargeable cell?", ["Alkaline manganese cell", "Mercury button cell", "Ordinary dry cell", "Lithium-ion cell"], 3, "Lithium-ion cell. It is widely used in mobile phones."],
+  ["The Daniell cell uses which pair of metals?", ["Iron and silver", "Sodium and potassium", "Lead and tin", "Zinc and copper"], 3, "Zinc and copper. Zinc is oxidised and copper ions are reduced."],
+  ["The function of a salt bridge in a galvanic cell is to:", ["Maintain electrical neutrality", "Act as a fuel", "Insulate both electrodes from ions", "Generate heat"], 0, "Maintain electrical neutrality. It lets ions move between the half-cells."],
+  ["One faraday of charge is approximately:", ["1,000 coulombs", "6,022 coulombs", "9,650 coulombs", "96,500 coulombs"], 3, "96,500 coulombs. It is the charge on one mole of electrons."],
+  ["The tendency of metals to be slowly destroyed by electrochemical reactions with their surroundings is called:", ["Sublimation", "Annealing", "Sintering", "Corrosion"], 3, "Corrosion. Rusting is the most familiar example."],
+  ["Sacrificial protection of iron pipelines uses a metal such as:", ["Silver", "Magnesium", "Copper", "Gold"], 1, "Magnesium. The more reactive metal corrodes first."],
+  ["The electrolysis of brine produces chlorine, hydrogen and:", ["Sodium oxide", "Sodium sulphate", "Sodium hydroxide", "Sodium carbonate"], 2, "Sodium hydroxide. This is the chlor-alkali process."]
+]

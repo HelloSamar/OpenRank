@@ -1,0 +1,23 @@
+[
+  ["Urea, a commonly used nitrogen-based fertiliser, is prepared by the reaction between ammonia and ____.", ["Carbon dioxide", "Hydrogen", "Oxygen", "Sulphur"], 0, "Carbon dioxide. This reaction is used on an industrial scale."],
+  ["Which of the following is used to remove the green colour from glass?", ["Manganese dioxide", "Silicon dioxide", "Sulphur dioxide", "Titanium dioxide"], 0, "Manganese dioxide. It is called glass maker's soap."],
+  ["NPK is a:", ["Fertiliser used for increasing fertility of soil", "Medicine used to control pests", "Brand of sprinkler for irrigation", "Sanitizer used to clean dusty leaves"], 0, "Fertiliser used for increasing fertility of soil. It supplies nitrogen, phosphorus and potassium."],
+  ["What is the main raw material of ordinary glass?", ["Bauxite", "Gypsum", "Galena", "Silica sand"], 3, "Silica sand. Sand is mostly silicon dioxide."],
+  ["Which glass is used for laboratory apparatus because it resists heat?", ["Water glass", "Lead glass", "Soda-lime glass", "Borosilicate glass"], 3, "Borosilicate glass. It expands very little on heating."],
+  ["Lead oxide is used in making:", ["Flint glass with a high refractive index", "Fibreglass for insulation only", "Window glass only", "Water glass"], 0, "Flint glass with a high refractive index. It gives extra sparkle."],
+  ["Sodium silicate is commonly called:", ["Pyrex", "Flint glass", "Water glass", "Quartz"], 2, "Water glass. It dissolves in water."],
+  ["Which oxide gives glass a blue colour?", ["Calcium oxide", "Silicon dioxide", "Cobalt oxide", "Sodium oxide"], 2, "Cobalt oxide. Small amounts colour it deep blue."],
+  ["The slow cooling of glass to remove internal stresses is called:", ["Quenching", "Annealing", "Sintering", "Calcination"], 1, "Annealing. It makes glass less likely to break."],
+  ["The main raw materials of Portland cement are limestone and:", ["Clay", "Coal tar", "Bauxite alone", "Common salt"], 0, "Clay. Clay supplies silica and alumina."],
+  ["Why is gypsum added to cement?", ["To make it colourless", "To slow down its setting", "To remove all calcium", "To make it set instantly"], 1, "To slow down its setting. It gives enough time to work with the cement."],
+  ["Concrete is a mixture of cement, sand, water and:", ["Sugar", "Gravel", "Sulphur", "Salt"], 1, "Gravel. Gravel adds strength."],
+  ["The hard lumps formed when the raw materials of cement are heated in a kiln are called:", ["Gangue", "Clinker", "Coke", "Slag wool"], 1, "Clinker. Clinker is ground with gypsum."],
+  ["The letters N, P and K in fertiliser grades stand for:", ["Sodium, phosphorus and calcium", "Nitrogen, platinum and krypton", "Nickel, lead and potassium", "Nitrogen, phosphorus and potassium"], 3, "Nitrogen, phosphorus and potassium. These are the three primary plant nutrients."],
+  ["Which fertiliser has the highest percentage of nitrogen among these?", ["Sodium nitrate", "Urea", "Calcium ammonium nitrate", "Ammonium sulphate"], 1, "Urea. Urea has about 46 per cent nitrogen."],
+  ["Superphosphate of lime supplies mainly:", ["Potassium", "Iron", "Nitrogen", "Phosphorus"], 3, "Phosphorus. It is made from rock phosphate and sulphuric acid."],
+  ["Muriate of potash is chemically:", ["Potassium sulphate", "Potassium carbonate", "Potassium chloride", "Potassium nitrate"], 2, "Potassium chloride. It is a common potash fertiliser."],
+  ["Excessive use of fertilisers can lead to which problem in water bodies?", ["Eutrophication", "Sublimation", "Vulcanisation", "Galvanisation"], 0, "Eutrophication. Extra nutrients cause algae to bloom."],
+  ["Ceramics such as pottery are mainly made from:", ["Iron filings", "Wool", "Clay", "Rubber"], 2, "Clay. Clay hardens on firing."],
+  ["Which material consists of fine glass threads used to reinforce plastics?", ["Celluloid", "Fibreglass", "Cellophane", "Linen"], 1, "Fibreglass. It is light and strong."],
+  ["Safety glass used in windscreens is made by:", ["Coating glass with zinc only", "Mixing sand with water", "Adding lead oxide alone", "Placing a plastic layer between glass sheets"], 3, "Placing a plastic layer between glass sheets. The layer holds broken pieces together."]
+]

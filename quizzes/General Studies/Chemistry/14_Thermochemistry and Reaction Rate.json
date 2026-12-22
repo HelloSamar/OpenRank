@@ -1,0 +1,22 @@
+[
+  ["The decomposition of gaseous Ammonia on a hot platinum surface is a _________ order reaction at high pressure.", ["Two", "Zero", "Three", "One"], 1, "Zero. The metal surface is saturated, so the rate stays constant."],
+  ["For many chemical reactions, when the temperature rises by 10 °C, the rate constant becomes nearly ______.", ["Double", "Triple", "One-fourth", "Half"], 0, "Double. This is a common rule of thumb."],
+  ["A chemical reaction in which the rate of reaction is directly proportional to the first power of the concentration of the reacting substance is called:", ["Zero order reaction", "Third order reaction", "Second order reaction", "First order reaction"], 3, "First order reaction. The rate law is rate = k[A]."],
+  ["The type of reaction that is typically found when a material that is required for the reaction to proceed, such as a surface or a catalyst, is saturated by the reactants is called a ________ order reaction.", ["First", "Second", "Zero", "Third"], 2, "Zero. Adding more reactant does not change the rate."],
+  ["The minimum extra energy that reactant molecules need in order to react is called:", ["Binding energy", "Lattice energy", "Ionisation energy", "Activation energy"], 3, "Activation energy. A catalyst lowers it."],
+  ["At chemical equilibrium:", ["Both reactions stop completely", "Only products are present", "The forward and backward reaction rates are equal", "Only reactants are present"], 2, "The forward and backward reaction rates are equal. The equilibrium is dynamic."],
+  ["The principle that predicts how an equilibrium responds to a change was given by:", ["Hess", "Faraday", "Avogadro", "Le Chatelier"], 3, "Le Chatelier. The system shifts to oppose the change."],
+  ["Which catalyst is used in the Haber process for ammonia?", ["Vanadium pentoxide", "Iron", "Platinum gauze", "Nickel"], 1, "Iron. Finely divided iron speeds up the reaction."],
+  ["Which catalyst is used in the contact process for sulphuric acid?", ["Copper chloride", "Iron", "Vanadium pentoxide", "Nickel"], 2, "Vanadium pentoxide. It helps oxidise SO2 to SO3."],
+  ["Biological catalysts are called:", ["Vitamins", "Antibodies", "Enzymes", "Hormones"], 2, "Enzymes. Most enzymes are proteins."],
+  ["The heat change of a reaction is the same whether it occurs in one step or several. This is:", ["Raoult's law", "Boyle's law", "Hess's law", "Ohm's law"], 2, "Hess's law. Enthalpy depends only on initial and final states."],
+  ["Why does powdered marble react faster with acid than a single large piece?", ["It has a larger surface area", "It contains a built-in catalyst", "It has a smaller mass", "It has a different formula"], 0, "It has a larger surface area. More particles are exposed to the acid."],
+  ["Food spoils more slowly in a refrigerator mainly because:", ["Pressure becomes very high", "Water turns into a catalyst", "Low temperature slows reaction rates", "Cold air adds preservatives"], 2, "Low temperature slows reaction rates. Microbial and chemical activity slows down."],
+  ["The sign of the enthalpy change for an exothermic reaction is:", ["Zero", "Negative", "Imaginary", "Positive"], 1, "Negative. The system loses heat."],
+  ["The SI unit of energy used for heat of reaction is the:", ["Pascal", "Newton", "Watt", "Joule"], 3, "Joule. Values are often given in kJ per mole."],
+  ["A catalyst does NOT change the:", ["Reaction pathway", "Rate of the backward reaction", "Rate of the forward reaction", "Position of equilibrium"], 3, "Position of equilibrium. It speeds up both directions equally."],
+  ["The heat released when one mole of a substance burns completely is its:", ["Enthalpy of atomisation", "Lattice enthalpy", "Enthalpy of combustion", "Enthalpy of fusion"], 2, "Enthalpy of combustion. Combustion is always exothermic."],
+  ["Increasing the concentration of reactants usually increases the rate because:", ["Products disappear", "Temperature must fall", "Activation energy becomes zero", "Collisions become more frequent"], 3, "Collisions become more frequent. More particles are present in the same volume."],
+  ["In the Haber process, raising the pressure favours the formation of:", ["Hydrogen", "Ammonia", "Water", "Nitrogen"], 1, "Ammonia. Fewer gas moles are on the product side."],
+  ["A substance that reduces the activity of a catalyst is called a:", ["Indicator", "Promoter", "Catalytic poison", "Solute"], 2, "Catalytic poison. It blocks the active sites."]
+]

@@ -1,0 +1,22 @@
+[
+  ["What is the atomicity of Phosphorus?", ["Poly-atomic", "Monoatomic", "Diatomic", "Tetra-atomic"], 3, "Tetra-atomic. A phosphorus molecule, P4, has four atoms."],
+  ["What is the atomicity of Chlorine?", ["Tetra-atomic", "Diatomic", "Poly-atomic", "Monoatomic"], 1, "Diatomic. A chlorine molecule, Cl2, has two atoms."],
+  ["Which of the following pairs of 'elements - valency' is correct? I. Boron - 2 II. Fluorine - 3", ["Neither I nor II", "Both I and II", "Only II", "Only I"], 0, "Neither I nor II. Boron usually has a valency of 3 and fluorine of 1."],
+  ["The valency of argentic is:", ["+ 3", "- 1", "- 2", "+ 2"], 3, "+ 2. Argentic refers to silver in the +2 state."],
+  ["Which of the following elements has variable valency?", ["Iron", "Sodium", "Calcium", "Magnesium"], 0, "Iron commonly shows valencies of 2 and 3."],
+  ["What was Antoine-Laurent Lavoisier's most important contribution to chemistry in 1789?", ["Law of Conservation of Mass", "Law of Multiple Proportions", "Law of Definite Proportions", "Law of Conservation of Energy"], 0, "Law of Conservation of Mass. Mass is neither created nor destroyed in a chemical reaction."],
+  ["The law of constant proportions was given by:", ["Amedeo Avogadro", "Joseph Proust", "John Dalton", "Antoine Lavoisier"], 1, "Joseph Proust. A compound always has its elements in the same mass ratio."],
+  ["The law of multiple proportions was proposed by:", ["Joseph Proust", "John Dalton", "Niels Bohr", "Robert Boyle"], 1, "John Dalton. Masses of one element combining with a fixed mass of another are in simple ratios."],
+  ["What is the valency of oxygen?", ["2", "1", "4", "3"], 0, "2. Oxygen needs two electrons to complete its octet."],
+  ["What is the valency of carbon?", ["3", "4", "6", "2"], 1, "4. Carbon has four valence electrons."],
+  ["Which of the following is a triatomic molecule?", ["Oxygen", "Ozone", "Argon", "Nitrogen"], 1, "Ozone. Ozone has the formula O3."],
+  ["What is the atomicity of sulphur in its common molecular form?", ["4", "6", "8", "2"], 2, "8. Sulphur commonly exists as S8 rings."],
+  ["What is the chemical formula of calcium chloride?", ["Ca2Cl", "Ca2Cl3", "CaCl2", "CaCl"], 2, "CaCl2. Calcium has valency 2 and chlorine 1."],
+  ["What is the formula of aluminium sulphate?", ["AlSO4", "Al2(SO4)3", "Al2SO4", "Al3(SO4)2"], 1, "Al2(SO4)3. The charges of +3 and -2 must balance."],
+  ["Which of the following is the carbonate ion?", ["C2O4²⁻", "SO3²⁻", "HCO3⁻", "CO3²⁻"], 3, "CO3²⁻. It carries two negative charges."],
+  ["The molecular mass of water is:", ["34 u", "16 u", "18 u", "20 u"], 2, "18 u. Two hydrogen atoms and one oxygen atom add up to 18."],
+  ["The molecular mass of carbon dioxide is:", ["44 u", "28 u", "32 u", "48 u"], 0, "44 u. 12 + 32 = 44."],
+  ["A positively charged ion is called a:", ["Anion", "Radical without charge", "Cation", "Isotope"], 2, "Cation. It forms when an atom loses electrons."],
+  ["One atomic mass unit is defined as one-twelfth of the mass of an atom of:", ["Hydrogen-1", "Oxygen-16", "Nitrogen-14", "Carbon-12"], 3, "Carbon-12. This has been the standard since 1961."],
+  ["The formula mass of sodium chloride is about:", ["23 u", "58.5 u", "74.5 u", "35.5 u"], 1, "58.5 u. 23 + 35.5 = 58.5."]
+]
