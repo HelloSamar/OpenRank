@@ -104,9 +104,11 @@ Settings are repository variables (Settings, Secrets and variables, Actions, Var
 | Variable | Default | Meaning |
 |---|---|---|
 | `ADMIN_BOT_HOURS` | all day | India-time hours the bot listens, e.g. `06:00-23:00` (may cross midnight: `22:00-02:00`) |
-| `ADMIN_COUNTS` | `25,50,75,100` | the choices for the number of questions (1 to 500, up to 6 choices) |
+| `ADMIN_COUNTS` | `10,25,50,75,100` | the choices for the number of questions (1 to 500, up to 6 choices) |
 | `ADMIN_TIMERS` | `10,15,20` | the time choices in seconds (5 to 600, up to 6 choices) |
 | `ADMIN_QUIZ_STRATEGY` | `random` | `random` or `hardest` (the questions fewest people got right) |
+| `DAILY_QUIZ_TIMES` | `08:00,20:00` | India-time hours of the automatic live quizzes (10 questions, 15 s each). `off` switches them off |
+| `DAILY_PRACTICE_TIME` | `10:00` | India-time hour of the automatic practice set (10 questions, no timer, not scored). `off` switches it off |
 | `ADMIN_BOT_PAUSED` | | `true` = do nothing and do not restart (also cancel the run in progress) |
 | `HEARTBEAT_URL` (secret) | | ping address of a free watcher (healthchecks.io): you are told when the bot stops |
 
@@ -117,8 +119,34 @@ Settings are repository variables (Settings, Secrets and variables, Actions, Var
   them to send `/startOpenRank` again in 2 minutes.
 * A command sent more than 5 minutes before the bot saw it (for example while it was off) is ignored, so an old command never starts a quiz at
   a surprising moment.
-* Telegram's "/" menu only accepts lowercase command names, so `/startOpenRank` is not in that menu. Typing it works (upper/lower case does not
-  matter to the bot: `/startopenrank` works too). Tell your admins the command.
+* Group admins see `/startopenrank` and `/stopopenrank` when they type "/" in the group (Telegram menus only accept lowercase names; upper/lower
+  case does not matter to the bot, so `/startOpenRank` works too). Ordinary members see the normal menu.
 * Not an admin? The bot answers once a minute at most, so nobody can spam the group with refusals.
 * If the bot says another program is reading its messages, a second copy of the bot is running, or a webhook is set for the bot.
-* Nothing is scheduled: the admins decide when a quiz runs.
+* Admins can start an extra quiz at any time; the daily timetable (below) runs by itself.
+
+## The daily timetable (automatic)
+
+While the bot is listening it runs, every day, India time:
+
+| Time | What |
+|---|---|
+| 08:00 | a live quiz: 10 questions, 15 seconds each, scored (leaderboards, streaks). Just before it, yesterday's top 3 is posted |
+| 10:00 | a practice set: 10 questions posted at once, no timer, not scored, answer any time that day |
+| 20:00 | the same kind of live quiz as in the morning |
+
+* The subject is picked at random from the **all chapters combined** quiz of each subject (never one of the last 6 picks), so small chapters
+  are no problem. Questions asked recently are skipped, as in every other quiz.
+* A slot that the bot misses (it was busy with an admin quiz, or restarting) is still run up to 45 minutes late; after that it is skipped.
+* The bot posts and **pins** a "Daily schedule" message once, and edits it if you change the times. It needs the right to pin messages.
+* **`/mystats`** (in a private chat with the bot) shows a person's accuracy, streak, strongest subject and the subjects to revise first.
+* Once a day the bot counts the group; the weekly summary shows the members and how many of them played.
+* **`/mistakes`** (private chat) replays a person's latest wrong answers as untimed quiz polls, 10 at a time, newest first. A question is
+  cleared once it has been reviewed, or answered correctly in a later quiz; miss it again and it comes back. Only the question ids are
+  stored, under the same hashed person key as the scores (at most 60 per person).
+* **Milestones:** after a quiz the bot posts one "🎉 Milestones" message when somebody's streak reaches 3, 7, 14, 30, 50, 100, 200 or 365
+  days, or when they beat their own best share of correct answers (after at least 3 quizzes, in quizzes of 5 or more questions).
+* **Tidy group:** the short-lived "next quiz" message (and the end of the practice set) is deleted when the next quiz starts, and
+  at the latest after 36 hours. Results, leaderboards, milestones and the pinned schedule are never deleted. Set `TIDY_GROUP = False`
+  at the top of `admin_quiz.py` to switch this off.
+* Run `preflight` to check that the bot listens at those hours (`ADMIN_BOT_HOURS`) and may pin messages.

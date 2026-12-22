@@ -20,12 +20,18 @@ This module needs only the standard library. It talks to Telegram through the
 import html
 import logging
 import re
+import time
 from typing import Any, Callable, Dict, List, Optional, Set, Tuple
 
 logger = logging.getLogger("quiz_bot")
 
+MISTAKES_POLL_GAP = 0.6          # seconds between the polls of /mistakes (Telegram sends them in order)
+NO_MISTAKES_TEXT = ("\U0001F389 Nothing to review right now. Wrong answers from the live quizzes show up here, and a "
+                    "question disappears once you answer it correctly later or review it.")
 COMMANDS: List[Tuple[str, str]] = [
-    ("start", "Join our group"),
+    ("start", "How OpenRank works and how to join"),
+    ("mystats", "Your accuracy, streak and weakest topics"),
+    ("mistakes", "Replay the questions you got wrong"),
     ("quizlists", "See all quizzes and how many questions each has"),
     ("contact", "Request a quiz or chat with the owner directly"),
 ]
@@ -36,8 +42,16 @@ MAX_TEXT_LENGTH = 1000          # longest message that is forwarded
 MAX_PER_USER = 5                # commands answered per person in one run (spam guard)
 MAX_RELAY_LENGTH = 3500         # longest owner reply that is passed on
 
-START_TEXT = ("\U0001F44B Hi {name}!\n\n"
-              'Please <a href="{url}">join our group</a> to take part in the daily quizzes.')
+START_TEXT = ('\U0001F44B Hi {name}! Welcome to <b>OpenRank</b> \u2013 quick daily quizzes for SSC, Railway and '
+              'Banking aspirants.\n\n'
+              '{schedule}'
+              '\U0001F3AF Scoring: +2 for a correct answer, \u22120.5 for a wrong one, skipping is free.\n'
+              '\U0001F3C6 A weekly leaderboard every Sunday and a \U0001F525 streak for playing every day.\n\n'
+              '{next_line}'
+              '\U0001F449 <a href="{url}">Join the group</a> and play along.\n\n'
+              '\U0001F4CA /mystats \u2013 your accuracy, streak and weakest topics\n'
+              '\U0001F501 /mistakes \u2013 replay the questions you got wrong\n'
+              '\U0001F4DA /quizlists \u2013 everything you can practise')
 
 CONTACT_MARKER = "\u2709\uFE0F Message to the owner"     # first line of the reply prompt
 MENU_MARKER = "\u2709\uFE0F Contact the owner"           # first line of the contact menu
@@ -63,7 +77,7 @@ CONTACT_BUTTON = "\U0001F4AC Chat with the owner"
 NOTE_HEADING = "\u2709\uFE0F Message"
 SENT_TEXT = "\u2705 Your message was sent to the owner. If they reply, you will get it here."
 UNAVAILABLE_TEXT = "Sorry, this is not available right now. Please try again later."
-HINT_TEXT = "I only understand commands. Try /start or /quizlists or /contact."
+HINT_TEXT = "I only understand commands. Try /start, /mystats, /mistakes, /quizlists or /contact."
 
 TAG = re.compile(r"#u(\d+)")
 
@@ -103,9 +117,19 @@ def display_name(user: Dict[str, Any]) -> str:
 class Responder:
     def __init__(self, api: ApiFunc, quiz_list_text: Callable[[], str],
                  owner_id: Optional[int] = None, max_per_user: int = MAX_PER_USER,
-                 owner_username: Optional[str] = None):
+                 owner_username: Optional[str] = None,
+                 my_stats_text: Optional[Callable[[int], str]] = None,
+                 schedule_lines: Optional[Callable[[], str]] = None,
+                 next_line: Optional[Callable[[], str]] = None,
+                 mistakes_provider: Optional[Callable[[int], Tuple[List[Tuple[str, List[str], int, str]], int]]] = None,
+                 sleep: Callable[[float], None] = time.sleep):
         self.api = api
         self.quiz_list_text = quiz_list_text
+        self.my_stats_text = my_stats_text              # user id -> the /mystats reply
+        self.schedule_lines = schedule_lines            # the daily timetable, for /start
+        self.next_line = next_line                      # "Next quiz: today at 8:00 PM IST"
+        self.mistakes_provider = mistakes_provider      # user id -> (questions to replay, how many are left)
+        self.sleep = sleep
         self.owner_id = owner_id
         self.owner_username = owner_username
         self.max_per_user = max_per_user
@@ -170,9 +194,11 @@ class Responder:
             return
 
         if command == "start":
-            name = html.escape(str(user.get("first_name") or "there"))
-            self._counted(user, lambda: self.say(
-                chat["id"], START_TEXT.format(name=name, url=GROUP_URL), html_text=True))
+            self._counted(user, lambda: self.say(chat["id"], self.start_text(user), html_text=True))
+        elif command == "mystats":
+            self._counted(user, lambda: self.say(chat["id"], self._stats_reply(user["id"])))
+        elif command == "mistakes":
+            self._counted(user, lambda: self._mistakes(user["id"], chat["id"]))
         elif command == "quizlists":
             self._counted(user, lambda: self.say(chat["id"], self.quiz_list_text()))
         elif command == "contact":
@@ -183,6 +209,57 @@ class Responder:
             self._counted(user, lambda: self._contact(user, chat["id"], text))
 
     # ----- helpers -------------------------------------------------------- #
+    def start_text(self, user: Dict[str, Any]) -> str:
+        """The /start reply: what OpenRank is, when quizzes happen, how scoring works, how to join."""
+        def piece(source: Optional[Callable[[], str]]) -> str:
+            try:
+                text = source() if source is not None else ""
+            except Exception:
+                logger.exception("Could not build part of the /start reply.")
+                text = ""
+            return html.escape(text) + "\n\n" if text else ""
+        return START_TEXT.format(name=html.escape(str(user.get("first_name") or "there")), url=GROUP_URL,
+                                 schedule=piece(self.schedule_lines), next_line=piece(self.next_line))
+
+    def _mistakes(self, user_id: int, chat_id: int) -> None:
+        """/mistakes: replay the latest wrong answers as untimed quiz polls (the reviewed ones are cleared)."""
+        if self.mistakes_provider is None:
+            self.say(chat_id, UNAVAILABLE_TEXT)
+            return
+        try:
+            questions, left = self.mistakes_provider(user_id)
+        except Exception:
+            logger.exception("Could not build /mistakes for user %s.", user_id)
+            self.say(chat_id, UNAVAILABLE_TEXT)
+            return
+        if not questions:
+            self.say(chat_id, NO_MISTAKES_TEXT)
+            return
+        total = len(questions)
+        self.say(chat_id, f"\U0001F501 Your {total} latest mistake{'s' if total != 1 else ''}. No timer, not scored: "
+                          "take your time. Reviewed questions are cleared; miss one again in a quiz and it comes back.")
+        for position, (question, options, correct_index, explanation) in enumerate(questions, start=1):
+            prefix = f"Review {position}/{total}: "
+            payload = {"chat_id": chat_id, "type": "quiz", "is_anonymous": True, "options": list(options),
+                       "question": prefix + question if len(prefix + question) <= 300 else question,
+                       "correct_option_id": correct_index}
+            if explanation:
+                payload["explanation"] = explanation
+            self.api("sendPoll", payload)
+            if position < total:
+                self.sleep(MISTAKES_POLL_GAP)
+        self.say(chat_id, (f"{left} more mistake{'s' if left != 1 else ''} waiting: send /mistakes again."
+                           if left else "That was all of them. Keep playing!"))
+
+    def _stats_reply(self, user_id: int) -> str:
+        if self.my_stats_text is None:
+            return UNAVAILABLE_TEXT
+        try:
+            return self.my_stats_text(user_id)
+        except Exception:
+            logger.exception("Could not build /mystats for user %s.", user_id)
+            return UNAVAILABLE_TEXT
+
     def _counted(self, user: Dict[str, Any], action: Callable[[], Any]) -> None:
         count = self.counts.get(user["id"], 0) + 1
         self.counts[user["id"]] = count

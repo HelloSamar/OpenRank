@@ -22,7 +22,7 @@ ERRORS (the exit code is 1; fix these before merging):
 WARNINGS (shown, but do not fail the check):
   * a file that is not in a subject folder, or whose name does not look like  01_Chapter Name.json
   * chapters that do not start at 01 or skip a number
-  * a chapter with fewer questions than the smallest choice (25): the menu then offers only "All N"
+  * a chapter with fewer questions than the smallest choice (10): the menu then offers only "All N"
   * a folder that holds chapter files and also subfolders with quizzes (the menu would show only the subfolders)
   * answer options that look merged, e.g. "(a) 1-b, 2-c (b) 1-a, 2-b (c) ..." inside one option
 """
@@ -35,7 +35,7 @@ from typing import Any, Dict, List, NamedTuple, Optional, Tuple
 
 import quiz_bot as qb
 
-SMALLEST_CHOICE = 25            # the smallest "number of questions" button of the admin menu
+SMALLEST_CHOICE = 10            # the smallest "number of questions" button of the admin menu
 
 _EXAM = (r"(?:(?:Matriculation|Matric|Gr\s*aduate|Graduate)\s*Level"
          r"|SSC\s*(?:Stenographer|CGL|CHSL|CPO|MTS)(?:\s*Tier\s*(?:II|I|2|1))?)")

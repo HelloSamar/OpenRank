@@ -2,54 +2,62 @@
 
 ### Smart daily quizzes for competitive exam prep.
 
-OpenRank is a fast, fun, and focused quiz platform built for aspirants preparing for SSC, Railway, Banking, and other major competitive exams.
+OpenRank is a fast, focused Telegram quiz bot for aspirants preparing for SSC, Railway, Banking, and other major competitive exams.
+Short, timed questions every day, a leaderboard to compete on, and an explanation after every question.
 
-Practice daily, sharpen your instincts, and stay ahead with quick-fire quizzes covering English, reasoning, aptitude, GK, and current affairs.
+---
+
+## 📅 Every day, in the group (India time)
+
+| Time | What |
+|---|---|
+| 🌅 **8:00 AM** | Live quiz: 10 questions, 15 seconds each |
+| 📝 **10:00 AM** | Practice set: 10 questions, no timer, answer any time that day |
+| 🌙 **8:00 PM** | Live quiz: 10 questions, 15 seconds each |
+
+Every quiz is on a different subject. A 🏆 **weekly leaderboard** is posted every Sunday at 8:00 PM, and yesterday's top 3 every morning.
 
 ---
 
 ## Why OpenRank?
 
-- ⚡ **Speed-first learning** with short, timed questions (10–60 seconds depending on the section)
-- 🎯 **Exam-like scoring**: +2 for correct, -0.5 for wrong
-- 🏆 **Results after every quiz, plus weekly and monthly leaderboards** to compete with friends
-- 💡 **Instant feedback** after every question
-- 📈 **Daily practice streak** that keeps you consistent
-- 🧠 **Multi-subject prep** for a complete exam strategy
+- ⚡ **Short and fast**: 10 questions, a few minutes
+- 🎯 **Exam-like scoring**: +2 for correct, −0.5 for wrong, skipping is free
+- 💡 **Instant explanation** after every question
+- 🔥 **Daily streak** for playing every day
+- 📊 **`/mystats`**: your accuracy, streak, strongest subject and the topics to revise first (send it to the bot in a private chat)
+- 🔁 **`/mistakes`**: replay the questions you got wrong, with explanations, at your own pace
+- 🎉 **Milestones**: streaks and personal bests are celebrated in the group
+- 🏆 **Daily, weekly and monthly competition** with friends
 
 ---
 
-## What you can practice
+## What you can practise today
 
-| Section | Focus |
+| Section | Subjects |
 |---|---|
-| English | Vocabulary, Grammar, Idioms, Synonyms |
-| Reasoning | Logical thinking and pattern-based questions |
-| Quant | Speed math and aptitude practice |
-| GK | Static GK, History, Geography, Polity, Economics |
+| English | Vocabulary: One Word Substitutions, Idioms, Homonyms |
+| General Studies | Static GK, History, Geography, Polity, Economics |
 | Science | Physics, Chemistry, Biology |
-| Computer | Computer awareness |
-| Current Affairs | Recent events, schemes, awards, and news |
+| Computer | Computer Awareness |
 
-More subjects and quiz modes are on the way.
+**Coming soon:** Reasoning, Quant, English Grammar and Current Affairs.
 
 ---
 
 ## How it works
 
 1. Join the quiz group
-2. Wait for the next round to begin
+2. Play the live quizzes at 8 AM and 8 PM, and practise any time with the 10 AM set
 3. Answer before the timer ends
-4. See your score, rank, and review instantly
-
-Simple. Fast. Effective.
+4. See your score and rank after every quiz, and check `/mystats` any time
 
 ---
 
 ## 🔥 Sample result
 
 ```text
-🏆 OWS001 - Final Result
+🏆 Idioms - Final Result
 
 🥇 Asha: 17.5/20
    ✅ 9  ❌ 1  ⏭ 0  ⏱ 1 min 12 sec
@@ -62,15 +70,7 @@ Simple. Fast. Effective.
 
 ## 🎯 Built for exam aspirants
 
-Whether you’re preparing for:
-
-- SSC
-- Railway
-- Banking
-- State Exams
-- Other competitive recruitment tests
-
-OpenRank helps you stay consistent and improve faster with every quiz.
+SSC · Railway · Banking · State exams · other competitive recruitment tests
 
 ---
 
