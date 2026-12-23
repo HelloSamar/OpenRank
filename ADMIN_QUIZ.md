@@ -1,6 +1,13 @@
 # Admin-started quizzes (`/startOpenRank`)
 
-Quizzes are started by **an admin of the group, from Telegram**:
+Quizzes are started by **an admin of the group, from Telegram**.
+
+**Quiz moderators.** The bot has no separate "moderator" role: a quiz moderator is simply a Telegram admin of the group. To add one, make the
+person an admin, switch **off** every permission you do not want them to have (the bot only checks that they are an admin) and give them
+the custom title "Quiz Moderator". The bot recognises a new admin within about a minute. Everybody else can only ask: `/request <topic>`
+(or `/contact`) to the bot in a private chat reaches the owner.
+
+How it works:
 
 1. The admin sends `/startOpenRank` (in the group, or to the bot in a private chat).
 2. The bot lists the **subjects** as buttons. A subject that belongs to a group (for example *General Studies*) is shown under the
