@@ -157,13 +157,21 @@ def next_text(config: Config, now: datetime, kind: Optional[str] = QUIZ) -> str:
     return f"Next {label}: {when_text(start, now)}"
 
 
+def weekly_post_clock() -> str:
+    """When the weekly leaderboard is posted ('7:00 PM'): WEEKLY_POST_HOURS_BEFORE_RESET before the Sunday reset."""
+    import quiz_bot as qb                                  # imported here: this module stays light for its own tests
+    minutes = (qb.WEEK_RESET_HOUR * 60 + qb.WEEK_RESET_MINUTE - qb.WEEKLY_POST_HOURS_BEFORE_RESET * 60) % (24 * 60)
+    hour, minute = divmod(minutes, 60)
+    return f"{hour % 12 or 12}:{minute:02d} {'AM' if hour < 12 else 'PM'}"
+
+
 def schedule_text(config: Config) -> str:
     """The message pinned in the group."""
     if not config.enabled:
         return ""
     lines = [f"\U0001F4C5 Daily schedule ({TZ_NAME})", ""]
     lines += [f"{slot.emoji} {slot.clock} \u2013 {slot.what}" for slot in config.slots]
-    lines += ["", "\U0001F3C6 Weekly leaderboard every Sunday at 8:00 PM",
+    lines += ["", f"\U0001F3C6 Weekly leaderboard every Sunday at {weekly_post_clock()}",
               "\U0001F525 Play every day to build a streak", "\U0001F4CA /mystats in a private chat with me shows your progress"]
     return "\n".join(lines)
 
