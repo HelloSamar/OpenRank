@@ -73,8 +73,10 @@ class TimetableTests(unittest.TestCase):
 
     def test_the_schedule_text_and_start_lines_list_every_slot(self):
         text = ds.schedule_text(self.config)
-        for part in ("8:00 AM", "10:00 AM", "8:00 PM", "10-question quiz, 15 seconds each", "practice set", "/mystats"):
+        for part in ("8:00 AM", "10:00 AM", "8:00 PM", "10-question quiz, 15 seconds each", "practice set", "/mystats",
+                     "Weekly leaderboard every Sunday at 7:00 PM"):
             self.assertIn(part, text)
+        self.assertEqual(ds.weekly_post_clock(), "7:00 PM")                  # the Sunday 8 PM reset, minus one hour
         self.assertIn("8:00 PM", ds.start_lines(self.config))
         self.assertEqual(ds.schedule_text(ds.Config()), "")
 
