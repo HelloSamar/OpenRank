@@ -5,13 +5,31 @@
   "daily_recent": [
     "General Studies/Polity/00_All chapters combined"
   ],
-  "ephemeral": [
-    {
-      "at": "2026-12-23T02:33:14+00:00",
-      "chat": -1004427675989,
-      "id": 57679
+  "days": {
+    "2026-12-23": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 16,
+          "name": "Samar",
+          "points": 29.0,
+          "quizzes": 1,
+          "seconds": 208.5,
+          "skipped": 3,
+          "wrong": 6
+        },
+        "u42855314c4234a8f": {
+          "correct": 8,
+          "name": ".....",
+          "points": 14.0,
+          "quizzes": 1,
+          "seconds": 292.9,
+          "skipped": 13,
+          "wrong": 4
+        }
+      }
     }
-  ],
+  },
+  "ephemeral": [],
   "members": {
     "2026-12-22": 24,
     "2026-12-23": 24
@@ -36,32 +54,92 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 48,
+          "correct": 64,
           "name": "Samar",
-          "points": 53.5,
-          "quizzes": 28,
-          "seconds": 32387.4,
-          "skipped": 2165,
-          "wrong": 85
+          "points": 82.5,
+          "quizzes": 29,
+          "seconds": 32595.9,
+          "skipped": 2168,
+          "wrong": 91
         },
         "u42855314c4234a8f": {
-          "correct": 33,
+          "correct": 41,
           "name": ".....",
-          "points": 60.5,
-          "quizzes": 4,
-          "seconds": 670.4,
-          "skipped": 19,
-          "wrong": 11
+          "points": 74.5,
+          "quizzes": 5,
+          "seconds": 963.3,
+          "skipped": 32,
+          "wrong": 15
         }
       }
     }
   },
   "players": {
     "u23bf7a33a96f43dc": {
-      "first": "2026-11-01T14:30Z"
+      "best_share": 0.64,
+      "first": "2026-11-01T14:30Z",
+      "mistakes": [
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "c1e5a9ff4085"
+        ],
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "433df028c9f9"
+        ],
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "3d7d00b81b1f"
+        ],
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "7a82d9ad432c"
+        ],
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "6bdc26bbf25f"
+        ],
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "993d5c2f07bd"
+        ]
+      ],
+      "played": 1,
+      "topics": {
+        "Economics": [
+          16,
+          6
+        ]
+      }
     },
     "u42855314c4234a8f": {
-      "first": "2026-12-13T14:30Z"
+      "best_share": 0.32,
+      "first": "2026-12-13T14:30Z",
+      "mistakes": [
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "7a82d9ad432c"
+        ],
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "0f4555d81811"
+        ],
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "158e00285f7f"
+        ],
+        [
+          "General Studies/Economics/01_Basic Concepts and Microeconomics",
+          "6bdc26bbf25f"
+        ]
+      ],
+      "played": 1,
+      "topics": {
+        "Economics": [
+          8,
+          4
+        ]
+      }
     }
   },
   "reminded": {
@@ -78,12 +156,12 @@
     "u23bf7a33a96f43dc": {
       "best": 4,
       "count": 1,
-      "last": "2026-12-21"
+      "last": "2026-12-23"
     },
     "u42855314c4234a8f": {
       "best": 1,
       "count": 1,
-      "last": "2026-12-21"
+      "last": "2026-12-23"
     }
   },
   "top3_posted": [
@@ -174,6 +252,10 @@
     "2026-12-20T14:30Z": {
       "activity": {
         "answers": {
+          "General Studies/Economics/01_Basic Concepts and Microeconomics": {
+            "correct": 24,
+            "wrong": 10
+          },
           "General Studies/Economics/06_Five-Year Plans and Planning": {
             "correct": 6,
             "wrong": 9
@@ -184,29 +266,30 @@
           }
         },
         "chapters": {
+          "General Studies/Economics/01_Basic Concepts and Microeconomics": 25,
           "General Studies/Economics/06_Five-Year Plans and Planning": 24,
           "General Studies/Polity/00_All chapters combined": 10
         },
-        "quizzes": 2
+        "quizzes": 3
       },
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 13,
+          "correct": 29,
           "name": "Samar",
-          "points": 14.5,
-          "quizzes": 3,
-          "seconds": 746.4,
-          "skipped": 30,
-          "wrong": 23
+          "points": 43.5,
+          "quizzes": 4,
+          "seconds": 954.9,
+          "skipped": 33,
+          "wrong": 29
         },
         "u42855314c4234a8f": {
-          "correct": 17,
+          "correct": 25,
           "name": ".....",
-          "points": 29.5,
-          "quizzes": 2,
-          "seconds": 495.1,
-          "skipped": 16,
-          "wrong": 9
+          "points": 43.5,
+          "quizzes": 3,
+          "seconds": 788.0,
+          "skipped": 29,
+          "wrong": 13
         }
       }
     }

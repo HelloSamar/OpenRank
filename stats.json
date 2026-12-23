@@ -2124,6 +2124,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "0f4555d81811": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "Which classical economist popularised the following phrase: \"From each according",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 0,
+      "wrong": 1
+    },
     "0f6de0d3c39d": {
       "asked": 1,
       "correct": 0,
@@ -3033,6 +3042,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "158e00285f7f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "The kinked demand curve is associated with:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 1
+    },
     "1591c613e301": {
       "asked": 2,
       "correct": 0,
@@ -3284,6 +3302,15 @@
       "quiz": "General Studies/Economics/06_Five-Year Plans and Planning",
       "skipped": 0,
       "wrong": 1
+    },
+    "173efe00b743": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "______ is defined as the study of behaviour of individual decision-making units,",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 0
     },
     "175586a62c9f": {
       "asked": 1,
@@ -4086,6 +4113,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "1cce3a5dfa75": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "If there is a fall in the demand of a good, the equilibrium price is expected to",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 0
+    },
     "1d0445170725": {
       "asked": 1,
       "correct": 0,
@@ -4336,6 +4372,15 @@
       "q": "Money that is owed and should have been paid earlier",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "1f4e984b5c45": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "If the price elasticity of demand is less than one, then the demand for the good",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
       "wrong": 0
     },
     "1f57f539f25d": {
@@ -7308,6 +7353,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "3468dc5d49cc": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "A minimum price fixed above the equilibrium price is a:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 0
+    },
     "347de4800c8f": {
       "asked": 2,
       "correct": 0,
@@ -8352,6 +8406,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "3d7d00b81b1f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "Macroeconomics deals with which of the following studies? I. Reasons behind the ",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 1
+    },
     "3d9134991985": {
       "asked": 5,
       "correct": 0,
@@ -9134,6 +9197,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "433df028c9f9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "Who is regarded as the father of modern economics?",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 1
     },
     "4341c38b1dc3": {
       "asked": 5,
@@ -13752,6 +13824,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "6471669d11ba": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "A government-fixed maximum price below the equilibrium price is a:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 0
+    },
     "647426816483": {
       "asked": 1,
       "correct": 0,
@@ -14265,6 +14346,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "684598c125d1": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "In a centrally planned economy, major decisions are taken by the:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 0
+    },
     "685077b12188": {
       "asked": 2,
       "correct": 0,
@@ -14733,6 +14823,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "6bdc26bbf25f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "Who defined economics in terms of scarce means having alternative uses?",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 0,
+      "wrong": 2
+    },
     "6be7025a1274": {
       "asked": 1,
       "correct": 0,
@@ -14929,6 +15028,15 @@
       "q": "To permanently damage a relationship or opportunity.",
       "quiz": "Idioms_idm",
       "skipped": 1,
+      "wrong": 0
+    },
+    "6d31e99d9fca": {
+      "asked": 1,
+      "correct": 2,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "Total cost is the sum of:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 0,
       "wrong": 0
     },
     "6d4507f2ac83": {
@@ -15738,6 +15846,15 @@
       "last_asked": "2026-12-09T06:31:00Z",
       "q": "To exaggerate a minor problem.",
       "quiz": "Idioms_idm",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "72bc00390e00": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "The slope of an indifference curve is called the:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
       "skipped": 1,
       "wrong": 0
     },
@@ -16623,6 +16740,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "796239275a7e": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "Which of these is NOT a characteristic of durable goods?",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 0
+    },
     "796386acc098": {
       "asked": 1,
       "correct": 0,
@@ -16793,6 +16919,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "7a82d9ad432c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "When both demand and supply increase equally, the equilibrium quantity:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 0,
+      "wrong": 2
     },
     "7a8f1228ed45": {
       "asked": 4,
@@ -19773,6 +19908,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "8e9fb84d9ac8": {
+      "asked": 1,
+      "correct": 2,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "A market with exactly two sellers is called:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 0,
+      "wrong": 0
+    },
     "8ea77d985bc3": {
       "asked": 5,
       "correct": 0,
@@ -21348,6 +21492,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "993d5c2f07bd": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "A market with a single seller is called:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 0,
+      "wrong": 1
+    },
     "996266e855b8": {
       "asked": 5,
       "correct": 0,
@@ -22815,6 +22968,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "a2913bfd0acc": {
+      "asked": 1,
+      "correct": 2,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "The theory of comparative advantage was given by:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 0,
+      "wrong": 0
+    },
     "a2a1fabe0940": {
       "asked": 2,
       "correct": 0,
@@ -23496,6 +23658,15 @@
       "last_asked": "2026-11-11T14:30:00Z",
       "q": "Which of the following is also known as reflective scanner?",
       "quiz": "Computer Awareness_cmp",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "a7618c81ef33": {
+      "asked": 1,
+      "correct": 2,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "The extra cost of producing one more unit is the:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
       "skipped": 0,
       "wrong": 0
     },
@@ -25317,6 +25488,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "b3bf6b160e5e": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "Which of the following goods needs further transformation in the economic proces",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 0
+    },
     "b3cb5a854187": {
       "asked": 2,
       "correct": 0,
@@ -26469,6 +26649,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "bd73dfc17763": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "'Income and employment theory' is the other name for which branch of Economics?",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 2,
+      "wrong": 0
+    },
     "bd8379d78ea2": {
       "asked": 2,
       "correct": 0,
@@ -27027,6 +27216,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "c1e5a9ff4085": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "A good whose demand rises when income rises is a:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
+      "wrong": 1
+    },
     "c2106a075137": {
       "asked": 2,
       "correct": 0,
@@ -27456,6 +27654,15 @@
       "last_asked": "2026-12-18T19:12:10Z",
       "q": "He ate the ___ cake alone.",
       "quiz": "English Grammar/01_All Chapters",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "c57da97008bd": {
+      "asked": 1,
+      "correct": 2,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "Which of the following statements is correct regarding the features of a perfect",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
       "skipped": 0,
       "wrong": 0
     },
@@ -28348,6 +28555,15 @@
       "q": "Smoke escaped through the ___ of the furnace.",
       "quiz": "English Grammar/01_All Chapters",
       "skipped": 0,
+      "wrong": 0
+    },
+    "cd4635f3f694": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "Which of the following is NOT one of the central problems of an economy?",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
+      "skipped": 1,
       "wrong": 0
     },
     "cd7525b4c160": {
@@ -34413,6 +34629,15 @@
       "last_asked": "2026-12-12T06:31:00Z",
       "q": "Something that is easy to understand or do.",
       "quiz": "Idioms_idm",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "fd14c0aa8729": {
+      "asked": 1,
+      "correct": 2,
+      "last_asked": "2026-12-23T04:10:27Z",
+      "q": "A rightward shift of the production possibility frontier indicates:",
+      "quiz": "General Studies/Economics/01_Basic Concepts and Microeconomics",
       "skipped": 0,
       "wrong": 0
     },
