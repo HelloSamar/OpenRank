@@ -2042,6 +2042,9 @@ PERSONAL_BEST_MIN_QUESTIONS = 5
 MAX_MILESTONE_LINES = 6
 
 
+_TAKEN_MISTAKES: Dict[str, Dict[str, str]] = {}    # person -> {question id: quiz} of the last batch
+
+
 def _mistake_items(entry: Any) -> List[List[str]]:
     items = entry.get("mistakes") if isinstance(entry, dict) else None
     return [i for i in (items or []) if isinstance(i, list) and len(i) == 2 and all(isinstance(x, str) for x in i)]
@@ -2081,20 +2084,47 @@ def take_mistakes(user_id: int, scores: Optional[Dict[str, Any]] = None,
     items = _mistake_items(entry)
     if not items:
         return [], 0
-    chosen = items[-limit:][::-1]                                   # the newest first
     index: Dict[str, Dict[str, Any]] = {}
-    for quiz_id in {quiz for quiz, _qid in chosen}:
-        try:
-            valid, _skipped = filter_valid(load_quiz(quiz_id))
-        except ValueError:
-            continue
-        index[quiz_id] = {question_id(q, options[correct]): (q, options, correct, explanation)
-                          for q, options, correct, explanation in valid}
-    questions = [index[quiz][qid] for quiz, qid in chosen if qid in index.get(quiz, {})]
-    entry["mistakes"] = items[:-limit] if len(items) > limit else []
+    questions: List[Tuple[str, List[str], int, str]] = []
+    refs: Dict[str, str] = {}
+    position = len(items)
+    while position and len(questions) < limit:                      # the newest first
+        position -= 1
+        quiz_id, qid = items[position]
+        if quiz_id not in index:
+            try:
+                valid, _skipped = filter_valid(load_quiz(quiz_id))
+            except ValueError:
+                valid = []
+            index[quiz_id] = {question_id(q, options[correct]): (q, options, correct, explanation)
+                              for q, options, correct, explanation in valid}
+        if qid in index[quiz_id]:                                   # deleted or edited ones are skipped
+            questions.append(index[quiz_id][qid])
+            refs[qid] = quiz_id
+    entry["mistakes"] = items[:position]
+    _TAKEN_MISTAKES[user_key(user_id)] = refs
     if own:
         save_data(SCORES_FILE, scores, "The reviewed mistakes could not be saved.")
     return questions, len(entry["mistakes"])
+
+
+def restore_mistakes(user_id: int, questions: List[Tuple[str, List[str], int, str]],
+                     scores: Optional[Dict[str, Any]] = None) -> None:
+    """Put back questions that take_mistakes handed out but that could not be sent."""
+    own = scores is None
+    scores = scores if scores is not None else load_scores()
+    entry = (scores.get("players") or {}).get(user_key(user_id))
+    if not isinstance(entry, dict):
+        return
+    refs = _TAKEN_MISTAKES.get(user_key(user_id), {})
+    items = _mistake_items(entry)
+    for question, options, correct, _explanation in reversed(questions):    # newest goes last
+        qid = question_id(question, options[correct])
+        if qid in refs:
+            items.append([refs[qid], qid])
+    entry["mistakes"] = items[-MAX_MISTAKES:]
+    if own:
+        save_data(SCORES_FILE, scores, "The unsent mistakes could not be saved.")
 
 
 def milestone_lines(scores: Dict[str, Any], board: List[Scorecard], when: datetime) -> List[str]:

@@ -4,7 +4,7 @@
     1. An admin sends  /startOpenRank  (in the group, or to the bot in a private chat).
     2. The bot lists the SUBJECTS as buttons. The admin taps one.
     3. The bot lists the CHAPTERS of that subject (chapter number and name). The admin taps one.
-    4. The bot asks how many questions: 25, 50, 75 or 100.
+    4. The bot asks how many questions: 10, 25, 50, 75 or 100.
     5. The bot asks the time per question: 10 s, 15 s or 20 s.
     6. The quiz starts at once. Everything else works as for every other quiz: the questions
        are posted as quiz polls, the results and leaderboards are posted, the scores count for the
@@ -923,6 +923,12 @@ class Listener:
             self.api("answerCallbackQuery", {"callback_query_id": callback.get("id")})
             return None
         if responder.wanted(update) and qb.commands_enabled():
+            message = update["message"]
+            if (self.busy and message["chat"].get("type") == "private"
+                    and responder.parse_command(message["text"])[0] == "mistakes"):
+                # Sending a batch takes several seconds and would hold up the running quiz.
+                self._say(message["chat"]["id"], "\u23F3 A quiz is running. Send /mistakes again when it ends.")
+                return None
             self.replier.handle(update)
         return None
 
@@ -1731,7 +1737,8 @@ def main(argv: Any = None) -> int:
             api, qb.quiz_list_text, owner, owner_username=qb.owner_username(),
             my_stats_text=lambda user_id: qb.my_stats_text(user_id, next_line=next_line()),
             schedule_lines=lambda: daily.start_lines(timetable), next_line=next_line,
-            mistakes_provider=qb.take_mistakes)
+            mistakes_provider=qb.take_mistakes,
+            mistakes_restore=qb.restore_mistakes)
         listener = Listener(token, chat_id, api, menu, replier, real_fetch(poll_session, token),
                             persist=not args.test_chat, strategy=env_strategy(),
                             max_minutes=args.max_minutes, hard_minutes=args.hard_minutes,

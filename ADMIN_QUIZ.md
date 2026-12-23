@@ -13,7 +13,7 @@ How it works:
 2. The bot lists the **subjects** as buttons. A subject that belongs to a group (for example *General Studies*) is shown under the
    group's name, marked with `›`: tap the group first, then the subject.
 3. The bot lists the **chapters** of the subject: **`00. All chapters combined`** first, then `01. ...`, `02. ...`. The admin taps one.
-4. The bot asks **how many questions**: 25, 50, 75 or 100.
+4. The bot asks **how many questions**: 10, 25, 50, 75 or 100.
 5. The bot asks the **time per question**: 10 s, 15 s or 20 s.
 6. The bot shows a **summary** ("50 questions · 15 s each · about 14 min. Start this quiz now?"). The admin taps **Start**.
 7. The quiz starts. Quiz polls, results, the weekly and monthly leaderboards, streaks and question statistics work as always.
@@ -48,7 +48,7 @@ quizzes/General Studies/Biology/02_Genetics.json           -> General Studies > 
 - **Do not create a `00` file**: `00. All chapters combined` is made by the bot. The check refuses a file numbered 00.
 - A group can hold subjects, and groups can hold groups. A folder should hold either chapter files or other folders, not both.
 - In the group, a quiz is called "Biology - Chapter 2: Genetics" or "Biology - All chapters combined".
-- A chapter with fewer questions than a choice shows **All N** instead (a chapter with 60 questions offers 25, 50 and All 60).
+- A chapter with fewer questions than a choice shows **All N** instead (a chapter with 60 questions offers 10, 25, 50 and All 60).
 - Questions are picked at random, avoiding ones asked in the last 7 days.
 
 `python admin_quiz.py --dry-run` prints the menu exactly as it will appear (folders, chapters, question counts): run it after changing the folders.

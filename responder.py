@@ -39,7 +39,8 @@ COMMANDS: List[Tuple[str, str]] = [
 GROUP_URL = "https://t.me/OpenRank"      # the group /start sends people to
 
 MAX_TEXT_LENGTH = 1000          # longest message that is forwarded
-MAX_PER_USER = 5                # commands answered per person in one run (spam guard)
+MAX_PER_USER = 5                # commands answered per person per RATE_WINDOW_SECONDS (spam guard)
+RATE_WINDOW_SECONDS = 60
 MAX_RELAY_LENGTH = 3500         # longest owner reply that is passed on
 
 START_TEXT = ('\U0001F44B Hi {name}! Welcome to <b>OpenRank</b> \u2013 quick daily quizzes for SSC, Railway and '
@@ -122,7 +123,11 @@ class Responder:
                  schedule_lines: Optional[Callable[[], str]] = None,
                  next_line: Optional[Callable[[], str]] = None,
                  mistakes_provider: Optional[Callable[[int], Tuple[List[Tuple[str, List[str], int, str]], int]]] = None,
-                 sleep: Callable[[float], None] = time.sleep):
+                 sleep: Callable[[float], None] = time.sleep,
+                 clock: Callable[[], float] = time.monotonic,
+                 mistakes_restore: Optional[Callable[[int, List[Tuple[str, List[str], int, str]]], None]] = None):
+        self.clock = clock
+        self.mistakes_restore = mistakes_restore        # (user id, unsent questions) -> keep them for later
         self.api = api
         self.quiz_list_text = quiz_list_text
         self.my_stats_text = my_stats_text              # user id -> the /mystats reply
@@ -133,7 +138,7 @@ class Responder:
         self.owner_id = owner_id
         self.owner_username = owner_username
         self.max_per_user = max_per_user
-        self.counts: Dict[int, int] = {}
+        self.recent: Dict[int, List[float]] = {}
         self._redirected: Set[int] = set()
         self._username: Optional[str] = None
 
@@ -245,7 +250,11 @@ class Responder:
                        "correct_option_id": correct_index}
             if explanation:
                 payload["explanation"] = explanation
-            self.api("sendPoll", payload)
+            if not self.api("sendPoll", payload).ok:
+                if self.mistakes_restore is not None:
+                    self.mistakes_restore(user_id, questions[position - 1:])
+                self.say(chat_id, "\u26A0\uFE0F I could not send every question. Please send /mistakes again later.")
+                return
             if position < total:
                 self.sleep(MISTAKES_POLL_GAP)
         self.say(chat_id, (f"{left} more mistake{'s' if left != 1 else ''} waiting: send /mistakes again."
@@ -261,13 +270,13 @@ class Responder:
             return UNAVAILABLE_TEXT
 
     def _counted(self, user: Dict[str, Any], action: Callable[[], Any]) -> None:
-        count = self.counts.get(user["id"], 0) + 1
-        self.counts[user["id"]] = count
-        if count > self.max_per_user:
-            if count == self.max_per_user + 1:
-                logger.warning("Ignoring further commands from user %s in this run.",
-                               user["id"])
+        now = self.clock()
+        recent = [t for t in self.recent.get(user["id"], []) if now - t < RATE_WINDOW_SECONDS]
+        if len(recent) >= self.max_per_user:
+            self.recent[user["id"]] = recent
+            logger.warning("Too many commands from user %s; ignoring this one.", user["id"])
             return
+        self.recent[user["id"]] = recent + [now]
         action()
 
     @staticmethod
