@@ -15,7 +15,7 @@ Short, timed questions every day, a leaderboard to compete on, and an explanatio
 | 📝 **10:00 AM** | Practice set: 10 questions, no timer, answer any time that day |
 | 🌙 **8:00 PM** | Live quiz: 10 questions, 15 seconds each |
 
-Every quiz is on a different subject. A 🏆 **weekly leaderboard** is posted every Sunday at 8:00 PM, and yesterday's top 3 every morning.
+Every quiz is on a different subject. A 🏆 **weekly leaderboard** is posted every Sunday at 7:00 PM, and yesterday's top 3 every morning.
 
 ---
 
@@ -51,6 +51,15 @@ Every quiz is on a different subject. A 🏆 **weekly leaderboard** is posted ev
 2. Play the live quizzes at 8 AM and 8 PM, and practise any time with the 10 AM set
 3. Answer before the timer ends
 4. See your score and rank after every quiz, and check `/mystats` any time
+
+---
+
+## 🔒 Extra quizzes
+
+Besides the daily schedule, a quiz can be started at any time, but **only by group admins and quiz moderators**.
+
+- Want to join the team as a quiz moderator? Ask an admin.
+- Want a quiz on a topic? Message the bot in a private chat: `/request <topic>`, for example `/request Polity`.
 
 ---
 
