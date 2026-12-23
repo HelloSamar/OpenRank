@@ -33,13 +33,7 @@
       }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-23T04:30:31+00:00",
-      "chat": "-1004427675989",
-      "id": 57723
-    }
-  ],
+  "ephemeral": [],
   "members": {
     "2026-12-22": 24,
     "2026-12-23": 24
@@ -248,14 +242,19 @@
           "General Studies/Polity/00_All chapters combined": {
             "correct": 0,
             "wrong": 0
+          },
+          "General Studies/Static GK/00_All chapters combined": {
+            "correct": 0,
+            "wrong": 0
           }
         },
         "chapters": {
           "General Studies/Economics/01_Basic Concepts and Microeconomics": 25,
           "General Studies/Economics/06_Five-Year Plans and Planning": 24,
-          "General Studies/Polity/00_All chapters combined": 10
+          "General Studies/Polity/00_All chapters combined": 10,
+          "General Studies/Static GK/00_All chapters combined": 10
         },
-        "quizzes": 3
+        "quizzes": 4
       },
       "users": {
         "u23bf7a33a96f43dc": {
