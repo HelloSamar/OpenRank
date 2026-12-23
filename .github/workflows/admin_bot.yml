@@ -1,7 +1,7 @@
 name: Admin Quiz Bot
 
 # Lets the ADMINS of the group start a quiz from Telegram: an admin sends /startOpenRank and taps the
-# subject, the chapter, the number of questions (25 / 50 / 75 / 100) and the time per question
+# subject, the chapter, the number of questions (10 / 25 / 50 / 75 / 100) and the time per question
 # (10 / 15 / 20 s), then confirms; the quiz starts. /stopOpenRank stops a running quiz. See ADMIN_QUIZ.md.
 #
 # This job LISTENS to Telegram all the time (so a command is answered within a second or two). A job
@@ -21,7 +21,7 @@ name: Admin Quiz Bot
 # Settings: repository variables (Settings -> Secrets and variables -> Actions -> Variables). All optional.
 #   ADMIN_BOT_HOURS         India-time hours the bot listens, e.g. 06:00-23:00 (may cross midnight,
 #                           22:00-02:00). Empty = all day.
-#   ADMIN_COUNTS            the choices for the number of questions. Default 25,50,75,100
+#   ADMIN_COUNTS            the choices for the number of questions. Default 10,25,50,75,100
 #   ADMIN_TIMERS            the time choices in seconds. Default 10,15,20
 #   ADMIN_QUIZ_STRATEGY     random (default) or hardest
 #   ADMIN_BOT_PAUSED        true = do nothing and do not restart (also cancel the run in progress)
