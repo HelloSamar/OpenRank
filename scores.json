@@ -86,32 +86,7 @@
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [
-        [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "c1e5a9ff4085"
-        ],
-        [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "433df028c9f9"
-        ],
-        [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "3d7d00b81b1f"
-        ],
-        [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "7a82d9ad432c"
-        ],
-        [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "6bdc26bbf25f"
-        ],
-        [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "993d5c2f07bd"
-        ]
-      ],
+      "mistakes": [],
       "played": 1,
       "topics": {
         "Economics": [
