@@ -170,12 +170,17 @@
           "General Studies/Economics/06_Five-Year Plans and Planning": {
             "correct": 6,
             "wrong": 9
+          },
+          "General Studies/Polity/00_All chapters combined": {
+            "correct": 0,
+            "wrong": 0
           }
         },
         "chapters": {
-          "General Studies/Economics/06_Five-Year Plans and Planning": 24
+          "General Studies/Economics/06_Five-Year Plans and Planning": 24,
+          "General Studies/Polity/00_All chapters combined": 10
         },
-        "quizzes": 1
+        "quizzes": 2
       },
       "users": {
         "u23bf7a33a96f43dc": {
