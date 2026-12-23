@@ -71,6 +71,8 @@ jobs:
       ADMIN_COUNTS: ${{ vars.ADMIN_COUNTS }}
       ADMIN_TIMERS: ${{ vars.ADMIN_TIMERS }}
       ADMIN_QUIZ_STRATEGY: ${{ vars.ADMIN_QUIZ_STRATEGY }}
+      DAILY_QUIZ_TIMES: ${{ vars.DAILY_QUIZ_TIMES }}
+      DAILY_PRACTICE_TIME: ${{ vars.DAILY_PRACTICE_TIME }}
       ADMIN_COMMIT_DATA: ${{ inputs.test_chat && 'test' || '1' }}
       USE_TEST_CHAT: ${{ inputs.test_chat }}
 
