@@ -50,24 +50,18 @@
           "wrong": 7
         },
         "u42855314c4234a8f": {
-          "correct": 3,
+          "correct": 6,
           "name": ".....",
-          "points": 3.0,
-          "quizzes": 1,
-          "seconds": 91.4,
-          "skipped": 1,
-          "wrong": 6
+          "points": 8.5,
+          "quizzes": 2,
+          "seconds": 203.9,
+          "skipped": 7,
+          "wrong": 7
         }
       }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-24T05:08:07+00:00",
-      "chat": 8887019445,
-      "id": 393
-    }
-  ],
+  "ephemeral": [],
   "members": {
     "2026-12-22": 24,
     "2026-12-23": 24,
@@ -102,13 +96,13 @@
           "wrong": 98
         },
         "u42855314c4234a8f": {
-          "correct": 44,
+          "correct": 47,
           "name": ".....",
-          "points": 77.5,
-          "quizzes": 6,
-          "seconds": 1054.7,
-          "skipped": 33,
-          "wrong": 21
+          "points": 83.0,
+          "quizzes": 7,
+          "seconds": 1167.2,
+          "skipped": 39,
+          "wrong": 22
         }
       }
     }
@@ -161,10 +155,18 @@
         [
           "General Studies/Geography/06_Landforms",
           "334c66407223"
+        ],
+        [
+          "General Studies/Chemistry/00_All chapters combined",
+          "fd6900c88dd0"
         ]
       ],
-      "played": 2,
+      "played": 3,
       "topics": {
+        "Chemistry": [
+          3,
+          1
+        ],
         "Economics": [
           8,
           4
@@ -291,6 +293,10 @@
             "correct": 0,
             "wrong": 0
           },
+          "General Studies/Chemistry/00_All chapters combined": {
+            "correct": 3,
+            "wrong": 1
+          },
           "General Studies/Chemistry/04_Physical and Chemical Changes": {
             "correct": 0,
             "wrong": 1
@@ -322,6 +328,7 @@
         },
         "chapters": {
           "General Studies/Biology/00_All chapters combined": 10,
+          "General Studies/Chemistry/00_All chapters combined": 10,
           "General Studies/Chemistry/04_Physical and Chemical Changes": 17,
           "General Studies/Economics/01_Basic Concepts and Microeconomics": 25,
           "General Studies/Economics/06_Five-Year Plans and Planning": 24,
@@ -330,7 +337,7 @@
           "General Studies/Polity/00_All chapters combined": 10,
           "General Studies/Static GK/00_All chapters combined": 10
         },
-        "quizzes": 8
+        "quizzes": 9
       },
       "users": {
         "u23bf7a33a96f43dc": {
@@ -343,13 +350,13 @@
           "wrong": 36
         },
         "u42855314c4234a8f": {
-          "correct": 28,
+          "correct": 31,
           "name": ".....",
-          "points": 46.5,
-          "quizzes": 4,
-          "seconds": 879.4,
-          "skipped": 30,
-          "wrong": 19
+          "points": 52.0,
+          "quizzes": 5,
+          "seconds": 991.9,
+          "skipped": 36,
+          "wrong": 20
         }
       }
     }
