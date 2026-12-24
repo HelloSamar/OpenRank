@@ -41,11 +41,11 @@
         "u23bf7a33a96f43dc": {
           "correct": 0,
           "name": "Samar",
-          "points": -3.0,
-          "quizzes": 1,
-          "seconds": 79.0,
-          "skipped": 4,
-          "wrong": 6
+          "points": -3.5,
+          "quizzes": 2,
+          "seconds": 245.3,
+          "skipped": 20,
+          "wrong": 7
         },
         "u42855314c4234a8f": {
           "correct": 3,
@@ -59,13 +59,7 @@
       }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-24T04:59:17+00:00",
-      "chat": -1004427675989,
-      "id": 57834
-    }
-  ],
+  "ephemeral": [],
   "members": {
     "2026-12-22": 24,
     "2026-12-23": 24,
@@ -93,11 +87,11 @@
         "u23bf7a33a96f43dc": {
           "correct": 64,
           "name": "Samar",
-          "points": 79.5,
-          "quizzes": 30,
-          "seconds": 32674.9,
-          "skipped": 2172,
-          "wrong": 97
+          "points": 79.0,
+          "quizzes": 31,
+          "seconds": 32841.2,
+          "skipped": 2188,
+          "wrong": 98
         },
         "u42855314c4234a8f": {
           "correct": 44,
@@ -139,10 +133,18 @@
         [
           "General Studies/Geography/01_Solar System",
           "175fefd43f38"
+        ],
+        [
+          "General Studies/Chemistry/04_Physical and Chemical Changes",
+          "1aa46eb588d3"
         ]
       ],
-      "played": 2,
+      "played": 3,
       "topics": {
+        "Chemistry": [
+          0,
+          1
+        ],
         "Economics": [
           16,
           6
@@ -310,6 +312,10 @@
             "correct": 0,
             "wrong": 0
           },
+          "General Studies/Chemistry/04_Physical and Chemical Changes": {
+            "correct": 0,
+            "wrong": 1
+          },
           "General Studies/Economics/01_Basic Concepts and Microeconomics": {
             "correct": 24,
             "wrong": 10
@@ -337,6 +343,7 @@
         },
         "chapters": {
           "General Studies/Biology/00_All chapters combined": 10,
+          "General Studies/Chemistry/04_Physical and Chemical Changes": 17,
           "General Studies/Economics/01_Basic Concepts and Microeconomics": 25,
           "General Studies/Economics/06_Five-Year Plans and Planning": 24,
           "General Studies/Geography/01_Solar System": 10,
@@ -344,17 +351,17 @@
           "General Studies/Polity/00_All chapters combined": 10,
           "General Studies/Static GK/00_All chapters combined": 10
         },
-        "quizzes": 7
+        "quizzes": 8
       },
       "users": {
         "u23bf7a33a96f43dc": {
           "correct": 29,
           "name": "Samar",
-          "points": 40.5,
-          "quizzes": 5,
-          "seconds": 1033.9,
-          "skipped": 37,
-          "wrong": 35
+          "points": 40.0,
+          "quizzes": 6,
+          "seconds": 1200.2,
+          "skipped": 53,
+          "wrong": 36
         },
         "u42855314c4234a8f": {
           "correct": 28,

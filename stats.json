@@ -2052,6 +2052,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0ed1cecdcee5": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Which of the following is needed for iron to rust?",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
+      "wrong": 0
+    },
     "0ed5589feeb7": {
       "asked": 5,
       "correct": 0,
@@ -2391,6 +2400,15 @@
       "last_asked": "2026-12-06T06:31:00Z",
       "q": "Completely immersed or deeply involved.",
       "quiz": "Idioms_idm",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "10ddd5cfb20d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Cut apples turn brown mainly because of:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
       "skipped": 1,
       "wrong": 0
     },
@@ -3824,6 +3842,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "1aa46eb588d3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Burning of a candle involves:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 0,
+      "wrong": 1
     },
     "1abc3842efe8": {
       "asked": 2,
@@ -10368,6 +10395,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "4a3ea880ecf0": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Which of the following prevents rusting?",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
+      "wrong": 0
+    },
     "4a44e06beb9a": {
       "asked": 1,
       "correct": 0,
@@ -10411,6 +10447,15 @@
       "q": "The British physicist named Paul Dirac was known to have introduced the concept ",
       "quiz": "General Studies/Chemistry/01_Atomic Structure",
       "skipped": 2,
+      "wrong": 0
+    },
+    "4a68c1666468": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Souring of milk is mainly due to the formation of:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
       "wrong": 0
     },
     "4a9430968fdd": {
@@ -12870,6 +12915,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "5c814e042b85": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Crystallisation of salt from its solution is:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
+      "wrong": 0
+    },
     "5c85f871b14d": {
       "asked": 2,
       "correct": 0,
@@ -13365,6 +13419,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "5fb86b1aec07": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Dissolving common salt in water is considered a physical change because:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
+      "wrong": 0
+    },
     "5fc2295d5a2a": {
       "asked": 5,
       "correct": 0,
@@ -13785,6 +13848,15 @@
       "last_asked": "2026-11-28T06:31:00Z",
       "q": "Already decided; with no possibility of change.",
       "quiz": "Idioms_idm",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "62981de06ea7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Magnesium ribbon burns in air to form:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
       "skipped": 1,
       "wrong": 0
     },
@@ -14589,6 +14661,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "687a564636ba": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Which of the following is a chemical change?",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
+      "wrong": 0
+    },
     "68948063299c": {
       "asked": 1,
       "correct": 0,
@@ -14695,6 +14776,15 @@
       "q": "Ideas or sets of beliefs that guide the actions of a person or group",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "693d521a7a90": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "The black coating on silver articles is due to the formation of:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
       "wrong": 0
     },
     "695df876c43b": {
@@ -17820,6 +17910,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "7e41ab4c7e0f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Which of the following is a reversible change?",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
+      "wrong": 0
+    },
     "7e6d2f81f81e": {
       "asked": 2,
       "correct": 0,
@@ -20806,6 +20905,15 @@
       "q": "Be repeated several times as it is reflected off different surfaces",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "92d99a7b8da3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Which of these is a sign that a chemical reaction may have taken place?",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
       "wrong": 0
     },
     "92dfc3b00272": {
@@ -24966,6 +25074,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "aeae6ad42786": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Formation of curd from milk is:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
+      "wrong": 0
+    },
     "aeb00879f3de": {
       "asked": 1,
       "correct": 0,
@@ -24973,6 +25090,15 @@
       "q": "A temporary police force",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "aeb10c2aa5ab": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Which of the following is a physical change?",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
       "wrong": 0
     },
     "aebd55e8d84e": {
@@ -28206,6 +28332,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "c73b35292098": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "The green coating that forms on copper in moist air is mainly:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
+      "wrong": 0
+    },
     "c73da08ac1e9": {
       "asked": 2,
       "correct": 0,
@@ -31149,6 +31284,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "deec388acdcc": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Cutting a log of wood into pieces is:",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
+      "wrong": 0
+    },
     "def125333335": {
       "asked": 2,
       "correct": 0,
@@ -31219,6 +31363,15 @@
       "q": "To do something risky; to be in a vulnerable position.",
       "quiz": "Idioms_idm",
       "skipped": 0,
+      "wrong": 0
+    },
+    "e000e1db4b57": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:05:06Z",
+      "q": "Which of the following is NOT a physical change?",
+      "quiz": "General Studies/Chemistry/04_Physical and Chemical Changes",
+      "skipped": 1,
       "wrong": 0
     },
     "e01036fbc53e": {
