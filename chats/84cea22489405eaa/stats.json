@@ -1,0 +1,94 @@
+{
+  "questions": {
+    "0adf7ff13286": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "A person walks once around a circular track and returns to the start. The displa",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "1f678c909ded": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "The motion of a swinging pendulum is:",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "3226e90ef659": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "At the highest point of a projectile's path, the vertical component of velocity ",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "3f886f4ead47": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "Find the acceleration of a body whose velocity increases from 5 m/s to 10 m/s in",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "3fde32d8c324": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "The shortest distance between the initial and final positions, with direction, i",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 0,
+      "wrong": 1
+    },
+    "6ec58387f5a4": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "The distance covered by a body falling from rest in 2 s is about (g = 10 m/s²):",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 0,
+      "wrong": 1
+    },
+    "8380ad57ce53": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "A body starts from rest and accelerates at 2 m/s² for 6 s. The distance covered ",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "d2fea4e4a0c2": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "A body projected at an angle to the horizontal follows which path, ignoring air ",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "db59bfdd2759": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "A body covers 100 m in 20 s. What is its average speed?",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "fa707086a5e9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T05:06:36Z",
+      "q": "Acceleration is equal to the rate of change of ______.",
+      "quiz": "General Studies/Physics/02_Motion",
+      "skipped": 0,
+      "wrong": 1
+    }
+  }
+}
