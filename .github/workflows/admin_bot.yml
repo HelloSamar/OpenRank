@@ -121,8 +121,8 @@ jobs:
       - name: Save scores
         if: ${{ always() && steps.bot.outcome != 'skipped' && !inputs.test_chat }}
         run: |
-          for f in scores.json stats.json alerts.json; do
-            if [ -f "$f" ]; then git add "$f"; fi
+          for f in scores.json stats.json alerts.json admins.json chats; do
+            if [ -e "$f" ]; then git add "$f"; fi
           done
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
