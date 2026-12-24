@@ -268,6 +268,7 @@ COMMAND_INBOX: List[Dict[str, Any]] = []   # command messages the collector saw 
 # update was handled; otherwise it is kept for process_commands as before.
 UPDATE_HOOK: Optional[Callable[[Dict[str, Any]], bool]] = None
 MAX_COMMAND_INBOX = 1000
+WAIT_HOOK: Optional[Callable[[Any, float], None]] = None   # admin_quiz.py: run quizzes side by side
 MAX_COMMAND_FETCHES = 5                    # x100 updates per run; the rest waits for the next run
 
 # --------------------------------------------------------------------------- #
@@ -971,6 +972,9 @@ class AnswerCollector:
         self.enabled = False
 
     def wait(self, seconds: float) -> None:
+        if WAIT_HOOK is not None:
+            WAIT_HOOK(self, seconds)
+            return
         deadline = time.monotonic() + seconds
         while True:
             if TICK_HOOK is not None:
@@ -1176,7 +1180,7 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
                 marker = rank_marker(rank)
                 streak = streak_text(streak_of(card)) if streak_of else ""
                 lines.append(
-                    f"{marker} {card.name}{streak} - {format_marks(card.score)}/{max_score}, "
+                    f"{marker} {card.name}{streak} : {format_marks(card.score)}/{max_score}, "
                     f"\u2705 {card.correct}, \u274C {card.wrong}, "
                     f"\u23ED {card.skipped}, \u23F1 {format_duration(card.seconds)}"
                 )
@@ -2981,6 +2985,7 @@ ADMIN_COMMANDS: List[Tuple[str, str]] = [
     ("startopenrank", "Start a quiz (admins only)"),
     ("stopopenrank", "Stop the running quiz (admins only)"),
 ]
+PRIVATE_EXTRA: List[Tuple[str, str]] = []   # extra private-chat commands (set by admin_quiz.py)
 ADMIN_MENU = True               # show ADMIN_COMMANDS to the admins of the group; False removes that list
 
 
@@ -3041,6 +3046,13 @@ def _sync_bot_commands(token: str) -> bool:
                     call_telegram(session, token, "deleteMyCommands", {"scope": {"type": scope}})
                 continue
             # A separate list for one kind of chat hides the main one there: remove it.
+            if scope == "all_private_chats" and PRIVATE_EXTRA:   # individuals and channel admins start quizzes here
+                private_wanted = wanted + PRIVATE_EXTRA
+                if pairs(extra or []) != private_wanted:
+                    call_telegram(session, token, "setMyCommands", {
+                        "commands": [{"command": c, "description": d} for c, d in private_wanted],
+                        "scope": {"type": scope}})
+                continue
             if extra and pairs(extra) != wanted:
                 if call_telegram(session, token, "deleteMyCommands",
                                  {"scope": {"type": scope}}).ok:
