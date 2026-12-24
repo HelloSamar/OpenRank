@@ -40,20 +40,7 @@
   "players": {
     "u23bf7a33a96f43dc": {
       "first": "2026-12-20T14:30Z",
-      "mistakes": [
-        [
-          "General Studies/Physics/02_Motion",
-          "fa707086a5e9"
-        ],
-        [
-          "General Studies/Physics/02_Motion",
-          "6ec58387f5a4"
-        ],
-        [
-          "General Studies/Physics/02_Motion",
-          "3fde32d8c324"
-        ]
-      ],
+      "mistakes": [],
       "played": 1,
       "topics": {
         "Physics": [
