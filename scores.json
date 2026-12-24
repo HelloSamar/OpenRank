@@ -2,12 +2,14 @@
   "daily_done": [
     "2026-12-23@08:00",
     "2026-12-23@10:00",
-    "2026-12-23@20:00"
+    "2026-12-23@20:00",
+    "2026-12-24@08:00"
   ],
   "daily_recent": [
     "General Studies/Polity/00_All chapters combined",
     "General Studies/Physics/00_All chapters combined",
-    "General Studies/Static GK/00_All chapters combined"
+    "General Studies/Static GK/00_All chapters combined",
+    "General Studies/Biology/00_All chapters combined"
   ],
   "days": {
     "2026-12-23": {
@@ -151,7 +153,8 @@
     }
   },
   "top3_posted": [
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "weekly_posted": [
     "2026-11-01T14:30Z",
