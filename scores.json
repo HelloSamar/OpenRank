@@ -33,15 +33,22 @@
           "wrong": 4
         }
       }
+    },
+    "2026-12-24": {
+      "users": {
+        "u42855314c4234a8f": {
+          "correct": 3,
+          "name": ".....",
+          "points": 3.0,
+          "quizzes": 1,
+          "seconds": 91.4,
+          "skipped": 1,
+          "wrong": 6
+        }
+      }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-24T02:33:15+00:00",
-      "chat": -1004427675989,
-      "id": 57792
-    }
-  ],
+  "ephemeral": [],
   "members": {
     "2026-12-22": 24,
     "2026-12-23": 24,
@@ -76,13 +83,13 @@
           "wrong": 91
         },
         "u42855314c4234a8f": {
-          "correct": 41,
+          "correct": 44,
           "name": ".....",
-          "points": 74.5,
-          "quizzes": 5,
-          "seconds": 963.3,
-          "skipped": 32,
-          "wrong": 15
+          "points": 77.5,
+          "quizzes": 6,
+          "seconds": 1054.7,
+          "skipped": 33,
+          "wrong": 21
         }
       }
     }
@@ -105,27 +112,39 @@
       "first": "2026-12-13T14:30Z",
       "mistakes": [
         [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "7a82d9ad432c"
+          "General Studies/Geography/06_Landforms",
+          "4a951f5cc218"
         ],
         [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "0f4555d81811"
+          "General Studies/Geography/06_Landforms",
+          "29a2df9ebf01"
         ],
         [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "158e00285f7f"
+          "General Studies/Geography/06_Landforms",
+          "4d027e028848"
         ],
         [
-          "General Studies/Economics/01_Basic Concepts and Microeconomics",
-          "6bdc26bbf25f"
+          "General Studies/Geography/06_Landforms",
+          "a33b5f1b67d0"
+        ],
+        [
+          "General Studies/Geography/06_Landforms",
+          "5e95ccc444e8"
+        ],
+        [
+          "General Studies/Geography/06_Landforms",
+          "334c66407223"
         ]
       ],
-      "played": 1,
+      "played": 2,
       "topics": {
         "Economics": [
           8,
           4
+        ],
+        "Geography": [
+          3,
+          6
         ]
       }
     }
@@ -147,9 +166,9 @@
       "last": "2026-12-23"
     },
     "u42855314c4234a8f": {
-      "best": 1,
-      "count": 1,
-      "last": "2026-12-23"
+      "best": 2,
+      "count": 2,
+      "last": "2026-12-24"
     }
   },
   "top3_posted": [
@@ -253,6 +272,10 @@
             "correct": 6,
             "wrong": 9
           },
+          "General Studies/Geography/06_Landforms": {
+            "correct": 3,
+            "wrong": 6
+          },
           "General Studies/Polity/00_All chapters combined": {
             "correct": 0,
             "wrong": 0
@@ -266,10 +289,11 @@
           "General Studies/Biology/00_All chapters combined": 10,
           "General Studies/Economics/01_Basic Concepts and Microeconomics": 25,
           "General Studies/Economics/06_Five-Year Plans and Planning": 24,
+          "General Studies/Geography/06_Landforms": 10,
           "General Studies/Polity/00_All chapters combined": 10,
           "General Studies/Static GK/00_All chapters combined": 10
         },
-        "quizzes": 5
+        "quizzes": 6
       },
       "users": {
         "u23bf7a33a96f43dc": {
@@ -282,13 +306,13 @@
           "wrong": 29
         },
         "u42855314c4234a8f": {
-          "correct": 25,
+          "correct": 28,
           "name": ".....",
-          "points": 43.5,
-          "quizzes": 3,
-          "seconds": 788.0,
-          "skipped": 29,
-          "wrong": 13
+          "points": 46.5,
+          "quizzes": 4,
+          "seconds": 879.4,
+          "skipped": 30,
+          "wrong": 19
         }
       }
     }
