@@ -52,7 +52,10 @@ START_TEXT = ('\U0001F44B Hi {name}! Welcome to <b>OpenRank</b> \u2013 quick dai
               '\U0001F449 <a href="{url}">Join the group</a> and play along.\n\n'
               '\U0001F4CA /mystats \u2013 your accuracy, streak and weakest topics\n'
               '\U0001F501 /mistakes \u2013 replay the questions you got wrong\n'
-              '\U0001F4DA /quizlists \u2013 everything you can practise')
+              '\U0001F4DA /quizlists \u2013 everything you can practise\n\n'
+              '\u25B6\uFE0F /startOpenRank \u2013 run a quiz for yourself, here\n'
+              'For your group: add me as admin and send /startOpenRank there.\n'
+              'For your channel: add me as admin, then send me /startOpenRank @channelusername here.')
 
 CONTACT_MARKER = "\u2709\uFE0F Message to the owner"     # first line of the reply prompt
 MENU_MARKER = "\u2709\uFE0F Contact the owner"           # first line of the contact menu
@@ -78,7 +81,7 @@ CONTACT_BUTTON = "\U0001F4AC Chat with the owner"
 NOTE_HEADING = "\u2709\uFE0F Message"
 SENT_TEXT = "\u2705 Your message was sent to the owner. If they reply, you will get it here."
 UNAVAILABLE_TEXT = "Sorry, this is not available right now. Please try again later."
-HINT_TEXT = "I only understand commands. Try /start, /mystats, /mistakes, /quizlists or /contact."
+HINT_TEXT = "I only understand commands. Try /start, /startOpenRank, /mystats, /mistakes, /quizlists or /contact."
 
 TAG = re.compile(r"#u(\d+)")
 

@@ -106,7 +106,7 @@ CHAPTER_LABEL_LENGTH = 48
 POLL_SECONDS = 5                        # long-poll length; a shutdown request waits at most this long
 MAINTENANCE_SECONDS = 900               # how often the weekly/monthly leaderboard check runs while idle
 MAX_CONFLICTS = 12                      # 409s in a row (another program reads the updates) before giving up
-DATA_FILES = ("scores.json", "stats.json", "alerts.json")
+DATA_FILES = ("scores.json", "stats.json", "alerts.json", "chats", "admins.json")
 PROGRESS_FILE = qb.BASE_DIR / ".admin_quiz_progress.json"     # what a running quiz has done so far (crash recovery)
 LAST_FILE = qb.BASE_DIR / ".last_admin_quiz.json"             # the quiz started last ("Repeat last")
 RECOVERY_MAX_HOURS = 12                 # an interrupted quiz older than this is not scored any more
@@ -883,6 +883,9 @@ def resolve_group_id(api: Api, chat_id: str) -> Optional[int]:
 
 
 class Listener:
+    outside: Any = None       # open_quiz.OpenQuiz: several quizzes at once, in any chat
+    ran: Any = None           # called when an admin's quiz was posted
+
     def __init__(self, token: str, chat_id: str, api: Api, menu: AdminMenu, replier: Any, fetch: Fetch, *,
                  persist: bool = True, strategy: str = "random",
                  max_minutes: float = 0, hard_minutes: float = 0, hours: str = "",
@@ -915,9 +918,15 @@ class Listener:
     def route(self, update: Dict[str, Any]) -> Optional[StartRequest]:
         """Answer one update. Returns a StartRequest when an admin has just chosen a quiz."""
         if update.get("poll_answer") is not None:
+            if self.outside is not None:
+                self.outside.jobs.answer(update["poll_answer"])
             return None                                     # answers matter only while a quiz runs
+        if self.outside is not None:
+            handled, request = self.outside.route(update)
+            if handled:
+                return request
         if self.menu.handles(update):
-            return self.menu.handle(update, busy=self.busy)
+            return self.menu.handle(update, busy=self._home_busy())
         callback = update.get("callback_query")
         if isinstance(callback, dict):                      # a button of something old: stop its spinner
             self.api("answerCallbackQuery", {"callback_query_id": callback.get("id")})
@@ -936,6 +945,12 @@ class Listener:
         """Called by the answer collector for every non-answer update while a quiz is running."""
         self.route(update)                                  # busy is set: nothing can start from here
         return True
+
+    def _home_busy(self) -> Optional[str]:
+        return self.busy or (self.outside.jobs.busy(self.outside.home_id) if self.outside is not None else None)
+
+    def _live(self) -> bool:
+        return self.outside is not None and bool(self.outside.jobs.running)
 
     # ----- the quiz ---------------------------------------------------------------- #
     def _say(self, chat_id: int, text: str) -> None:
@@ -988,6 +1003,9 @@ class Listener:
             logger.exception("Tidying the group failed (the messages simply stay).")
 
     def start(self, request: StartRequest) -> None:
+        if self.outside is not None:
+            self.outside.start(self, request)
+            return
         if not request.auto and not self.fits(request.questions, request.timer):
             self._say(request.chat_id, "\u23F3 The quiz bot is restarting to stay online. "
                                        f"Please send {COMMAND_DISPLAY} again in about 2 minutes.")
@@ -1034,6 +1052,8 @@ class Listener:
             qb.QUIZ_ABORT.clear()
             self._take_offset_back()
         qb.log_outcome(request.quiz_id, outcome)
+        if self.persist:                  # read again: other commands may have saved during the quiz
+            scores, stats = qb.load_scores(), qb.load_stats()
         self.quizzes_run += 1
         if not request.auto:
             self._remember_last(request)                                # "Repeat last" means the admin's last quiz
@@ -1052,6 +1072,8 @@ class Listener:
             qb.owner_alert(self.token, f"admin-partial:{request.quiz_id}",
                            f"\u201c{request.name}\u201d was only partly posted: {outcome.sent} questions went "
                            f"out, {outcome.failed} failed.")
+        if self.ran is not None and not request.auto:
+            self.ran(request)
         self._record_outcome(request.quiz_id, outcome, when, scores, stats,
                              f"{'Daily' if request.auto else 'Admin'} quiz: {request.name} ({request.timer} s)")
         if NEXT_QUIZ_HINT:
@@ -1117,14 +1139,14 @@ class Listener:
 
     def run_daily(self) -> None:
         """Run the live quizzes and the practice set whose time has come (see daily_schedule.py)."""
-        if not self.persist or self.daily_config is None or not self.daily_config.enabled or self.busy:
+        if not self.persist or self.daily_config is None or not self.daily_config.enabled or self._home_busy():
             return
         now = self.now()
         if not daily.window_slots(self.daily_config, now):          # nothing is near: read no file
             return
         try:
             for _ in range(len(self.daily_config.slots)):
-                if self.busy or self.stop_reason or qb.shutdown_event.is_set():
+                if self._home_busy() or self.stop_reason or qb.shutdown_event.is_set():
                     return
                 scores = qb.load_scores()
                 done = scores.setdefault("daily_done", [])
@@ -1403,6 +1425,8 @@ class Listener:
         qb.TICK_HOOK = self.tick
         if "callback_query" not in qb.ALLOWED_UPDATES:
             qb.ALLOWED_UPDATES = list(qb.ALLOWED_UPDATES) + ["callback_query"]
+        if self.outside is not None and "my_chat_member" not in qb.ALLOWED_UPDATES:
+            qb.ALLOWED_UPDATES = list(qb.ALLOWED_UPDATES) + ["my_chat_member"]
         try:
             try:
                 self.recover()
@@ -1421,12 +1445,13 @@ class Listener:
                 reason = self.should_stop()
                 if reason:
                     self.stop_reason = reason
-                    break
+                    if not self._live():
+                        break                                # running quizzes finish first
                 if self.last_maintenance is None or self.clock() - self.last_maintenance >= MAINTENANCE_SECONDS:
                     self.last_maintenance = self.clock()
                     self.maintenance()
                 self.run_daily()
-                if self.stop_reason:
+                if self.stop_reason and not self._live():
                     break
                 status, updates = self.fetch(self.offset, self.poll_seconds)
                 if status == 409:
@@ -1453,11 +1478,13 @@ class Listener:
                         request = self.route(update)
                         if request is not None:
                             self.start(request)
-                            if self.stop_reason:
+                            if self.stop_reason and not self._live():
                                 break
                     except Exception:
                         logger.exception("Could not handle one update (the bot keeps listening).")
         finally:
+            if self.outside is not None:
+                self.outside.jobs.join()
             self.confirm()
             qb.UPDATE_HOOK, qb.ALLOWED_UPDATES, qb.TICK_HOOK = previous_hook, previous_updates, previous_tick
         logger.info("Stopped listening (%s). %d admin quiz(zes) run.", self.stop_reason or "shutdown",
@@ -1733,12 +1760,13 @@ def main(argv: Any = None) -> int:
         def next_line() -> str:
             return daily.next_text(timetable, clock_now()) if timetable.enabled else ""
 
+        import open_quiz
         replier = responder.Responder(
             api, qb.quiz_list_text, owner, owner_username=qb.owner_username(),
-            my_stats_text=lambda user_id: qb.my_stats_text(user_id, next_line=next_line()),
+            my_stats_text=lambda user_id: open_quiz.my_stats_text(user_id, next_line=next_line()),
             schedule_lines=lambda: daily.start_lines(timetable), next_line=next_line,
-            mistakes_provider=qb.take_mistakes,
-            mistakes_restore=qb.restore_mistakes)
+            mistakes_provider=open_quiz.take_mistakes,
+            mistakes_restore=open_quiz.restore_mistakes)
         listener = Listener(token, chat_id, api, menu, replier, real_fetch(poll_session, token),
                             persist=not args.test_chat, strategy=env_strategy(),
                             max_minutes=args.max_minutes, hard_minutes=args.hard_minutes,
@@ -1746,16 +1774,25 @@ def main(argv: Any = None) -> int:
                             store=None if args.test_chat else ProgressStore(), session=session,
                             last_path=None if args.test_chat else LAST_FILE,
                             daily_config=None if args.test_chat else timetable)
+        listener.outside = open_quiz.OpenQuiz(api, group_id, owner, timers=env_timers(), counts=env_counts(),
+                                              bot_username=menu.bot_username)
+        jobs, fetch = listener.outside.jobs, listener.fetch
+        listener.fetch = lambda offset, seconds: jobs.unlocked(fetch, offset, seconds)
+        listener.sleep = replier.sleep = jobs.sleep
+        menu.stop_callback = lambda: jobs.stop(group_id)
         heartbeat = None
         url = os.environ.get("HEARTBEAT_URL", "").strip()
         if url and not args.test_chat:
             heartbeat = Heartbeat(url, lambda: listener.alive_at)
             heartbeat.start()
         notify_started(token, args.test_chat)
+        qb.PRIVATE_EXTRA = [("startopenrank", "Start a quiz"), ("stopopenrank", "Stop your quiz")]
         qb.sync_bot_commands(token)
+        qb.WAIT_HOOK = jobs.wait
         try:
             return listener.run()
         finally:
+            qb.PRIVATE_EXTRA, qb.WAIT_HOOK = [], None
             if heartbeat is not None:
                 heartbeat.stop()
 
