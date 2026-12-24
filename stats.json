@@ -2943,6 +2943,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "14d5a0eb14ac": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "Which star is also known as the 'Pole Star' ?",
+      "quiz": "General Studies/Geography/01_Solar System",
+      "skipped": 0,
+      "wrong": 1
+    },
     "14d845f6cd7e": {
       "asked": 4,
       "correct": 0,
@@ -3329,6 +3338,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "175fefd43f38": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "The point in the orbit of an object (such as a satellite) orbiting the earth tha",
+      "quiz": "General Studies/Geography/01_Solar System",
+      "skipped": 0,
+      "wrong": 1
     },
     "1766c3b9dd2f": {
       "asked": 5,
@@ -5967,6 +5985,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "29ea2199734f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "Terrestrial planets are composed of _______.",
+      "quiz": "General Studies/Geography/01_Solar System",
+      "skipped": 1,
+      "wrong": 0
+    },
     "29ffb163f7a4": {
       "asked": 1,
       "correct": 0,
@@ -7899,6 +7926,15 @@
       "last_asked": "2026-11-26T06:30:00Z",
       "q": "Periods of time when something (activities or programmes) are stopped",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 1
+    },
+    "3822cb72b8c2": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "In 1905, who concluded with Thomas Chamberlain that the planets of the Solar Sys",
+      "quiz": "General Studies/Geography/01_Solar System",
       "skipped": 0,
       "wrong": 1
     },
@@ -9837,6 +9873,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "471784ae2f4b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "Which trend is found about the distance between the galaxies?",
+      "quiz": "General Studies/Geography/01_Solar System",
+      "skipped": 1,
+      "wrong": 0
+    },
     "472b0a7f380e": {
       "asked": 2,
       "correct": 0,
@@ -9845,6 +9890,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "472dafa490b4": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "Which of the following rocky planets is the fastest planet in our solar system -",
+      "quiz": "General Studies/Geography/01_Solar System",
+      "skipped": 0,
+      "wrong": 1
     },
     "472e3ef11170": {
       "asked": 2,
@@ -14966,6 +15020,15 @@
       "quiz": "Idioms_idm",
       "skipped": 0,
       "wrong": 0
+    },
+    "6bb59ee34cae": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "Who was the first to accurately describe the rings of Saturn as a disc around th",
+      "quiz": "General Studies/Geography/01_Solar System",
+      "skipped": 0,
+      "wrong": 1
     },
     "6bc0dcd8fc54": {
       "asked": 2,
@@ -29916,6 +29979,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "d61d2382bd8b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "Which of the following statements most accurately describes the planet Saturn?",
+      "quiz": "General Studies/Geography/01_Solar System",
+      "skipped": 1,
+      "wrong": 0
+    },
     "d62632fa0ed3": {
       "asked": 4,
       "correct": 0,
@@ -30032,6 +30104,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "d711ec3d32fc": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "A flat ring of small, icy bodies that revolve around the sun beyond the orbit of",
+      "quiz": "General Studies/Geography/01_Solar System",
+      "skipped": 0,
+      "wrong": 1
     },
     "d7347ab500ba": {
       "asked": 2,
@@ -31326,6 +31407,15 @@
       "last_asked": "2026-11-05T06:30:00Z",
       "q": "The highest point",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "e23e23ff5b80": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-24T04:57:11Z",
+      "q": "Cosmic snowballs of frozen gases, rock and dust that orbit the Sun are known as_",
+      "quiz": "General Studies/Geography/01_Solar System",
       "skipped": 1,
       "wrong": 0
     },
