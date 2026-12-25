@@ -9,6 +9,7 @@
     "2026-12-25@08:00",
     "2026-12-25@10:00"
   ],
+  "daily_off": false,
   "daily_recent": [
     "General Studies/Polity/00_All chapters combined",
     "General Studies/Physics/00_All chapters combined",
@@ -63,15 +64,37 @@
           "wrong": 7
         }
       }
+    },
+    "2026-12-25": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 0,
+          "name": "Samar",
+          "points": -2.0,
+          "quizzes": 1,
+          "seconds": 114.6,
+          "skipped": 6,
+          "wrong": 4
+        },
+        "u42855314c4234a8f": {
+          "correct": 6,
+          "name": ".....",
+          "points": 11.5,
+          "quizzes": 1,
+          "seconds": 99.0,
+          "skipped": 3,
+          "wrong": 1
+        }
+      }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-25T04:30:29+00:00",
-      "chat": "-1004427675989",
-      "id": 57904
-    }
-  ],
+  "ephemeral": [],
+  "last_quiz": {
+    "name": "Idioms – Chapter 4: D",
+    "questions": 10,
+    "quiz_id": "English Vocabulary/Idioms/04_D",
+    "timer": 15
+  },
   "members": {
     "2026-12-22": 24,
     "2026-12-23": 24,
@@ -100,20 +123,20 @@
         "u23bf7a33a96f43dc": {
           "correct": 64,
           "name": "Samar",
-          "points": 79.0,
-          "quizzes": 31,
-          "seconds": 32841.2,
-          "skipped": 2188,
-          "wrong": 98
+          "points": 77.0,
+          "quizzes": 32,
+          "seconds": 32955.8,
+          "skipped": 2194,
+          "wrong": 102
         },
         "u42855314c4234a8f": {
-          "correct": 47,
+          "correct": 53,
           "name": ".....",
-          "points": 83.0,
-          "quizzes": 7,
-          "seconds": 1167.2,
-          "skipped": 39,
-          "wrong": 22
+          "points": 94.5,
+          "quizzes": 8,
+          "seconds": 1266.2,
+          "skipped": 42,
+          "wrong": 23
         }
       }
     }
@@ -122,8 +145,25 @@
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [],
-      "played": 3,
+      "mistakes": [
+        [
+          "English Vocabulary/Idioms/04_D",
+          "67c04aa4fa52"
+        ],
+        [
+          "English Vocabulary/Idioms/04_D",
+          "ae3ce682b3b1"
+        ],
+        [
+          "English Vocabulary/Idioms/04_D",
+          "57d8d15fcc1a"
+        ],
+        [
+          "English Vocabulary/Idioms/04_D",
+          "60ff0b17e2cf"
+        ]
+      ],
+      "played": 4,
       "topics": {
         "Chemistry": [
           0,
@@ -136,11 +176,15 @@
         "Geography": [
           0,
           6
+        ],
+        "Idioms": [
+          0,
+          4
         ]
       }
     },
     "u42855314c4234a8f": {
-      "best_share": 0.32,
+      "best_share": 0.6,
       "first": "2026-12-13T14:30Z",
       "mistakes": [
         [
@@ -170,9 +214,13 @@
         [
           "General Studies/Chemistry/00_All chapters combined",
           "fd6900c88dd0"
+        ],
+        [
+          "English Vocabulary/Idioms/04_D",
+          "67c04aa4fa52"
         ]
       ],
-      "played": 3,
+      "played": 4,
       "topics": {
         "Chemistry": [
           3,
@@ -185,6 +233,10 @@
         "Geography": [
           3,
           6
+        ],
+        "Idioms": [
+          6,
+          1
         ]
       }
     }
@@ -202,13 +254,13 @@
   "streaks": {
     "u23bf7a33a96f43dc": {
       "best": 4,
-      "count": 2,
-      "last": "2026-12-24"
+      "count": 3,
+      "last": "2026-12-25"
     },
     "u42855314c4234a8f": {
-      "best": 2,
-      "count": 2,
-      "last": "2026-12-24"
+      "best": 3,
+      "count": 3,
+      "last": "2026-12-25"
     }
   },
   "top3_posted": [
@@ -309,6 +361,10 @@
             "correct": 0,
             "wrong": 0
           },
+          "English Vocabulary/Idioms/04_D": {
+            "correct": 6,
+            "wrong": 5
+          },
           "General Studies/Biology/00_All chapters combined": {
             "correct": 0,
             "wrong": 0
@@ -349,6 +405,7 @@
         "chapters": {
           "English Vocabulary/Homonyms/00_All chapters combined": 10,
           "English Vocabulary/Idioms/03_C": 10,
+          "English Vocabulary/Idioms/04_D": 10,
           "General Studies/Biology/00_All chapters combined": 10,
           "General Studies/Chemistry/00_All chapters combined": 10,
           "General Studies/Chemistry/04_Physical and Chemical Changes": 17,
@@ -359,26 +416,26 @@
           "General Studies/Polity/00_All chapters combined": 10,
           "General Studies/Static GK/00_All chapters combined": 10
         },
-        "quizzes": 11
+        "quizzes": 12
       },
       "users": {
         "u23bf7a33a96f43dc": {
           "correct": 29,
           "name": "Samar",
-          "points": 40.0,
-          "quizzes": 6,
-          "seconds": 1200.2,
-          "skipped": 53,
-          "wrong": 36
+          "points": 38.0,
+          "quizzes": 7,
+          "seconds": 1314.8,
+          "skipped": 59,
+          "wrong": 40
         },
         "u42855314c4234a8f": {
-          "correct": 31,
+          "correct": 37,
           "name": ".....",
-          "points": 52.0,
-          "quizzes": 5,
-          "seconds": 991.9,
-          "skipped": 36,
-          "wrong": 20
+          "points": 63.5,
+          "quizzes": 6,
+          "seconds": 1090.9,
+          "skipped": 39,
+          "wrong": 21
         }
       }
     }
