@@ -1,6 +1,5 @@
 """Tests for the daily timetable: automatic quizzes, the practice set, yesterday's top 3, /mystats,
 the group size and the pinned schedule."""
-import os
 import random
 import sys
 import unittest
@@ -125,8 +124,7 @@ class DailyListenerTests(unittest.TestCase):
         (quiz_id, kwargs), = self.play(listener)
         entry = kwargs["entry"]
         self.assertEqual((entry.pick, entry.timer), (10, 15))
-        self.assertIn("@daily-", entry.key)
-        self.assertFalse(entry.key.endswith("@manual"))                                 # counts for the leaderboards
+        self.assertTrue(entry.counted)                                                   # for the leaderboards
         self.assertIn("Morning quiz", entry.intro)
         self.assertTrue(quiz_id in {r["id"] for r in ta.ROWS if r["number"] in (0, None)})
         scores = qb.load_scores()
@@ -197,9 +195,10 @@ class DailyListenerTests(unittest.TestCase):
         self.assertIn("2026-12-21", qb.load_scores()["top3_posted"])                   # and it does not keep checking
 
     def test_the_admins_repeat_last_is_not_overwritten(self):
-        listener = self.make(at(22, 8, 5), last_path=Path(self.tmp.name) / "last.json")
+        listener = self.make(at(22, 8, 5))
         self.play(listener)
-        self.assertFalse((Path(self.tmp.name) / "last.json").exists())
+        self.assertIsNone(listener.menu.last)
+        self.assertNotIn("last_quiz", qb.load_scores())
 
     def test_a_failed_automatic_quiz_alerts_the_owner_but_says_nothing_in_the_group(self):
         listener = self.make(at(22, 8, 5))

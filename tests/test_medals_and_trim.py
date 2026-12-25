@@ -1,4 +1,4 @@
-"""Tests for the rank medals on the weekly/monthly boards and the sent.json trimming."""
+"""Tests for the rank medals on the result messages and leaderboards."""
 
 import sys
 import unittest
@@ -42,7 +42,7 @@ class MedalTests(unittest.TestCase):
     def test_the_monthly_board_has_medals_too(self):
         start = datetime(2026, 10, 31, 20, tzinfo=IST)
         text = qb.build_monthly_message(start, {"a": user("A", 3)}, start)
-        self.assertIn("\U0001F947 A - ", text)
+        self.assertIn("\U0001F947 A : ", text)
 
 
 class FinalResultTests(unittest.TestCase):
@@ -50,30 +50,9 @@ class FinalResultTests(unittest.TestCase):
         cards = [qb.Scorecard(i, f"P{i}", 5 - i, 0, 0, float(5 - i), 10.0) for i in range(4)]
         polls = [qb.SentPoll("p", "q", 0, "a", 0.0, "id")] * 5
         text = qb.build_results_message("T", polls, cards, True, "")
-        self.assertIn("\U0001F947 P0 - ", text)
-        self.assertIn("\U0001F949 P2 - ", text)
-        self.assertIn("4. P3 - ", text)
-
-
-class TrimSentTests(unittest.TestCase):
-    def record(self, count):
-        return {f"q{i}@x": {"posted_at": f"2026-10-{i + 1:02d}T06:00:00Z", "sent": 2,
-                            "failed": 0, "skipped": 0,
-                            "questions": [{"id": "a", "q": "x"}]} for i in range(count)}
-
-    def test_only_the_newest_lists_are_kept_and_no_record_is_removed(self):
-        rec = self.record(6)
-        dropped = qb.trim_sent_questions(rec, keep=2)
-        self.assertEqual(dropped, 4)
-        self.assertEqual(len(rec), 6)
-        with_lists = sorted(k for k, v in rec.items() if "questions" in v)
-        self.assertEqual(with_lists, ["q4@x", "q5@x"])
-        self.assertEqual(rec["q0@x"]["sent"], 2)
-
-    def test_nothing_changes_when_under_the_limit(self):
-        rec = self.record(3)
-        self.assertEqual(qb.trim_sent_questions(rec, keep=5), 0)
-        self.assertTrue(all("questions" in v for v in rec.values()))
+        self.assertIn("\U0001F947 P0 : ", text)
+        self.assertIn("\U0001F949 P2 : ", text)
+        self.assertIn("4. P3 : ", text)
 
 
 if __name__ == "__main__":

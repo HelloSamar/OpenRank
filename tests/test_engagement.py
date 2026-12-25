@@ -3,14 +3,13 @@
 import os
 import sys
 import unittest
-from datetime import date, datetime, timedelta
+from datetime import date, datetime
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import quiz_bot as qb
-import test_safety as ts
 
 IST = qb.LOCAL_TZ
 
@@ -66,7 +65,7 @@ class StreakTests(unittest.TestCase):
         cards = [qb.Scorecard(1, "Asha", 3, 3, 0, 0, 5.0)]
         polls = [qb.SentPoll("p", "q", 0, "a", 0.0, "id")] * 3
         text = qb.build_results_message("T", polls, cards, True, "", True, lambda card: 4)
-        self.assertIn("Asha \U0001F5254 - ", text)
+        self.assertIn("Asha \U0001F5254 : ", text)
 
 
 class AwardTests(unittest.TestCase):
@@ -121,47 +120,6 @@ class InviteLineTests(unittest.TestCase):
 
 def entry(quiz_id, when, pick=20):
     return qb.ScheduleEntry(when=when, quiz_id=quiz_id, key=f"{quiz_id}@{when:%Y%m%d%H%M}", pick=pick)
-
-
-class ReminderTests(ts.SafetyCase):
-    def texts(self):
-        return [t for t in self.fake.texts("-100") if "Quiz Reminder" in t]
-
-    def test_a_reminder_is_posted_once_for_a_quiz_that_starts_soon(self):
-        self.schedule(("ows900", ts.NOW + timedelta(minutes=20)))
-        self.run_it()
-        self.run_it()
-        reminders = self.texts()
-        self.assertEqual(len(reminders), 1)
-        self.assertIn("Get ready", reminders[0])
-
-    def test_no_reminder_when_the_quiz_is_far_away(self):
-        self.schedule(("ows900", ts.NOW + timedelta(hours=3)))
-        self.run_it()
-        self.assertEqual(self.texts(), [])
-
-    def test_reminders_can_be_switched_off(self):
-        self.schedule(("ows900", ts.NOW + timedelta(minutes=20)))
-        with mock.patch.object(qb, "REMINDER_MINUTES_BEFORE", 0):
-            self.run_it()
-        self.assertEqual(self.texts(), [])
-
-    def test_quizzes_starting_together_share_one_reminder(self):
-        a = entry("A_ows", ts.NOW + timedelta(minutes=20))
-        b = entry("B_idm", ts.NOW + timedelta(minutes=21))
-        text = qb.build_reminder_message([b, a])
-        self.assertLess(text.index("A"), text.index("B"))
-        self.assertEqual(text.count("\u23F0"), 2)
-
-
-class LastQuizOfTheDayTests(ts.SafetyCase):
-    def test_the_after_quiz_posts_wait_for_the_last_quiz_of_the_day(self):
-        self.schedule(("ows900", ts.NOW - timedelta(minutes=5)),
-                      ("ows900", ts.NOW + timedelta(hours=1)))       # later today
-        self.run_it()
-        joined = " ".join(self.fake.texts("-100"))
-        self.assertNotIn("All Quizzes", joined)
-        self.assertNotIn("Tomorrow's Quiz Schedule", joined)
 
 
 if __name__ == "__main__":

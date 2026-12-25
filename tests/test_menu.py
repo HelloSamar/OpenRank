@@ -3,7 +3,6 @@
 import os
 import sys
 import unittest
-from datetime import timedelta
 from pathlib import Path
 from unittest import mock
 
@@ -22,7 +21,9 @@ class MenuCase(ts.SafetyCase):
     def setUp(self):
         super().setUp()
         self.fake.menus = {}                  # these tests start with NO menu
-        self.schedule()                       # only the far-future filler entry: nothing is due
+
+    def run_it(self):
+        return qb.sync_bot_commands("tok")    # the bot does this every time it starts
 
     def calls(self, method):
         return [scope for m, scope in self.fake.menu_calls if m == method]
@@ -33,11 +34,11 @@ class MenuCase(ts.SafetyCase):
 
 class RepairTests(MenuCase):
     def test_a_missing_menu_is_set_and_the_owner_is_told_once(self):
-        self.assertEqual(self.run_it(), 0)
+        self.assertTrue(self.run_it())
         self.assertEqual(self.fake.menus["default"], WANTED)
         self.assertEqual(len(self.restored_alerts()), 1)
         self.assertIn("restored it", self.restored_alerts()[0])
-        self.run_it(ts.NOW + timedelta(minutes=15))
+        self.run_it()
         self.assertEqual(self.calls("setMyCommands"), ["default", ADMIN])  # only the first time
         self.assertEqual(len(self.restored_alerts()), 1)
 
@@ -117,7 +118,7 @@ class AdminMenuTests(MenuCase):
         self.fake.menus[ADMIN] = [{"command": "old", "description": "Old thing"}]
         self.run_it()
         self.assertEqual(self.fake.menus[ADMIN], ADMIN_WANTED)
-        self.run_it(ts.NOW + timedelta(minutes=15))
+        self.run_it()
         self.assertEqual(self.calls("setMyCommands"), [ADMIN])             # set once, not on every check
 
     def test_the_admin_list_can_be_switched_off(self):
@@ -129,36 +130,22 @@ class AdminMenuTests(MenuCase):
 
 
 class SafetyOfTheRepairTests(MenuCase):
-    def test_a_refusing_telegram_never_stops_the_quizzes(self):
-        self.schedule(("ows900", ts.NOW - timedelta(hours=1)))
+    def test_a_refusing_telegram_never_stops_the_bot(self):
         self.fake.fail_menu = True
-        self.assertEqual(self.run_it(), 0)
-        self.assertEqual(len(self.fake.polls), 3)
+        self.assertFalse(self.run_it())
         self.assertEqual(self.restored_alerts(), [])
 
     def test_an_unexpected_error_never_escapes(self):
         with mock.patch.object(qb, "_sync_bot_commands", side_effect=RuntimeError("boom")):
             self.assertFalse(qb.sync_bot_commands("tok"))
-        self.assertEqual(self.run_it(), 0)
 
     def test_it_can_be_switched_off(self):
         with mock.patch.object(qb, "SYNC_COMMANDS", False):
             self.run_it()
         with mock.patch.dict(os.environ, {"DISABLE_COMMANDS": "true"}):
-            self.run_it(ts.NOW + timedelta(minutes=15))
+            self.run_it()
         self.assertEqual(self.fake.menu_calls, [])
 
-    def test_the_menu_is_checked_before_messages_are_read(self):
-        self.run_it()
-        names = [method for method, _ in self.fake.calls]
-        self.assertLess(names.index("getMyCommands"), names.index("getUpdates"))
-
-    def test_dry_runs_and_manual_runs_never_touch_the_menu(self):
-        self.assertIn(qb.run_scheduled("", "", True, now=ts.NOW), (0, 1))
-        with mock.patch.dict(os.environ, {"BOT_TOKEN": "tok", "CHAT_ID": "-100"}), \
-                mock.patch.object(qb.signal, "signal"):
-            qb.main(["--quiz", "ows900"])
-        self.assertEqual(self.fake.menu_calls, [])
 
     def test_the_menu_text_is_what_botfather_accepts(self):
         for command, description in responder.COMMANDS:

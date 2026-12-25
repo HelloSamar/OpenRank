@@ -165,7 +165,8 @@ class MenuFlowTests(unittest.TestCase):
         self.assertIn("General Studies \u203A Biology", edit["text"])
         self.assertIn("Choose the chapter", edit["text"])
         self.assertEqual(names(edit["reply_markup"], "h"),
-                         ["00. All chapters combined", "01. Cell Structure", "02. Genetics", "10. Ecology"])
+                         ["00. All chapters combined \u00B7 919", "01. Cell Structure \u00B7 539",
+                          "02. Genetics \u00B7 80", "10. Ecology \u00B7 300"])
         back = [b["callback_data"] for b in buttons(edit["reply_markup"])]
         self.assertIn(f"aq:tok1:s:{GSN}:0", back)                                              # Back: the group
 
@@ -221,7 +222,7 @@ class MenuFlowTests(unittest.TestCase):
     def test_a_single_chapter_subject_still_offers_00(self):
         menu, api, _ = self.open()
         menu.handle(press(f"aq:tok1:u:{CHEM}"))
-        self.assertEqual(names(api.edits()[-1]["reply_markup"], "h"), ["00. All chapters combined", "01. Atoms"])
+        self.assertEqual(names(api.edits()[-1]["reply_markup"], "h"), ["00. All chapters combined \u00B7 473", "01. Atoms \u00B7 473"])
 
     def test_an_older_file_without_chapters_is_a_subject_of_its_own(self):
         menu, api, _ = self.open()
@@ -349,12 +350,12 @@ class MenuFlowTests(unittest.TestCase):
         menu.handle(press(f"aq:tok1:u:{node}"))
         first = api.edits()[-1]
         self.assertIn("page 1 of 2", first["text"])
-        self.assertEqual(names(first["reply_markup"], "h")[:3], ["00. All chapters combined", "01. Topic 1", "02. Topic 2"])
+        self.assertEqual(names(first["reply_markup"], "h")[:3], ["00. All chapters combined \u00B7 100", "01. Topic 1 \u00B7 100",
+                                                           "02. Topic 2 \u00B7 100"])
         self.assertEqual(len(names(first["reply_markup"], "h")), aq.CHAPTER_PAGE_SIZE)
         menu.handle(press(f"aq:tok1:c:{node}:1"))
         second = api.edits()[-1]
-        self.assertEqual(names(second["reply_markup"], "h"), ["10. Topic 10", "11. Topic 11", "12. Topic 12",
-                                                              "13. Topic 13", "25. Topic 25", "30. Topic 30"])
+        self.assertEqual(names(second["reply_markup"], "h"), [f"{n}. Topic {n} \u00B7 100" for n in (10, 11, 12, 13, 25, 30)])
         menu.handle(press(f"aq:tok1:h:{node}:15"))                                              # index counts across pages
         self.assertIn("Chapter 30: Topic 30", api.edits()[-1]["text"])
 
@@ -597,7 +598,7 @@ class ListenerTests(unittest.TestCase):
         self.assertEqual((entry.timer, entry.pick, entry.strategy), (20, 100, "random"))
         self.assertIn("100 questions", entry.intro)
         self.assertIn("20 seconds", entry.intro)
-        self.assertFalse(entry.key.endswith("@manual"))                                   # counts for leaderboards
+        self.assertTrue(entry.counted)                                   # counts for leaderboards
         self.assertIsNone(listener.busy)
         self.assertEqual(listener.quizzes_run, 1)
 
@@ -612,7 +613,7 @@ class ListenerTests(unittest.TestCase):
     def test_test_chat_saves_nothing_and_counts_for_nothing(self):
         listener = self.listener(persist=False)
         calls, _ = self.run_start(listener, self.request())
-        self.assertTrue(calls[0][4]["entry"].key.endswith("@manual"))
+        self.assertFalse(calls[0][4]["entry"].counted)
         self.assertIsNone(calls[0][4]["scores"])
         self.assertFalse(qb.SCORES_FILE.exists())
 
@@ -620,7 +621,7 @@ class ListenerTests(unittest.TestCase):
         listener = self.listener()
         self.run_start(listener, self.request())
         last = self.api.sent()[-1]
-        self.assertEqual(last["chat_id"], GROUP)
+        self.assertEqual(last["chat_id"], str(GROUP))                      # the group, even if started in private
         self.assertIn("/startOpenRank", last["text"])
 
     def test_the_reminder_can_be_switched_off(self):
@@ -1130,40 +1131,17 @@ class SettingsAndGitTests(unittest.TestCase):
 
 
 class NameStructureTests(unittest.TestCase):
-    """Quiz files named  Subject Name_Chapter No_Chapter Name  (and the older names, unchanged)."""
-
-    def test_chapter_names_are_recognised(self):
-        self.assertEqual(qb.parse_chapter_id("Biology_3_Cell Structure"), ("Biology", 3, "Cell Structure"))
-        self.assertEqual(qb.parse_chapter_id("Computer Awareness_12_Networks & Internet"),
-                         ("Computer Awareness", 12, "Networks & Internet"))
-        self.assertEqual(qb.parse_chapter_id("Static GK_05_Ancient_India"), ("Static GK", 5, "Ancient_India"))
-        for other in ("Biology", "Idioms_idm", "Synonyms Set 1_ows", "ows000", "Biology_x_Cells", "A_1_", "_1_B",
-                      "Biology_3", "Biology__Cells"):
-            with self.subTest(other=other):
-                self.assertIsNone(qb.parse_chapter_id(other))
-
-    def test_group_messages_show_subject_chapter_number_and_name(self):
-        self.assertEqual(qb.quiz_display_name("Biology_3_Cell Structure"), "Biology \u2013 Chapter 3: Cell Structure")
-        self.assertEqual(qb.quiz_title("Maths_10_Percentage"), "Maths \u2013 Chapter 10: Percentage")
-        self.assertEqual(qb.quiz_title("Brand New_2_Topic"), "Brand New \u2013 Chapter 2: Topic")     # unknown subject
-
-    def test_subject_decides_topic_and_default_speed_like_before(self):
-        self.assertEqual(qb.quiz_prefix("Biology_3_Cell Structure"), "bio")
-        self.assertEqual(qb.quiz_timer("Biology_3_Cell Structure"), 15)
-        self.assertEqual(qb.quiz_timer("Maths_1_Percentage"), qb.TIMER_BY_PREFIX["mth"])
-        self.assertEqual(qb.quiz_timer("Brand New_2_Topic"), qb.POLL_TIMER_SECONDS)
-        self.assertEqual(qb.quiz_timer("Biology_3_Cell Structure", 20), 20)                        # the admin's choice wins
+    """Quiz files named  <Subject>/NN_Chapter Name.json ."""
 
     def test_names_from_folders(self):
         cases = {"General Studies/Biology/03_Cell Structure": "Biology \u2013 Chapter 3: Cell Structure",
                  "Maths/10_Percentage": "Maths \u2013 Chapter 10: Percentage",
                  "English Vocabulary/Idioms/01_Idioms": "Idioms \u2013 Chapter 1: Idioms",
                  "General Studies/Biology/00_All chapters combined": "Biology \u2013 All chapters combined",
-                 "Brand New/Topics/02_Something": "Topics \u2013 Chapter 2: Something"}
+                 "Brand New/Topics/02_Something": "Topics \u2013 Chapter 2: Something",
+                 "Loose file": "Loose file"}
         for quiz_id, expected in cases.items():
             self.assertEqual(qb.quiz_display_name(quiz_id), expected, quiz_id)
-            self.assertEqual(qb.quiz_title(quiz_id), expected, quiz_id)
-        self.assertEqual(qb.quiz_prefix("General Studies/Biology/03_Cell Structure"), "bio")
 
     def test_the_combined_id(self):
         self.assertEqual(qb.combined_id("General Studies/Biology"), "General Studies/Biology/00_All chapters combined")
@@ -1172,27 +1150,20 @@ class NameStructureTests(unittest.TestCase):
         for no in ("00_x", "A/01_x", "A/B/10_x", "A/x", "Biology"):
             self.assertFalse(qb.is_combined_id(no), no)
 
-    def test_older_names_read_exactly_as_before(self):
-        for quiz_id, expected in (("Synonyms Set 1_ows", ("Synonyms Set 1", "ows")), ("Biology", ("Biology", "bio")),
-                                  ("Static GK", ("Static GK", "gk")), ("Idioms_idm", ("Idioms", "idm")),
-                                  ("ows000", ("ows000", "ows")), ("Maths & Reasoning (Set 2)_mth",
-                                                                   ("Maths & Reasoning (Set 2)", "mth"))):
-            self.assertEqual(qb.split_quiz_id(quiz_id), expected, quiz_id)
-
     def test_natural_order(self):
         names = ["Chapter 10", "chapter 2", "Chapter 1", "Chapter 21", "Chapter 3"]
         self.assertEqual(sorted(names, key=qb.natural_key),
                          ["Chapter 1", "chapter 2", "Chapter 3", "Chapter 10", "Chapter 21"])
 
-    def test_quizlists_shows_chapters_in_order(self):
+    def test_quizlists_shows_one_line_per_subject_folder(self):
         with tempfile.TemporaryDirectory() as tmp:
-            folder = Path(tmp)
-            good = json.dumps([["Question?", ["a", "b"], 0, ""]] * 3)
-            for name in ("Biology_10_Ecology", "Biology_2_Genetics"):
+            folder = Path(tmp) / "Biology"
+            folder.mkdir()
+            good = json.dumps([[f"Question {i}?", ["a", "b"], 0, ""] for i in range(3)])
+            for name in ("10_Ecology", "2_Genetics"):
                 (folder / f"{name}.json").write_text(good, encoding="utf-8")
-            with mock.patch.object(qb, "QUIZ_DIR", folder):
-                text = qb.quiz_list_text()
-        self.assertLess(text.index("Chapter 2: Genetics"), text.index("Chapter 10: Ecology"))
+            with mock.patch.object(qb, "QUIZ_DIR", Path(tmp)):
+                self.assertEqual(qb.quiz_list_text(), "\u2022 Biology \u2013 2 chapters, 6 questions")
 
 
 class WindowTests(unittest.TestCase):

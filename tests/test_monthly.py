@@ -1,10 +1,8 @@
 """Tests for the monthly leaderboard and the "added to weekly and monthly" note."""
 
-import json
-import os
 import sys
 import unittest
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -96,7 +94,7 @@ class MonthlyTotalsTests(unittest.TestCase):
                         "skipped": 4, "seconds": 69}}
         message = qb.build_monthly_message(start, users, ist(2026, 11, 30, 19, 7))
         self.assertIn("Monthly Leaderboard", message)
-        self.assertIn("samar - 7/20, \u2705 4, \u274C 2, \u23ED 4, \u23F1 1 min 9 sec", message)
+        self.assertIn("samar : 7/20, \u2705 4, \u274C 2, \u23ED 4, \u23F1 1 min 9 sec", message)
         self.assertIn("Scores reset on Mon 30 Nov, 8:00 PM IST.", message)
 
 
@@ -167,37 +165,20 @@ class PostMonthlyTests(unittest.TestCase):
 
 
 class LeaderboardNoteTests(ts.SafetyCase):
-    def run_main(self, args):
-        env = {"BOT_TOKEN": "tok", "CHAT_ID": "-100"}
-        with mock.patch.dict(os.environ, env), mock.patch.object(qb.signal, "signal"):
-            return qb.main(args)
+    def result(self, chat_id="-100", counted=True):
+        plan = qb.QuizPlan(when=ts.NOW, quiz_id="ows900", timer=10, counted=counted)
+        qb.run_quiz(qb.load_quiz("ows900"), "tok", chat_id, "ows900", entry=plan)
+        return next(m["text"] for m in self.fake.sent if str(m["chat_id"]) == chat_id and "Final Result" in m["text"])
 
-    def group_texts(self):
-        return [m["text"] for m in self.fake.sent if str(m["chat_id"]) == "-100"]
+    def test_a_group_result_says_scores_are_added_to_both_leaderboards(self):
+        self.assertIn(qb.LEADERBOARD_NOTE, self.result())
+        self.assertIn("weekly and monthly", qb.LEADERBOARD_NOTE)
 
-    def test_a_scheduled_result_says_scores_are_added_to_both_leaderboards(self):
-        self.schedule(("ows900", ts.NOW - timedelta(hours=1)))
-        self.run_it()
-        results = [t for t in self.group_texts() if "Final Result" in t]
-        self.assertEqual(len(results), 1)
-        self.assertIn(qb.LEADERBOARD_NOTE, results[0])
-        self.assertIn("weekly and monthly", results[0])
+    def test_a_test_quiz_does_not_make_that_promise(self):
+        self.assertNotIn("leaderboard", self.result(counted=False))
 
-    def test_a_scheduled_run_updates_the_monthly_totals_in_scores_json(self):
-        self.schedule(("ows900", ts.NOW - timedelta(hours=1)))
-        self.run_it()
-        data = json.loads((self.tmp / "scores.json").read_text())
-        self.assertEqual(len(data["months"]), 1)
-        users = next(iter(data["months"].values()))["users"]
-        self.assertEqual(list(users), [qb.user_key(7)])
-
-    def test_a_manual_run_does_not_make_that_promise(self):
-        self.assertEqual(self.run_main(["--quiz", "ows900"]), 0)
-        results = [t for t in self.group_texts() if "Final Result" in t]
-        self.assertEqual(len(results), 1)
-        self.assertNotIn("leaderboard", results[0])
-        self.assertFalse((self.tmp / "scores.json").exists()
-                         and json.loads((self.tmp / "scores.json").read_text()).get("months"))
+    def test_a_private_quiz_does_not_make_that_promise(self):
+        self.assertNotIn("leaderboard", self.result(chat_id="42"))
 
     def test_the_note_is_not_added_when_scores_could_not_be_collected(self):
         text = qb.build_results_message("Quiz", [], [], False, "Scores could not be collected.", True)

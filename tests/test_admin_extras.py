@@ -265,7 +265,6 @@ class RecoveryTests(tc.CommandCase):
                                   "Asha", GROUP, 1)
         with mock.patch.object(qb, "run_quiz", fake_run_quiz), mock.patch.object(qb, "log_outcome"), \
                 mock.patch.object(qb, "post_weekly_if_due"), mock.patch.object(qb, "post_monthly_if_due"):
-            self.listener.last_path = self.tmp / "last.json"
             self.listener.start(request)
         self.assertEqual(seen[0]["meta"]["quiz_id"], "General Studies/Biology/01_Cells")
         self.assertEqual(len(seen[0]["polls"]), 2)
@@ -273,7 +272,7 @@ class RecoveryTests(tc.CommandCase):
         self.assertEqual(self.menu.last, {"quiz_id": "General Studies/Biology/01_Cells",
                                           "name": "Biology \u2013 Chapter 1: Cells",
                                           "questions": 3, "timer": 15})
-        self.assertEqual(json.loads((self.tmp / "last.json").read_text()), self.menu.last)
+        self.assertEqual(qb.load_scores()["last_quiz"], self.menu.last)        # survives a restart
 
 
 class EndToEndExtraTests(tc.CommandCase):
@@ -405,7 +404,7 @@ class CommandLineTests(tc.CommandCase):
         for number in (signal.SIGINT, signal.SIGTERM):                 # main() installs its own handlers
             self.addCleanup(signal.signal, number, signal.getsignal(number))
         self.addCleanup(qb.logger.setLevel, qb.logger.level)
-        for name, value in (("PROGRESS_FILE", self.tmp / "progress.json"), ("LAST_FILE", self.tmp / "last.json")):
+        for name, value in (("PROGRESS_FILE", self.tmp / "progress.json"),):
             p = mock.patch.object(aq, name, value)
             p.start()
             self.addCleanup(p.stop)

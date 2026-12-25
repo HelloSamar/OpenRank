@@ -52,18 +52,18 @@ class WeekSummaryTests(unittest.TestCase):
     def test_add_week_activity_accumulates_per_week(self):
         scores = {"weeks": {}}
         when = datetime(2026, 12, 15, 10, tzinfo=IST)
-        qb.add_week_activity(scores, "Idioms_idm", 20, when)
-        qb.add_week_activity(scores, "Idioms_idm", 10, when)
+        qb.add_week_activity(scores, "Idioms", 20, when)
+        qb.add_week_activity(scores, "Idioms", 10, when)
         qb.add_week_activity(scores, "Homonyms_vcb", 15, when)
         act = qb.week_activity(scores, qb.week_start_for(when))
         self.assertEqual(act["quizzes"], 3)
-        self.assertEqual(act["chapters"], {"Idioms_idm": 30, "Homonyms_vcb": 15})
+        self.assertEqual(act["chapters"], {"Idioms": 30, "Homonyms_vcb": 15})
         self.assertEqual(qb.week_users(scores, qb.week_start_for(when)), {})   # no users added
 
     def test_weekly_message_contains_the_summary(self):
         start = datetime(2026, 11, 1, 20, tzinfo=IST)
         users = {"a": person("Asha", 27, 3)}
-        text = qb.build_weekly_message(start, users, start, activity={"quizzes": 2, "chapters": {"Idioms_idm": 40}})
+        text = qb.build_weekly_message(start, users, start, activity={"quizzes": 2, "chapters": {"Idioms": 40}})
         self.assertIn("Week at a glance", text)
         self.assertIn("Quizzes run: 2", text)
         self.assertIn("1. Idioms - 40", text)
@@ -93,23 +93,23 @@ class ExtraSummaryTests(unittest.TestCase):
         activity = {"quizzes": 3, "answers": {
             "English Vocabulary/Idioms/01_A": {"correct": 9, "wrong": 1},       # 90%
             "English Vocabulary/Homonyms/01_A": {"correct": 4, "wrong": 8},     # 33%
-            "Idioms_idm": {"correct": 1, "wrong": 2}}}                          # too few answers
+            "Idioms": {"correct": 1, "wrong": 2}}}                          # too few answers
         text = "\n".join(qb.build_week_summary({"a": person("A", 14, 11)}, activity))
         self.assertIn("Hardest chapter: Homonyms \u2013 Chapter 1: A (33% correct)", text)
         self.assertIn("Easiest chapter: Idioms \u2013 Chapter 1: A (90% correct)", text)
 
     def test_no_hardest_easiest_with_fewer_than_two_chapters(self):
-        activity = {"quizzes": 1, "answers": {"Idioms_idm": {"correct": 9, "wrong": 1}}}
+        activity = {"quizzes": 1, "answers": {"Idioms": {"correct": 9, "wrong": 1}}}
         self.assertNotIn("Hardest", "\n".join(qb.build_week_summary({"a": person("A", 9, 1)}, activity)))
 
     def test_add_week_activity_records_right_and_wrong_per_chapter(self):
         scores = {"weeks": {}}
         when = datetime(2026, 12, 15, 10, tzinfo=IST)
         results = {"q1": qb.QuestionResult("q1", 3, 1, 0), "q2": qb.QuestionResult("q2", 2, 2, 1)}
-        qb.add_week_activity(scores, "Idioms_idm", 2, when, results)
-        qb.add_week_activity(scores, "Idioms_idm", 2, when, results)
+        qb.add_week_activity(scores, "Idioms", 2, when, results)
+        qb.add_week_activity(scores, "Idioms", 2, when, results)
         act = qb.week_activity(scores, qb.week_start_for(when))
-        self.assertEqual(act["answers"]["Idioms_idm"], {"correct": 10, "wrong": 6})
+        self.assertEqual(act["answers"]["Idioms"], {"correct": 10, "wrong": 6})
 
 
 def card(uid, name, correct=3, wrong=1):
@@ -214,7 +214,7 @@ class WeeklyRowFormatTests(unittest.TestCase):
         start = datetime(2026, 12, 1, tzinfo=timezone.utc)
         users = {"a": {"name": "samar", "correct": 4, "wrong": 2, "skipped": 4, "points": 7, "seconds": 69.0, "quizzes": 1}}
         text = qb._board_message("M", start, start + timedelta(days=30), users, start, 20, "x")
-        self.assertIn("samar - 7/20, \u2705 4, \u274C 2, \u23ED 4, \u23F1 1 min 9 sec", text)
+        self.assertIn("samar : 7/20, \u2705 4, \u274C 2, \u23ED 4, \u23F1 1 min 9 sec", text)
 
 
 if __name__ == "__main__":
