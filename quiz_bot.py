@@ -1,42 +1,29 @@
 #!/usr/bin/env python3
-"""
-Scheduled Telegram Quiz Poll poster.
+"""The quiz engine: quiz files, Telegram calls, polls, results, scores and leaderboards.
 
-This file is a modified version that adds:
-- --intro CLI option for manual runs
-- SIGINT/SIGTERM graceful shutdown handling
-- getUpdates offset persistence to BASE_DIR/.updates_offset
-- Optional webhook scaffold (opt-in via WEBHOOK_ENABLED env var)
-
-All other behaviour remains as in the original project.
+It does not run by itself: admin_quiz.py listens to Telegram and calls it.
 """
 
-import argparse
 import hashlib
 import hmac
-import html as htmllib
 import json
 import logging
 import os
-import queue
 import random
 import re
 import sys
 import tempfile
+import threading
 import time
-import signal
 import unicodedata
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Callable, Dict, Iterator, List, Optional, Tuple
-import threading
 
 import requests
+
 import responder
-from quiz_subject_prefixes import SUBJECT_BY_PREFIX as _SUBJECT_BY_PREFIX
-from quiz_subject_support import TIMER_BY_SUBJECT_PREFIX, subject_for_quiz_id
-from http.server import BaseHTTPRequestHandler, HTTPServer
 
 # --------------------------------------------------------------------------- #
 # Settings
@@ -52,14 +39,6 @@ REQUEST_TIMEOUT = (10, 30)      # (connect, read) timeouts in seconds
 
 # --- Poll behaviour (change these to taste) ---------------------------------
 POLL_TIMER_SECONDS = 15           # default
-TIMER_BY_PREFIX = {
-    "ows": 10,    # one word substitution
-    "idm": 15,    # idioms
-    "rsn": 25,    # reasoning
-    "mth": 60,    # maths
-    "cmp": 15,    # computer knowledge
-}
-TIMER_BY_PREFIX.update({k: v for k, v in TIMER_BY_SUBJECT_PREFIX.items() if k not in TIMER_BY_PREFIX})
 POLL_GAP_SECONDS = 0              # extra pause after a poll closes, before the next one
 
 REPEAT_COOLDOWN_DAYS = 7
@@ -78,22 +57,12 @@ RESULTS_MAX_ROWS = 20
 RESULT_GRACE_SECONDS = 3
 MAX_LONG_POLL = 3               # keep short: a shutdown request waits for the current poll
 
-SUBJECT_BY_PREFIX = dict(_SUBJECT_BY_PREFIX)
-
 # --- Safety nets ----------------------------------------------------------------
-MAX_LATE_HOURS = 12             # a quiz later than this is skipped, not posted (0 = never skip)
-SCHEDULE_WARN_DAYS = 14         # tell the owner when less than this many days are scheduled
 ALERT_REPEAT_HOURS = 6          # a problem that is still there is repeated this often
 PIN_WEEKLY_LEADERBOARD = False  # True: pin the weekly leaderboard (the bot needs the "pin" right)
 SYNC_COMMANDS = True            # keep the bot's command menu equal to COMMANDS in responder.py
 
-# After the last quiz of a run, post two extra messages: tomorrow's schedule and the list of
-# all quizzes, each with a "contact the owner" note. Set to False to switch one off.
-POST_NEXT_DAY_SCHEDULE = True
-POST_QUIZ_LIST = True
-
 # Engagement extras
-REMINDER_MINUTES_BEFORE = 30     # reminder post this long before a quiz (0 = no reminders)
 STREAK_MIN_SHOW = 2              # show a streak (fire + days) from this many days in a row
 STREAK_KEEP_DAYS = 60            # forget people who have not played for this long
 AWARD_MIN_ANSWERS = 20           # answers needed before someone can win an award
@@ -134,11 +103,6 @@ MAX_MESSAGE_LENGTH = 4000
 
 BASE_DIR = Path(__file__).resolve().parent
 QUIZ_DIR = BASE_DIR / "quizzes"
-SCHEDULE_FILE = BASE_DIR / "schedule.json"
-SENT_FILE = BASE_DIR / "sent.json"
-# Only the newest quizzes in sent.json keep their question list; older records keep just the
-# "already posted" facts (key, posted_at, sent, failed, skipped). Nothing reads the lists back.
-SENT_QUESTION_LISTS_TO_KEEP = 14
 SCORES_FILE = BASE_DIR / "scores.json"
 STATS_FILE = BASE_DIR / "stats.json"
 UPDATES_OFFSET_FILE = BASE_DIR / ".updates_offset"
@@ -150,7 +114,7 @@ MAX_QUIZ_ID_LENGTH = 150
 def valid_quiz_id(quiz_id: Any) -> bool:
     """A quiz id is the path of the file inside quizzes/, without '.json'.
 
-    A file straight in quizzes/ has an id like 'Synonyms Set 1_ows'. A file inside folders has an id like
+    A file straight in quizzes/ has an id like 'Polity'. A file inside folders has an id like
     'General Studies/Biology/01_Cell': the folders, then the file name, separated by '/'.
     Spaces and special characters are fine. Not allowed: nothing at all, more than 150 characters, '\\',
     control characters (a line break, for example), an empty part ('a//b'), a part that starts with a dot
@@ -240,23 +204,6 @@ def wait_or_stop(seconds: float) -> None:
             return
         shutdown_event.wait(min(remaining, 0.5))
 
-# Webhook configuration (opt-in)
-WEBHOOK_ENABLED = os.environ.get("WEBHOOK_ENABLED", "false").lower() in ("1", "true", "yes")
-
-
-def _env_port(name: str, default: int) -> int:
-    try:
-        port = int(os.environ.get(name, str(default)))
-    except ValueError:
-        return default
-    return port if 0 < port < 65536 else default
-
-
-WEBHOOK_PORT = _env_port("WEBHOOK_PORT", 8080)
-WEBHOOK_SECRET = os.environ.get("WEBHOOK_SECRET", "")  # optional shared secret header
-MAX_WEBHOOK_BODY = 1_000_000  # bytes; Telegram updates are far smaller
-# poll_answer objects received by the webhook server, drained by AnswerCollector.
-WEBHOOK_UPDATES: "queue.Queue[Dict[str, Any]]" = queue.Queue()
 
 # Commands (/start, /quizlists, /request, /contact): see responder.py.
 # Both the answer collector and the responder ask for messages as well as poll answers,
@@ -269,22 +216,21 @@ COMMAND_INBOX: List[Dict[str, Any]] = []   # command messages the collector saw 
 UPDATE_HOOK: Optional[Callable[[Dict[str, Any]], bool]] = None
 MAX_COMMAND_INBOX = 1000
 WAIT_HOOK: Optional[Callable[[Any, float], None]] = None   # admin_quiz.py: run quizzes side by side
-MAX_COMMAND_FETCHES = 5                    # x100 updates per run; the rest waits for the next run
 
 # --------------------------------------------------------------------------- #
 # Data classes
 # --------------------------------------------------------------------------- #
 
 @dataclass(frozen=True)
-class ScheduleEntry:
+class QuizPlan:
+    """How one quiz is to be run."""
     when: datetime
     quiz_id: str
-    key: str
-    pick: Optional[int] = None
-    strategy: str = ""
-    timer: Optional[int] = None
-    no_repeat_days: Optional[int] = None
+    pick: Optional[int] = None          # how many questions to draw (None: all of them)
+    strategy: str = "random"
+    timer: Optional[int] = None         # seconds per question (None: POLL_TIMER_SECONDS)
     intro: Optional[str] = None
+    counted: bool = True                # part of the weekly and monthly totals
 
 
 @dataclass
@@ -372,41 +318,14 @@ def validate_chat_id(chat_id: str) -> str:
     )
 
 
-def get_config() -> Tuple[str, str]:
-    token = os.environ.get("BOT_TOKEN", "").strip()
-    chat_id = os.environ.get("CHAT_ID", "").strip()
-    missing = [name for name, value in (("BOT_TOKEN", token), ("CHAT_ID", chat_id)) if not value]
-    if missing:
-        raise RuntimeError("Missing required environment variable(s): " + ", ".join(missing))
-    return token, validate_chat_id(chat_id)
-
-
 def redact(text: Any, token: str) -> str:
     if not token:
         return str(text)
     return str(text).replace(token, "***")
 
 
-_JSON_STRING = r'"(?:\\.|[^"\\])*"'
-_COMMENT_OR_STRING = re.compile(_JSON_STRING + r"|//[^\n]*|/\*.*?\*/", re.DOTALL)
-_TRAILING_COMMA_OR_STRING = re.compile(_JSON_STRING + r"|,(?=\s*[\]}])")
-
-
-def strip_json_comments(text: str) -> str:
-    def drop_comment(match: "re.Match[str]") -> str:
-        piece = match.group(0)
-        return piece if piece.startswith('"') else "\n" * piece.count("\n")
-
-    def drop_comma(match: "re.Match[str]") -> str:
-        piece = match.group(0)
-        return "" if piece == "," else piece
-
-    return _TRAILING_COMMA_OR_STRING.sub(drop_comma, _COMMENT_OR_STRING.sub(drop_comment, text))
-
-
-def read_json(path: Path, allow_comments: bool = False) -> Any:
-    text = path.read_text(encoding="utf-8-sig")
-    return json.loads(strip_json_comments(text) if allow_comments else text)
+def read_json(path: Path) -> Any:
+    return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
 def read_json_object(path: Path, label: str) -> Optional[Dict[str, Any]]:
@@ -464,10 +383,6 @@ def stamp(moment: datetime, seconds: bool = False) -> str:
                                                     else "%Y-%m-%dT%H:%MZ")
 
 
-def format_utc(moment: datetime) -> str:
-    return moment.astimezone(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-
-
 def log_outcome(quiz_id: str, outcome: "QuizOutcome") -> None:
     logger.info("%s finished: sent=%d failed=%d skipped=%d",
                 quiz_id, outcome.sent, outcome.failed, outcome.skipped)
@@ -483,89 +398,10 @@ def normalize_timer(value: Any) -> Optional[int]:
     return None
 
 
-CHAPTER_ID = re.compile(r"^(?P<subject>.+?)_(?P<number>\d{1,4})_(?P<chapter>.+)$")
-_PREFIX_BY_SUBJECT_NAME = {name.casefold(): prefix for prefix, name in _SUBJECT_BY_PREFIX.items()}
-
-
-def parse_chapter_id(quiz_id: str) -> Optional[Tuple[str, int, str]]:
-    """'Biology_3_Cell Structure' -> ('Biology', 3, 'Cell Structure'); None for any other id.
-
-    The structure is  Subject Name_Chapter No_Chapter Name : three parts separated by underscores,
-    with a whole number in the middle. Spaces and special characters are fine inside the parts.
-    """
-    match = CHAPTER_ID.match(quiz_id)
-    if match is None:
-        return None
-    subject, chapter = match.group("subject").strip(), match.group("chapter").strip()
-    if not subject or not chapter:
-        return None
-    return subject, int(match.group("number")), chapter
-
-
 def natural_key(text: str) -> List[Any]:
     """Sort key that puts 'Chapter 2' before 'Chapter 10' and ignores upper/lower case."""
     return [int(part) if part.isdigit() else part.casefold() for part in re.split(r"(\d+)", text)]
 
-
-def split_quiz_id(quiz_id: str) -> Tuple[str, str]:
-    """Split a quiz id into (name, prefix).
-
-    A chapter quiz, 'Biology_3_Cell Structure' (Subject_Chapter No_Chapter Name), is shown as
-    'Biology \u2013 Chapter 3: Cell Structure'; its prefix (speed and topic) is the subject's.
-
-    The id is 'Quiz Name_ows': the name comes first (spaces and special characters are fine),
-    then an underscore and the prefix that decides the speed. The underscore that counts is the
-    last one. An id without that pattern, such as the older 'ows000', is returned whole as its
-    own name, with its leading letters as the prefix. A plain subject file such as 'Biology' or
-    'Static GK' is recognised by name and mapped to its subject prefix.
-    """
-    subject = subject_for_quiz_id(quiz_id)
-    if subject:
-        return subject
-    folder, slash, stem = quiz_id.rpartition("/")
-    in_folder = _CHAPTER_STEM.match(stem) if slash and folder.rpartition("/")[2] else None
-    if in_folder:                                              # 'General Studies/Biology/01_Cell'
-        subject_name = folder.rpartition("/")[2]
-        number, chapter_name = int(in_folder.group(1)), in_folder.group(2).strip()
-        known = subject_for_quiz_id(subject_name)
-        prefix = known[1] if known else _PREFIX_BY_SUBJECT_NAME.get(subject_name.casefold(), "")
-        shown = known[0] if known else subject_name
-        if number == COMBINED_NUMBER:
-            return f"{shown} \u2013 {COMBINED_NAME}", prefix
-        return f"{shown} \u2013 Chapter {number}: {chapter_name}", prefix
-    chapter = parse_chapter_id(quiz_id)
-    if chapter:
-        subject_name, number, chapter_name = chapter
-        known = subject_for_quiz_id(subject_name)
-        prefix = known[1] if known else _PREFIX_BY_SUBJECT_NAME.get(subject_name.casefold(), "")
-        shown = known[0] if known else subject_name
-        return f"{shown} \u2013 Chapter {number}: {chapter_name}", prefix
-    name, underscore, tail = quiz_id.rpartition("_")
-    if underscore and name.strip() and tail.strip():
-        return name.strip(), tail.strip().lower()
-    match = re.match(r"[A-Za-z]+", quiz_id)
-    return quiz_id, (match.group(0).lower() if match else "")
-
-
-def quiz_prefix(quiz_id: str) -> str:
-    return split_quiz_id(quiz_id)[1]
-
-
-def quiz_title(quiz_id: str) -> str:
-    """The name used in the group's messages: the quiz name as written, without the prefix."""
-    name = split_quiz_id(quiz_id)[0]
-    if subject_for_quiz_id(quiz_id):
-        return name
-    return quiz_id.upper() if name == quiz_id else name
-
-
-def quiz_timer(quiz_id: str, override: Optional[int] = None) -> Optional[int]:
-    if override is not None:
-        return normalize_timer(override)
-    prefix = quiz_prefix(quiz_id)
-    if prefix in TIMER_BY_PREFIX:
-        return normalize_timer(TIMER_BY_PREFIX[prefix])
-    return normalize_timer(POLL_TIMER_SECONDS)
 
 # --------------------------------------------------------------------------- #
 # Quiz files
@@ -645,13 +481,6 @@ def similar_quiz_ids(quiz_id: str) -> List[str]:
     return [name for name in quiz_ids() if name != quiz_id and _match_key(name) == key]
 
 
-def lookalike_characters(name: str) -> List[str]:
-    """Characters that look like a plain hyphen or space but are not (hard to type exactly)."""
-    found = {ch for ch in name
-             if ord(ch) > 127 and unicodedata.category(ch) in ("Pd", "Zs", "Cf")}
-    return [f"U+{ord(ch):04X} {unicodedata.name(ch, 'unknown character')}" for ch in sorted(found)]
-
-
 def load_quiz(quiz_id: str) -> List[Any]:
     if not valid_quiz_id(quiz_id):
         raise ValueError(
@@ -685,112 +514,6 @@ def load_quiz(quiz_id: str) -> List[Any]:
         raise ValueError(f"quizzes/{shown} must contain a JSON list of questions")
     return data
 
-# --------------------------------------------------------------------------- #
-# Schedule and sent record
-# --------------------------------------------------------------------------- #
-
-def parse_time(value: Any) -> datetime:
-    if not isinstance(value, str):
-        raise ValueError("'at' must be text like 2026-10-19T09:00Z")
-    text = value.strip()
-    if text.endswith(("Z", "z")):
-        text = text[:-1] + "+00:00"
-    parsed = datetime.fromisoformat(text)
-    if parsed.tzinfo is None:
-        parsed = parsed.replace(tzinfo=timezone.utc)
-    return parsed.astimezone(timezone.utc)
-
-
-def whole_number(item: Dict[str, Any], name: str, low: int, high: Optional[int],
-                 rule: str) -> Optional[int]:
-    value = item.get(name)
-    if value is None:
-        return None
-    if (not isinstance(value, int) or isinstance(value, bool) or value < low
-            or (high is not None and value > high)):
-        raise ValueError(f"'{name}' must be {rule}")
-    return value
-
-
-def parse_schedule_entry(item: Any) -> ScheduleEntry:
-    if not isinstance(item, dict):
-        raise ValueError('entry must look like {"quiz": "Idioms_idm", "at": "..."}')
-    quiz_id = item.get("quiz")
-    if not valid_quiz_id(quiz_id):
-        raise ValueError(f"invalid quiz id {quiz_id!r}")
-    when = parse_time(item.get("at"))
-
-    timer = whole_number(item, "timer", MIN_TIMER, MAX_TIMER,
-                         f"a whole number of seconds from {MIN_TIMER} to {MAX_TIMER}")
-    pick = whole_number(item, "pick", 0, None,
-                        "a whole number: 0 for all questions, or how many to choose")
-    pick = pick or None
-    no_repeat = whole_number(item, "no_repeat_days", 0, 3650,
-                              "a whole number of days, 0 to 3650")
-    strategy = item.get("strategy")
-    if strategy is not None and strategy not in STRATEGIES:
-        raise ValueError("'strategy' must be one of: " + ", ".join(STRATEGIES))
-    if pick is None and (strategy is not None or no_repeat is not None):
-        raise ValueError("'strategy' and 'no_repeat_days' only work together with "
-                         "'pick' (1 or more)")
-
-    # Optional intro
-    intro = item.get("intro")
-    if intro is not None and not isinstance(intro, str):
-        raise ValueError("'intro' must be text")
-    if isinstance(intro, str) and len(intro) > MAX_MESSAGE_LENGTH:
-        raise ValueError(f"'intro' exceeds max message length ({MAX_MESSAGE_LENGTH} chars)")
-
-    return ScheduleEntry(when=when, quiz_id=quiz_id, key=f"{quiz_id}@{stamp(when)}",
-                         pick=pick, strategy=strategy or ("random" if pick else ""),
-                         timer=timer, no_repeat_days=no_repeat, intro=intro)
-
-
-def load_schedule() -> List[ScheduleEntry]:
-    try:
-        data = read_json(SCHEDULE_FILE, allow_comments=False)
-    except (OSError, ValueError) as exc:
-        raise RuntimeError(f"cannot load schedule.json: {exc}") from exc
-    if not isinstance(data, list):
-        raise RuntimeError("schedule.json must contain a JSON list")
-
-    entries: List[ScheduleEntry] = []
-    seen = set()
-    for number, item in enumerate(data, start=1):
-        try:
-            entry = parse_schedule_entry(item)
-        except ValueError as exc:
-            logger.warning("Skipping schedule entry #%d: %s", number, exc)
-            continue
-        if entry.key in seen:
-            logger.warning("Skipping schedule entry #%d: duplicate of %s", number, entry.key)
-            continue
-        seen.add(entry.key)
-        entries.append(entry)
-
-    entries.sort(key=lambda entry: entry.when)
-    return entries
-
-
-def trim_sent_questions(sent_record: Dict[str, Any],
-                        keep: int = SENT_QUESTION_LISTS_TO_KEEP) -> int:
-    """Drop the question list from all but the `keep` newest records that have one.
-
-    The record itself (and so the "already posted" check) is never removed. Returns how many
-    lists were dropped.
-    """
-    with_lists = [(str(value.get("posted_at", "")), key) for key, value in sent_record.items()
-                  if isinstance(value, dict) and value.get("questions")]
-    with_lists.sort()
-    dropped = 0
-    for _posted_at, key in with_lists[:max(0, len(with_lists) - keep)]:
-        del sent_record[key]["questions"]
-        dropped += 1
-    return dropped
-
-
-def load_sent() -> Dict[str, Any]:
-    return read_json_object(SENT_FILE, "sent.json") or {}
 
 # --------------------------------------------------------------------------- #
 # Telegram
@@ -852,12 +575,8 @@ def call_telegram(
 
 
 def send_message(token: str, chat_id: str, text: str,
-                 session: Optional[requests.Session] = None,
-                 html: bool = False) -> TelegramResult:
+                 session: Optional[requests.Session] = None) -> TelegramResult:
     payload: Dict[str, Any] = {"chat_id": chat_id, "text": text}
-    if html:
-        payload["parse_mode"] = "HTML"
-        payload["disable_web_page_preview"] = True
     if session is not None:
         return call_telegram(session, token, "sendMessage", payload)
     with requests.Session() as own_session:
@@ -865,9 +584,7 @@ def send_message(token: str, chat_id: str, text: str,
 
 
 def send_text(token: str, chat_id: str, text: str,
-              session: Optional[requests.Session] = None, html: bool = False) -> bool:
-    if html:
-        return send_message(token, chat_id, text, session, html=True).ok
+              session: Optional[requests.Session] = None) -> bool:
     return send_message(token, chat_id, text, session).ok
 
 
@@ -932,11 +649,7 @@ def display_name(user: Dict[str, Any]) -> str:
 
 
 class AnswerCollector:
-    """Collects who answered which poll while the script waits.
-
-    Supports getUpdates polling and an external caller pushing poll_answer updates
-    via `record_update` (used by the optional webhook server).
-    """
+    """Collects who answered which poll while the quiz waits."""
 
     def __init__(self, session: requests.Session, token: str, enabled: bool, offset_file: Path):
         self.session = session
@@ -945,7 +658,6 @@ class AnswerCollector:
         self.offset: Optional[int] = None
         self.answers: Dict[str, Dict[int, Tuple[str, List[int], float]]] = {}
         self.offset_file = offset_file
-        self.use_webhook = WEBHOOK_ENABLED
         # Load persisted offset if available
         self._load_offset()
 
@@ -993,15 +705,6 @@ class AnswerCollector:
             self._read_once(remaining)
 
     def _read_once(self, remaining: float) -> None:
-        if self.use_webhook:
-            # Answers arrive through the webhook server; getUpdates would conflict.
-            try:
-                update = WEBHOOK_UPDATES.get(timeout=max(0.0, min(1.0, remaining)))
-            except queue.Empty:
-                return
-            self.record_update(update)
-            return
-
         long_poll = max(1, min(int(remaining), MAX_LONG_POLL))
         payload: Dict[str, Any] = {"timeout": long_poll, "allowed_updates": ALLOWED_UPDATES}
         if self.offset is not None:
@@ -1070,9 +773,6 @@ class AnswerCollector:
         self.answers.setdefault(poll_id, {})[user_id] = (
             display_name(user), chosen, time.monotonic())
 
-    # Allow external delivery of poll_answer updates (webhook mode)
-    def record_update(self, poll_answer: Dict[str, Any]) -> None:
-        self._record(poll_answer)
 
 # --------------------------------------------------------------------------- #
 # Results
@@ -1104,15 +804,6 @@ def ranked(rows: List[Any], key: Callable[[Any], Any]) -> Iterator[Tuple[int, An
 
 def rank_marker(rank: int) -> str:
     return MEDALS.get(rank, f"{rank}.")
-
-
-def stat_line(correct: int, wrong: int, skipped: int, seconds: float,
-               quizzes: Optional[int] = None) -> str:
-    played = ""
-    if quizzes is not None:
-        played = f"  \U0001F4DD {quizzes} {'quiz' if quizzes == 1 else 'quizzes'}"
-    return (f"   \u2705 {correct}  \u274C {wrong}  \u23ED {skipped}{played}"
-            f"  \u23F1 {format_duration(seconds)}")
 
 
 def join_message(lines: List[str]) -> str:
@@ -1236,10 +927,9 @@ def post_results(session: requests.Session, token: str, chat_id: str, title: str
 
 
 def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "quiz",
-             entry: Optional[ScheduleEntry] = None,
+             entry: Optional[QuizPlan] = None,
              stats: Optional[Dict[str, Any]] = None,
              now: Optional[datetime] = None,
-             manual_intro: Optional[str] = None,
              scores: Optional[Dict[str, Any]] = None,
              progress: Optional[Callable[[List[SentPoll], "AnswerCollector"], None]] = None) -> QuizOutcome:
     """Post one quiz and its results.
@@ -1248,24 +938,17 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
     save what happened so far (admin_quiz.py does, to recover from a crash).
     """
     QUIZ_ABORT.clear()                      # a stop asked for before this quiz began does not count
-    title = quiz_title(quiz_id)
-    timer = quiz_timer(quiz_id, entry.timer if entry else None)
+    title = quiz_display_name(quiz_id)
+    timer = normalize_timer(entry.timer if entry and entry.timer is not None else POLL_TIMER_SECONDS)
     valid, skipped = filter_valid(questions)
 
     if entry is not None and entry.pick is not None:
         before = len(valid)
         if entry.strategy == "hardest" and stats is None:
             logger.warning("Question statistics are not available; picking randomly instead.")
-        cooldown = (entry.no_repeat_days if entry.no_repeat_days is not None
-                    else REPEAT_COOLDOWN_DAYS)
         valid = select_questions(valid, entry.pick, entry.strategy, stats,
-                                 now or datetime.now(timezone.utc), cooldown)
-        if entry.pick > before:
-            logger.info("'pick' is %d but the quiz has only %d questions, so all are used.",
-                        entry.pick, before)
-        else:
-            logger.info("Selected %d of %d questions (%s, no repeats within %d days).",
-                        len(valid), before, entry.strategy, cooldown)
+                                 now or datetime.now(timezone.utc), REPEAT_COOLDOWN_DAYS)
+        logger.info("Selected %d of %d questions (%s).", len(valid), before, entry.strategy)
 
     if SHUFFLE_QUESTIONS and len(valid) > 1:
         random.shuffle(valid)
@@ -1279,11 +962,12 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
     board: List[Scorecard] = []
     question_stats: Dict[str, QuestionResult] = {}
     anonymous = ANONYMOUS_POLLS
-    # Scheduled quizzes are added to the weekly and monthly totals; manual runs are not.
-    counts_toward_leaderboards = entry is not None and not entry.key.endswith("@manual")
+    counted = entry is not None and entry.counted
+    # Private chats have positive ids: a personal quiz has no leaderboard to promise.
+    leaderboard_note = counted and not str(chat_id).isdigit()
     streak_of: Optional[Callable[[Scorecard], int]] = None
     new_player_of: Optional[Callable[[Scorecard], bool]] = None
-    if counts_toward_leaderboards and scores is not None and entry is not None:
+    if counted and scores is not None and entry is not None:
         quiz_day = _day(entry.when)
         streak_of = lambda card: projected_streak(                       # noqa: E731
             _streak_record(scores.get("streaks"), user_key(card.user_id)), quiz_day)
@@ -1293,12 +977,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
         collector = AnswerCollector(session, token, enabled=POST_RESULTS and not anonymous,
                                     offset_file=UPDATES_OFFSET_FILE)
 
-        # Send intro (schedule entry override first, then manual intro)
-        intro_text = None
-        if entry is not None and entry.intro:
-            intro_text = entry.intro
-        elif manual_intro:
-            intro_text = manual_intro
+        intro_text = entry.intro if entry is not None else None
         if intro_text and valid and not shutdown_event.is_set():
             text = f"\U0001F4DD {title} - Starting now\n\n{intro_text}"
             if not send_text(token, chat_id, text, session):
@@ -1380,7 +1059,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                 try:
                     _posted, board = post_results(session, token, chat_id, title,
                                                   sent_polls, collector, anonymous, timer,
-                                                  counts_toward_leaderboards, streak_of, new_player_of)
+                                                  leaderboard_note, streak_of, new_player_of)
                     results_posted = True
                 except Exception as exc:
                     logger.error("Could not post the result: %s", redact(exc, token))
@@ -1398,7 +1077,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                     try:
                         _posted, board = post_results(session, token, chat_id, title,
                                                       sent_polls, collector, anonymous, timer,
-                                                      counts_toward_leaderboards, streak_of, new_player_of)
+                                                      leaderboard_note, streak_of, new_player_of)
                     except Exception as exc:
                         logger.error("Could not post partial results: %s", redact(exc, token))
                 except Exception:
@@ -1411,130 +1090,6 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                        stats=question_stats,
                        asked=[(poll.qid, poll.question) for poll in sent_polls], stopped=stopped,
                        mistakes=mistakes, learned=learned)
-
-# --------------------------------------------------------------------------- #
-# Messages posted after the quizzes: tomorrow's schedule and the list of all quizzes
-# --------------------------------------------------------------------------- #
-
-def owner_contact_text() -> str:
-    """'the owner' as a link to the owner's Telegram chat (HTML), from OWNER_USERNAME.
-
-    Without a valid username it is plain text; the owner's numeric ID is never put in a message.
-    """
-    username = owner_username()
-    return f'<a href="https://t.me/{username}">the owner</a>' if username else "the owner"
-
-
-def format_clock(moment: datetime) -> str:
-    local = moment.astimezone(LOCAL_TZ)
-    return f"{local.hour % 12 or 12}:{local.minute:02d} {'AM' if local.hour < 12 else 'PM'}"
-
-
-def build_next_day_message(schedule: List[ScheduleEntry], now: datetime) -> str:
-    """Tomorrow's quizzes (the next calendar day in local time), as HTML for Telegram."""
-    tomorrow = now.astimezone(LOCAL_TZ).date() + timedelta(days=1)
-    rows = sorted((e for e in schedule if e.when.astimezone(LOCAL_TZ).date() == tomorrow),
-                  key=lambda e: e.when)
-    lines = ["\U0001F4C5 Tomorrow's Quiz Schedule", f"{tomorrow:%a %d %b}", ""]
-    if rows:
-        for entry in rows:
-            count = ""
-            if entry.pick:
-                count = f" \u2013 {entry.pick} question{'' if entry.pick == 1 else 's'}"
-            lines.append(f"\u23F0 {format_clock(entry.when)} {LOCAL_TZ_NAME} \u2013 "
-                         f"{htmllib.escape(quiz_display_name(entry.quiz_id), quote=False)}{count}")
-    else:
-        lines.append("No quiz is scheduled for tomorrow.")
-    lines += ["", f"\U0001F4E9 To change this schedule, contact {owner_contact_text()}."]
-    return join_message(lines)
-
-
-def build_quiz_list_message() -> str:
-    """Every stored quiz with its question count, as HTML for Telegram."""
-    return "\n".join([
-        "\U0001F4DA All Quizzes",
-        "",
-        htmllib.escape(quiz_list_text(), quote=False),
-        "",
-        f"\U0001F4E9 Want more quizzes? Contact {owner_contact_text()}.",
-    ])
-
-
-def build_reminder_message(entries: List[ScheduleEntry]) -> str:
-    """'Quiz starts soon' post for the entries about to start."""
-    lines = ["\U0001F514 Quiz Reminder", "", "Get ready, starting soon:"]
-    for entry in sorted(entries, key=lambda e: e.when):
-        count = f" \u2013 {entry.pick} questions" if entry.pick and entry.pick != 1 else ""
-        lines.append(f"\u23F0 {format_clock(entry.when)} {LOCAL_TZ_NAME} \u2013 "
-                     f"{quiz_display_name(entry.quiz_id)}{count}")
-    invite = invite_line()
-    if invite:
-        lines += ["", invite]
-    return join_message(lines)
-
-
-def post_reminders(token: str, chat_id: str, schedule: List[ScheduleEntry],
-                   sent_record: Dict[str, Any], scores: Optional[Dict[str, Any]],
-                   now: datetime) -> bool:
-    """Post one reminder for the quizzes starting within REMINDER_MINUTES_BEFORE.
-
-    Each quiz is reminded once; that is remembered in scores.json ("reminded"). A failure is only
-    logged and never stops the quiz run. Returns False only if posting was tried and failed.
-    """
-    if REMINDER_MINUTES_BEFORE <= 0 or scores is None:
-        return True
-    try:
-        reminded = scores.setdefault("reminded", {})
-        window = timedelta(minutes=REMINDER_MINUTES_BEFORE)
-        soon = [e for e in schedule if now < e.when <= now + window
-                and e.key not in sent_record and e.key not in reminded]
-        if not soon:
-            return True
-        if not send_text(token, chat_id, build_reminder_message(soon)):
-            logger.warning("The quiz reminder could not be posted.")
-            return False
-        logger.info("SUCCESS: quiz reminder posted for %s.", ", ".join(e.quiz_id for e in soon))
-        for entry in soon:
-            reminded[entry.key] = stamp(now, seconds=True)
-        cutoff = now - timedelta(days=3)
-        for key in [k for k, v in reminded.items() if (parse_stamp(v) or now) < cutoff]:
-            del reminded[key]
-        save_data(SCORES_FILE, scores, "The reminder may be posted again.")
-        return True
-    except Exception as exc:  # noqa: BLE001 - a reminder must never stop the quiz run
-        logger.warning("The quiz reminder could not be posted: %s", exc)
-        return False
-
-
-def quizzes_left_today(schedule: List[ScheduleEntry], sent_record: Dict[str, Any],
-                       now: datetime) -> bool:
-    return any(_day(e.when) == _day(now) and e.key not in sent_record for e in schedule)
-
-
-def post_after_quiz_messages(token: str, chat_id: str, schedule: List[ScheduleEntry],
-                             now: datetime) -> bool:
-    """Post tomorrow's schedule and the quiz list. A failure is only logged; never raises.
-
-    Returns True when every enabled message was posted.
-    """
-    all_posted = True
-    posts = []
-    if POST_NEXT_DAY_SCHEDULE:
-        posts.append(("tomorrow's schedule", lambda: build_next_day_message(schedule, now)))
-    if POST_QUIZ_LIST:
-        posts.append(("quiz list", build_quiz_list_message))
-    for label, build in posts:
-        try:
-            if send_text(token, chat_id, build(), html=True):
-                logger.info("SUCCESS: %s posted.", label)
-            else:
-                logger.warning("The %s could not be posted.", label)
-                all_posted = False
-        except Exception as exc:  # noqa: BLE001 - this extra must never stop the quiz run
-            logger.warning("The %s could not be posted: %s", label, exc)
-            all_posted = False
-    return all_posted
-
 
 # --------------------------------------------------------------------------- #
 # Weekly and monthly leaderboards
@@ -1597,14 +1152,13 @@ def load_scores() -> Dict[str, Any]:
     data = read_json_object(SCORES_FILE, "scores.json") or {}
     weeks, posted = data.get("weeks"), data.get("weekly_posted")
     months, month_posted = data.get("months"), data.get("monthly_posted")
-    streaks, reminded = data.get("streaks"), data.get("reminded")
+    streaks = data.get("streaks")
     loaded = dict(data)                          # keep every other section too (players, days, members, daily_done ...)
     loaded.update({"weeks": weeks if isinstance(weeks, dict) else {},
                    "weekly_posted": posted if isinstance(posted, list) else [],
                    "months": months if isinstance(months, dict) else {},
                    "monthly_posted": month_posted if isinstance(month_posted, list) else [],
-                   "streaks": streaks if isinstance(streaks, dict) else {},
-                   "reminded": reminded if isinstance(reminded, dict) else {}})
+                   "streaks": streaks if isinstance(streaks, dict) else {}})
     return loaded
 
 
@@ -1780,11 +1334,11 @@ def build_week_summary(users: Dict[str, Any], activity: Optional[Dict[str, Any]]
     if isinstance(chapters, dict):
         ranked_chapters = sorted(
             ((quiz_id, count_of(chapters, quiz_id)) for quiz_id in chapters),
-            key=lambda item: (-item[1], quiz_title(item[0]).casefold()))
+            key=lambda item: (-item[1], quiz_display_name(item[0]).casefold()))
         ranked_chapters = [item for item in ranked_chapters if item[1] > 0][:top_chapters]
         if ranked_chapters:
             lines += ["", f"Top {len(ranked_chapters)} chapters by questions asked:"]
-            lines += [f"{place}. {quiz_title(quiz_id)} - {count}"
+            lines += [f"{place}. {quiz_display_name(quiz_id)} - {count}"
                       for place, (quiz_id, count) in enumerate(ranked_chapters, start=1)]
 
     answers = activity.get("answers") if activity is not None else None
@@ -1795,12 +1349,12 @@ def build_week_summary(users: Dict[str, Any], activity: Optional[Dict[str, Any]]
                 continue
             right, wrong = count_of(record, "correct"), count_of(record, "wrong")
             if right + wrong >= MIN_ANSWERS_FOR_CHAPTER_RATE:
-                rated.append((right / (right + wrong), quiz_title(quiz_id).casefold(), quiz_id))
+                rated.append((right / (right + wrong), quiz_display_name(quiz_id).casefold(), quiz_id))
         if len(rated) >= 2:
             rated.sort()
             hardest, easiest = rated[0], rated[-1]
-            lines += ["", f"Hardest chapter: {quiz_title(hardest[2])} ({round(100 * hardest[0])}% correct)",
-                      f"Easiest chapter: {quiz_title(easiest[2])} ({round(100 * easiest[0])}% correct)"]
+            lines += ["", f"Hardest chapter: {quiz_display_name(hardest[2])} ({round(100 * hardest[0])}% correct)",
+                      f"Easiest chapter: {quiz_display_name(easiest[2])} ({round(100 * easiest[0])}% correct)"]
     return lines
 
 
@@ -1878,9 +1432,7 @@ def topic_of(quiz_id: str) -> str:
     """The subject a quiz belongs to: 'General Studies/Biology/05_Tissues' -> 'Biology'."""
     folder, _slash, _stem = quiz_id.rpartition("/")
     if folder:
-        name = folder.split("/")[-1]
-        known = subject_for_quiz_id(name)
-        return known[0] if known else name
+        return folder.split("/")[-1]
     return quiz_display_name(quiz_id)
 
 
@@ -2326,7 +1878,7 @@ def _board_message(heading: str, start: datetime, end: datetime, users: Dict[str
             )
             continue
         lines.append(
-            f"{marker} {entry.get('name', 'Unknown')}{streak} - "
+            f"{marker} {entry.get('name', 'Unknown')}{streak} : "
             f"{format_marks(number_of(entry, 'points'))}/{max_score}, "
             f"\u2705 {correct}, \u274C {wrong}, "
             f"\u23ED {skipped}, \u23F1 {format_duration(number_of(entry, 'seconds'))}"
@@ -2515,12 +2067,14 @@ def smoothed_rate(entry: Dict[str, Any]) -> float:
 
 
 def parse_stamp(value: Any) -> Optional[datetime]:
+    """A saved time such as '2026-10-19T09:00:00Z' as an aware datetime; None if unreadable."""
     if not isinstance(value, str) or not value:
         return None
     try:
-        return parse_time(value)
+        parsed = datetime.fromisoformat(value.strip())
     except ValueError:
         return None
+    return parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
 
 
 def build_question_stats(polls: List[SentPoll],
@@ -2630,277 +2184,6 @@ def inspect_quiz(quiz_id: str) -> Tuple[int, int, str]:
     return len(valid), skipped, ""
 
 
-def dry_run_report(schedule: List[ScheduleEntry], sent_record: Dict[str, Any],
-                   scores: Optional[Dict[str, Any]], stats: Optional[Dict[str, Any]],
-                   now: datetime) -> int:
-    problems = 0
-    scheduled_ids = {entry.quiz_id for entry in schedule}
-    quiz_files = set(quiz_ids())
-    checked = {quiz_id: inspect_quiz(quiz_id) for quiz_id in sorted(quiz_files | scheduled_ids)}
-
-    by_case: Dict[str, List[str]] = {}
-    for name in quiz_files:
-        by_case.setdefault(name.casefold(), []).append(name)
-    for names in by_case.values():
-        if len(names) > 1:
-            problems += 1
-            logger.info("PROBLEM: quiz files whose names differ only by upper/lower case: %s "
-                        "(Windows and Mac treat them as one file). Rename one of them.",
-                        ", ".join(sorted(names)))
-    for name in sorted(quiz_files | scheduled_ids):
-        odd = lookalike_characters(name)
-        if odd:
-            logger.info("NOTE: %r contains look-alike characters (%s). A plain '-' or space is "
-                        "easier to type exactly, and the name in schedule.json must match the "
-                        "file name exactly.", name, "; ".join(odd))
-
-    def describe(quiz_id: str, timer: Optional[int]) -> Tuple[str, bool]:
-        valid, invalid, error = checked[quiz_id]
-        if error:
-            return f"PROBLEM: {error}", True
-        detail = f"{valid} valid question(s), {timer} s timer" if timer else \
-            f"{valid} valid question(s), no timer"
-        if invalid or not valid:
-            return detail + f", {invalid} invalid", True
-        return detail, False
-
-    logger.info("--- Schedule ---")
-    if not schedule:
-        logger.info("schedule.json has no valid entries.")
-    for entry in schedule:
-        if entry.key in sent_record:
-            status = "already posted"
-        elif entry.when <= now:
-            too_late = bool(MAX_LATE_HOURS) and now - entry.when > timedelta(hours=MAX_LATE_HOURS)
-            status = "LATE: skipped" if too_late else "DUE"
-        else:
-            status = "upcoming"
-        detail, bad = describe(entry.quiz_id, quiz_timer(entry.quiz_id, entry.timer))
-        if entry.pick is not None:
-            days = (entry.no_repeat_days if entry.no_repeat_days is not None
-                    else REPEAT_COOLDOWN_DAYS)
-            detail += f", picks {entry.pick} ({entry.strategy}), no repeats for {days} d"
-            available = checked[entry.quiz_id][0]
-            if entry.pick > available > 0:
-                detail += f" - the quiz has only {available}, so all are used"
-        else:
-            detail += ", runs all questions"
-        problems += bad
-        logger.info("%s | %-10s | %-14s | %s",
-                    format_utc(entry.when), entry.quiz_id, status, detail)
-
-    upcoming_times = [entry.when for entry in schedule if entry.when > now]
-    if upcoming_times:
-        days_left = (max(upcoming_times) - now).days
-        logger.info("Schedule: %d upcoming entr%s, the last on %s (%d days from now).",
-                    len(upcoming_times), "y" if len(upcoming_times) == 1 else "ies",
-                    format_utc(max(upcoming_times)), days_left)
-        if days_left < SCHEDULE_WARN_DAYS:
-            logger.info("NOTE: less than %d days are scheduled; add more entries to "
-                        "schedule.json.", SCHEDULE_WARN_DAYS)
-    else:
-        logger.info("NOTE: no upcoming entries are scheduled.")
-
-    unscheduled = [quiz_id for quiz_id in sorted(quiz_files) if quiz_id not in scheduled_ids]
-    if unscheduled:
-        logger.info("--- Quiz files not in the schedule ---")
-    for quiz_id in unscheduled:
-        detail, bad = describe(quiz_id, quiz_timer(quiz_id))
-        problems += bad
-        logger.info("%-10s | %s", quiz_id, detail)
-
-    logger.info("--- Weekly leaderboard ---")
-    if scores is None:
-        problems += 1
-        logger.info("scores.json is not valid (see the error above).")
-    else:
-        start = week_start_for(now)
-        logger.info("Current week: %s to %s %s; %d participant(s) so far.",
-                    format_local(start), format_local(start + timedelta(days=7)),
-                    LOCAL_TZ_NAME, len(week_users(scores, start)))
-        post_time = start + timedelta(days=7) - timedelta(hours=WEEKLY_POST_HOURS_BEFORE_RESET)
-        logger.info("The leaderboard is posted on %s %s.", format_local(post_time), LOCAL_TZ_NAME)
-        logger.info("--- Monthly leaderboard ---")
-        m_start, m_end = month_period_for(now)
-        logger.info("Current month: %s to %s %s; %d participant(s) so far.",
-                    format_local(m_start), format_local(m_end), LOCAL_TZ_NAME,
-                    len(month_users(scores, m_start)))
-        logger.info("The leaderboard is posted on %s %s.",
-                    format_local(m_end - timedelta(hours=MONTHLY_POST_HOURS_BEFORE_RESET)),
-                    LOCAL_TZ_NAME)
-
-    logger.info("--- Question statistics ---")
-    if stats is None:
-        problems += 1
-        logger.info("stats.json is not valid (see the error above).")
-    else:
-        tracked = [entry for entry in stats["questions"].values() if isinstance(entry, dict)]
-        logger.info("%d question(s) tracked.", len(tracked))
-        tried = [e for e in tracked if count_of(e, "correct") + count_of(e, "wrong") >= 3]
-        tried.sort(key=smoothed_rate)
-        if tried:
-            logger.info("Lowest right-answer rate first:")
-        for entry in tried[:5]:
-            right, wrong = count_of(entry, "correct"), count_of(entry, "wrong")
-            logger.info("  %3d%% right (%d of %d) - %s",
-                        round(100 * right / (right + wrong)), right, right + wrong,
-                        entry.get("q", "?"))
-    return problems
-
-
-def run_scheduled(token: str, chat_id: str, dry_run: bool,
-                 now: Optional[datetime] = None) -> int:
-    schedule = load_schedule()
-    sent_record = load_sent()
-    exit_code = 0
-    quizzes_posted = 0
-
-    scores: Optional[Dict[str, Any]]
-    try:
-        scores = load_scores()
-    except RuntimeError as exc:
-        logger.error("%s. Weekly scores are switched off for this run.", exc)
-        scores = None
-        exit_code = 1
-    stats: Optional[Dict[str, Any]]
-    try:
-        stats = load_stats()
-    except RuntimeError as exc:
-        logger.error("%s. Question statistics are switched off for this run.", exc)
-        stats = None
-        exit_code = 1
-
-    def current_time() -> datetime:
-        return now if now is not None else datetime.now(timezone.utc)
-
-    migrated = scores is not None and anonymise_scores(scores)
-
-    if dry_run:
-        return 1 if dry_run_report(schedule, sent_record, scores, stats, current_time()) else 0
-
-    if migrated and scores is not None:
-        logger.info("Replacing Telegram IDs in scores.json by anonymous keys.")
-        if not save_data(SCORES_FILE, scores, "scores.json still contains Telegram IDs."):
-            exit_code = 1
-
-    sync_bot_commands(token)
-    process_commands(token)
-
-    start_time = current_time()
-    due = [e for e in schedule if e.when <= start_time and e.key not in sent_record]
-    if MAX_LATE_HOURS:
-        late_limit = timedelta(hours=MAX_LATE_HOURS)
-        late = [e for e in due if start_time - e.when > late_limit]
-        if late:
-            due = [e for e in due if e not in late]
-            skip_late_entries(token, late, sent_record, start_time)
-    check_schedule_end(token, schedule, start_time)
-    post_reminders(token, chat_id, schedule, sent_record, scores, start_time)
-    if not due:
-        upcoming = [e for e in schedule if e.when > start_time and e.key not in sent_record]
-        if upcoming:
-            logger.info("Nothing due. Next: %s at %s.", upcoming[0].quiz_id,
-                        format_utc(upcoming[0].when))
-        else:
-            logger.info("Nothing due and nothing upcoming.")
-    else:
-        logger.info("%d quiz set(s) due: %s", len(due), ", ".join(e.quiz_id for e in due))
-
-    for index, entry in enumerate(due, start=1):
-        if shutdown_event.is_set():
-            logger.warning("Shutdown requested - not starting %s.", entry.quiz_id)
-            exit_code = 1
-            break
-        logger.info("=== Posting %s (scheduled for %s) ===", entry.quiz_id,
-                    format_utc(entry.when))
-        try:
-            questions = load_quiz(entry.quiz_id)
-        except ValueError as exc:
-            logger.error("%s", exc)
-            owner_alert(token, f"load:{entry.key}",
-                        f"The quiz \u201c{quiz_title(entry.quiz_id)}\u201d (due "
-                        f"{format_utc(entry.when)}) could not be posted: {exc}\n\nCheck the file "
-                        "name in quizzes/ against schedule.json. It will be retried at every "
-                        "check until it works.")
-            exit_code = 1
-            continue
-
-        outcome = run_quiz(questions, token, chat_id, entry.quiz_id, entry=entry,
-                           stats=stats, now=current_time(), scores=scores)
-        log_outcome(entry.quiz_id, outcome)
-
-        if outcome.sent == 0:
-            logger.error("Nothing was posted for %s; it stays due and will be "
-                         "retried on the next run.", entry.quiz_id)
-            owner_alert(token, f"post:{entry.key}",
-                        f"Nothing could be posted for \u201c{quiz_title(entry.quiz_id)}\u201d (due "
-                        f"{format_utc(entry.when)}). It will be retried at the next check. Is the "
-                        "bot still an admin of the group?")
-            exit_code = 1
-        else:
-            if outcome.failed:
-                logger.warning("%s was only partly posted (%d failed). It is "
-                               "recorded as sent; remove it from sent.json to "
-                               "post it again.", entry.quiz_id, outcome.failed)
-                owner_alert(token, f"partial:{entry.key}",
-                            f"\u201c{quiz_title(entry.quiz_id)}\u201d was only partly posted: "
-                            f"{outcome.sent} questions went out, {outcome.failed} failed. It is "
-                            "recorded as posted.")
-                exit_code = 1
-            sent_record[entry.key] = {
-                "posted_at": stamp(datetime.now(timezone.utc), seconds=True),
-                "sent": outcome.sent,
-                "failed": outcome.failed,
-                "skipped": outcome.skipped,
-                "questions": [{"id": qid, "q": text[:60]} for qid, text in outcome.asked],
-            }
-            quizzes_posted += 1
-            trim_sent_questions(sent_record)
-            if not save_data(SENT_FILE, sent_record,
-                             "Stopping to avoid duplicate posts.", logging.CRITICAL):
-                owner_alert(token, "records-not-saved",
-                            "The record of posted quizzes could not be saved, so a quiz might be "
-                            "posted twice. Check the Actions log.", repeat_hours=1)
-                return 1
-
-            if scores is not None:
-                add_week_activity(scores, entry.quiz_id, outcome.sent, entry.when, outcome.stats)
-                if outcome.board:
-                    add_to_scores(scores, outcome.board, entry.when)
-                    add_player_topics(scores, outcome.board, entry.quiz_id)
-                    add_player_mistakes(scores, outcome.mistakes, outcome.learned, entry.quiz_id)
-                    record_personal_bests(scores, outcome.board)
-                    update_streaks(scores, outcome.board, entry.when)
-                if not save_data(SCORES_FILE, scores,
-                                 "This quiz was not added to the weekly and monthly totals."):
-                    exit_code = 1
-
-            if stats is not None and outcome.stats:
-                record_question_stats(stats, outcome.stats, entry.quiz_id, entry.when)
-                if not save_data(STATS_FILE, stats,
-                                 "Question statistics for this quiz were not saved."):
-                    exit_code = 1
-
-        if index < len(due) and not shutdown_event.is_set():
-            logger.info("Waiting %d seconds before the next quiz set...",
-                        DELAY_BETWEEN_POLLS)
-            shutdown_event.wait(DELAY_BETWEEN_POLLS)
-
-    if (quizzes_posted and not shutdown_event.is_set()
-            and not quizzes_left_today(schedule, sent_record, current_time())):
-        post_after_quiz_messages(token, chat_id, schedule, current_time())
-
-    if scores is not None and not post_weekly_if_due(token, chat_id, scores, current_time()):
-        exit_code = 1
-    if scores is not None and not post_monthly_if_due(token, chat_id, scores, current_time()):
-        exit_code = 1
-
-    if due or COMMAND_INBOX:
-        process_commands(token)         # messages that arrived while a quiz was running
-
-    return exit_code
-
-
 def load_alerts() -> Dict[str, str]:
     """When each problem was last reported to the owner (alerts.json)."""
     try:
@@ -2941,40 +2224,6 @@ def owner_alert(token: str, key: str, text: str, repeat_hours: Optional[float] =
         return False
 
 
-def skip_late_entries(token: str, late: List[ScheduleEntry], sent_record: Dict[str, Any],
-                      now: datetime) -> None:
-    """Do not post quizzes that are far too late (an outage, a rename): record and report them."""
-    lines = []
-    for entry in late:
-        hours = int((now - entry.when).total_seconds() // 3600)
-        logger.warning("Skipping %s scheduled for %s: it is %d hours late (the limit is %d).",
-                       entry.quiz_id, format_utc(entry.when), hours, MAX_LATE_HOURS)
-        sent_record[entry.key] = {"posted_at": stamp(now, seconds=True), "sent": 0, "failed": 0,
-                                  "skipped": 0, "late": True, "questions": []}
-        lines.append(f"\u2022 {quiz_title(entry.quiz_id)} (due {format_utc(entry.when)})")
-    save_data(SENT_FILE, sent_record, "The late quizzes may be skipped again.", logging.WARNING)
-    token_part = hashlib.sha1("|".join(e.key for e in late).encode("utf-8")).hexdigest()[:10]
-    owner_alert(token, f"late:{token_part}",
-                f"Skipped {len(late)} quiz(zes) that were more than {MAX_LATE_HOURS} hours late:\n"
-                + "\n".join(lines)
-                + "\n\nTo post one anyway: GitHub > Actions > Quiz Scheduler > Run workflow, and "
-                  "type its name.")
-
-
-def check_schedule_end(token: str, schedule: List[ScheduleEntry], now: datetime) -> None:
-    """Warn the owner (once a day) when the schedule is about to run out."""
-    upcoming = [entry.when for entry in schedule if entry.when > now]
-    if upcoming and max(upcoming) - now >= timedelta(days=SCHEDULE_WARN_DAYS):
-        return
-    if upcoming:
-        days = (max(upcoming) - now).days
-        text = (f"Only {days} day(s) of quizzes are left in schedule.json (the last is on "
-                f"{format_utc(max(upcoming))}). Add more entries so the daily quizzes continue.")
-    else:
-        text = "No upcoming quizzes are scheduled. Add entries to schedule.json."
-    owner_alert(token, "schedule-end", text, repeat_hours=24, now=now)
-
-
 COMMAND_SCOPES = ("all_private_chats", "all_group_chats", "all_chat_administrators")
 
 # What a group admin sees after typing "/" in the group. Only admins see this list, so ordinary members
@@ -2993,8 +2242,8 @@ def sync_bot_commands(token: str) -> bool:
     """Make sure the bot's command menu shows exactly COMMANDS from responder.py.
 
     The menu is a Telegram setting that can silently disappear (a bot setting changed, another
-    program, a new bot). Checking it at every run costs a few quick calls and repairs it within
-    15 minutes. Never raises; a problem here never affects the quizzes.
+    program, a new bot). Checking it at every start costs a few quick calls and repairs it.
+    Never raises; a problem here never affects the quizzes.
     """
     if not SYNC_COMMANDS or not commands_enabled():
         return True
@@ -3068,12 +2317,19 @@ def _sync_bot_commands(token: str) -> bool:
 
 
 def quiz_display_name(quiz_id: str) -> str:
-    """The name shown to people: 'Synonyms Set 1_ows' -> 'Synonyms Set 1'.
+    """The name shown to people: 'General Studies/Biology/02_Genetics' -> 'Biology \u2013 Chapter 2: Genetics'.
 
-    What follows the last underscore (ows, idm, cmp ...) only decides the speed and is not
-    shown. An id that does not follow the 'Name_prefix' pattern is shown as it is.
+    A file that is not a numbered chapter inside a subject folder is shown by its file name.
     """
-    return split_quiz_id(quiz_id)[0]
+    folder, _slash, stem = quiz_id.rpartition("/")
+    match = _CHAPTER_STEM.match(stem)
+    if not folder or not match:
+        return stem
+    subject = folder.rpartition("/")[2]
+    number = int(match.group(1))
+    if number == COMBINED_NUMBER:
+        return f"{subject} \u2013 {COMBINED_NAME}"
+    return f"{subject} \u2013 Chapter {number}: {match.group(2).strip()}"
 
 
 def quiz_list_text() -> str:
@@ -3116,510 +2372,13 @@ def owner_username() -> Optional[str]:
 
 
 def commands_enabled() -> bool:
-    off = os.environ.get("DISABLE_COMMANDS", "").strip().lower() in ("1", "true", "yes", "on")
-    return not (WEBHOOK_ENABLED or off)
+    return os.environ.get("DISABLE_COMMANDS", "").strip().lower() not in ("1", "true", "yes", "on")
 
 
-def process_commands(token: str) -> bool:
-    """Answer the commands people have sent to the bot. Never raises.
-
-    Reads the waiting messages, replies, then tells Telegram they were handled (so they are
-    not delivered again). A problem here is logged but never affects the quizzes.
-    """
-    if not commands_enabled() or shutdown_event.is_set():
-        COMMAND_INBOX.clear()
-        return True
-    try:
-        _process_commands(token)
-        return True
-    except Exception:
-        logger.exception("Could not answer commands (quiz posting is not affected).")
-        return False
-
-
-def _process_commands(token: str) -> None:
-    updates: Dict[int, Dict[str, Any]] = {
-        u["update_id"]: u for u in COMMAND_INBOX if isinstance(u.get("update_id"), int)}
-    COMMAND_INBOX.clear()
-
-    with requests.Session() as session:
-        def api(method: str, payload: Dict[str, Any]) -> TelegramResult:
-            return call_telegram(session, token, method, payload)
-
-        offset: Optional[int] = None
-        for _ in range(MAX_COMMAND_FETCHES):
-            payload: Dict[str, Any] = {"timeout": 0, "limit": 100,
-                                       "allowed_updates": ALLOWED_UPDATES}
-            if offset is not None:
-                payload["offset"] = offset
-            result = api("getUpdates", payload)
-            if not result.ok:
-                logger.warning("Could not read commands%s: %s",
-                               " (a webhook is set, or something else reads this bot's "
-                               "updates)" if result.status == 409 else "",
-                               redact(result.description, token))
-                break
-            batch = result.data.get("result")
-            if not isinstance(batch, list) or not batch:
-                break
-            ids = [u["update_id"] for u in batch
-                   if isinstance(u, dict) and isinstance(u.get("update_id"), int)]
-            for update in batch:
-                if isinstance(update, dict) and isinstance(update.get("update_id"), int):
-                    updates[update["update_id"]] = update
-            if not ids:
-                break
-            offset = max(ids) + 1
-            if len(batch) < 100:
-                break
-
-        todo = [updates[i] for i in sorted(updates) if responder.wanted(updates[i])]
-        if todo:
-            logger.info("Answering %d command message(s)...", len(todo))
-            replier = responder.Responder(api, quiz_list_text, owner_chat_id(),
-                                          owner_username=owner_username(), my_stats_text=my_stats_text)
-            for update in todo:
-                try:
-                    replier.handle(update)
-                except Exception:
-                    logger.exception("Could not answer one command message.")
-        if offset is not None:
-            # Confirm what was read, otherwise Telegram would deliver it again next run.
-            api("getUpdates", {"offset": offset, "limit": 1, "timeout": 0,
-                               "allowed_updates": ALLOWED_UPDATES})
-
-
-def quiz_catalog(now: Optional[datetime] = None) -> List[Dict[str, Any]]:
-    """Every quiz file with its topic, question count, timer and schedule status."""
-    now = now or datetime.now(timezone.utc)
-    try:
-        schedule = load_schedule()
-    except RuntimeError:
-        schedule = []
-    upcoming: Dict[str, int] = {}
-    for entry in schedule:
-        if entry.when > now:
-            upcoming[entry.quiz_id] = upcoming.get(entry.quiz_id, 0) + 1
-
+def quiz_catalog() -> List[Dict[str, Any]]:
+    """Every quiz file with its number of usable questions."""
     rows: List[Dict[str, Any]] = []
     for quiz_id in quiz_ids():
         valid, invalid, error = inspect_quiz(quiz_id)
-        rows.append({
-            "id": quiz_id,
-            "topic": SUBJECT_BY_PREFIX.get(quiz_prefix(quiz_id), "General"),
-            "questions": valid,
-            "invalid": invalid,
-            "timer": quiz_timer(quiz_id),
-            "upcoming": upcoming.get(quiz_id, 0),
-            "error": error,
-        })
+        rows.append({"id": quiz_id, "questions": valid, "invalid": invalid, "error": error})
     return rows
-
-
-def format_quiz_list(rows: List[Dict[str, Any]]) -> str:
-    if not rows:
-        return "No quizzes found in the quizzes/ folder."
-    lines = ["Available quizzes", ""]
-    width = max(len(row["topic"]) for row in rows)
-    for row in rows:
-        timer = f"{row['timer']} s" if row["timer"] else "no timer"
-        status = (f"{row['upcoming']} scheduled" if row["upcoming"] else "not scheduled")
-        if row["error"]:
-            detail = f"PROBLEM: {row['error']}"
-        else:
-            detail = f"{row['questions']:>5} questions | {timer:>8} | {status}"
-            if row["invalid"]:
-                detail += f" | {row['invalid']} invalid"
-        lines.append(f"{row['id']:<10} {row['topic']:<{width}}  {detail}")
-    return "\n".join(lines)
-
-
-def run_list() -> int:
-    print(format_quiz_list(quiz_catalog()))
-    return 0
-
-
-def _id_forms(quiz_id: str) -> List[str]:
-    """How an id can appear inside a JSON file: as typed, or with \\uXXXX escapes."""
-    forms = [json.dumps(quiz_id, ensure_ascii=False)[1:-1], json.dumps(quiz_id)[1:-1]]
-    return list(dict.fromkeys(forms))
-
-
-def _replace_quiz_field(text: str, old: str, new: str) -> Tuple[str, int]:
-    """Change "quiz": "old" into "quiz": "new" (schedule.json, stats.json)."""
-    total = 0
-    new_form = json.dumps(new, ensure_ascii=False)[1:-1]
-    for form in _id_forms(old):
-        pattern = re.compile(r'("quiz"\s*:\s*")' + re.escape(form) + '(")')
-        text, count = pattern.subn(lambda m: m.group(1) + new_form + m.group(2), text)
-        total += count
-    return text, total
-
-
-def _replace_sent_keys(text: str, old: str, new: str) -> Tuple[str, int]:
-    """Change the keys "old@2026-10-19T06:30Z" in sent.json."""
-    total = 0
-    new_form = json.dumps(new, ensure_ascii=False)[1:-1]
-    for form in _id_forms(old):
-        marker = '"' + form + "@"
-        total += text.count(marker)
-        text = text.replace(marker, '"' + new_form + "@")
-    return text, total
-
-
-def _write_text_atomic(path: Path, text: str) -> None:
-    descriptor, tmp_name = tempfile.mkstemp(dir=path.parent, prefix=".tmp-", suffix=".part")
-    try:
-        with os.fdopen(descriptor, "w", encoding="utf-8", newline="") as handle:
-            handle.write(text)
-        os.replace(tmp_name, path)
-    except BaseException:
-        try:
-            os.unlink(tmp_name)
-        except OSError:
-            pass
-        raise
-
-
-def rename_quiz(old_id: str, new_id: str, apply: bool = True) -> List[str]:
-    """Rename a quiz everywhere at once: the file, schedule.json, sent.json and stats.json.
-
-    If the file already has the new name (it was renamed by hand), only the references are
-    updated. Nothing is changed if any check fails. Returns a description of what was done.
-    """
-    for label, quiz_id in (("old", old_id), ("new", new_id)):
-        if not valid_quiz_id(quiz_id):
-            raise ValueError(f"the {label} name {quiz_id!r} is not a valid quiz name "
-                             "(use the file name without .json)")
-    if old_id == new_id:
-        raise ValueError("the old and the new name are the same")
-    old_path, new_path = QUIZ_DIR / f"{old_id}.json", QUIZ_DIR / f"{new_id}.json"
-    existing = quiz_ids()
-    clash = [name for name in existing
-             if name.casefold() == new_id.casefold() and name not in (old_id, new_id)]
-    if clash:
-        raise ValueError(f"a quiz file named {clash[0]!r} already exists (names that differ only "
-                         "by upper/lower case count as the same file)")
-    if old_path.exists() and new_path.exists():
-        raise ValueError(f"quizzes/{new_path.name} already exists; choose another new name")
-    if old_path.exists():
-        move_file = True
-    elif new_path.exists():
-        move_file = False
-    else:
-        hint = similar_quiz_ids(old_id)
-        raise ValueError(f"there is no quizzes/{old_path.name}"
-                         + (f" (similar: {', '.join(hint)})" if hint else "")
-                         + f" and no quizzes/{new_path.name}")
-
-    if move_file:
-        lines = [f"Rename quizzes/{old_path.name} -> quizzes/{new_path.name}"]
-    else:
-        lines = [f"Keep quizzes/{new_path.name} (it already has the new name)"]
-    originals: Dict[Path, str] = {}
-    updated: Dict[Path, str] = {}
-    for path, kind in ((SCHEDULE_FILE, "quiz"), (SENT_FILE, "sent"), (STATS_FILE, "quiz")):
-        if not path.exists():
-            continue
-        text = path.read_text(encoding="utf-8")
-        new_text, count = (_replace_sent_keys if kind == "sent" else _replace_quiz_field)(
-            text, old_id, new_id)
-        if count:
-            try:
-                parsed = json.loads(new_text)
-            except ValueError as exc:
-                raise ValueError(
-                    f"{path.name} would become invalid ({exc}); nothing changed") from exc
-            if path == SCHEDULE_FILE and any(
-                    isinstance(item, dict) and item.get("quiz") == old_id for item in parsed):
-                raise ValueError("schedule.json still refers to the old name; nothing changed")
-            originals[path], updated[path] = text, new_text
-        lines.append(f"{path.name}: {count} reference(s) {'changed' if apply else 'would change'}")
-    if not apply:
-        return ["Preview only (nothing was changed):", *lines]
-
-    moved = False
-    try:
-        for path, new_text in updated.items():
-            _write_text_atomic(path, new_text)
-        if move_file:
-            os.replace(old_path, new_path)
-            moved = True
-    except OSError as exc:
-        for path, text in originals.items():
-            try:
-                _write_text_atomic(path, text)
-            except OSError:
-                pass
-        if moved and new_path.exists() and not old_path.exists():
-            os.replace(new_path, old_path)
-        raise ValueError(f"the rename failed and was undone: {exc}") from exc
-    return lines
-
-
-def run_rename(old_id: str, new_id: str, dry_run: bool) -> int:
-    try:
-        for line in rename_quiz(old_id, new_id, apply=not dry_run):
-            logger.info("%s", line)
-    except ValueError as exc:
-        logger.error("%s", exc)
-        return 2
-    return 0
-
-
-def run_weekly_preview(token: str, chat_id: str, dry_run: bool) -> int:
-    try:
-        scores = load_scores()
-    except RuntimeError as exc:
-        logger.error("%s", exc)
-        return 2
-
-    now = datetime.now(timezone.utc)
-    start = week_start_for(now)
-    users = week_users(scores, start)
-    if not users:
-        logger.info("Nobody has scored yet this week; nothing to post.")
-        return 0
-
-    text = build_weekly_message(start, users, now, scores.get("streaks"),
-                                week_users(scores, start - timedelta(days=7)),
-                                week_activity(scores, start),
-                                week_activity(scores, start - timedelta(days=7)),
-                                count_new_players(scores, start),
-                                member_figures(scores, now))
-    if dry_run:
-        logger.info("Weekly leaderboard preview:\n%s", text)
-        return 0
-    if send_text(token, chat_id, text):
-        logger.info("SUCCESS: this week's standings were posted.")
-        return 0
-    logger.error("The standings could not be posted.")
-    return 1
-
-
-def run_monthly_preview(token: str, chat_id: str, dry_run: bool) -> int:
-    try:
-        scores = load_scores()
-    except RuntimeError as exc:
-        logger.error("%s", exc)
-        return 2
-
-    now = datetime.now(timezone.utc)
-    start = month_start_for(now)
-    users = month_users(scores, start)
-    if not users:
-        logger.info("Nobody has scored yet this month; nothing to post.")
-        return 0
-
-    text = build_monthly_message(start, users, now, scores.get("streaks"))
-    if dry_run:
-        logger.info("Monthly leaderboard preview:\n%s", text)
-        return 0
-    if send_text(token, chat_id, text):
-        logger.info("SUCCESS: this month's standings were posted.")
-        return 0
-    logger.error("The standings could not be posted.")
-    return 1
-
-
-def run_manual(quiz_id: str, token: str, chat_id: str, dry_run: bool, intro: Optional[str]) -> int:
-    quiz_id = quiz_id.strip()
-    if quiz_id.lower() == "weekly":
-        return run_weekly_preview(token, chat_id, dry_run)
-    if quiz_id.lower() == "monthly":
-        return run_monthly_preview(token, chat_id, dry_run)
-
-    try:
-        questions = load_quiz(quiz_id)
-    except ValueError as exc:
-        logger.error("%s", exc)
-        return 2
-
-    if dry_run:
-        valid, skipped = filter_valid(questions)
-        logger.info("%s: %d valid question(s), %d invalid.", quiz_id, len(valid), skipped)
-        return 0 if valid and not skipped else 1
-
-    logger.info("Manual run: posting %s now (schedule, sent record, weekly scores and "
-                "question statistics are unchanged). Using 10s timer for this manual run.",
-                quiz_id)
-    now = datetime.now(timezone.utc)
-    manual_entry = ScheduleEntry(
-        when=now,
-        quiz_id=quiz_id,
-        key=f"{quiz_id}@manual",
-        pick=None,
-        strategy="",
-        timer=10,
-        no_repeat_days=None,
-        intro=intro,
-    )
-    outcome = run_quiz(questions, token, chat_id, quiz_id, entry=manual_entry, manual_intro=intro)
-    log_outcome(quiz_id, outcome)
-    return 0 if outcome.sent > 0 and outcome.failed == 0 else 1
-
-# --------------------------------------------------------------------------- #
-# Webhook server (minimal, opt-in)
-# --------------------------------------------------------------------------- #
-
-class WebhookHandler(BaseHTTPRequestHandler):
-    def _reply(self, status: int) -> None:
-        self.send_response(status)
-        self.send_header("Content-Length", "0")
-        self.end_headers()
-
-    def do_POST(self) -> None:
-        if WEBHOOK_SECRET:
-            # Telegram's own header for setWebhook(secret_token=...) is accepted too.
-            secret = (self.headers.get("X-Webhook-Secret")
-                      or self.headers.get("X-Telegram-Bot-Api-Secret-Token") or "")
-            if not hmac.compare_digest(secret.encode("utf-8"), WEBHOOK_SECRET.encode("utf-8")):
-                self._reply(403)
-                return
-        try:
-            length = int(self.headers.get("Content-Length") or 0)
-        except ValueError:
-            self._reply(400)
-            return
-        if length < 0:
-            self._reply(400)
-            return
-        if length > MAX_WEBHOOK_BODY:
-            self._reply(413)
-            return
-        raw = self.rfile.read(length) if length else b""
-        try:
-            payload = json.loads(raw.decode("utf-8")) if raw else {}
-        except ValueError:
-            payload = {}
-        # We expect a Telegram update such as {"update_id": 1, "poll_answer": {...}}
-        poll_answer = payload.get("poll_answer") if isinstance(payload, dict) else None
-        if isinstance(poll_answer, dict):
-            WEBHOOK_UPDATES.put(poll_answer)
-        self._reply(200)
-
-
-def run_webhook_server() -> HTTPServer:
-    server = HTTPServer(("", WEBHOOK_PORT), WebhookHandler)
-    thread = threading.Thread(target=server.serve_forever, daemon=True)
-    thread.start()
-    logger.info("Webhook server listening on port %d", WEBHOOK_PORT)
-    return server
-
-# --------------------------------------------------------------------------- #
-# Entry point
-# --------------------------------------------------------------------------- #
-
-def run_post_info(token: str, chat_id: str, dry_run: bool) -> int:
-    """Manual run: post (or with --dry-run, print) tomorrow's schedule and the quiz list."""
-    try:
-        schedule = load_schedule()
-    except RuntimeError as exc:
-        logger.error("%s", exc)
-        return 2
-    now = datetime.now(timezone.utc)
-    if dry_run:
-        print(build_next_day_message(schedule, now))
-        print()
-        print(build_quiz_list_message())
-        return 0
-    return 0 if post_after_quiz_messages(token, chat_id, schedule, now) else 1
-
-
-def parse_args(argv: Any = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(
-        description="Post scheduled Telegram Quiz Polls."
-    )
-    parser.add_argument("--quiz", metavar="ID",
-                        help="post this quiz set now, ignoring the schedule (e.g. ows001)")
-    parser.add_argument("--dry-run", action="store_true",
-                        help="validate files and show what would happen; send nothing")
-    parser.add_argument("--list", action="store_true",
-                        help="show the available quizzes and exit")
-    parser.add_argument("--rename", nargs=2, metavar=("OLD", "NEW"),
-                        help="rename a quiz everywhere (file, schedule.json, sent.json, "
-                             "stats.json); with --dry-run only show what would change")
-    parser.add_argument("--post-info", action="store_true",
-                        help="post only tomorrow's schedule and the quiz list now (no quiz); "
-                             "with --dry-run just print them")
-    parser.add_argument("--test-chat", action="store_true",
-                        help="with --quiz or --post-info: post to the chat in TEST_CHAT_ID "
-                             "instead of the group")
-    parser.add_argument("--intro", metavar="TEXT",
-                        help="show this intro when running a manual quiz")
-    return parser.parse_args(argv)
-
-
-def handle_signal(signum, frame):
-    logger.warning("Received signal %s: shutting down...", signum)
-    shutdown_event.set()
-
-
-def main(argv: Any = None) -> int:
-    setup_logging()
-    args = parse_args(argv)
-
-    # Install signal handlers for graceful shutdown
-    signal.signal(signal.SIGINT, handle_signal)
-    try:
-        signal.signal(signal.SIGTERM, handle_signal)
-    except Exception:
-        # Windows may not have SIGTERM
-        pass
-
-    if args.list:
-        return run_list()
-    if args.post_info and args.dry_run:
-        return run_post_info("", "", True)
-    if args.rename:
-        return run_rename(args.rename[0], args.rename[1], args.dry_run)
-
-    token = chat_id = ""
-    if not args.dry_run:
-        try:
-            token, chat_id = get_config()
-        except RuntimeError as exc:
-            logger.error("%s", exc)
-            return 2
-    if args.test_chat:
-        if not args.quiz and not args.post_info:
-            logger.error("--test-chat only works together with --quiz or --post-info.")
-            return 2
-        raw_test_chat = os.environ.get("TEST_CHAT_ID", "").strip()
-        if not raw_test_chat:
-            logger.error("TEST_CHAT_ID is not set. Add it as a repository secret first.")
-            return 2
-        try:
-            chat_id = validate_chat_id(raw_test_chat)
-        except (ValueError, RuntimeError) as exc:
-            logger.error("TEST_CHAT_ID: %s", exc)
-            return 2
-        logger.warning("TEST CHAT: posting to the test chat, not to the real group.")
-
-    # Optionally start webhook server
-    webhook_server = None
-    if WEBHOOK_ENABLED:
-        webhook_server = run_webhook_server()
-
-    try:
-        if args.post_info:
-            return run_post_info(token, chat_id, False)
-        if args.quiz:
-            return run_manual(args.quiz, token, chat_id, args.dry_run, args.intro)
-        return run_scheduled(token, chat_id, args.dry_run)
-    except RuntimeError as exc:
-        logger.error("%s", exc)
-        if not args.quiz and not args.dry_run:
-            error_key = hashlib.sha1(str(exc).encode("utf-8")).hexdigest()[:10]
-            owner_alert(token, f"run-error:{error_key}",
-                        f"The quiz check stopped with an error, so nothing will be posted until "
-                        f"it is fixed: {exc}")
-        return 2
-    finally:
-        if webhook_server:
-            webhook_server.shutdown()
-            webhook_server.server_close()
-
-
-if __name__ == "__main__":
-    sys.exit(main())

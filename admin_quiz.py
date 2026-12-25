@@ -1,55 +1,18 @@
 #!/usr/bin/env python3
-"""Admin-started quizzes: an admin of the group starts a quiz from Telegram.
+"""The bot you run: it listens to Telegram, starts quizzes for admins and runs the daily timetable.
 
-    1. An admin sends  /startOpenRank  (in the group, or to the bot in a private chat).
-    2. The bot lists the SUBJECTS as buttons. The admin taps one.
-    3. The bot lists the CHAPTERS of that subject (chapter number and name). The admin taps one.
-    4. The bot asks how many questions: 10, 25, 50, 75 or 100.
-    5. The bot asks the time per question: 10 s, 15 s or 20 s.
-    6. The quiz starts at once. Everything else works as for every other quiz: the questions
-       are posted as quiz polls, the results and leaderboards are posted, the scores count for the
-       weekly and monthly leaderboards and the question statistics are kept.
+An admin sends /startOpenRank and taps subject, chapter, number of questions, time and Start. /stopOpenRank
+stops a running quiz. The menu comes from the folders in quizzes/ (every subject also gets "00. All chapters
+combined"). open_quiz.py does the same for every other group, channel and private chat, several at once.
 
-The subjects and chapters come from the file names in quizzes/:
+It has to run all the time (.github/workflows/admin_bot.yml, or any computer: python admin_quiz.py), and only
+ONE copy may run: Telegram allows one program per bot to read the incoming messages.
+Settings are environment / repository variables: see SETUP.md.
 
-    Subject Name_Chapter No_Chapter Name.json      e.g.  Biology_3_Cell Structure.json
-
-Files named another way (for example the older 'Biology.json' or 'Idioms_idm.json') are listed as a
-subject of their own with one entry, 'All questions'. A subject with only one entry skips the chapter
-step. A chapter with fewer questions than a choice offers "All N" instead of the choices it cannot fill.
-
-Only admins (and the owner, OWNER_CHAT_ID) can do this: the bot asks Telegram whether the person
-is an administrator of the group (CHAT_ID). Everybody else gets a short "admins only" answer.
-
-For this to work the bot has to be listening all the time (a command must be answered within a
-second, and a button within a few seconds), so this is a long-running program. It runs
-- on GitHub Actions (.github/workflows/admin_bot.yml): a job that listens for about 5.5 hours and then
-  starts the next job, or
-- on any computer or server:  python admin_quiz.py
-Never run two copies at once: Telegram allows only ONE program per bot to read the incoming messages.
-
-It also answers /start, /quizlists and /contact (see responder.py) - now within seconds - and posts
-the weekly and monthly leaderboards when they are due.
-
-Settings (environment / repository variables):
-    BOT_TOKEN, CHAT_ID           as for the other quizzes (the group the quizzes go to)
-    OWNER_CHAT_ID                the owner's user id: always allowed, gets problem alerts
-    ADMIN_COUNTS                 the choices for the number of questions. Default "10,25,50,75,100"
-    ADMIN_TIMERS                 the choices for the time per question. Default "10,15,20"
-    ADMIN_QUIZ_STRATEGY          "random" (default) or "hardest"
-    ADMIN_BOT_HOURS              India-time hours the bot listens, e.g. "06:00-23:00". Default: all day
-    ADMIN_COMMIT_DATA            "1" = commit scores.json/stats.json to git after each quiz
-                                 (the workflow sets this)
-
-Usage:
-    python admin_quiz.py                      listen (until stopped)
-    python admin_quiz.py --preflight          check that everything is ready (token, group, rights, quizzes)
-    python admin_quiz.py --dry-run            show the settings and the subject / chapter list; send nothing
-    python admin_quiz.py --test-chat          listen in the test chat (TEST_CHAT_ID); nothing is saved
-    python admin_quiz.py --max-minutes 330 --hard-minutes 345
-                                              what the workflow uses: stop listening after 330 minutes
-                                              (when idle) and never start a quiz that would not end
-                                              within 345 minutes, so the next job can take over
+    python admin_quiz.py                  listen
+    python admin_quiz.py --preflight      check the token, group, rights, quiz files and settings
+    python admin_quiz.py --dry-run        show the settings and the menu; send nothing
+    python admin_quiz.py --test-chat      listen in TEST_CHAT_ID; nothing is saved
 """
 
 import argparse
@@ -86,6 +49,8 @@ STOP_COMMAND_DISPLAY = "/stopOpenRank"
 NEXT_QUIZ_HINT = True                    # after every finished quiz, remind the group how to start the next one
 NEXT_QUIZ_TEXT = (f"\U0001F501 Want another round? Admins, tap {COMMAND_DISPLAY} to start the next quiz.")
 SCHEDULE_POST_KEY = "schedule_post"      # scores.json: the pinned "Daily schedule" message (its text hash and id)
+DAILY_OFF_KEY = "daily_off"              # scores.json: an admin switched the daily quizzes off for this group
+LAST_QUIZ_KEY = "last_quiz"              # scores.json: the quiz an admin started last ("Repeat last")
 DAILY_DONE_KEEP = 40                     # how many finished daily slots are remembered (to never post one twice)
 TIDY_GROUP = True                        # delete the bot's own short-lived messages (see Listener.tidy)
 TIDY_KEY = "ephemeral"                   # scores.json: messages to delete later (chat, id, time)
@@ -108,7 +73,6 @@ MAINTENANCE_SECONDS = 900               # how often the weekly/monthly leaderboa
 MAX_CONFLICTS = 12                      # 409s in a row (another program reads the updates) before giving up
 DATA_FILES = ("scores.json", "stats.json", "alerts.json", "chats", "admins.json")
 PROGRESS_FILE = qb.BASE_DIR / ".admin_quiz_progress.json"     # what a running quiz has done so far (crash recovery)
-LAST_FILE = qb.BASE_DIR / ".last_admin_quiz.json"             # the quiz started last ("Repeat last")
 RECOVERY_MAX_HOURS = 12                 # an interrupted quiz older than this is not scored any more
 HEARTBEAT_SECONDS = 60                  # how often the "I am alive" ping is sent (HEARTBEAT_URL)
 HEARTBEAT_STALE_SECONDS = 180           # no ping if the bot itself has been silent this long (it is stuck)
@@ -191,8 +155,7 @@ def default_catalog() -> List[Dict[str, Any]]:
         parts = folder.split("/") if folder else []
         match = qb._CHAPTER_STEM.match(stem)
         if parts and match and int(match.group(1)) != qb.COMBINED_NUMBER:
-            known = qb.subject_for_quiz_id(parts[-1])
-            subject = known[0] if known else parts[-1]
+            subject = parts[-1]
             entry = {"id": quiz_id, "path": parts[:-1] + [subject], "subject": subject,
                      "number": int(match.group(1)), "chapter": match.group(2).strip() or stem,
                      "name": qb.quiz_display_name(quiz_id), "questions": row["questions"]}
@@ -262,6 +225,8 @@ class StartRequest:
     message_id: int
     auto: bool = False               # started by the daily timetable, not by an admin
     label: str = ""                  # e.g. "Morning quiz" (shown in the intro of an automatic quiz)
+    target: Optional[int] = None     # the chat the quiz runs in (None: the home group)
+    kind: str = ""                   # that chat's Telegram type, when it is not the home group
 
 
 @dataclass
@@ -283,6 +248,10 @@ def _user_name(user: Dict[str, Any]) -> str:
     return name or str(user.get("username") or user.get("id") or "an admin")
 
 
+def _questions(count: int) -> str:
+    return f"{count} question{'' if count == 1 else 's'}"
+
+
 def _pages(total: int, size: int) -> int:
     return max(1, -(-total // size))
 
@@ -299,13 +268,18 @@ class AdminMenu:
                  timers: Tuple[int, ...] = DEFAULT_TIMERS, counts: Tuple[int, ...] = DEFAULT_COUNTS,
                  ttl: float = MENU_TTL_SECONDS, clock: Callable[[], float] = time.monotonic,
                  wall: Callable[[], float] = time.time,
-                 token_factory: Callable[[], str] = lambda: secrets.token_hex(2),
+                 token_factory: Callable[[], str] = lambda: secrets.token_hex(4),
                  bot_username: Optional[str] = None,
                  stop_callback: Optional[Callable[[], None]] = None):
         self.api = api
         self.stop_callback = stop_callback
         # The quiz an admin started last ({"quiz_id", "name", "questions", "timer"}): offered as "Repeat last".
         self.last: Optional[Dict[str, Any]] = None
+        self.load_last: Optional[Callable[[], Optional[Dict[str, Any]]]] = None
+        self.where = ""                     # shown in the menu: the chat the quiz will be posted in
+        self.kind = ""                      # that chat's Telegram type, when it is not the home group
+        # The daily on/off button: daily_switch(flip) returns whether the daily quizzes are on.
+        self.daily_switch: Optional[Callable[[bool], bool]] = None
         self.bot_username = (bot_username or "").lstrip("@").lower() or None
         self.group_id = group_id
         self.owner_id = owner_id
@@ -413,6 +387,8 @@ class AdminMenu:
             self._notice(chat_id, user_id, "No quiz is available right now.")
             return None
         self._close_old("This menu was replaced by a newer one.")
+        if self.load_last is not None:
+            self.last = self.load_last()
         menu = _Menu(token=self.token_factory(), chat_id=chat_id, message_id=0, user_id=user_id,
                      nodes=nodes, touched=self.clock())
         text, markup = self._list_view(menu, 0, 0)
@@ -464,6 +440,12 @@ class AdminMenu:
         if not isinstance(user_id, int) or not self.is_admin(user_id):
             answer("Only the admins of the group can use this menu.", True)
             return None
+        if parts[2] == "d" and self.daily_switch is not None:       # allowed while a quiz runs, too
+            menu.touched = self.clock()
+            on = self.daily_switch(True)
+            self._edit(menu, *self._list_view(menu, 0, 0))
+            answer(f"Daily quizzes are now {'on' if on else 'off'}.")
+            return None
         if busy:
             answer("A quiz is running right now. Please wait until it ends.", True)
             return None
@@ -505,7 +487,7 @@ class AdminMenu:
                 subject_index, chapter_index, count, seconds = (int(a) for a in args[:4])
                 row = self._check_choice(menu, subject_index, chapter_index, count, seconds)
                 self.menu = None
-                self._edit(menu, f"\u2705 Starting {row['name']}: {count} questions, {seconds} seconds each.",
+                self._edit(menu, f"\u2705 Starting {row['name']}: {_questions(count)}, {seconds} seconds each.",
                            None)
                 answer()
                 return StartRequest(quiz_id=row["id"], name=row["name"], timer=seconds, questions=count,
@@ -595,13 +577,19 @@ class AdminMenu:
         nav = self._nav(menu, "s", f"{parent_id}:", page, pages)
         if nav:
             keyboard.append(nav)
+        if self.daily_switch is not None and not parent_id:
+            state = "ON \u2013 tap to turn off" if self.daily_switch(False) else "OFF \u2013 tap to turn on"
+            keyboard.append([{"text": f"\U0001F4C5 Daily quizzes: {state}",
+                              "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:d"}])
         bottom = [self._cancel(menu)]
         if parent_id:
             bottom.insert(0, {"text": "\u2B05 Back",
                               "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:s:{parent['parent']}:0"})
         keyboard.append(bottom)
         suffix = f"  (page {page + 1} of {pages})" if pages > 1 else ""
-        heading = "Start a quiz" if not parent_id else self._path_name(menu, parent_id)
+        heading = self._path_name(menu, parent_id)
+        if not parent_id:
+            heading = "Start a quiz" + (f" \u00B7 {self.where}" if self.where else "")
         return f"\U0001F3AF {heading}{suffix}\n\nChoose the subject:", {"inline_keyboard": keyboard}
 
     def _chapters_view(self, menu: _Menu, node_id: int, page: int) -> Tuple[str, Dict[str, Any]]:
@@ -613,7 +601,8 @@ class AdminMenu:
         keyboard = []
         for i, row in enumerate(chapters[first:first + CHAPTER_PAGE_SIZE]):
             label = row["chapter"] if row["number"] is None else f"{row['number']:02d}. {row['chapter']}"
-            keyboard.append([{"text": _label(label, CHAPTER_LABEL_LENGTH),
+            size = f" \u00B7 {row['questions']}"
+            keyboard.append([{"text": _label(label, CHAPTER_LABEL_LENGTH - len(size)) + size,
                               "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:h:{node_id}:{first + i}"}])
         nav = self._nav(menu, "c", f"{node_id}:", page, pages)
         if nav:
@@ -633,7 +622,7 @@ class AdminMenu:
                      for value, label in self._count_choices(row["questions"])],
                     [{"text": "\u2B05 Back", "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:{back}"},
                      self._cancel(menu)]]
-        return (f"\U0001F3AF {row['name']}\n{row['questions']} questions available\n\n"
+        return (f"\U0001F3AF {row['name']}\n{_questions(row['questions'])} available\n\n"
                 "How many questions do you want?", {"inline_keyboard": keyboard})
 
     def _timer_view(self, menu: _Menu, subject_index: int, chapter_index: int,
@@ -645,7 +634,7 @@ class AdminMenu:
                     [{"text": "\u2B05 Back", "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:h:{subject_index}:"
                                                               f"{chapter_index}"},
                      self._cancel(menu)]]
-        return (f"\U0001F3AF {row['name']}\n{count} questions\n\nHow much time for each question?",
+        return (f"\U0001F3AF {row['name']}\n{_questions(count)}\n\nHow much time for each question?",
                 {"inline_keyboard": keyboard})
 
     def _confirm_view(self, menu: _Menu, subject_index: int, chapter_index: int, count: int,
@@ -657,8 +646,9 @@ class AdminMenu:
                     [{"text": "\u2B05 Back", "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:n:{subject_index}:"
                                                               f"{chapter_index}:{count}"},
                      self._cancel(menu)]]
-        return (f"\U0001F3AF {row['name']}\n{count} questions \u00B7 {seconds} s each \u00B7 about {minutes} min\n\n"
-                "Start this quiz now?", {"inline_keyboard": keyboard})
+        where = f"\n\U0001F4CD {self.where}" if self.where else ""
+        return (f"\U0001F3AF {row['name']}\n{_questions(count)} \u00B7 {seconds} s each \u00B7 about {minutes} min"
+                f"{where}\n\nStart this quiz now?", {"inline_keyboard": keyboard})
 
     @staticmethod
     def _cancel(menu: _Menu) -> Dict[str, str]:
@@ -885,20 +875,21 @@ def resolve_group_id(api: Api, chat_id: str) -> Optional[int]:
 class Listener:
     outside: Any = None       # open_quiz.OpenQuiz: several quizzes at once, in any chat
     ran: Any = None           # called when an admin's quiz was posted
+    target: Optional[int] = None   # the group a copy of the listener works for (None: the home group)
 
     def __init__(self, token: str, chat_id: str, api: Api, menu: AdminMenu, replier: Any, fetch: Fetch, *,
                  persist: bool = True, strategy: str = "random",
                  max_minutes: float = 0, hard_minutes: float = 0, hours: str = "",
                  poll_seconds: int = POLL_SECONDS, clock: Callable[[], float] = time.monotonic,
                  sleep: Callable[[float], None] = time.sleep, store: Optional[ProgressStore] = None,
-                 session: Any = None, last_path: Optional[Path] = None,
+                 session: Any = None,
                  daily_config: Optional[daily.Config] = None, rng: Optional[random.Random] = None,
                  now: Optional[Callable[[], datetime]] = None):
         self.token, self.chat_id, self.api = token, chat_id, api
         self.daily_config = daily_config               # the daily timetable (None: no automatic quizzes)
         self.rng = rng or random.Random()
         self.now = now or (lambda: datetime.now(timezone.utc))          # tests set the time of day
-        self.store, self.session, self.last_path = store, session, last_path
+        self.store, self.session = store, session
         self.alive_at = clock()                       # the heartbeat only pings while this keeps moving
         self.backlog: List[Dict[str, Any]] = []       # updates read while recovering a quiz: handled afterwards
         self._meta: Dict[str, Any] = {}
@@ -1024,16 +1015,14 @@ class Listener:
 
         self.tidy()                                             # yesterday's "next quiz" reminders are out of date
         when = self.now()
-        kind = "daily" if request.auto else "admin"
-        key = f"{request.quiz_id}@{kind}-{when:%Y%m%d%H%M%S}" if self.persist else f"{request.quiz_id}@manual"
-        entry = qb.ScheduleEntry(
-            when=when, quiz_id=request.quiz_id, key=key, pick=request.questions, strategy=self.strategy,
-            timer=request.timer, no_repeat_days=None,
+        entry = qb.QuizPlan(
+            when=when, quiz_id=request.quiz_id, pick=request.questions, strategy=self.strategy,
+            timer=request.timer, counted=self.persist,
             intro=(f"{request.label}: " if request.label else "")
-                  + f"{request.questions} questions \u00B7 {request.timer} seconds each. Good luck!")
+                  + f"{_questions(request.questions)} \u00B7 {request.timer} seconds each. Good luck!")
         scores = qb.load_scores() if self.persist else None
         stats = qb.load_stats() if self.persist else None
-        self._meta = {"quiz_id": request.quiz_id, "name": request.name, "title": qb.quiz_title(request.quiz_id),
+        self._meta = {"quiz_id": request.quiz_id, "name": request.name, "title": qb.quiz_display_name(request.quiz_id),
                       "timer": request.timer, "chat_id": self.chat_id, "persist": self.persist,
                       "started": when.isoformat(timespec="seconds"), "user_name": request.user_name}
 
@@ -1056,15 +1045,16 @@ class Listener:
             scores, stats = qb.load_scores(), qb.load_stats()
         self.quizzes_run += 1
         if not request.auto:
-            self._remember_last(request)                                # "Repeat last" means the admin's last quiz
+            self._remember_last(request, scores)                        # "Repeat last" means the admin's last quiz
 
         if outcome.sent == 0:
             if not request.auto:
                 self._say(request.chat_id, "\u26A0\uFE0F Nothing could be posted. Is the bot still an admin of the group?")
-            qb.owner_alert(self.token, f"admin-post:{request.quiz_id}",
-                           f"{'The daily timetable' if request.auto else 'An admin'} started "
-                           f"\u201c{request.name}\u201d but nothing could be posted. "
-                           "Is the bot still an admin of the group?")
+            if self.target is None:                        # other groups' rights are not the owner's to fix
+                qb.owner_alert(self.token, f"admin-post:{request.quiz_id}",
+                               f"{'The daily timetable' if request.auto else 'An admin'} started "
+                               f"\u201c{request.name}\u201d but nothing could be posted. "
+                               "Is the bot still an admin of the group?")
             if self.store is not None:
                 self.store.clear()
             return
@@ -1076,8 +1066,8 @@ class Listener:
             self.ran(request)
         self._record_outcome(request.quiz_id, outcome, when, scores, stats,
                              f"{'Daily' if request.auto else 'Admin'} quiz: {request.name} ({request.timer} s)")
-        if NEXT_QUIZ_HINT:
-            self._say_temp(request.chat_id, self.next_quiz_text())   # last message of the quiz (tidied later)
+        if NEXT_QUIZ_HINT and request.kind != "channel":       # nobody can tap a command in a channel
+            self._say_temp(self.chat_id, self.next_quiz_text())  # last message of the quiz (tidied later)
         leftovers, qb.COMMAND_INBOX[:] = list(qb.COMMAND_INBOX), []
         for update in leftovers:                      # anything the hook did not take
             self.route(update)
@@ -1104,9 +1094,10 @@ class Listener:
             if stats is not None and outcome.stats:
                 qb.record_question_stats(stats, outcome.stats, quiz_id, when)
                 qb.save_data(qb.STATS_FILE, stats, "Question statistics for this quiz were not saved.")
-            now = datetime.now(timezone.utc)
-            qb.post_weekly_if_due(self.token, self.chat_id, scores, now)
-            qb.post_monthly_if_due(self.token, self.chat_id, scores, now)
+            if not str(self.chat_id).isdigit():    # a private chat (personal quiz) has no leaderboard
+                now = datetime.now(timezone.utc)
+                qb.post_weekly_if_due(self.token, self.chat_id, scores, now)
+                qb.post_monthly_if_due(self.token, self.chat_id, scores, now)
             commit_data(commit_message)
         if self.store is not None:
             self.store.clear()                            # scored: nothing left to recover
@@ -1115,19 +1106,16 @@ class Listener:
         if self.store is not None:
             self.store.save(self._meta, polls, collector)
 
-    def _remember_last(self, request: StartRequest) -> None:
+    def _remember_last(self, request: StartRequest, scores: Optional[Dict[str, Any]]) -> None:
         self.menu.last = {"quiz_id": request.quiz_id, "name": request.name, "questions": request.questions,
                           "timer": request.timer}
-        if self.last_path is not None:
-            try:
-                self.last_path.write_text(json.dumps(self.menu.last), encoding="utf-8")
-            except OSError:
-                logger.warning("Could not remember the last quiz (Repeat last will be empty after a restart).")
+        if scores is not None:
+            scores[LAST_QUIZ_KEY] = self.menu.last         # saved with the results, so it survives restarts
 
     # ----- the daily timetable --------------------------------------------------------------------- #
     def next_line(self) -> str:
-        """'Next quiz: today at 8:00 PM IST' (empty if nothing is scheduled)."""
-        if self.daily_config is None:
+        """'Next quiz: today at 8:00 PM IST' (empty if nothing is scheduled here)."""
+        if self.daily_config is None or qb.load_scores().get(DAILY_OFF_KEY):
             return ""
         return daily.next_text(self.daily_config, self.now())
 
@@ -1138,25 +1126,41 @@ class Listener:
         return f"\u23F0 {upcoming}.\n\U0001F501 Want another round now? Admins, tap {COMMAND_DISPLAY}."
 
     def run_daily(self) -> None:
-        """Run the live quizzes and the practice set whose time has come (see daily_schedule.py)."""
-        if not self.persist or self.daily_config is None or not self.daily_config.enabled or self._home_busy():
-            return
-        now = self.now()
-        if not daily.window_slots(self.daily_config, now):          # nothing is near: read no file
+        """Run the live quizzes and the practice set whose time has come, in every group."""
+        config = self.daily_config
+        if not self.persist or config is None or not config.enabled or not daily.window_slots(config, self.now()):
+            return                                                   # nothing is near: read no file
+        if self.outside is not None:
+            self.outside.each_chat(self, Listener._run_due)
             return
         try:
-            for _ in range(len(self.daily_config.slots)):
-                if self._home_busy() or self.stop_reason or qb.shutdown_event.is_set():
-                    return
-                scores = qb.load_scores()
-                done = scores.setdefault("daily_done", [])
-                due = daily.due_slots(self.daily_config, self.now(), done)
-                if not due:
-                    return
-                slot, day = due[0]
-                self._run_slot(slot, day, scores)
+            self._run_due()
         except Exception:
             logger.exception("The daily timetable failed (the bot keeps listening).")
+
+    def _run_due(self) -> None:
+        """The timetable slots that are due now in one group."""
+        for _ in range(len(self.daily_config.slots)):
+            if not self.can_start() or self.stop_reason or qb.shutdown_event.is_set():
+                return
+            scores = qb.load_scores()
+            if scores.get(DAILY_OFF_KEY):
+                return
+            due = daily.due_slots(self.daily_config, self.now(), scores.setdefault("daily_done", []))
+            if not due:
+                return
+            slot, day = due[0]
+            self._run_slot(slot, day, scores)
+
+    # open_quiz replaces these three in the copies it makes for each group.
+    def can_start(self) -> bool:
+        return not self._home_busy()
+
+    def launch(self, request: StartRequest) -> None:
+        self.start(request)
+
+    def launch_practice(self, slot: daily.Slot, row: Dict[str, Any]) -> None:
+        self._run_practice(slot, row)
 
     def _pick(self, scores: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         row = daily.pick_row(default_catalog(), scores.get("daily_recent") or [], self.rng, qb.COMBINED_NUMBER)
@@ -1185,7 +1189,7 @@ class Listener:
         if slot.kind == daily.PRACTICE:
             if self._mark(scores, slot, day, row["id"]):
                 commit_data(f"Daily timetable: {slot.key(day)} started")
-                self._run_practice(slot, row)
+                self.launch_practice(slot, row)
             return
         if not self.fits(daily.DAILY_QUESTIONS, daily.DAILY_TIMER):
             logger.info("The %s quiz waits: this job is about to end; the next one will run it.", slot.clock)
@@ -1202,10 +1206,11 @@ class Listener:
             return
         commit_data(f"Daily timetable: {slot.key(day)} started")      # a restarted job must not run this slot again
         part = "Morning" if slot.hour < 12 else ("Afternoon" if slot.hour < 17 else "Evening")
-        self.start(StartRequest(
+        self.launch(StartRequest(
             quiz_id=row["id"], name=row["name"], timer=daily.DAILY_TIMER, questions=daily.DAILY_QUESTIONS,
-            user_id=0, user_name="the daily timetable", chat_id=self.menu.group_id, message_id=0,
-            auto=True, label=f"{part} quiz"))
+            user_id=0, user_name="the daily timetable", message_id=0,
+            chat_id=self.menu.group_id if self.target is None else self.target,
+            auto=True, label=f"{part} quiz", target=self.target))
 
     def _run_practice(self, slot: daily.Slot, row: Dict[str, Any]) -> None:
         """Post the practice set: quiz polls with no timer, not scored. They stay open for the whole day."""
@@ -1223,13 +1228,14 @@ class Listener:
         total = len(chosen)
         if not total:
             return
-        title = qb.quiz_title(row["id"])
+        title = qb.quiz_display_name(row["id"])
         header = (f"\U0001F4DD Daily practice \u2013 {title}\n\n{total} questions, no timer: answer them any time "
                   "today. Tap an option to see the explanation. Practice sets are not scored.")
         if not self.api("sendMessage", {"chat_id": self.chat_id, "text": header}).ok:
-            qb.owner_alert(self.token, "daily-practice-post",
-                           "The daily practice set could not be posted. Is the bot still an admin of the group?",
-                           repeat_hours=24)
+            if self.target is None:
+                qb.owner_alert(self.token, "daily-practice-post",
+                               "The daily practice set could not be posted. Is the bot still an admin of the group?",
+                               repeat_hours=24)
             return
         sent = 0
         self.tidy()
@@ -1242,7 +1248,7 @@ class Listener:
             if self.api("sendPoll", payload).ok:
                 sent += 1
             self.sleep(PRACTICE_POLL_GAP)
-            if qb.shutdown_event.is_set():
+            if qb.stop_requested():                              # shutting down, or /stopOpenRank
                 break
         upcoming = self.next_line()
         self._say_temp(self.chat_id, "\u2705 That is today\u2019s practice set."
@@ -1269,9 +1275,15 @@ class Listener:
         text = daily.schedule_text(self.daily_config) if self.daily_config is not None else ""
         if not text:
             return False
-        digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
         record = scores.get(SCHEDULE_POST_KEY)
         record = record if isinstance(record, dict) else {}
+        if scores.get(DAILY_OFF_KEY):                                  # switched off here: unpin the timetable
+            if not isinstance(record.get("message_id"), int):
+                return False
+            self.api("unpinChatMessage", {"chat_id": self.chat_id, "message_id": record["message_id"]})
+            del scores[SCHEDULE_POST_KEY]
+            return True
+        digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
         if record.get("hash") == digest:
             return False
         if isinstance(record.get("message_id"), int):                      # the timetable changed: edit it
@@ -1288,7 +1300,7 @@ class Listener:
             return False
         pinned = self.api("pinChatMessage", {"chat_id": self.chat_id, "message_id": message_id,
                                              "disable_notification": True})
-        if not pinned.ok:
+        if not pinned.ok and self.target is None:          # other groups' rights are not the owner's to fix
             qb.owner_alert(self.token, "schedule-pin",
                            "I posted the daily schedule but could not pin it. Give the bot the right to pin "
                            "messages (group admin settings), then pin it by hand.", repeat_hours=24 * 7)
@@ -1388,21 +1400,27 @@ class Listener:
 
     # ----- idle work ---------------------------------------------------------------- #
     def maintenance(self) -> None:
-        """Post the weekly / monthly leaderboard when it is due (normally the scheduler's job)."""
+        """Every few minutes, in every group: pinned schedule, member count, old messages, leaderboards."""
         if not self.persist:
             return
         try:
-            scores = qb.load_scores()
-            now = self.now()
-            if self.housekeeping(scores, now):
-                qb.save_data(qb.SCORES_FILE, scores, "The group size / schedule post could not be saved.")
-            self.tidy(older_than_hours=TIDY_MAX_HOURS)
-            scores = qb.load_scores()                         # tidy() saved its own change
-            qb.post_weekly_if_due(self.token, self.chat_id, scores, now)
-            qb.post_monthly_if_due(self.token, self.chat_id, scores, now)
+            if self.outside is not None:
+                self.outside.each_chat(self, Listener._upkeep)
+            else:
+                self._upkeep()
             commit_data("Leaderboards posted")
         except Exception:
             logger.exception("The leaderboard check failed (the bot keeps listening).")
+
+    def _upkeep(self) -> None:
+        scores = qb.load_scores()
+        now = self.now()
+        if self.housekeeping(scores, now):
+            qb.save_data(qb.SCORES_FILE, scores, "The group size / schedule post could not be saved.")
+        self.tidy(older_than_hours=TIDY_MAX_HOURS)
+        scores = qb.load_scores()                             # tidy() saved its own change
+        qb.post_weekly_if_due(self.token, self.chat_id, scores, now)
+        qb.post_monthly_if_due(self.token, self.chat_id, scores, now)
 
     def should_stop(self) -> str:
         if self.stop_reason:
@@ -1487,7 +1505,7 @@ class Listener:
                 self.outside.jobs.join()
             self.confirm()
             qb.UPDATE_HOOK, qb.ALLOWED_UPDATES, qb.TICK_HOOK = previous_hook, previous_updates, previous_tick
-        logger.info("Stopped listening (%s). %d admin quiz(zes) run.", self.stop_reason or "shutdown",
+        logger.info("Stopped listening (%s). %d quiz(zes) run.", self.stop_reason or "shutdown",
                     self.quizzes_run)
         return EXIT_OK
 
@@ -1702,7 +1720,7 @@ def dry_run() -> int:
             print(f"{'  ' * depth}{node['name']}" + (" \u203A" if node["children"] else ""))
         for row in node["chapters"]:
             label = row["chapter"] if row["number"] is None else f"{row['number']:02d}. {row['chapter']}"
-            print(f"{'  ' * (depth + 2)}{label:<46} {row['questions']:>5} questions")
+            print(f"{'  ' * (depth + 2)}{label:<46} {row['questions']:>5} question(s)")
         for child in node["children"]:
             show(child, depth + 1)
 
@@ -1746,12 +1764,6 @@ def main(argv: Any = None) -> int:
         menu = AdminMenu(api, group_id, owner, timers=env_timers(), counts=env_counts(),
                          bot_username=info.get("username") if isinstance(info, dict) else None,
                          stop_callback=qb.QUIZ_ABORT.set)
-        try:
-            menu.last = json.loads(LAST_FILE.read_text(encoding="utf-8"))
-            if not isinstance(menu.last, dict) or not {"quiz_id", "name", "questions", "timer"} <= set(menu.last):
-                menu.last = None
-        except (OSError, ValueError):
-            menu.last = None
         timetable = daily.load_config()
 
         def clock_now() -> datetime:
@@ -1761,6 +1773,12 @@ def main(argv: Any = None) -> int:
             return daily.next_text(timetable, clock_now()) if timetable.enabled else ""
 
         import open_quiz
+        home = api("getChat", {"chat_id": group_id})
+        menu.where = str((home.data.get("result") or {}).get("title") or "") if home.ok else ""
+        if not args.test_chat:
+            menu.load_last = lambda: open_quiz.last_quiz(None)
+            if timetable.enabled:
+                menu.daily_switch = open_quiz.daily_switch(None, lambda: daily.open_keys(timetable, clock_now()))
         replier = responder.Responder(
             api, qb.quiz_list_text, owner, owner_username=qb.owner_username(),
             my_stats_text=lambda user_id: open_quiz.my_stats_text(user_id, next_line=next_line()),
@@ -1772,9 +1790,9 @@ def main(argv: Any = None) -> int:
                             max_minutes=args.max_minutes, hard_minutes=args.hard_minutes,
                             hours=os.environ.get("ADMIN_BOT_HOURS", "").strip(),
                             store=None if args.test_chat else ProgressStore(), session=session,
-                            last_path=None if args.test_chat else LAST_FILE,
                             daily_config=None if args.test_chat else timetable)
-        listener.outside = open_quiz.OpenQuiz(api, group_id, owner, timers=env_timers(), counts=env_counts(),
+        listener.outside = open_quiz.OpenQuiz(api, group_id, owner, config=listener.daily_config,
+                                              now=listener.now, timers=env_timers(), counts=env_counts(),
                                               bot_username=menu.bot_username)
         jobs, fetch = listener.outside.jobs, listener.fetch
         listener.fetch = lambda offset, seconds: jobs.unlocked(fetch, offset, seconds)

@@ -1,7 +1,6 @@
 __pycache__/
 *.pyc
 .updates_offset
-.webhook_last.json
 .tmp-*
 
 # Secrets and local data: never commit these
@@ -21,4 +20,3 @@ node_modules/
 dist/
 
 .admin_quiz_progress.json
-.last_admin_quiz.json

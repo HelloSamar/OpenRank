@@ -7,7 +7,7 @@ Short, timed questions every day, a leaderboard to compete on, and an explanatio
 
 ---
 
-## 📅 Every day, in the group (India time)
+## 📅 Every day, in every group (India time)
 
 | Time | What |
 |---|---|
@@ -16,6 +16,8 @@ Short, timed questions every day, a leaderboard to compete on, and an explanatio
 | 🌙 **8:00 PM** | Live quiz: 10 questions, 15 seconds each |
 
 Every quiz is on a different subject. A 🏆 **weekly leaderboard** is posted every Sunday at 7:00 PM, and yesterday's top 3 every morning.
+
+**Want this in your own group?** Add @OpenRankBot and make it an admin: the daily quizzes start by themselves, and your admins can run more with `/startOpenRank` or switch the daily ones off.
 
 ---
 
@@ -56,23 +58,20 @@ Every quiz is on a different subject. A 🏆 **weekly leaderboard** is posted ev
 
 ## 🔒 Extra quizzes
 
-Besides the daily schedule, a quiz can be started at any time, but **only by group admins and quiz moderators**.
+Besides the daily schedule, a group's admins and quiz moderators can start a quiz at any time with `/startOpenRank`.
 
 - Want to join the team as a quiz moderator? Ask an admin.
-- Want a quiz on a topic? Message the bot in a private chat: `/request <topic>`, for example `/request Polity`.
+- Want a quiz on a topic? Message the bot in a private chat: `/contact <topic>`, for example `/contact Polity`.
 
 ---
 
 ## 🔥 Sample result
 
 ```text
-🏆 Idioms - Final Result
+🏆 Idioms – Chapter 1: Idioms - Final Result
 
-🥇 Asha: 17.5/20
-   ✅ 9  ❌ 1  ⏭ 0  ⏱ 1 min 12 sec
-
-🥈 Ravi: 15/20
-   ✅ 8  ❌ 2  ⏭ 0  ⏱ 1 min 40 sec
+🥇 Asha : 17.5/20, ✅ 9, ❌ 1, ⏭ 0, ⏱ 1 min 12 sec
+🥈 Ravi : 15/20, ✅ 8, ❌ 2, ⏭ 0, ⏱ 1 min 40 sec
 ```
 
 ---

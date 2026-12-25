@@ -120,6 +120,11 @@ def window_slots(config: Config, now: datetime, grace_minutes: int = GRACE_MINUT
     return sorted(found, key=lambda item: item[0].at(item[1]))
 
 
+def open_keys(config: Config, now: datetime) -> List[str]:
+    """The keys of the slots that could run now: marked done so that switching a group on starts nothing at once."""
+    return [slot.key(day) for slot, day in window_slots(config, now)]
+
+
 def due_slots(config: Config, now: datetime, done: Collection[str],
               grace_minutes: int = GRACE_MINUTES) -> List[Tuple[Slot, date]]:
     return [(slot, day) for slot, day in window_slots(config, now, grace_minutes) if slot.key(day) not in done]
@@ -172,7 +177,9 @@ def schedule_text(config: Config) -> str:
     lines = [f"\U0001F4C5 Daily schedule ({TZ_NAME})", ""]
     lines += [f"{slot.emoji} {slot.clock} \u2013 {slot.what}" for slot in config.slots]
     lines += ["", f"\U0001F3C6 Weekly leaderboard every Sunday at {weekly_post_clock()}",
-              "\U0001F525 Play every day to build a streak", "\U0001F4CA /mystats in a private chat with me shows your progress"]
+              "\U0001F525 Play every day to build a streak",
+              "\U0001F4CA /mystats in a private chat with me shows your progress",
+              "\U0001F6E0 Admins: /startOpenRank starts a quiz any time and switches these daily quizzes on or off"]
     return "\n".join(lines)
 
 

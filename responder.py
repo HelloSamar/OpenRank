@@ -54,7 +54,7 @@ START_TEXT = ('\U0001F44B Hi {name}! Welcome to <b>OpenRank</b> \u2013 quick dai
               '\U0001F501 /mistakes \u2013 replay the questions you got wrong\n'
               '\U0001F4DA /quizlists \u2013 everything you can practise\n\n'
               '\u25B6\uFE0F /startOpenRank \u2013 run a quiz for yourself, here\n'
-              'For your group: add me as admin and send /startOpenRank there.\n'
+              'For your group: {group}\n'
               'For your channel: add me as admin, then send me /startOpenRank @channelusername here.')
 
 CONTACT_MARKER = "\u2709\uFE0F Message to the owner"     # first line of the reply prompt
@@ -182,6 +182,11 @@ class Responder:
                 or user.get("is_bot") or not isinstance(text, str)):
             return
         private = chat.get("type") == "private"
+        target = (text.split() or [""])[0].partition("@")[2]
+        if not private and target and text.lstrip().startswith("/"):
+            name = self.username()
+            if name and target.lower() != name.lower():
+                return                                # a command for another bot
 
         if private and self.owner_id is not None and user["id"] == self.owner_id \
                 and self._relay_owner_reply(message):
@@ -226,8 +231,11 @@ class Responder:
                 logger.exception("Could not build part of the /start reply.")
                 text = ""
             return html.escape(text) + "\n\n" if text else ""
+        schedule = piece(self.schedule_lines)
+        group = ("add me as admin to get the daily quizzes there; admins run more with /startOpenRank." if schedule
+                 else "add me as admin and send /startOpenRank there.")
         return START_TEXT.format(name=html.escape(str(user.get("first_name") or "there")), url=GROUP_URL,
-                                 schedule=piece(self.schedule_lines), next_line=piece(self.next_line))
+                                 schedule=schedule, next_line=piece(self.next_line), group=group)
 
     def _mistakes(self, user_id: int, chat_id: int) -> None:
         """/mistakes: replay the latest wrong answers as untimed quiz polls (the reviewed ones are cleared)."""

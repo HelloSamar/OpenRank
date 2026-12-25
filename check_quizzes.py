@@ -140,7 +140,7 @@ def check(quiz_dir: Optional[Path] = None) -> List[Problem]:
                                                    f"{seen[number]}: two files for one chapter"))
         seen.setdefault(number, name)
         if 0 < valid < SMALLEST_CHOICE:
-            problems.append(Problem("warn", name, f"only {valid} valid questions: the menu offers just "
+            problems.append(Problem("warn", name, f"only {valid} valid question{"" if valid == 1 else "s"}: the menu offers just "
                                                   f"'All {valid}' (the smallest choice is {SMALLEST_CHOICE})"))
     for folder, chapters in sorted(numbers.items()):
         ordered = sorted(chapters)
