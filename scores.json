@@ -90,13 +90,7 @@
       }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-25T07:57:59+00:00",
-      "chat": "-1004427675989",
-      "id": 57920
-    }
-  ],
+  "ephemeral": [],
   "last_quiz": {
     "name": "Idioms – Chapter 4: D",
     "questions": 10,
@@ -356,6 +350,10 @@
             "correct": 6,
             "wrong": 5
           },
+          "English Vocabulary/One Word Substitutions/00_All chapters combined": {
+            "correct": 0,
+            "wrong": 0
+          },
           "General Studies/Biology/00_All chapters combined": {
             "correct": 0,
             "wrong": 0
@@ -397,6 +395,7 @@
           "English Vocabulary/Homonyms/00_All chapters combined": 10,
           "English Vocabulary/Idioms/03_C": 10,
           "English Vocabulary/Idioms/04_D": 10,
+          "English Vocabulary/One Word Substitutions/00_All chapters combined": 10,
           "General Studies/Biology/00_All chapters combined": 10,
           "General Studies/Chemistry/00_All chapters combined": 10,
           "General Studies/Chemistry/04_Physical and Chemical Changes": 17,
@@ -407,7 +406,7 @@
           "General Studies/Polity/00_All chapters combined": 10,
           "General Studies/Static GK/00_All chapters combined": 10
         },
-        "quizzes": 12
+        "quizzes": 13
       },
       "users": {
         "u23bf7a33a96f43dc": {
