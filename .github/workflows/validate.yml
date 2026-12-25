@@ -1,6 +1,6 @@
 name: Validate quiz files
 
-# Runs on every pull request (so it can be made a required check, see CONTRIBUTING.md) and, after a push
+# Runs on every pull request (so it can be made a required check, see SETUP.md) and, after a push
 # to main, whenever quizzes or code change. It shows a red cross if something is broken: a quiz file Telegram
 # would refuse, an exam-source tag left in a question, two files for one chapter, a failing test ...
 on:
@@ -8,13 +8,7 @@ on:
   push:
     paths:
       - "quizzes/**"
-      - "quiz_bot.py"
-      - "responder.py"
-      - "admin_quiz.py"
-      - "bot_hours.py"
-      - "check_quizzes.py"
-      - "migrate_question_ids.py"
-      - "quiz_subject_*.py"
+      - "*.py"
       - "tests/**"
       - "requirements.txt"
   workflow_dispatch:
