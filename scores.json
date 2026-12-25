@@ -88,7 +88,13 @@
       }
     }
   },
-  "ephemeral": [],
+  "ephemeral": [
+    {
+      "at": "2026-12-25T07:57:59+00:00",
+      "chat": "-1004427675989",
+      "id": 57920
+    }
+  ],
   "last_quiz": {
     "name": "Idioms – Chapter 4: D",
     "questions": 10,
@@ -145,24 +151,7 @@
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [
-        [
-          "English Vocabulary/Idioms/04_D",
-          "67c04aa4fa52"
-        ],
-        [
-          "English Vocabulary/Idioms/04_D",
-          "ae3ce682b3b1"
-        ],
-        [
-          "English Vocabulary/Idioms/04_D",
-          "57d8d15fcc1a"
-        ],
-        [
-          "English Vocabulary/Idioms/04_D",
-          "60ff0b17e2cf"
-        ]
-      ],
+      "mistakes": [],
       "played": 4,
       "topics": {
         "Chemistry": [
