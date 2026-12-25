@@ -1954,11 +1954,11 @@
       "wrong": 0
     },
     "0e28df62addf": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-14T14:30:00Z",
+      "last_asked": "2026-12-25T02:30:04Z",
       "q": "The teacher asked him to read the passage ___.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
       "skipped": 0,
       "wrong": 0
     },
@@ -2562,6 +2562,15 @@
       "last_asked": "2026-12-07T06:30:00Z",
       "q": "One who is a centre of attraction",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "125b2e305ee1": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-25T02:30:04Z",
+      "q": "The city ___ approved the new road.",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
       "skipped": 0,
       "wrong": 0
     },
@@ -3187,11 +3196,11 @@
       "wrong": 0
     },
     "160f0132303d": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-12T14:30:00Z",
+      "last_asked": "2026-12-25T02:30:04Z",
       "q": "The actor waited for his ___ to enter.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
       "skipped": 0,
       "wrong": 0
     },
@@ -9891,6 +9900,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "46bdbefe892b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-25T02:30:04Z",
+      "q": "A tractor will ___ the broken truck.",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
+      "skipped": 0,
+      "wrong": 0
+    },
     "46cb434b65ce": {
       "asked": 2,
       "correct": 0,
@@ -10987,6 +11005,15 @@
       "q": "Long term security yielding a fixed rate of debenture interest, issued by a comp",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 1,
+      "wrong": 0
+    },
+    "4e607b8dc7a7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-25T02:30:04Z",
+      "q": "He did not know how to ___ the subject of money.",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
+      "skipped": 0,
       "wrong": 0
     },
     "4e60c61da92c": {
@@ -16156,11 +16183,11 @@
       "wrong": 0
     },
     "7243a0259344": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-10T14:30:00Z",
+      "last_asked": "2026-12-25T02:30:04Z",
       "q": "His shirt is too ___ for him.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
       "skipped": 0,
       "wrong": 0
     },
@@ -24409,11 +24436,11 @@
       "wrong": 0
     },
     "a9a6aeb75986": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-06T14:30:00Z",
+      "last_asked": "2026-12-25T02:30:04Z",
       "q": "A ___ can be seen only under a microscope.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
       "skipped": 0,
       "wrong": 0
     },
@@ -28530,12 +28557,21 @@
       "skipped": 1,
       "wrong": 0
     },
-    "c844bc25287f": {
+    "c81b351799af": {
       "asked": 1,
       "correct": 0,
-      "last_asked": "2026-11-12T14:30:00Z",
+      "last_asked": "2026-12-25T02:30:04Z",
+      "q": "A speck of dust fell into my ___.",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "c844bc25287f": {
+      "asked": 2,
+      "correct": 0,
+      "last_asked": "2026-12-25T02:30:04Z",
       "q": "The ship passed through the ___ of Malacca.",
-      "quiz": "Homonyms_vcb",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
       "skipped": 0,
       "wrong": 0
     },
@@ -34242,6 +34278,15 @@
       "last_asked": "2026-12-01T06:30:00Z",
       "q": "A shop that sells women's clothes and jewellery",
       "quiz": "One‑Word Substitutions_ows",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f5602065fab2": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-25T02:30:04Z",
+      "q": "I read a ___ report on the subject.",
+      "quiz": "English Vocabulary/Homonyms/00_All chapters combined",
       "skipped": 0,
       "wrong": 0
     },
