@@ -62,6 +62,7 @@ SUBJECT_PAGE_SIZE = 20                  # subject buttons per page (2 per row)
 CHAPTER_PAGE_SIZE = 10                  # chapter buttons per page (1 per row)
 LABEL_LENGTH = 30
 CHAPTER_LABEL_LENGTH = 48
+CHAPTER_BUTTON_LENGTH = 64              # a chapter button: the name alone, so long names fit
 POLL_SECONDS = 5                        # long-poll length; a shutdown request waits at most this long
 MAINTENANCE_SECONDS = 900               # how often the weekly/monthly leaderboard check runs while idle
 MAX_CONFLICTS = 12                      # 409s in a row (another program reads the updates) before giving up
@@ -583,9 +584,7 @@ class AdminMenu:
         first = page * CHAPTER_PAGE_SIZE
         keyboard = []
         for i, row in enumerate(chapters[first:first + CHAPTER_PAGE_SIZE]):
-            label = row["chapter"] if row["number"] is None else f"{row['number']:02d}. {row['chapter']}"
-            size = f" \u00B7 {row['questions']}"
-            keyboard.append([{"text": _label(label, CHAPTER_LABEL_LENGTH - len(size)) + size,
+            keyboard.append([{"text": _label(row["chapter"], CHAPTER_BUTTON_LENGTH),       # the name only
                               "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:h:{node_id}:{first + i}"}])
         nav = self._nav(menu, "c", f"{node_id}:", page, pages)
         if nav:
