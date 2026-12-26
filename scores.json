@@ -8,7 +8,8 @@
     "2026-12-24@20:00",
     "2026-12-25@08:00",
     "2026-12-25@10:00",
-    "2026-12-25@20:00"
+    "2026-12-25@20:00",
+    "2026-12-26@08:00"
   ],
   "daily_off": false,
   "daily_recent": [
@@ -20,7 +21,8 @@
     "General Studies/Chemistry/00_All chapters combined",
     "English Vocabulary/Homonyms/00_All chapters combined",
     "General Studies/History/00_All chapters combined",
-    "English Vocabulary/One Word Substitutions/00_All chapters combined"
+    "English Vocabulary/One Word Substitutions/00_All chapters combined",
+    "General Studies/Physics/00_All chapters combined"
   ],
   "days": {
     "2026-12-23": {
@@ -258,7 +260,8 @@
   "top3_posted": [
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
   "weekly_posted": [
     "2026-11-01T14:30Z",
