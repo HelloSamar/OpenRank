@@ -159,7 +159,7 @@ class WelcomeAndInviteTests(unittest.TestCase):
     def results(self, new_ids):
         polls = [qb.SentPoll("p", "q", 0, "a", 0.0, "id")] * 4
         board = [card(1, "Asha"), card(2, "Bala")]
-        return qb.build_results_message("T", polls, board, True, "", True, None,
+        return qb.build_results_message("T", polls, board, True, "", True,
                                         lambda c: c.user_id in new_ids)
 
     def test_new_players_are_welcomed_by_name(self):

@@ -305,17 +305,13 @@ class ListenerReviewTests(unittest.TestCase):
         self.assertLess(order.index("deleteMessage"), order.index("sendMessage"))          # cleaned before the new intro
         self.assertEqual(len(qb.load_scores()[aq.TIDY_KEY]), 1)                            # only the new closing message
 
-    def test_the_pinned_schedule_and_results_are_never_tidied(self):
-        listener = self.listener(daily_config=None)
-        scores = {}
-        listener.daily_config = __import__("daily_schedule").load_config({})
-        listener.housekeeping(scores, at(22, 12))
-        self.run_one(listener)
-        self.api.calls.clear()
-        listener.tidy()
-        deleted = {p["message_id"] for m, p in self.api.calls if m == "deleteMessage"}
-        self.assertNotIn(scores["schedule_post"]["message_id"], deleted)
-        self.assertEqual(len(deleted), 1)                                                   # only the closing message
+    def test_the_old_pinned_schedule_is_removed_once(self):
+        listener = self.listener()
+        scores = {"schedule_post": {"hash": "h", "message_id": 55}}
+        self.assertTrue(listener.housekeeping(scores, at(22, 12)))
+        self.assertNotIn("schedule_post", scores)
+        for method in ("unpinChatMessage", "deleteMessage"):
+            self.assertEqual([p["message_id"] for m, p in self.api.calls if m == method], [55], method)
 
     def test_old_messages_go_after_36_hours_even_without_a_quiz(self):
         scores = qb.load_scores()

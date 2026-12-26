@@ -94,7 +94,7 @@ class BasicCommandTests(unittest.TestCase):
         self.assertNotIn("/request", rs.HINT_TEXT)
 
     def test_command_list_is_valid_for_botfather(self):
-        self.assertEqual([c for c, _ in rs.COMMANDS], ["start", "mystats", "mistakes", "quizlists", "contact"])
+        self.assertEqual([c for c, _ in rs.COMMANDS], ["mistakes", "mystats", "quizlist", "contact"])
         for command, description in rs.COMMANDS:
             self.assertRegex(command, r"^[a-z0-9_]{1,32}$")
             self.assertTrue(3 <= len(description) <= 256)

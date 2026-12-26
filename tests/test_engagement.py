@@ -61,11 +61,12 @@ class StreakTests(unittest.TestCase):
         self.assertIn("Asha \U0001F5255 : ", text)
         self.assertIn("Bala : ", text)
 
-    def test_final_result_shows_the_streak(self):
+    def test_final_result_does_not_show_the_streak(self):
         cards = [qb.Scorecard(1, "Asha", 3, 3, 0, 0, 5.0)]
         polls = [qb.SentPoll("p", "q", 0, "a", 0.0, "id")] * 3
-        text = qb.build_results_message("T", polls, cards, True, "", True, lambda card: 4)
-        self.assertIn("Asha \U0001F5254 : ", text)
+        text = qb.build_results_message("T", polls, cards, True, "", True)
+        self.assertIn("Asha : ", text)
+        self.assertNotIn("\U0001F525", text.split("\n")[2])
 
 
 class AwardTests(unittest.TestCase):

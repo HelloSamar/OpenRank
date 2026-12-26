@@ -218,9 +218,13 @@ class WorkflowFileTests(unittest.TestCase):
     def test_the_admin_workflow_has_the_inputs_and_secrets(self):
         text = self.read("admin_bot.yml")
         for needle in ("test_chat:", "preflight:", "type: boolean", "BOT_TOKEN", "CHAT_ID", "TEST_CHAT_ID", "SCORES_SALT",
-                       "OWNER_CHAT_ID", "HEARTBEAT_URL", "--test-chat", "--preflight", "scores.json", "stats.json",
-                       "alerts.json", "bot_hours.py --in-window", "gh workflow run admin_bot.yml"):
+                       "OWNER_CHAT_ID", "HEARTBEAT_URL", "--test-chat", "--preflight", "admin_quiz.commit_data(",
+                       "bot_hours.py --in-window", "gh workflow run admin_bot.yml"):
             self.assertIn(needle, text)
+        import admin_quiz                                   # the final save step goes through commit_data
+        for name in ("scores.json", "stats.json", "alerts.json", "usage.json"):
+            self.assertIn(name, admin_quiz.DATA_FILES)
+        self.assertEqual(admin_quiz.SUBSCRIPTIONS_FILE, "subscriptions.json")
 
     def test_the_removed_workflows_are_not_referenced_any_more(self):
         for name in ("admin_bot.yml", "validate.yml"):

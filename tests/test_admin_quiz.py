@@ -190,7 +190,7 @@ class MenuFlowTests(unittest.TestCase):
         edit = api.edits()[-1]
         self.assertIn("Biology \u2013 Chapter 2: Genetics", edit["text"])
         self.assertIn("50 questions", edit["text"])
-        self.assertEqual(names(edit["reply_markup"], "t"), ["10 s", "15 s", "20 s"])
+        self.assertEqual(names(edit["reply_markup"], "t"), ["10 s", "15 s", "20 s", "30 s", "60 s"])
         self.assertIsNone(menu.handle(press(f"aq:tok1:t:{BIO}:{GENETICS}:50:15")))               # the summary
         summary = api.edits()[-1]
         self.assertIn("50 questions \u00B7 15 s each \u00B7 about 14 min", summary["text"])
@@ -1004,13 +1004,13 @@ class SettingsAndGitTests(unittest.TestCase):
 
     def test_timers(self):
         self.env(ADMIN_TIMERS="")
-        self.assertEqual(aq.env_timers(), (10, 15, 20))
+        self.assertEqual(aq.env_timers(), (10, 15, 20, 30, 60))
         self.env(ADMIN_TIMERS="12, 30s ,12")
         self.assertEqual(aq.env_timers(), (12, 30))
         self.env(ADMIN_TIMERS="10,x")
-        self.assertEqual(aq.env_timers(), (10, 15, 20))
+        self.assertEqual(aq.env_timers(), (10, 15, 20, 30, 60))
         self.env(ADMIN_TIMERS="1,15")
-        self.assertEqual(aq.env_timers(), (10, 15, 20))                    # 1 s is below the minimum
+        self.assertEqual(aq.env_timers(), (10, 15, 20, 30, 60))                    # 1 s is below the minimum
 
     def test_counts_and_strategy(self):
         self.env(ADMIN_COUNTS="", ADMIN_QUIZ_STRATEGY="")
@@ -1163,7 +1163,7 @@ class NameStructureTests(unittest.TestCase):
             for name in ("10_Ecology", "2_Genetics"):
                 (folder / f"{name}.json").write_text(good, encoding="utf-8")
             with mock.patch.object(qb, "QUIZ_DIR", Path(tmp)):
-                self.assertEqual(qb.quiz_list_text(), "\u2022 Biology \u2013 2 chapters, 6 questions")
+                self.assertEqual(qb.quiz_list_text(), "Biology -\nBiology - 2 chapters, 6 questions")
 
 
 class WindowTests(unittest.TestCase):

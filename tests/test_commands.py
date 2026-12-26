@@ -164,15 +164,19 @@ class QuizListTextTests(CommandCase):
     def drop_default_quiz(self):
         (self.tmp / "quizzes" / "ows900.json").unlink()
 
-    def test_only_the_name_and_the_number_of_questions(self):
+    def test_each_subject_then_its_parts_with_a_blank_line_between(self):
         self.drop_default_quiz()
-        self.make_quiz("Synonyms", 3)
-        self.make_quiz("Idioms Set 1", 1)
-        self.make_quiz("Computer Awareness", 2)
+        self.make_quiz("English/Idioms/01_One", 3)
+        self.make_quiz("English/Idioms/02_Two", 2)
+        self.make_quiz("English/Homonyms/01_One", 1)
+        self.make_quiz("Computer Awareness/01_Basics", 2)
         self.assertEqual(qb.quiz_list_text(),
-                         "\u2022 Computer Awareness \u2013 2 questions\n"
-                         "\u2022 Idioms Set 1 \u2013 1 question\n"
-                         "\u2022 Synonyms \u2013 3 questions")
+                         "Computer Awareness -\n"
+                         "Computer Awareness - 1 chapter, 2 questions\n"
+                         "\n"
+                         "English -\n"
+                         "Homonyms - 1 chapter, 1 question\n"
+                         "Idioms - 2 chapters, 5 questions")
 
     def test_spaces_special_characters_and_other_scripts_are_kept_as_written(self):
         self.drop_default_quiz()
@@ -181,9 +185,9 @@ class QuizListTextTests(CommandCase):
         self.make_quiz("Maths & Reasoning (Set 2) - 50% Easy!", 1)
         self.make_quiz(hindi, 4)
         text = qb.quiz_list_text()
-        self.assertIn("\u2022 One\u2011Word-Substitutions \u2013 2 questions", text)
-        self.assertIn("\u2022 Maths & Reasoning (Set 2) - 50% Easy! \u2013 1 question", text)
-        self.assertIn(f"\u2022 {hindi} \u2013 4 questions", text)
+        self.assertIn("One\u2011Word-Substitutions - 1 chapter, 2 questions", text)
+        self.assertIn("Maths & Reasoning (Set 2) - 50% Easy! - 1 chapter, 1 question", text)
+        self.assertIn(f"{hindi} - 1 chapter, 4 questions", text)
 
     def test_nothing_else_is_added(self):
         self.drop_default_quiz()
@@ -203,8 +207,8 @@ class QuizListTextTests(CommandCase):
         self.drop_default_quiz()
         for quiz_id in ("cherry", "Banana", "apple"):
             self.make_quiz(quiz_id, 1)
-        names = [line.split(" \u2013 ")[0] for line in qb.quiz_list_text().splitlines()]
-        self.assertEqual(names, ["\u2022 apple", "\u2022 Banana", "\u2022 cherry"])
+        names = [line[:-2] for line in qb.quiz_list_text().splitlines() if line.endswith(" -")]
+        self.assertEqual(names, ["apple", "Banana", "cherry"])
 
     def test_long_lists_are_cut_to_fit_one_message(self):
         for i in range(250):
