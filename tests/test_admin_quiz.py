@@ -134,6 +134,68 @@ def names(markup, action):
     return [b["text"] for b in buttons(markup) if b["callback_data"].split(":")[2] == action]
 
 
+def chapter_names(edit):
+    """The names on the chapter list (a rich message with one left-aligned button per line)."""
+    return [b["text"] for block in edit["rich_message"]["blocks"] if block["type"] == "buttons"
+            for b in block["buttons"]]
+
+
+def screen_text(edit):
+    """The words on a screen, whether it is an ordinary message or a rich one."""
+    if "text" in edit:
+        return edit["text"]
+    return "\n".join(b["text"] for b in edit["rich_message"]["blocks"] if b["type"] == "paragraph")
+
+
+class LeftAlignedChapterTests(unittest.TestCase):
+    """The chapter list: a rich message with left-aligned buttons, and what happens if Telegram refuses."""
+
+    def open(self, refuse=lambda method, payload: False):
+        menu, api, _clock = make_menu()
+        usual = api.__class__.__call__
+
+        def call(method, payload):
+            if refuse(method, payload):
+                api.calls.append((method, payload))
+                return result(False, data={"description": "Bad Request: not supported"}, status=400)
+            return usual(api, method, payload)
+
+        menu.api = call
+        menu.handle(command())
+        return menu, api
+
+    def test_each_chapter_is_a_left_aligned_button_and_only_the_arrows_stay_below(self):
+        menu, api = self.open()
+        menu.handle(press(f"aq:tok1:u:{BIO}"))
+        edit = api.edits()[-1]
+        rows = [b for b in edit["rich_message"]["blocks"] if b["type"] == "buttons"]
+        self.assertEqual({(row["align"], len(row["buttons"])) for row in rows}, {("left", 1)})
+        self.assertNotIn("text", edit)
+        self.assertEqual(names(edit["reply_markup"], "h"), [])
+
+    def test_if_telegram_refuses_the_usual_centred_buttons_are_used(self):
+        menu, api = self.open(lambda method, payload: "rich_message" in payload)
+        menu.handle(press(f"aq:tok1:u:{BIO}"))
+        self.assertEqual(names(api.edits()[-1]["reply_markup"], "h"), chapter_names(api.edits()[-2]))
+
+    def test_the_next_screen_is_an_ordinary_message_again(self):
+        menu, api = self.open()
+        menu.handle(press(f"aq:tok1:u:{BIO}"))
+        menu.handle(press(f"aq:tok1:h:{BIO}:{GENETICS}"))
+        self.assertIn("How many questions", api.edits()[-1]["text"])
+        self.assertFalse(menu.menu.rich)
+        self.assertEqual(len(api.sent()), 1)
+
+    def test_if_the_list_cannot_be_edited_back_a_new_message_replaces_it(self):
+        menu, api = self.open(lambda method, payload: method == "editMessageText" and "text" in payload)
+        menu.handle(press(f"aq:tok1:u:{BIO}"))
+        old = menu.menu.message_id
+        menu.handle(press(f"aq:tok1:h:{BIO}:{GENETICS}"))
+        self.assertIn("How many questions", api.sent()[-1]["text"])
+        self.assertEqual([p["message_id"] for m, p in api.calls if m == "deleteMessage"], [old])
+        self.assertNotEqual(menu.menu.message_id, old)
+
+
 class MenuFlowTests(unittest.TestCase):
     def open(self, **kwargs):
         menu, api, clock = make_menu(**kwargs)
@@ -162,9 +224,9 @@ class MenuFlowTests(unittest.TestCase):
         menu, api, _ = self.open()
         self.assertIsNone(menu.handle(press(f"aq:tok1:u:{BIO}")))
         edit = api.edits()[-1]
-        self.assertIn("General Studies \u203A Biology", edit["text"])
-        self.assertIn("Choose the chapter", edit["text"])
-        self.assertEqual(names(edit["reply_markup"], "h"),
+        self.assertIn("General Studies \u203A Biology", screen_text(edit))
+        self.assertIn("Choose the chapter", screen_text(edit))
+        self.assertEqual(chapter_names(edit),
                          ["All chapters combined", "Cell Structure",
                           "Genetics", "Ecology"])
         back = [b["callback_data"] for b in buttons(edit["reply_markup"])]
@@ -222,7 +284,7 @@ class MenuFlowTests(unittest.TestCase):
     def test_a_single_chapter_subject_still_offers_00(self):
         menu, api, _ = self.open()
         menu.handle(press(f"aq:tok1:u:{CHEM}"))
-        self.assertEqual(names(api.edits()[-1]["reply_markup"], "h"), ["All chapters combined", "Atoms"])
+        self.assertEqual(chapter_names(api.edits()[-1]), ["All chapters combined", "Atoms"])
 
     def test_an_older_file_without_chapters_is_a_subject_of_its_own(self):
         menu, api, _ = self.open()
@@ -275,7 +337,7 @@ class MenuFlowTests(unittest.TestCase):
         count_markup = api.edits()[-1]["reply_markup"]
         self.assertIn(f"aq:tok1:c:{BIO}:0", [b["callback_data"] for b in buttons(count_markup)])   # back to chapters
         menu.handle(press(f"aq:tok1:c:{BIO}:0"))
-        self.assertIn("Choose the chapter", api.edits()[-1]["text"])
+        self.assertIn("Choose the chapter", screen_text(api.edits()[-1]))
         menu.handle(press(f"aq:tok1:n:{BIO}:{GENETICS}:50"))
         self.assertIn(f"aq:tok1:h:{BIO}:{GENETICS}",
                       [b["callback_data"] for b in buttons(api.edits()[-1]["reply_markup"])])      # back to how many
@@ -307,7 +369,7 @@ class MenuFlowTests(unittest.TestCase):
         self.assertIsNone(menu.handle(press(f"aq:old1:u:{BIO}")))
         self.assertIn("expired", api.answers()[-1]["text"])
         menu.handle(press(f"aq:new1:u:{BIO}"))
-        self.assertIn("Choose the chapter", api.edits()[-1]["text"])
+        self.assertIn("Choose the chapter", screen_text(api.edits()[-1]))
 
     def test_menu_expires(self):
         menu, api, clock = self.open()
@@ -349,13 +411,13 @@ class MenuFlowTests(unittest.TestCase):
         node = next(i for i, n in menu.menu.nodes.items() if n["name"] == "Maths")
         menu.handle(press(f"aq:tok1:u:{node}"))
         first = api.edits()[-1]
-        self.assertIn("page 1 of 2", first["text"])
-        self.assertEqual(names(first["reply_markup"], "h")[:3], ["All chapters combined", "Topic 1",
+        self.assertIn("page 1 of 2", screen_text(first))
+        self.assertEqual(chapter_names(first)[:3], ["All chapters combined", "Topic 1",
                                                            "Topic 2"])
-        self.assertEqual(len(names(first["reply_markup"], "h")), aq.CHAPTER_PAGE_SIZE)
+        self.assertEqual(len(chapter_names(first)), aq.CHAPTER_PAGE_SIZE)
         menu.handle(press(f"aq:tok1:c:{node}:1"))
         second = api.edits()[-1]
-        self.assertEqual(names(second["reply_markup"], "h"), [f"Topic {n}" for n in (10, 11, 12, 13, 25, 30)])
+        self.assertEqual(chapter_names(second), [f"Topic {n}" for n in (10, 11, 12, 13, 25, 30)])
         menu.handle(press(f"aq:tok1:h:{node}:15"))                                              # index counts across pages
         self.assertIn("Chapter 30: Topic 30", api.edits()[-1]["text"])
 
@@ -372,7 +434,7 @@ class MenuFlowTests(unittest.TestCase):
         self.assertIn("English \u203A Basics", api.edits()[-1]["text"])
         self.assertIn(f"aq:tok1:s:{english}:0", [b["callback_data"] for b in buttons(api.edits()[-1]["reply_markup"])])
         menu.handle(press(f"aq:tok1:u:{grammar}"))
-        self.assertIn("English \u203A Basics \u203A Grammar", api.edits()[-1]["text"])
+        self.assertIn("English \u203A Basics \u203A Grammar", screen_text(api.edits()[-1]))
 
     def test_a_folder_with_chapters_and_subfolders_shows_the_subfolders(self):
         rows = [row("Science", 1, "Intro", 100), row("Physics", 1, "Light", 100, ("Science",))]
@@ -871,7 +933,7 @@ class EndToEndTests(tc.CommandCase):
         self.assertEqual([b["text"] for b in buttons(menu_message["reply_markup"])][:1], ["General Studies \u203A"])
         self.assertIn("Starting Biology \u2013 Chapter 1: Cell Structure", self.fake.edits[-1]["text"])
         self.assertIn("Choose the subject", menu_message["text"])
-        edited = [e["text"] for e in self.fake.edits]
+        edited = [screen_text(e) for e in self.fake.edits]
         self.assertTrue(any("Choose the chapter" in t for t in edited))                  # the chapters were shown
         self.assertTrue(any("How many questions" in t for t in edited))                  # step 3 was shown
         self.assertTrue(any("How much time" in t for t in edited))                       # step 4 was shown
