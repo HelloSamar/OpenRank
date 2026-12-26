@@ -2,8 +2,8 @@ name: Admin Quiz Bot
 
 # Lets the ADMINS of the group start a quiz from Telegram: an admin sends /startOpenRank and taps the
 # subject, the chapter, the number of questions (10 / 25 / 50 / 75 / 100) and the time per question
-# (10 / 15 / 20 s), then confirms; the quiz starts. /stopOpenRank stops a running quiz. The daily quizzes
-# (8 AM, 10 AM, 8 PM India time) run by themselves in every group. See SETUP.md.
+# (10 / 15 / 20 / 30 / 60 s), then confirms; the quiz starts. /stopOpenRank stops a running quiz. A reminder
+# goes to every chat at 7:59 AM India time. Limits and the free period are in limits.json. See SETUP.md.
 #
 # This job LISTENS to Telegram all the time (so a command is answered within a second or two). A job
 # can run for 6 hours at most, so it stops after about 5 hours 30 minutes (when no quiz is running) and
@@ -23,7 +23,7 @@ name: Admin Quiz Bot
 #   ADMIN_BOT_HOURS         India-time hours the bot listens, e.g. 06:00-23:00 (may cross midnight,
 #                           22:00-02:00). Empty = all day.
 #   ADMIN_COUNTS            the choices for the number of questions. Default 10,25,50,75,100
-#   ADMIN_TIMERS            the time choices in seconds. Default 10,15,20
+#   ADMIN_TIMERS            the time choices in seconds. Default 10,15,20,30,60
 #   ADMIN_QUIZ_STRATEGY     random (default) or hardest
 #   ADMIN_BOT_PAUSED        true = do nothing and do not restart (also cancel the run in progress)
 # Secret (optional): HEARTBEAT_URL, the ping address of a free watcher such as healthchecks.io.
@@ -72,8 +72,6 @@ jobs:
       ADMIN_COUNTS: ${{ vars.ADMIN_COUNTS }}
       ADMIN_TIMERS: ${{ vars.ADMIN_TIMERS }}
       ADMIN_QUIZ_STRATEGY: ${{ vars.ADMIN_QUIZ_STRATEGY }}
-      DAILY_QUIZ_TIMES: ${{ vars.DAILY_QUIZ_TIMES }}
-      DAILY_PRACTICE_TIME: ${{ vars.DAILY_PRACTICE_TIME }}
       ADMIN_COMMIT_DATA: ${{ inputs.test_chat && 'test' || '1' }}
       USE_TEST_CHAT: ${{ inputs.test_chat }}
 
@@ -122,16 +120,7 @@ jobs:
       - name: Save scores
         if: ${{ always() && steps.bot.outcome != 'skipped' && !inputs.test_chat }}
         run: |
-          for f in scores.json stats.json alerts.json admins.json chats; do
-            if [ -e "$f" ]; then git add "$f"; fi
-          done
-          if ! git diff --cached --quiet; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Admin quiz bot: save scores"
-            git pull --rebase --autostash
-            git push
-          fi
+          python3 -c "import admin_quiz; admin_quiz.commit_data('Admin quiz bot: save scores')"
 
       # Only after a clean stop (time is up, or the bot's hours ended). A failure (wrong token, another
       # program reading the messages ...) does not restart itself in a loop; the 15-minute wake-up tries again.
