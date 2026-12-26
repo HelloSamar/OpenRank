@@ -1,0 +1,28 @@
+{
+  "last_quiz": {
+    "name": "Computer Awareness – Chapter 10: Microsoft Office",
+    "questions": 4,
+    "quiz_id": "Computer Awareness/10_Microsoft Office",
+    "timer": 15
+  },
+  "monthly_posted": [],
+  "months": {},
+  "streaks": {},
+  "weekly_posted": [],
+  "weeks": {
+    "2026-12-20T14:30Z": {
+      "activity": {
+        "answers": {
+          "Computer Awareness/10_Microsoft Office": {
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "chapters": {
+          "Computer Awareness/10_Microsoft Office": 1
+        },
+        "quizzes": 1
+      }
+    }
+  }
+}
