@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The bot you run: it listens to Telegram, starts quizzes for admins and runs the daily timetable.
+"""The bot you run: it listens to Telegram, starts quizzes for admins and sends the 7:59 reminder.
 
 An admin sends /startOpenRank and taps subject, chapter, number of questions, time and Start. /stopOpenRank
 stops a running quiz. The menu comes from the folders in quizzes/ (every subject also gets "00. All chapters
@@ -16,11 +16,9 @@ Settings are environment / repository variables: see SETUP.md.
 """
 
 import argparse
-import hashlib
 import json
 import logging
 import os
-import random
 import re
 import secrets
 import signal
@@ -36,7 +34,6 @@ from typing import Any, Callable, Dict, List, Optional, Tuple
 import requests
 
 import bot_hours as sched
-import daily_schedule as daily
 import quiz_bot as qb
 import responder
 
@@ -48,16 +45,13 @@ STOP_COMMAND = "stopopenrank"
 STOP_COMMAND_DISPLAY = "/stopOpenRank"
 NEXT_QUIZ_HINT = True                    # after every finished quiz, remind the group how to start the next one
 NEXT_QUIZ_TEXT = (f"\U0001F501 Want another round? Admins, tap {COMMAND_DISPLAY} to start the next quiz.")
-SCHEDULE_POST_KEY = "schedule_post"      # scores.json: the pinned "Daily schedule" message (its text hash and id)
-DAILY_OFF_KEY = "daily_off"              # scores.json: an admin switched the daily quizzes off for this group
+SCHEDULE_POST_KEY = "schedule_post"      # scores.json: the old pinned "Daily schedule" message, to be removed
 LAST_QUIZ_KEY = "last_quiz"              # scores.json: the quiz an admin started last ("Repeat last")
-DAILY_DONE_KEEP = 40                     # how many finished daily slots are remembered (to never post one twice)
 TIDY_GROUP = True                        # delete the bot's own short-lived messages (see Listener.tidy)
 TIDY_KEY = "ephemeral"                   # scores.json: messages to delete later (chat, id, time)
 TIDY_MAX_HOURS = 36                      # delete them at the latest after this long (Telegram allows 48 hours)
-PRACTICE_POLL_GAP = 2.0                  # seconds between the polls of the practice set (Telegram flood limit)
 CALLBACK_PREFIX = "aq"                  # callback data: aq:<menu token>:<action>[:args]
-DEFAULT_TIMERS: Tuple[int, ...] = (10, 15, 20)
+DEFAULT_TIMERS: Tuple[int, ...] = (10, 15, 20, 30, 60)
 DEFAULT_COUNTS: Tuple[int, ...] = (10, 25, 50, 75, 100)
 ALL_QUESTIONS = "All questions"         # the one entry of a quiz that is not split into chapters
 MENU_TTL_SECONDS = 600                  # an untouched menu stops working after 10 minutes
@@ -71,7 +65,10 @@ CHAPTER_LABEL_LENGTH = 48
 POLL_SECONDS = 5                        # long-poll length; a shutdown request waits at most this long
 MAINTENANCE_SECONDS = 900               # how often the weekly/monthly leaderboard check runs while idle
 MAX_CONFLICTS = 12                      # 409s in a row (another program reads the updates) before giving up
-DATA_FILES = ("scores.json", "stats.json", "alerts.json", "chats", "admins.json")
+SUBSCRIPTIONS_FILE = "subscriptions.json"      # the owner edits this one on GitHub too (see commit_data)
+DATA_FILES = ("scores.json", "stats.json", "alerts.json", "chats", "admins.json", "usage.json")
+REMINDER_BATCH = 20                     # reminder messages sent before the bot looks for commands again
+REMINDER_GAP = 0.05                     # seconds between them (Telegram allows about 30 a second)
 PROGRESS_FILE = qb.BASE_DIR / ".admin_quiz_progress.json"     # what a running quiz has done so far (crash recovery)
 RECOVERY_MAX_HOURS = 12                 # an interrupted quiz older than this is not scored any more
 HEARTBEAT_SECONDS = 60                  # how often the "I am alive" ping is sent (HEARTBEAT_URL)
@@ -223,8 +220,6 @@ class StartRequest:
     user_name: str
     chat_id: int
     message_id: int
-    auto: bool = False               # started by the daily timetable, not by an admin
-    label: str = ""                  # e.g. "Morning quiz" (shown in the intro of an automatic quiz)
     target: Optional[int] = None     # the chat the quiz runs in (None: the home group)
     kind: str = ""                   # that chat's Telegram type, when it is not the home group
 
@@ -278,8 +273,6 @@ class AdminMenu:
         self.load_last: Optional[Callable[[], Optional[Dict[str, Any]]]] = None
         self.where = ""                     # shown in the menu: the chat the quiz will be posted in
         self.kind = ""                      # that chat's Telegram type, when it is not the home group
-        # The daily on/off button: daily_switch(flip) returns whether the daily quizzes are on.
-        self.daily_switch: Optional[Callable[[bool], bool]] = None
         self.bot_username = (bot_username or "").lstrip("@").lower() or None
         self.group_id = group_id
         self.owner_id = owner_id
@@ -440,12 +433,6 @@ class AdminMenu:
         if not isinstance(user_id, int) or not self.is_admin(user_id):
             answer("Only the admins of the group can use this menu.", True)
             return None
-        if parts[2] == "d" and self.daily_switch is not None:       # allowed while a quiz runs, too
-            menu.touched = self.clock()
-            on = self.daily_switch(True)
-            self._edit(menu, *self._list_view(menu, 0, 0))
-            answer(f"Daily quizzes are now {'on' if on else 'off'}.")
-            return None
         if busy:
             answer("A quiz is running right now. Please wait until it ends.", True)
             return None
@@ -577,10 +564,6 @@ class AdminMenu:
         nav = self._nav(menu, "s", f"{parent_id}:", page, pages)
         if nav:
             keyboard.append(nav)
-        if self.daily_switch is not None and not parent_id:
-            state = "ON \u2013 tap to turn off" if self.daily_switch(False) else "OFF \u2013 tap to turn on"
-            keyboard.append([{"text": f"\U0001F4C5 Daily quizzes: {state}",
-                              "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:d"}])
         bottom = [self._cancel(menu)]
         if parent_id:
             bottom.insert(0, {"text": "\u2B05 Back",
@@ -692,11 +675,23 @@ class AdminMenu:
 # Saving to git (only when the workflow asks for it)
 # --------------------------------------------------------------------------- #
 
-def commit_data(message: str, directory: Path = qb.BASE_DIR) -> bool:
-    """Commit and push scores.json, stats.json and alerts.json. Never raises; returns True if pushed.
+def _rows(text: str) -> Optional[Dict[str, Any]]:
+    try:
+        data = json.loads(text)
+    except ValueError:
+        return None
+    return data if isinstance(data, dict) else None
+
+
+def commit_data(message: str, directory: Path = qb.BASE_DIR, pull: bool = False) -> bool:
+    """Commit and push the data files. Never raises; returns True if pushed.
 
     Switched on by ADMIN_COMMIT_DATA=1 (the GitHub workflow). Without it nothing happens, so running the
     bot on your own computer never touches git.
+
+    subscriptions.json is also edited by the owner on GitHub, and the bot only ever ADDS rows to it. So
+    the new rows are set aside, the latest copy is pulled, and the new rows are put back into that copy:
+    the owner's edits always win. pull=True fetches those edits even when there is nothing to save.
     """
     if os.environ.get("ADMIN_COMMIT_DATA", "").strip() != "1":
         return False
@@ -706,23 +701,61 @@ def commit_data(message: str, directory: Path = qb.BASE_DIR) -> bool:
                                "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com", *args],
                               cwd=directory, capture_output=True, text=True, timeout=120)
 
+    def update() -> None:
+        if git("pull", "--rebase", "--autostash").returncode != 0:
+            git("rebase", "--abort")                           # never leave the repository half merged
+
+    path = directory / SUBSCRIPTIONS_FILE
+    added: Dict[str, Any] = {}
     try:
+        local = _rows(path.read_text(encoding="utf-8")) if path.exists() else None
+        if local is not None:
+            shown = git("show", f"HEAD:{SUBSCRIPTIONS_FILE}")
+            base = _rows(shown.stdout) if shown.returncode == 0 else {}
+            if base is not None:
+                added = {key: row for key, row in local.items() if key not in base}
+            if shown.returncode != 0:
+                path.unlink()
+            else:
+                git("checkout", "HEAD", "--", SUBSCRIPTIONS_FILE)
+
+        changed = False
         existing = [name for name in DATA_FILES if (directory / name).exists()]
-        if not existing or git("add", *existing).returncode != 0:
+        if existing and git("add", *existing).returncode == 0 and git("diff", "--cached", "--quiet").returncode != 0:
+            changed = git("commit", "-m", message).returncode == 0
+        if not (changed or added or pull):
             return False
-        if git("diff", "--cached", "--quiet").returncode == 0:
-            return False                                           # nothing changed
-        if git("commit", "-m", message).returncode != 0:
-            return False
+
         for _attempt in range(3):
-            git("pull", "--rebase", "--autostash")
-            pushed = git("push")
-            if pushed.returncode == 0:
+            update()
+            committed_rows = False
+            if added:
+                current = _rows(path.read_text(encoding="utf-8")) if path.exists() else {}
+                if current is not None:                        # a typo in the owner's copy: leave it alone
+                    qb.write_json_atomic(path, {**added, **current})
+                    git("add", SUBSCRIPTIONS_FILE)
+                    if git("diff", "--cached", "--quiet").returncode != 0:
+                        committed_rows = changed = git("commit", "-m", message).returncode == 0
+            if not changed:
+                return False
+            if git("push").returncode == 0:
                 return True
+            if committed_rows:                                 # redo that part against the newer copy
+                git("reset", "--soft", "HEAD~1")
+                git("reset", "-q", "HEAD", "--", SUBSCRIPTIONS_FILE)
+                git("checkout", "HEAD", "--", SUBSCRIPTIONS_FILE)
             time.sleep(3)
         logger.warning("Could not push the saved scores to git; they stay on this run's disk.")
     except Exception:
         logger.exception("Could not save to git (the quizzes are not affected).")
+    finally:
+        if added:                                              # whatever happened, keep the new rows on disk
+            try:
+                current = _rows(path.read_text(encoding="utf-8")) if path.exists() else {}
+                if current is not None and any(key not in current for key in added):
+                    qb.write_json_atomic(path, {**added, **current})
+            except OSError:
+                logger.exception("Could not keep the new rows of %s.", SUBSCRIPTIONS_FILE)
     return False
 
 
@@ -883,11 +916,13 @@ class Listener:
                  poll_seconds: int = POLL_SECONDS, clock: Callable[[], float] = time.monotonic,
                  sleep: Callable[[float], None] = time.sleep, store: Optional[ProgressStore] = None,
                  session: Any = None,
-                 daily_config: Optional[daily.Config] = None, rng: Optional[random.Random] = None,
+                 plans: Any = None,
                  now: Optional[Callable[[], datetime]] = None):
         self.token, self.chat_id, self.api = token, chat_id, api
-        self.daily_config = daily_config               # the daily timetable (None: no automatic quizzes)
-        self.rng = rng or random.Random()
+        self.plans = plans                             # limits, free period, reminder (None: no limits)
+        self.reminders: List[int] = []                 # chats still waiting for today's reminder
+        self.board_minute = ""                         # the minute leaderboards were last checked on time
+        self.sent = 0                                  # questions posted by the last quiz
         self.now = now or (lambda: datetime.now(timezone.utc))          # tests set the time of day
         self.store, self.session = store, session
         self.alive_at = clock()                       # the heartbeat only pings while this keeps moving
@@ -912,6 +947,11 @@ class Listener:
             if self.outside is not None:
                 self.outside.jobs.answer(update["poll_answer"])
             return None                                     # answers matter only while a quiz runs
+        if self.plans is not None and self.persist:
+            try:
+                self.plans.note(update)                     # remember every chat that uses the bot
+            except Exception:
+                logger.exception("Could not add a chat to the list (the bot keeps going).")
         if self.outside is not None:
             handled, request = self.outside.route(update)
             if handled:
@@ -997,7 +1037,7 @@ class Listener:
         if self.outside is not None:
             self.outside.start(self, request)
             return
-        if not request.auto and not self.fits(request.questions, request.timer):
+        if not self.fits(request.questions, request.timer):
             self._say(request.chat_id, "\u23F3 The quiz bot is restarting to stay online. "
                                        f"Please send {COMMAND_DISPLAY} again in about 2 minutes.")
             self.stop_reason = "restart"
@@ -1006,11 +1046,9 @@ class Listener:
             questions = qb.load_quiz(request.quiz_id)
         except ValueError as exc:
             logger.error("%s", exc)
-            if not request.auto:                                       # the group is not told about the timetable
-                self._say(request.chat_id, "\u26A0\uFE0F Could not load that quiz. The owner has been told.")
+            self._say(request.chat_id, "\u26A0\uFE0F Could not load that quiz. The owner has been told.")
             qb.owner_alert(self.token, f"admin-load:{request.quiz_id}",
-                           f"The quiz \u201c{request.name}\u201d could not be loaded for "
-                           f"{'the daily timetable' if request.auto else 'an admin'}: {exc}")
+                           f"The quiz \u201c{request.name}\u201d could not be loaded for an admin: {exc}")
             return
 
         self.tidy()                                             # yesterday's "next quiz" reminders are out of date
@@ -1018,17 +1056,15 @@ class Listener:
         entry = qb.QuizPlan(
             when=when, quiz_id=request.quiz_id, pick=request.questions, strategy=self.strategy,
             timer=request.timer, counted=self.persist,
-            intro=(f"{request.label}: " if request.label else "")
-                  + f"{_questions(request.questions)} \u00B7 {request.timer} seconds each. Good luck!")
+            intro=f"{_questions(request.questions)} \u00B7 {request.timer} seconds each. Good luck!")
         scores = qb.load_scores() if self.persist else None
         stats = qb.load_stats() if self.persist else None
         self._meta = {"quiz_id": request.quiz_id, "name": request.name, "title": qb.quiz_display_name(request.quiz_id),
                       "timer": request.timer, "chat_id": self.chat_id, "persist": self.persist,
                       "started": when.isoformat(timespec="seconds"), "user_name": request.user_name}
 
-        logger.info("=== %s quiz: %s, %d questions, %d s each (started by %s) ===",
-                    "Daily" if request.auto else "Admin", request.quiz_id, request.questions, request.timer,
-                    request.user_name)
+        logger.info("=== Quiz: %s, %d questions, %d s each (started by %s) ===",
+                    request.quiz_id, request.questions, request.timer, request.user_name)
         self._share_offset()
         qb.QUIZ_ABORT.clear()
         self.busy = request.name
@@ -1041,19 +1077,17 @@ class Listener:
             qb.QUIZ_ABORT.clear()
             self._take_offset_back()
         qb.log_outcome(request.quiz_id, outcome)
+        self.sent = outcome.sent
         if self.persist:                  # read again: other commands may have saved during the quiz
             scores, stats = qb.load_scores(), qb.load_stats()
         self.quizzes_run += 1
-        if not request.auto:
-            self._remember_last(request, scores)                        # "Repeat last" means the admin's last quiz
+        self._remember_last(request, scores)                            # for "Repeat last"
 
         if outcome.sent == 0:
-            if not request.auto:
-                self._say(request.chat_id, "\u26A0\uFE0F Nothing could be posted. Is the bot still an admin of the group?")
+            self._say(request.chat_id, "\u26A0\uFE0F Nothing could be posted. Is the bot still an admin of the group?")
             if self.target is None:                        # other groups' rights are not the owner's to fix
                 qb.owner_alert(self.token, f"admin-post:{request.quiz_id}",
-                               f"{'The daily timetable' if request.auto else 'An admin'} started "
-                               f"\u201c{request.name}\u201d but nothing could be posted. "
+                               f"An admin started \u201c{request.name}\u201d but nothing could be posted. "
                                "Is the bot still an admin of the group?")
             if self.store is not None:
                 self.store.clear()
@@ -1062,10 +1096,10 @@ class Listener:
             qb.owner_alert(self.token, f"admin-partial:{request.quiz_id}",
                            f"\u201c{request.name}\u201d was only partly posted: {outcome.sent} questions went "
                            f"out, {outcome.failed} failed.")
-        if self.ran is not None and not request.auto:
+        if self.ran is not None:
             self.ran(request)
         self._record_outcome(request.quiz_id, outcome, when, scores, stats,
-                             f"{'Daily' if request.auto else 'Admin'} quiz: {request.name} ({request.timer} s)")
+                             f"Admin quiz: {request.name} ({request.timer} s)")
         if NEXT_QUIZ_HINT and request.kind != "channel":       # nobody can tap a command in a channel
             self._say_temp(self.chat_id, self.next_quiz_text())  # last message of the quiz (tidied later)
         leftovers, qb.COMMAND_INBOX[:] = list(qb.COMMAND_INBOX), []
@@ -1112,153 +1146,32 @@ class Listener:
         if scores is not None:
             scores[LAST_QUIZ_KEY] = self.menu.last         # saved with the results, so it survives restarts
 
-    # ----- the daily timetable --------------------------------------------------------------------- #
-    def next_line(self) -> str:
-        """'Next quiz: today at 8:00 PM IST' (empty if nothing is scheduled here)."""
-        if self.daily_config is None or qb.load_scores().get(DAILY_OFF_KEY):
-            return ""
-        return daily.next_text(self.daily_config, self.now())
-
     def next_quiz_text(self) -> str:
-        upcoming = self.next_line()
-        if not upcoming:
-            return NEXT_QUIZ_TEXT
-        return f"\u23F0 {upcoming}.\n\U0001F501 Want another round now? Admins, tap {COMMAND_DISPLAY}."
+        return NEXT_QUIZ_TEXT
 
-    def run_daily(self) -> None:
-        """Run the live quizzes and the practice set whose time has come, in every group."""
-        config = self.daily_config
-        if not self.persist or config is None or not config.enabled or not daily.window_slots(config, self.now()):
-            return                                                   # nothing is near: read no file
-        if self.outside is not None:
-            self.outside.each_chat(self, Listener._run_due)
+    # ----- the 7:59 reminder ------------------------------------------------------------------------ #
+    def remind(self) -> None:
+        """Send today's reminder to every chat in the list, a few at a time so commands are not held up."""
+        if not self.persist or self.plans is None:
             return
         try:
-            self._run_due()
+            if not self.reminders:
+                if not self.plans.reminder_due():
+                    return
+                self.plans.mark_reminded()
+                self.reminders = self.plans.chat_ids()
+                commit_data("Daily reminder started")           # a restarted job must not send it again
+            text = self.plans.reminder_text()
+            batch, self.reminders = self.reminders[:REMINDER_BATCH], self.reminders[REMINDER_BATCH:]
+            for chat_id in batch:
+                self.api("sendMessage", {"chat_id": chat_id, "text": text})
+                self.sleep(REMINDER_GAP)
         except Exception:
-            logger.exception("The daily timetable failed (the bot keeps listening).")
-
-    def _run_due(self) -> None:
-        """The timetable slots that are due now in one group."""
-        for _ in range(len(self.daily_config.slots)):
-            if not self.can_start() or self.stop_reason or qb.shutdown_event.is_set():
-                return
-            scores = qb.load_scores()
-            if scores.get(DAILY_OFF_KEY):
-                return
-            due = daily.due_slots(self.daily_config, self.now(), scores.setdefault("daily_done", []))
-            if not due:
-                return
-            slot, day = due[0]
-            self._run_slot(slot, day, scores)
-
-    # open_quiz replaces these three in the copies it makes for each group.
-    def can_start(self) -> bool:
-        return not self._home_busy()
-
-    def launch(self, request: StartRequest) -> None:
-        self.start(request)
-
-    def launch_practice(self, slot: daily.Slot, row: Dict[str, Any]) -> None:
-        self._run_practice(slot, row)
-
-    def _pick(self, scores: Dict[str, Any]) -> Optional[Dict[str, Any]]:
-        row = daily.pick_row(default_catalog(), scores.get("daily_recent") or [], self.rng, qb.COMBINED_NUMBER)
-        if row is None:
-            qb.owner_alert(self.token, "daily-nothing",
-                           f"The daily quiz could not start: no subject has {daily.MIN_QUESTIONS} or more valid "
-                           "questions.", repeat_hours=24)
-        return row
-
-    def _mark(self, scores: Dict[str, Any], slot: daily.Slot, day: Any, quiz_id: str) -> bool:
-        """Remember that this slot is being dealt with, before anything is posted (never twice)."""
-        done = scores.setdefault("daily_done", [])
-        done.append(slot.key(day))
-        del done[:-DAILY_DONE_KEEP]
-        recent = scores.setdefault("daily_recent", [])
-        recent.append(quiz_id)
-        del recent[:-12]
-        return qb.save_data(qb.SCORES_FILE, scores, "The daily timetable could not be saved, so it was skipped.")
-
-    def _run_slot(self, slot: daily.Slot, day: Any, scores: Dict[str, Any]) -> None:
-        row = self._pick(scores)
-        if row is None:
-            scores["daily_done"].append(slot.key(day))           # do not look again every few seconds
-            qb.save_data(qb.SCORES_FILE, scores, "The daily timetable could not be saved.")
-            return
-        if slot.kind == daily.PRACTICE:
-            if self._mark(scores, slot, day, row["id"]):
-                commit_data(f"Daily timetable: {slot.key(day)} started")
-                self.launch_practice(slot, row)
-            return
-        if not self.fits(daily.DAILY_QUESTIONS, daily.DAILY_TIMER):
-            logger.info("The %s quiz waits: this job is about to end; the next one will run it.", slot.clock)
-            self.stop_reason = self.stop_reason or ("restart" if self.hard_seconds else "")
-            return
-        now = self.now()
-        first = next((s for s in self.daily_config.of_kind(daily.QUIZ)), None)
-        if slot == first:                                        # first quiz of the day: yesterday's top 3
-            try:
-                qb.post_top3_if_due(self.token, self.chat_id, scores, now, self.next_line())
-            except Exception:
-                logger.exception("Could not post yesterday's top 3.")
-        if not self._mark(scores, slot, day, row["id"]):
-            return
-        commit_data(f"Daily timetable: {slot.key(day)} started")      # a restarted job must not run this slot again
-        part = "Morning" if slot.hour < 12 else ("Afternoon" if slot.hour < 17 else "Evening")
-        self.launch(StartRequest(
-            quiz_id=row["id"], name=row["name"], timer=daily.DAILY_TIMER, questions=daily.DAILY_QUESTIONS,
-            user_id=0, user_name="the daily timetable", message_id=0,
-            chat_id=self.menu.group_id if self.target is None else self.target,
-            auto=True, label=f"{part} quiz", target=self.target))
-
-    def _run_practice(self, slot: daily.Slot, row: Dict[str, Any]) -> None:
-        """Post the practice set: quiz polls with no timer, not scored. They stay open for the whole day."""
-        now = self.now()
-        try:
-            questions = qb.load_quiz(row["id"])
-        except ValueError as exc:
-            qb.owner_alert(self.token, f"daily-practice:{row['id']}",
-                           f"The practice set \u201c{row['name']}\u201d could not be loaded: {exc}")
-            return
-        valid, _skipped = qb.filter_valid(questions)
-        chosen = qb.select_questions(valid, daily.PRACTICE_QUESTIONS, "random", qb.load_stats(), now,
-                                     qb.REPEAT_COOLDOWN_DAYS)
-        self.rng.shuffle(chosen)
-        total = len(chosen)
-        if not total:
-            return
-        title = qb.quiz_display_name(row["id"])
-        header = (f"\U0001F4DD Daily practice \u2013 {title}\n\n{total} questions, no timer: answer them any time "
-                  "today. Tap an option to see the explanation. Practice sets are not scored.")
-        if not self.api("sendMessage", {"chat_id": self.chat_id, "text": header}).ok:
-            if self.target is None:
-                qb.owner_alert(self.token, "daily-practice-post",
-                               "The daily practice set could not be posted. Is the bot still an admin of the group?",
-                               repeat_hours=24)
-            return
-        sent = 0
-        self.tidy()
-        for position, (question, options, correct_index, explanation) in enumerate(chosen, start=1):
-            payload = {"chat_id": self.chat_id, "type": "quiz", "is_anonymous": True, "options": list(options),
-                       "question": f"Q{position}/{total}: {question}" if qb.SHOW_QUESTION_NUMBERS else question,
-                       "correct_option_id": correct_index}
-            if explanation:
-                payload["explanation"] = explanation
-            if self.api("sendPoll", payload).ok:
-                sent += 1
-            self.sleep(PRACTICE_POLL_GAP)
-            if qb.stop_requested():                              # shutting down, or /stopOpenRank
-                break
-        upcoming = self.next_line()
-        self._say_temp(self.chat_id, "\u2705 That is today\u2019s practice set."
-                       + (f"\n\u23F0 {upcoming}." if upcoming else ""))
-        logger.info("Practice set %s posted: %d of %d questions.", row["id"], sent, total)
-        commit_data(f"Daily practice: {row['name']}")
+            logger.exception("The daily reminder failed (the bot keeps listening).")
 
     # ----- housekeeping done every few minutes while idle ------------------------------------------- #
     def housekeeping(self, scores: Dict[str, Any], now: datetime) -> bool:
-        """Count the group once a day and keep the pinned schedule up to date. True if scores changed."""
+        """Count the group once a day and remove the old daily-schedule message. True if scores changed."""
         changed = False
         today = qb.day_key(now)
         if today not in (scores.get("members") or {}):
@@ -1266,46 +1179,14 @@ class Listener:
             if count is not None:
                 qb.record_member_count(scores, count, now)
                 changed = True
-        if self.daily_config is not None and self._schedule_post(scores):
+        record = scores.pop(SCHEDULE_POST_KEY, None)
+        if record is not None:
+            message_id = record.get("message_id") if isinstance(record, dict) else None
+            if isinstance(message_id, int):
+                self.api("unpinChatMessage", {"chat_id": self.chat_id, "message_id": message_id})
+                self.api("deleteMessage", {"chat_id": self.chat_id, "message_id": message_id})
             changed = True
         return changed
-
-    def _schedule_post(self, scores: Dict[str, Any]) -> bool:
-        """Post the 'Daily schedule' message once and pin it; edit it if the timetable changes."""
-        text = daily.schedule_text(self.daily_config) if self.daily_config is not None else ""
-        if not text:
-            return False
-        record = scores.get(SCHEDULE_POST_KEY)
-        record = record if isinstance(record, dict) else {}
-        if scores.get(DAILY_OFF_KEY):                                  # switched off here: unpin the timetable
-            if not isinstance(record.get("message_id"), int):
-                return False
-            self.api("unpinChatMessage", {"chat_id": self.chat_id, "message_id": record["message_id"]})
-            del scores[SCHEDULE_POST_KEY]
-            return True
-        digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
-        if record.get("hash") == digest:
-            return False
-        if isinstance(record.get("message_id"), int):                      # the timetable changed: edit it
-            edited = self.api("editMessageText", {"chat_id": self.chat_id, "message_id": record["message_id"],
-                                                  "text": text})
-            if edited.ok:
-                scores[SCHEDULE_POST_KEY] = {"hash": digest, "message_id": record["message_id"]}
-                return True
-        sent = self.api("sendMessage", {"chat_id": self.chat_id, "text": text})
-        info = sent.data.get("result") if sent.ok and isinstance(sent.data, dict) else None
-        message_id = info.get("message_id") if isinstance(info, dict) else None
-        if not isinstance(message_id, int):
-            logger.warning("Could not post the daily schedule message.")
-            return False
-        pinned = self.api("pinChatMessage", {"chat_id": self.chat_id, "message_id": message_id,
-                                             "disable_notification": True})
-        if not pinned.ok and self.target is None:          # other groups' rights are not the owner's to fix
-            qb.owner_alert(self.token, "schedule-pin",
-                           "I posted the daily schedule but could not pin it. Give the bot the right to pin "
-                           "messages (group admin settings), then pin it by hand.", repeat_hours=24 * 7)
-        scores[SCHEDULE_POST_KEY] = {"hash": digest, "message_id": message_id}
-        return True
 
     def tick(self) -> None:
         """Called while a quiz waits: the bot is alive and not stuck."""
@@ -1340,12 +1221,9 @@ class Listener:
         scores = qb.load_scores()
         stats = qb.load_stats()
         when = started if started.tzinfo else started.replace(tzinfo=timezone.utc)
-        quiz_day = qb._day(when)
-        streak_of = lambda card: qb.projected_streak(                    # noqa: E731
-            qb._streak_record(scores.get("streaks"), qb.user_key(card.user_id)), quiz_day)
         session = self.session or requests.Session()
         _posted, board = qb.post_results(session, self.token, str(meta.get("chat_id") or self.chat_id), title,
-                                         polls, collector, False, int(meta.get("timer") or 0) or None, True, streak_of)
+                                         polls, collector, False, int(meta.get("timer") or 0) or None, True)
         outcome = qb.QuizOutcome(sent=len(polls), failed=0, skipped=0, board=board,
                                  stats=qb.build_question_stats(polls, collector),
                                  asked=[(poll.qid, poll.question) for poll in polls], stopped=True)
@@ -1400,7 +1278,7 @@ class Listener:
 
     # ----- idle work ---------------------------------------------------------------- #
     def maintenance(self) -> None:
-        """Every few minutes, in every group: pinned schedule, member count, old messages, leaderboards."""
+        """Every few minutes, in every group: member count, old messages, leaderboards."""
         if not self.persist:
             return
         try:
@@ -1408,7 +1286,7 @@ class Listener:
                 self.outside.each_chat(self, Listener._upkeep)
             else:
                 self._upkeep()
-            commit_data("Leaderboards posted")
+            commit_data("Leaderboards posted", pull=True)
         except Exception:
             logger.exception("The leaderboard check failed (the bot keeps listening).")
 
@@ -1416,7 +1294,7 @@ class Listener:
         scores = qb.load_scores()
         now = self.now()
         if self.housekeeping(scores, now):
-            qb.save_data(qb.SCORES_FILE, scores, "The group size / schedule post could not be saved.")
+            qb.save_data(qb.SCORES_FILE, scores, "The group size could not be saved.")
         self.tidy(older_than_hours=TIDY_MAX_HOURS)
         scores = qb.load_scores()                             # tidy() saved its own change
         qb.post_weekly_if_due(self.token, self.chat_id, scores, now)
@@ -1443,8 +1321,9 @@ class Listener:
         qb.TICK_HOOK = self.tick
         if "callback_query" not in qb.ALLOWED_UPDATES:
             qb.ALLOWED_UPDATES = list(qb.ALLOWED_UPDATES) + ["callback_query"]
-        if self.outside is not None and "my_chat_member" not in qb.ALLOWED_UPDATES:
-            qb.ALLOWED_UPDATES = list(qb.ALLOWED_UPDATES) + ["my_chat_member"]
+        if self.outside is not None:          # being added somewhere, and commands posted in channels
+            qb.ALLOWED_UPDATES = list(qb.ALLOWED_UPDATES) + [
+                kind for kind in ("my_chat_member", "channel_post") if kind not in qb.ALLOWED_UPDATES]
         try:
             try:
                 self.recover()
@@ -1463,15 +1342,18 @@ class Listener:
                 reason = self.should_stop()
                 if reason:
                     self.stop_reason = reason
-                    if not self._live():
+                    if not self._live() and not self.reminders:
                         break                                # running quizzes finish first
-                if self.last_maintenance is None or self.clock() - self.last_maintenance >= MAINTENANCE_SECONDS:
+                minute = qb.leaderboard_minute(self.now())   # 7:00 / 7:01 PM: do not wait 15 minutes
+                if (self.last_maintenance is None or self.clock() - self.last_maintenance >= MAINTENANCE_SECONDS
+                        or (minute and minute != self.board_minute)):
+                    self.board_minute = minute
                     self.last_maintenance = self.clock()
                     self.maintenance()
-                self.run_daily()
-                if self.stop_reason and not self._live():
+                self.remind()
+                if self.stop_reason and not self._live() and not self.reminders:
                     break
-                status, updates = self.fetch(self.offset, self.poll_seconds)
+                status, updates = self.fetch(self.offset, 0 if self.reminders else self.poll_seconds)
                 if status == 409:
                     conflicts += 1
                     logger.warning("Another program is reading this bot's messages (%d/%d). Is the scheduler "
@@ -1556,9 +1438,6 @@ def preflight(api: Api, chat_id: str) -> List[Check]:
         status = member_info.get("status") if isinstance(member_info, dict) else None
         if status in ("administrator", "creator"):
             add("ok", "The bot is an admin of the group: it sees every message, so /startOpenRank reaches it.")
-            if status == "administrator" and member_info.get("can_pin_messages") is False:
-                add("warn", "The bot may not pin messages: the daily schedule message cannot be pinned. "
-                            "Give it the right to pin messages.")
         elif status == "member":
             if info.get("can_read_all_group_messages"):
                 add("ok", "The bot is a member and privacy mode is off: it sees every message.")
@@ -1624,23 +1503,24 @@ def preflight(api: Api, chat_id: str) -> List[Check]:
                   f"{os.environ.get('ADMIN_BOT_HOURS', '').strip() or 'all day'}.")
     except sched.ScheduleError as exc:
         add("fail", f"ADMIN_BOT_HOURS is not valid: {exc}")
-    timetable = daily.load_config()
-    if timetable.enabled:
-        add("ok", "Daily timetable (India time): " + ", ".join(
-            f"{slot.clock} {'quiz' if slot.kind == daily.QUIZ else 'practice set'}" for slot in timetable.slots) + ".")
+    import plans
+    settings = plans.Plans(api, 0)
+    if settings._read(settings.limits_file) is None or settings._read(settings.subscriptions_file) is None:
+        add("fail", "limits.json or subscriptions.json is not valid JSON.")
+    else:
+        limits = settings.limits()
+        add("ok", f"Limits: free period {limits['free_days']} days, "
+                  f"{'then blocked' if limits['block_after_free_period'] else 'never blocked'}; "
+                  f"reminder at {limits['reminder_time']} India time.")
         hours = os.environ.get("ADMIN_BOT_HOURS", "").strip()
         try:
-            if hours:
-                outside = [slot.clock for slot in timetable.slots
-                           if not sched.in_window(hours, slot.at(datetime.now(daily.IST).date()))]
-                if outside:
-                    add("warn", f"The bot is not listening at {', '.join(outside)} (ADMIN_BOT_HOURS={hours}), "
-                                "so those daily posts will not happen. Widen the hours.")
-        except sched.ScheduleError:
+            clock = datetime.strptime(limits["reminder_time"], "%H:%M").time()
+            if hours and not sched.in_window(hours, datetime.combine(datetime.now(qb.LOCAL_TZ).date(), clock,
+                                                                     tzinfo=qb.LOCAL_TZ)):
+                add("warn", f"The bot is not listening at {limits['reminder_time']} (ADMIN_BOT_HOURS={hours}), "
+                            "so the daily reminder will not be sent. Widen the hours.")
+        except ValueError:                                     # "off", or ADMIN_BOT_HOURS reported above
             pass
-    else:
-        add("warn", "The daily timetable is switched off (DAILY_QUIZ_TIMES and DAILY_PRACTICE_TIME): "
-                    "quizzes only happen when an admin starts one.")
     if not os.environ.get("SCORES_SALT"):
         add("warn", "SCORES_SALT is not set: people are hidden with the bot token, so changing the token later "
                     "gives everybody a new leaderboard row.")
@@ -1708,10 +1588,6 @@ def dry_run() -> int:
     print(f"Number of questions: {', '.join(map(str, counts))} | time per question: "
           f"{', '.join(f'{t} s' for t in timers)} | strategy: {strategy} | "
           f"listening hours: {hours or 'all day'} (India time)")
-    timetable = daily.load_config()
-    print("Daily timetable (India time): " + (", ".join(
-        f"{slot.clock} {'quiz' if slot.kind == daily.QUIZ else 'practice set'}" for slot in timetable.slots)
-        if timetable.enabled else "off"))
     print(f"{len(subjects)} subject(s) in the menu:")
 
     def show(node_id: int, depth: int) -> None:
@@ -1764,25 +1640,25 @@ def main(argv: Any = None) -> int:
         menu = AdminMenu(api, group_id, owner, timers=env_timers(), counts=env_counts(),
                          bot_username=info.get("username") if isinstance(info, dict) else None,
                          stop_callback=qb.QUIZ_ABORT.set)
-        timetable = daily.load_config()
-
-        def clock_now() -> datetime:
-            return datetime.now(timezone.utc)
-
-        def next_line() -> str:
-            return daily.next_text(timetable, clock_now()) if timetable.enabled else ""
-
         import open_quiz
         home = api("getChat", {"chat_id": group_id})
-        menu.where = str((home.data.get("result") or {}).get("title") or "") if home.ok else ""
+        chat = (home.data.get("result") or {}) if home.ok else {}
+        menu.where = str(chat.get("title") or "")
+        limits = None
+        if not args.test_chat:
+            import plans
+            limits = plans.Plans(api, group_id, owner, token=token)
+            limits.register(group_id, chat.get("type"), menu.where)
+            for other in open_quiz.groups():          # groups that were using the bot before this list existed
+                if other != group_id and not limits.known(other):
+                    found = api("getChat", {"chat_id": other})
+                    info_of = (found.data.get("result") or {}) if found.ok else {}
+                    limits.register(other, info_of.get("type"), str(info_of.get("title") or ""))
         if not args.test_chat:
             menu.load_last = lambda: open_quiz.last_quiz(None)
-            if timetable.enabled:
-                menu.daily_switch = open_quiz.daily_switch(None, lambda: daily.open_keys(timetable, clock_now()))
         replier = responder.Responder(
             api, qb.quiz_list_text, owner, owner_username=qb.owner_username(),
-            my_stats_text=lambda user_id: open_quiz.my_stats_text(user_id, next_line=next_line()),
-            schedule_lines=lambda: daily.start_lines(timetable), next_line=next_line,
+            my_stats_text=open_quiz.my_stats_text,
             mistakes_provider=open_quiz.take_mistakes,
             mistakes_restore=open_quiz.restore_mistakes)
         listener = Listener(token, chat_id, api, menu, replier, real_fetch(poll_session, token),
@@ -1790,10 +1666,9 @@ def main(argv: Any = None) -> int:
                             max_minutes=args.max_minutes, hard_minutes=args.hard_minutes,
                             hours=os.environ.get("ADMIN_BOT_HOURS", "").strip(),
                             store=None if args.test_chat else ProgressStore(), session=session,
-                            daily_config=None if args.test_chat else timetable)
-        listener.outside = open_quiz.OpenQuiz(api, group_id, owner, config=listener.daily_config,
-                                              now=listener.now, timers=env_timers(), counts=env_counts(),
-                                              bot_username=menu.bot_username)
+                            plans=limits)
+        listener.outside = open_quiz.OpenQuiz(api, group_id, owner, plans=limits, timers=env_timers(),
+                                              counts=env_counts(), bot_username=menu.bot_username)
         jobs, fetch = listener.outside.jobs, listener.fetch
         listener.fetch = lambda offset, seconds: jobs.unlocked(fetch, offset, seconds)
         listener.sleep = replier.sleep = jobs.sleep

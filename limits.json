@@ -1,0 +1,31 @@
+{
+  "_help": [
+    "free_days: how long the free period of a new chat lasts.",
+    "block_after_free_period: false = nobody is stopped when the period ends.",
+    "readable_ids: true = new rows in subscriptions.json show the real chat id. Use only if this repository is PRIVATE.",
+    "reminder_time: India time as HH:MM, or off.",
+    "min_members / max_members: a group or channel outside this range cannot start a quiz.",
+    "questions_per_day / quizzes_per_day: copied into the row of each NEW chat. To change one chat, edit its row in subscriptions.json."
+  ],
+  "free_days": 7,
+  "block_after_free_period": true,
+  "readable_ids": false,
+  "reminder_time": "07:59",
+  "reminder_text": "📚 Practise 10,000+ questions with this quiz bot and keep your streak alive!\n▶️ Tap /startOpenRank to begin.",
+  "private": {
+    "questions_per_day": 1000,
+    "quizzes_per_day": 1000
+  },
+  "group": {
+    "min_members": 1,
+    "max_members": 100000,
+    "questions_per_day": 1000,
+    "quizzes_per_day": 1000
+  },
+  "channel": {
+    "min_members": 1,
+    "max_members": 100000,
+    "questions_per_day": 1000,
+    "quizzes_per_day": 1000
+  }
+}

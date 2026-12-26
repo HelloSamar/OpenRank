@@ -4,11 +4,13 @@ quiz_bot.py calls this on every scheduled run (about every 15 minutes), so repli
 batched and can take up to ~15 minutes (longer while a quiz is being posted).
 
 Commands (the same list you give to BotFather, see COMMANDS):
-    /start      asks the person to join the group (hyperlinked)
-    /quizlists  every stored quiz: its name and number of questions
+    /mistakes   replay wrong answers
+    /mystats    personal statistics
+    /quizlist   subjects with their chapter and question counts (/quizlists also works)
     /contact    ask for a quiz on a topic or subject, or write to the owner: opens a direct
                 chat with the owner (button) and also passes a written message on
-(/request still works as another name for /contact.)
+(/request still works as another name for /contact. /start, which Telegram sends when someone first
+opens the bot, is answered but not listed.)
 
 The owner can answer a forwarded message simply by replying to it in the bot's chat: the
 reply is passed on to the person. Only the owner's replies are relayed.
@@ -28,13 +30,13 @@ logger = logging.getLogger("quiz_bot")
 MISTAKES_POLL_GAP = 0.6          # seconds between the polls of /mistakes (Telegram sends them in order)
 NO_MISTAKES_TEXT = ("\U0001F389 Nothing to review right now. Wrong answers from the live quizzes show up here, and a "
                     "question disappears once you answer it correctly later or review it.")
-COMMANDS: List[Tuple[str, str]] = [
-    ("start", "How OpenRank works and how to join"),
-    ("mystats", "Your accuracy, streak and weakest topics"),
+COMMANDS: List[Tuple[str, str]] = [           # the order of the "/" menu (start/stop go before these)
     ("mistakes", "Replay the questions you got wrong"),
-    ("quizlists", "See all quizzes and how many questions each has"),
-    ("contact", "Request a quiz or chat with the owner directly"),
+    ("mystats", "Your accuracy, streak and weakest topics"),
+    ("quizlist", "Subjects, chapters and question counts"),
+    ("contact", "Write to the owner"),
 ]
+ALSO_ANSWERED = ("start", "quizlists")        # work, but are not listed
 
 GROUP_URL = "https://t.me/OpenRank"      # the group /start sends people to
 
@@ -43,19 +45,18 @@ MAX_PER_USER = 5                # commands answered per person per RATE_WINDOW_S
 RATE_WINDOW_SECONDS = 60
 MAX_RELAY_LENGTH = 3500         # longest owner reply that is passed on
 
-START_TEXT = ('\U0001F44B Hi {name}! Welcome to <b>OpenRank</b> \u2013 quick daily quizzes for SSC, Railway and '
+START_TEXT = ('\U0001F44B Hi {name}! Welcome to <b>OpenRank</b> \u2013 quizzes for SSC, Railway and '
               'Banking aspirants.\n\n'
-              '{schedule}'
               '\U0001F3AF Scoring: +2 for a correct answer, \u22120.5 for a wrong one, skipping is free.\n'
               '\U0001F3C6 A weekly leaderboard every Sunday and a \U0001F525 streak for playing every day.\n\n'
-              '{next_line}'
               '\U0001F449 <a href="{url}">Join the group</a> and play along.\n\n'
-              '\U0001F4CA /mystats \u2013 your accuracy, streak and weakest topics\n'
+              '\u25B6\uFE0F /startOpenRank \u2013 start a quiz\n'
+              '\u23F9 /stopOpenRank \u2013 stop it\n'
               '\U0001F501 /mistakes \u2013 replay the questions you got wrong\n'
-              '\U0001F4DA /quizlists \u2013 everything you can practise\n\n'
-              '\u25B6\uFE0F /startOpenRank \u2013 run a quiz for yourself, here\n'
-              'For your group: {group}\n'
-              'For your channel: add me as admin, then send me /startOpenRank @channelusername here.')
+              '\U0001F4CA /mystats \u2013 your accuracy, streak and weakest topics\n'
+              '\U0001F4DA /quizlist \u2013 everything you can practise\n'
+              '\u2709\uFE0F /contact \u2013 write to the owner\n\n'
+              'For your group or channel: add me as admin and send /startOpenRank there.')
 
 CONTACT_MARKER = "\u2709\uFE0F Message to the owner"     # first line of the reply prompt
 MENU_MARKER = "\u2709\uFE0F Contact the owner"           # first line of the contact menu
@@ -81,7 +82,8 @@ CONTACT_BUTTON = "\U0001F4AC Chat with the owner"
 NOTE_HEADING = "\u2709\uFE0F Message"
 SENT_TEXT = "\u2705 Your message was sent to the owner. If they reply, you will get it here."
 UNAVAILABLE_TEXT = "Sorry, this is not available right now. Please try again later."
-HINT_TEXT = "I only understand commands. Try /start, /startOpenRank, /mystats, /mistakes, /quizlists or /contact."
+HINT_TEXT = ("I only understand commands. Try /startOpenRank, /stopOpenRank, /mistakes, /mystats, "
+             "/quizlist or /contact.")
 
 TAG = re.compile(r"#u(\d+)")
 
@@ -123,8 +125,6 @@ class Responder:
                  owner_id: Optional[int] = None, max_per_user: int = MAX_PER_USER,
                  owner_username: Optional[str] = None,
                  my_stats_text: Optional[Callable[[int], str]] = None,
-                 schedule_lines: Optional[Callable[[], str]] = None,
-                 next_line: Optional[Callable[[], str]] = None,
                  mistakes_provider: Optional[Callable[[int], Tuple[List[Tuple[str, List[str], int, str]], int]]] = None,
                  sleep: Callable[[float], None] = time.sleep,
                  clock: Callable[[], float] = time.monotonic,
@@ -134,8 +134,6 @@ class Responder:
         self.api = api
         self.quiz_list_text = quiz_list_text
         self.my_stats_text = my_stats_text              # user id -> the /mystats reply
-        self.schedule_lines = schedule_lines            # the daily timetable, for /start
-        self.next_line = next_line                      # "Next quiz: today at 8:00 PM IST"
         self.mistakes_provider = mistakes_provider      # user id -> (questions to replay, how many are left)
         self.sleep = sleep
         self.owner_id = owner_id
@@ -202,7 +200,7 @@ class Responder:
             return                                    # ordinary chatter elsewhere: ignore
 
         if not private:
-            if command in dict(COMMANDS):
+            if command in dict(COMMANDS) or command in ALSO_ANSWERED:
                 self._redirect(chat["id"])
             return
 
@@ -212,7 +210,7 @@ class Responder:
             self._counted(user, lambda: self.say(chat["id"], self._stats_reply(user["id"])))
         elif command == "mistakes":
             self._counted(user, lambda: self._mistakes(user["id"], chat["id"]))
-        elif command == "quizlists":
+        elif command in ("quizlist", "quizlists"):
             self._counted(user, lambda: self.say(chat["id"], self.quiz_list_text()))
         elif command == "contact":
             self._counted(user, lambda: self._contact(user, chat["id"], rest))
@@ -223,19 +221,8 @@ class Responder:
 
     # ----- helpers -------------------------------------------------------- #
     def start_text(self, user: Dict[str, Any]) -> str:
-        """The /start reply: what OpenRank is, when quizzes happen, how scoring works, how to join."""
-        def piece(source: Optional[Callable[[], str]]) -> str:
-            try:
-                text = source() if source is not None else ""
-            except Exception:
-                logger.exception("Could not build part of the /start reply.")
-                text = ""
-            return html.escape(text) + "\n\n" if text else ""
-        schedule = piece(self.schedule_lines)
-        group = ("add me as admin to get the daily quizzes there; admins run more with /startOpenRank." if schedule
-                 else "add me as admin and send /startOpenRank there.")
-        return START_TEXT.format(name=html.escape(str(user.get("first_name") or "there")), url=GROUP_URL,
-                                 schedule=schedule, next_line=piece(self.next_line), group=group)
+        """The /start reply: what OpenRank is, how scoring works, how to join and the commands."""
+        return START_TEXT.format(name=html.escape(str(user.get("first_name") or "there")), url=GROUP_URL)
 
     def _mistakes(self, user_id: int, chat_id: int) -> None:
         """/mistakes: replay the latest wrong answers as untimed quiz polls (the reviewed ones are cleared)."""

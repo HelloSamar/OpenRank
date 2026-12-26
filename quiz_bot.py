@@ -77,6 +77,7 @@ WEEK_RESET_HOUR = 20
 WEEK_RESET_MINUTE = 0
 WEEKLY_POST_HOURS_BEFORE_RESET = 1
 WEEKLY_CATCHUP_HOURS = 12
+MONTHLY_POST_MINUTES_AFTER_WEEKLY = 1     # weekly posts at 7:00 PM, monthly at 7:01 PM
 WEEKLY_MAX_ROWS = 20
 WEEKS_TO_KEEP = 8
 
@@ -205,7 +206,7 @@ def wait_or_stop(seconds: float) -> None:
         shutdown_event.wait(min(remaining, 0.5))
 
 
-# Commands (/start, /quizlists, /request, /contact): see responder.py.
+# Commands (/mistakes, /mystats, /quizlist, /contact ...): see responder.py.
 # Both the answer collector and the responder ask for messages as well as poll answers,
 # so Telegram keeps messages that arrive while a quiz is running.
 ALLOWED_UPDATES = ["poll_answer", "message"]
@@ -859,7 +860,6 @@ def build_scoreboard(polls: List[SentPoll],
 def build_results_message(title: str, polls: List[SentPoll], board: List[Scorecard],
                           scores_available: bool, reason: str,
                           counts_toward_leaderboards: bool = False,
-                          streak_of: Optional[Callable[[Scorecard], int]] = None,
                           new_player_of: Optional[Callable[[Scorecard], bool]] = None) -> str:
     total = len(polls)
     if scores_available:
@@ -869,9 +869,8 @@ def build_results_message(title: str, polls: List[SentPoll], board: List[Scoreca
             for rank, card in ranked(board[:RESULTS_MAX_ROWS],
                                      lambda c: (c.score, round(c.seconds))):
                 marker = rank_marker(rank)
-                streak = streak_text(streak_of(card)) if streak_of else ""
                 lines.append(
-                    f"{marker} {card.name}{streak} : {format_marks(card.score)}/{max_score}, "
+                    f"{marker} {card.name} : {format_marks(card.score)}/{max_score}, "
                     f"\u2705 {card.correct}, \u274C {card.wrong}, "
                     f"\u23ED {card.skipped}, \u23F1 {format_duration(card.seconds)}"
                 )
@@ -899,7 +898,6 @@ def post_results(session: requests.Session, token: str, chat_id: str, title: str
                  polls: List[SentPoll], collector: AnswerCollector,
                  anonymous: bool, timer: Optional[int] = None,
                  counts_toward_leaderboards: bool = False,
-                 streak_of: Optional[Callable[[Scorecard], int]] = None,
                  new_player_of: Optional[Callable[[Scorecard], bool]] = None
                  ) -> Tuple[bool, List[Scorecard]]:
     if anonymous:
@@ -917,7 +915,7 @@ def post_results(session: requests.Session, token: str, chat_id: str, title: str
         logger.info("Collected answers from %d participant(s).", len(board))
 
     text = build_results_message(title, polls, board, scores_available, reason,
-                                 counts_toward_leaderboards, streak_of, new_player_of)
+                                 counts_toward_leaderboards, new_player_of)
     posted = send_text(token, chat_id, text, session)
     if posted:
         logger.info("SUCCESS: result message posted.")
@@ -965,12 +963,8 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
     counted = entry is not None and entry.counted
     # Private chats have positive ids: a personal quiz has no leaderboard to promise.
     leaderboard_note = counted and not str(chat_id).isdigit()
-    streak_of: Optional[Callable[[Scorecard], int]] = None
     new_player_of: Optional[Callable[[Scorecard], bool]] = None
     if counted and scores is not None and entry is not None:
-        quiz_day = _day(entry.when)
-        streak_of = lambda card: projected_streak(                       # noqa: E731
-            _streak_record(scores.get("streaks"), user_key(card.user_id)), quiz_day)
         new_player_of = lambda card: is_new_player(scores, card.user_id)  # noqa: E731
 
     with requests.Session() as session:
@@ -1059,7 +1053,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                 try:
                     _posted, board = post_results(session, token, chat_id, title,
                                                   sent_polls, collector, anonymous, timer,
-                                                  leaderboard_note, streak_of, new_player_of)
+                                                  leaderboard_note, new_player_of)
                     results_posted = True
                 except Exception as exc:
                     logger.error("Could not post the result: %s", redact(exc, token))
@@ -1077,7 +1071,7 @@ def run_quiz(questions: List[Any], token: str, chat_id: str, quiz_id: str = "qui
                     try:
                         _posted, board = post_results(session, token, chat_id, title,
                                                       sent_polls, collector, anonymous, timer,
-                                                      leaderboard_note, streak_of, new_player_of)
+                                                      leaderboard_note, new_player_of)
                     except Exception as exc:
                         logger.error("Could not post partial results: %s", redact(exc, token))
                 except Exception:
@@ -1469,7 +1463,7 @@ def _topic_rates(entry: Dict[str, Any]) -> List[Tuple[float, str, int]]:
 
 
 def my_stats_text(user_id: int, scores: Optional[Dict[str, Any]] = None,
-                  now: Optional[datetime] = None, next_line: str = "") -> str:
+                  now: Optional[datetime] = None) -> str:
     """The /mystats reply (sent in a private chat only): accuracy, streak, strongest and weakest subjects."""
     scores = scores if scores is not None else load_scores()
     now = now or datetime.now(timezone.utc)
@@ -1483,7 +1477,7 @@ def my_stats_text(user_id: int, scores: Optional[Dict[str, Any]] = None,
             wrong += count_of(entry, "wrong")
             skipped += count_of(entry, "skipped")
             quizzes += count_of(entry, "quizzes")
-    footer = ["", next_line] if next_line else []
+    footer: List[str] = []
     if not quizzes:
         return "\n".join(["\U0001F4CA No stats yet", "",
                           "You have not played a quiz yet. Join the group and answer the next one: your accuracy, "
@@ -1516,47 +1510,6 @@ def my_stats_text(user_id: int, scores: Optional[Dict[str, Any]] = None,
     if waiting:
         lines += ["", f"\U0001F501 {waiting} mistake{'s' if waiting != 1 else ''} waiting: send /mistakes to review them."]
     return "\n".join(lines + footer)
-
-
-def build_top3_message(day: Any, users: Dict[str, Any], streaks: Optional[Dict[str, Any]],
-                       now: datetime, next_line: str = "") -> str:
-    """'Yesterday's top 3': the best scores of one day, with the number of players."""
-    keyed = [(key, entry) for key, entry in users.items() if isinstance(entry, dict)]
-    keyed.sort(key=lambda ke: (-number_of(ke[1], "points"), round(number_of(ke[1], "seconds")),
-                               str(ke[1].get("name", "")).lower()))
-    keys = {id(entry): key for key, entry in keyed}
-    rows = [entry for _key, entry in keyed]
-    lines = [f"\U0001F31F Yesterday\u2019s top 3 \u2013 {day:%a %d %b}", ""]
-    for rank, entry in ranked(rows[:3], lambda e: (number_of(e, "points"), round(number_of(e, "seconds")))):
-        correct, wrong = count_of(entry, "correct"), count_of(entry, "wrong")
-        skipped = count_of(entry, "skipped")
-        total = format_marks((correct + wrong + skipped) * MARKS_CORRECT)
-        streak = streak_text(current_streak(_streak_record(streaks, keys[id(entry)]), _day(now)))
-        lines.append(f"{rank_marker(rank)} {entry.get('name', 'Unknown')}{streak} : "
-                     f"{format_marks(number_of(entry, 'points'))}/{total}, \u2705 {correct}, \u274C {wrong}")
-    lines += ["", f"{len(rows)} player{'s' if len(rows) != 1 else ''} yesterday. Can you beat them today?"]
-    if next_line:
-        lines.append(next_line)
-    return "\n".join(lines)
-
-
-def post_top3_if_due(token: str, chat_id: str, scores: Dict[str, Any], now: datetime,
-                     next_line: str = "") -> bool:
-    """Post yesterday's top 3 once (before the first quiz of the day). True if a message was sent."""
-    yesterday = _day(now) - timedelta(days=1)
-    posted = scores.setdefault("top3_posted", [])
-    if yesterday.isoformat() in posted:
-        return False
-    users = ((scores.get("days") or {}).get(yesterday.isoformat()) or {}).get("users")
-    sent = False
-    if isinstance(users, dict) and users:
-        sent = send_message(token, chat_id, build_top3_message(yesterday, users, scores.get("streaks"),
-                                                                now, next_line)).ok
-        if not sent:
-            return False                                 # try again at the next check
-    posted.append(yesterday.isoformat())
-    del posted[:-14]
-    return sent
 
 
 def fetch_member_count(api: Callable[[str, Dict[str, Any]], Any], chat_id: Any) -> Optional[int]:
@@ -1931,6 +1884,16 @@ def week_users(scores: Dict[str, Any], start: datetime) -> Dict[str, Any]:
     return users if isinstance(users, dict) else {}
 
 
+def leaderboard_minute(now: datetime) -> str:
+    """The current minute if a leaderboard has just fallen due (so it is checked at once), else ''."""
+    weekly = week_start_for(now) + timedelta(days=7, hours=-WEEKLY_POST_HOURS_BEFORE_RESET)
+    monthly = month_period_for(now)[1] + timedelta(hours=-MONTHLY_POST_HOURS_BEFORE_RESET,
+                                                   minutes=MONTHLY_POST_MINUTES_AFTER_WEEKLY)
+    if any(timedelta() <= now - at < timedelta(minutes=5) for at in (weekly, monthly)):
+        return now.strftime("%Y-%m-%d %H:%M")
+    return ""
+
+
 def post_weekly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
                        now: datetime) -> bool:
     """Post the weekly leaderboard when its time has come (once per week).
@@ -2008,7 +1971,8 @@ def post_monthly_if_due(token: str, chat_id: str, scores: Dict[str, Any],
     for start in (current_start, month_start_for(current_start - timedelta(seconds=1))):
         key = month_key(start)
         month_end = month_period_for(start)[1]
-        post_time = month_end - timedelta(hours=MONTHLY_POST_HOURS_BEFORE_RESET)
+        post_time = (month_end - timedelta(hours=MONTHLY_POST_HOURS_BEFORE_RESET)
+                     + timedelta(minutes=MONTHLY_POST_MINUTES_AFTER_WEEKLY))
         if post_time > now or now - post_time > timedelta(hours=MONTHLY_CATCHUP_HOURS):
             continue
         if key in scores["monthly_posted"]:
@@ -2296,7 +2260,7 @@ def _sync_bot_commands(token: str) -> bool:
                 continue
             # A separate list for one kind of chat hides the main one there: remove it.
             if scope == "all_private_chats" and PRIVATE_EXTRA:   # individuals and channel admins start quizzes here
-                private_wanted = wanted + PRIVATE_EXTRA
+                private_wanted = PRIVATE_EXTRA + wanted
                 if pairs(extra or []) != private_wanted:
                     call_telegram(session, token, "setMyCommands", {
                         "commands": [{"command": c, "description": d} for c, d in private_wanted],
@@ -2333,31 +2297,30 @@ def quiz_display_name(quiz_id: str) -> str:
 
 
 def quiz_list_text() -> str:
-    """The /quizlists reply: one line per subject (or per older single quiz file) with its question count."""
+    """The /quizlist reply: each subject, then one line per sub-subject with its chapters and questions."""
     rows = [r for r in quiz_catalog() if not r["error"] and r["questions"] > 0]
     if not rows:
         return "No quizzes are stored yet."
-    folders: Dict[str, List[Dict[str, Any]]] = {}
+    subjects: Dict[str, Dict[str, List[int]]] = {}
     for row in rows:
-        folder = row["id"].rpartition("/")[0]
-        if folder and _CHAPTER_STEM.match(row["id"].rpartition("/")[2]):
-            folders.setdefault(folder, []).append(row)
-        else:
-            folders[row["id"]] = [row]                       # an older single file: its own line
-    lines = []
-    for key, members in folders.items():
-        total = sum(r["questions"] for r in members)
-        questions = f"{total} question{'' if total == 1 else 's'}"
-        if key == members[0]["id"]:
-            lines.append(f"\u2022 {quiz_display_name(key)} \u2013 {questions}")
-        else:
-            chapters = f"{len(members)} chapter{'' if len(members) == 1 else 's'}"
-            lines.append(f"\u2022 {' \u203A '.join(key.split('/'))} \u2013 {chapters}, {questions}")
-    shown = lines
-    while len("\n".join(shown)) + 40 > MAX_MESSAGE_LENGTH and len(shown) > 1:
+        folder, _slash, stem = row["id"].rpartition("/")
+        parts = folder.split("/") if folder else [stem]
+        name = " \u203A ".join(parts[1:]) or parts[0]
+        totals = subjects.setdefault(parts[0], {}).setdefault(name, [0, 0])
+        totals[0] += 1
+        totals[1] += row["questions"]
+    blocks = []
+    for subject, parts_of in subjects.items():
+        lines = [f"{subject} -"]
+        for name, (chapters, total) in parts_of.items():
+            lines.append(f"{name} - {chapters} chapter{'' if chapters == 1 else 's'}, "
+                         f"{total} question{'' if total == 1 else 's'}")
+        blocks.append("\n".join(lines))
+    shown = blocks
+    while len("\n\n".join(shown)) + 40 > MAX_MESSAGE_LENGTH and len(shown) > 1:
         shown = shown[:-1]
-    extra = f"\n\u2026and {len(lines) - len(shown)} more." if len(shown) < len(lines) else ""
-    return "\n".join(shown) + extra
+    extra = f"\n\n\u2026and {len(blocks) - len(shown)} more subjects." if len(shown) < len(blocks) else ""
+    return "\n\n".join(shown) + extra
 
 
 def owner_chat_id() -> Optional[int]:

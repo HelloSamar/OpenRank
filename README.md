@@ -7,17 +7,11 @@ Short, timed questions every day, a leaderboard to compete on, and an explanatio
 
 ---
 
-## 📅 Every day, in every group (India time)
+## ⏰ Every morning
 
-| Time | What |
-|---|---|
-| 🌅 **8:00 AM** | Live quiz: 10 questions, 15 seconds each |
-| 📝 **10:00 AM** | Practice set: 10 questions, no timer, answer any time that day |
-| 🌙 **8:00 PM** | Live quiz: 10 questions, 15 seconds each |
+At **7:59 AM** (India time) the bot reminds every chat that uses it to practise. A 🏆 **weekly leaderboard** is posted every Sunday at 7:00 PM, and a monthly one on the last day at 7:01 PM.
 
-Every quiz is on a different subject. A 🏆 **weekly leaderboard** is posted every Sunday at 7:00 PM, and yesterday's top 3 every morning.
-
-**Want this in your own group?** Add @OpenRankBot and make it an admin: the daily quizzes start by themselves, and your admins can run more with `/startOpenRank` or switch the daily ones off.
+**Want this in your own group or channel?** Add @OpenRankBot, make it an admin, and send `/startOpenRank` there.
 
 ---
 
@@ -50,17 +44,16 @@ Every quiz is on a different subject. A 🏆 **weekly leaderboard** is posted ev
 ## How it works
 
 1. Join the quiz group
-2. Play the live quizzes at 8 AM and 8 PM, and practise any time with the 10 AM set
+2. An admin starts a quiz with `/startOpenRank` (or start your own in a private chat)
 3. Answer before the timer ends
 4. See your score and rank after every quiz, and check `/mystats` any time
 
 ---
 
-## 🔒 Extra quizzes
+## 💳 Free week and daily limits
 
-Besides the daily schedule, a group's admins and quiz moderators can start a quiz at any time with `/startOpenRank`.
+A new chat gets one free week, with up to 1,000 questions a day. To continue after that, send `/contact` to the bot.
 
-- Want to join the team as a quiz moderator? Ask an admin.
 - Want a quiz on a topic? Message the bot in a private chat: `/contact <topic>`, for example `/contact Polity`.
 
 ---
