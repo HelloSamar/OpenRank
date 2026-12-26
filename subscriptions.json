@@ -1,4 +1,13 @@
 {
+  "038748553a4e6d6d": {
+    "end": "2027-01-01",
+    "id": "hidden:26b316b1924ec438f3470383047a",
+    "name": "gg (@gggggrjdkjfksadbgggrrrrrrr)",
+    "questions_per_day": 1000,
+    "quizzes_per_day": 1000,
+    "start": "2026-12-26",
+    "type": "channel"
+  },
   "ae19e2113a517c3b": {
     "end": null,
     "id": "hidden:55f71e0b622c70f3ba9ea90e685f",
