@@ -8,6 +8,15 @@
     "start": "2026-12-26",
     "type": "channel"
   },
+  "33f9ae3ed310542c": {
+    "end": null,
+    "id": "hidden:d3742155339a10bef317",
+    "name": "Samar",
+    "questions_per_day": 1000,
+    "quizzes_per_day": 1000,
+    "start": "2026-12-26",
+    "type": "private"
+  },
   "ae19e2113a517c3b": {
     "end": null,
     "id": "hidden:55f71e0b622c70f3ba9ea90e685f",
