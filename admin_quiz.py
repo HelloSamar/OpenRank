@@ -1135,11 +1135,12 @@ class Listener:
         """Add a finished quiz to the weekly / monthly totals and the question statistics."""
         if self.persist and scores is not None:
             qb.anonymise_scores(scores)                   # the same one-time tidy-up the other modes do
-            qb.add_week_activity(scores, quiz_id, outcome.sent, when, outcome.stats)
+            saved = self.now()                            # decides the week and month (see weekly_board_time)
+            qb.add_week_activity(scores, quiz_id, outcome.sent, saved, outcome.stats)
             milestones: List[str] = []
             if outcome.board:
                 milestones = qb.milestone_lines(scores, outcome.board, when)       # before the scores change
-                qb.add_to_scores(scores, outcome.board, when)
+                qb.add_to_scores(scores, outcome.board, when, saved)
                 qb.add_player_topics(scores, outcome.board, quiz_id)
                 qb.add_player_mistakes(scores, getattr(outcome, "mistakes", {}), getattr(outcome, "learned", {}),
                                        quiz_id)

@@ -1142,6 +1142,21 @@ def month_key(start: datetime) -> str:
     return stamp(start)
 
 
+# A board is posted before its week or month ends. A quiz that finishes after the posting time counts in the
+# next one, so that every quiz is on exactly one posted board. (The stored keys keep their 8:00 PM times.)
+def weekly_board_time(saved: datetime) -> datetime:
+    """The moment that picks the week for results saved at `saved`."""
+    end = week_start_for(saved) + timedelta(days=7)
+    return end if saved >= end - timedelta(hours=WEEKLY_POST_HOURS_BEFORE_RESET) else saved
+
+
+def monthly_board_time(saved: datetime) -> datetime:
+    """The moment that picks the month for results saved at `saved`."""
+    end = month_period_for(saved)[1]
+    posted = end + timedelta(hours=-MONTHLY_POST_HOURS_BEFORE_RESET, minutes=MONTHLY_POST_MINUTES_AFTER_WEEKLY)
+    return end if saved >= posted else saved
+
+
 def load_scores() -> Dict[str, Any]:
     data = read_json_object(SCORES_FILE, "scores.json") or {}
     weeks, posted = data.get("weeks"), data.get("weekly_posted")
@@ -1205,18 +1220,23 @@ def _add_board(users: Dict[str, Any], board: List[Scorecard]) -> None:
         entry["quizzes"] = count_of(entry, "quizzes") + 1
 
 
-def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime) -> None:
-    """Add one quiz's results to both the weekly and the monthly totals."""
+def add_to_scores(scores: Dict[str, Any], board: List[Scorecard], when: datetime,
+                  saved: Optional[datetime] = None) -> None:
+    """Add one quiz's results to both the weekly and the monthly totals.
+
+    `when` is the quiz's start (its day); `saved` is when its results came in (its week and month).
+    """
+    saved = saved or when
     scores.setdefault("months", {})
     scores.setdefault("monthly_posted", [])
-    register_players(scores, board, when)
+    register_players(scores, board, weekly_board_time(saved))
     _add_board(scores.setdefault("days", {}).setdefault(day_key(when), {})
                .setdefault("users", {}), board)
     for old_day in sorted(scores["days"])[:-DAYS_TO_KEEP]:
         del scores["days"][old_day]
-    _add_board(scores["weeks"].setdefault(week_key(week_start_for(when)), {})
+    _add_board(scores["weeks"].setdefault(week_key(week_start_for(weekly_board_time(saved))), {})
                .setdefault("users", {}), board)
-    _add_board(scores["months"].setdefault(month_key(month_start_for(when)), {})
+    _add_board(scores["months"].setdefault(month_key(month_start_for(monthly_board_time(saved))), {})
                .setdefault("users", {}), board)
     for old_key in sorted(scores["weeks"])[:-WEEKS_TO_KEEP]:
         del scores["weeks"][old_key]
@@ -1228,7 +1248,7 @@ def add_week_activity(scores: Dict[str, Any], quiz_id: str, questions_posted: in
                       when: datetime,
                       results: Optional[Dict[str, "QuestionResult"]] = None) -> None:
     """Count one posted quiz, its questions and (if given) its right/wrong answers in the week."""
-    week = scores["weeks"].setdefault(week_key(week_start_for(when)), {})
+    week = scores["weeks"].setdefault(week_key(week_start_for(weekly_board_time(when))), {})
     activity = week.get("activity")
     if not isinstance(activity, dict):
         activity = week["activity"] = {}
@@ -1861,8 +1881,9 @@ def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datet
                          previous_activity: Optional[Dict[str, Any]] = None,
                          new_players: Optional[int] = None,
                          members: Optional[Tuple[int, Optional[int]]] = None) -> str:
-    return _board_message("\U0001F3C6 Weekly Leaderboard", week_start,
-                          week_start + timedelta(days=7), users, now, WEEKLY_MAX_ROWS,
+    early = timedelta(hours=WEEKLY_POST_HOURS_BEFORE_RESET)
+    return _board_message("\U0001F3C6 Weekly Leaderboard", week_start - early,
+                          week_start + timedelta(days=7) - early, users, now, WEEKLY_MAX_ROWS,
                           "A new week has started.", streaks, build_awards(users, previous_users),
                           build_week_summary(users, activity, previous_users, previous_activity,
                                              new_players=new_players, members=members),
@@ -1872,7 +1893,8 @@ def build_weekly_message(week_start: datetime, users: Dict[str, Any], now: datet
 def build_monthly_message(month_start: datetime, users: Dict[str, Any], now: datetime,
                           streaks: Optional[Dict[str, Any]] = None) -> str:
     month_end = month_period_for(month_start)[1]
-    return _board_message("\U0001F4C5 Monthly Leaderboard", month_start, month_end, users, now,
+    early = timedelta(hours=MONTHLY_POST_HOURS_BEFORE_RESET, minutes=-MONTHLY_POST_MINUTES_AFTER_WEEKLY)
+    return _board_message("\U0001F4C5 Monthly Leaderboard", month_start - early, month_end - early, users, now,
                           MONTHLY_MAX_ROWS, "A new month has started.", streaks,
                           build_awards(users))
 
