@@ -92,7 +92,13 @@
       }
     }
   },
-  "ephemeral": [],
+  "ephemeral": [
+    {
+      "at": "2026-12-26T02:32:45+00:00",
+      "chat": "-1004427675989",
+      "id": 57947
+    }
+  ],
   "last_quiz": {
     "name": "Idioms – Chapter 4: D",
     "questions": 10,
