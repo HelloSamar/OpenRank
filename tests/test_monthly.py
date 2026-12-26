@@ -95,7 +95,8 @@ class MonthlyTotalsTests(unittest.TestCase):
         message = qb.build_monthly_message(start, users, ist(2026, 11, 30, 19, 7))
         self.assertIn("Monthly Leaderboard", message)
         self.assertIn("samar : 7/20, \u2705 4, \u274C 2, \u23ED 4, \u23F1 1 min 9 sec", message)
-        self.assertIn("Scores reset on Mon 30 Nov, 8:00 PM IST.", message)
+        self.assertIn("Sat 31 Oct, 7:01 PM to Mon 30 Nov, 7:01 PM IST", message)
+        self.assertIn("A new month has started.", message)
 
 
 class PostMonthlyTests(unittest.TestCase):

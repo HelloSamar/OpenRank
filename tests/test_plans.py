@@ -206,6 +206,64 @@ class MonthlyAfterWeeklyTests(unittest.TestCase):
         self.assertEqual(qb.leaderboard_minute(ist(30, 19, 1)), "")
 
 
+class NoQuizMissesTheBoardTests(unittest.TestCase):
+    """A quiz that finishes after a board is posted must be on the next one."""
+
+    def scores(self):
+        return {"weeks": {}, "weekly_posted": [], "months": {}, "monthly_posted": [], "streaks": {}}
+
+    def play(self, scores, uid, name, saved, started=None):
+        card = qb.Scorecard(uid, name, 1, 0, 0, 2, 5.0)
+        qb.add_to_scores(scores, [card], started or saved, saved)
+
+    def post(self, function, scores, now):
+        with mock.patch.object(qb, "send_message", return_value=ta.result()) as send, \
+                mock.patch.object(qb, "save_data", return_value=True):
+            function("T", "-1", scores, now)
+        return send.call_args[0][2] if send.called else ""
+
+    def test_weekly(self):
+        scores = self.scores()
+        self.play(scores, 1, "Early", ist(27, 18, 59))                          # Sunday, before the post
+        self.play(scores, 2, "Crossing", ist(27, 19, 5), started=ist(27, 18, 50))
+        self.play(scores, 3, "Late", ist(27, 19, 30))
+        first = self.post(qb.post_weekly_if_due, scores, ist(27, 19, 31))       # even if posted late
+        self.assertIn("Early", first)
+        self.assertNotIn("Crossing", first)
+        self.assertNotIn("Late", first)
+        self.assertIn("Sun 20 Dec, 7:00 PM to Sun 27 Dec, 7:00 PM", first)
+        second = self.post(qb.post_weekly_if_due, scores, datetime(2027, 1, 3, 19, 0, tzinfo=qb.LOCAL_TZ))
+        self.assertIn("Crossing", second)
+        self.assertIn("Late", second)
+        self.assertNotIn("Early", second)
+
+    def test_monthly(self):
+        scores = self.scores()
+        self.play(scores, 1, "Early", ist(31, 19, 0))
+        self.play(scores, 2, "Late", ist(31, 19, 30))
+        first = self.post(qb.post_monthly_if_due, scores, ist(31, 19, 31))
+        self.assertIn("Early", first)
+        self.assertNotIn("Late", first)
+        january = datetime(2027, 1, 31, 19, 1, tzinfo=qb.LOCAL_TZ)
+        self.assertIn("Late", self.post(qb.post_monthly_if_due, scores, january))
+
+    def test_a_sunday_that_ends_the_month(self):
+        moment = datetime(2027, 1, 31, 19, 0, 30, tzinfo=qb.LOCAL_TZ)          # between the two posts
+        self.assertEqual(qb.week_start_for(qb.weekly_board_time(moment)).astimezone(qb.LOCAL_TZ).day, 31)
+        self.assertEqual(qb.monthly_board_time(moment), moment)
+
+    def test_the_streak_day_is_still_the_day_the_quiz_started(self):
+        scores = self.scores()
+        self.play(scores, 1, "A", ist(28, 0, 5), started=ist(27, 23, 55))
+        self.assertEqual(list(scores["days"]), [qb.day_key(ist(27, 23, 55))])
+
+    def test_the_stored_keys_do_not_change(self):
+        scores = self.scores()
+        self.play(scores, 1, "A", ist(26, 12))
+        self.assertEqual(list(scores["weeks"]), ["2026-12-20T14:30Z"])
+        self.assertEqual(list(scores["months"]), ["2026-11-30T14:30Z"])
+
+
 class LimitsThroughTheBotTests(tg.GroupCase):
     def setUp(self):
         super().setUp()
