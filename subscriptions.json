@@ -1,0 +1,11 @@
+{
+  "ae19e2113a517c3b": {
+    "end": null,
+    "id": "hidden:55f71e0b622c70f3ba9ea90e685f",
+    "name": "Open Rank",
+    "questions_per_day": 1000,
+    "quizzes_per_day": 1000,
+    "start": "2026-12-26",
+    "type": "group"
+  }
+}
