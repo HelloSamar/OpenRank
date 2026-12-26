@@ -92,13 +92,7 @@
       }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-25T14:32:43+00:00",
-      "chat": "-1004427675989",
-      "id": 57933
-    }
-  ],
+  "ephemeral": [],
   "last_quiz": {
     "name": "Idioms – Chapter 4: D",
     "questions": 10,
@@ -392,6 +386,10 @@
             "correct": 3,
             "wrong": 6
           },
+          "General Studies/Physics/00_All chapters combined": {
+            "correct": 0,
+            "wrong": 0
+          },
           "General Studies/Polity/00_All chapters combined": {
             "correct": 0,
             "wrong": 0
@@ -413,10 +411,11 @@
           "General Studies/Economics/06_Five-Year Plans and Planning": 24,
           "General Studies/Geography/01_Solar System": 10,
           "General Studies/Geography/06_Landforms": 10,
+          "General Studies/Physics/00_All chapters combined": 10,
           "General Studies/Polity/00_All chapters combined": 10,
           "General Studies/Static GK/00_All chapters combined": 10
         },
-        "quizzes": 13
+        "quizzes": 14
       },
       "users": {
         "u23bf7a33a96f43dc": {
