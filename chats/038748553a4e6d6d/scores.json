@@ -1,8 +1,8 @@
 {
   "last_quiz": {
-    "name": "Computer Awareness – Chapter 10: Microsoft Office",
-    "questions": 4,
-    "quiz_id": "Computer Awareness/10_Microsoft Office",
+    "name": "Chemistry – Chapter 8: Periodic Classification",
+    "questions": 25,
+    "quiz_id": "General Studies/Chemistry/08_Periodic Classification",
     "timer": 15
   },
   "monthly_posted": [],
@@ -16,12 +16,17 @@
           "Computer Awareness/10_Microsoft Office": {
             "correct": 0,
             "wrong": 0
+          },
+          "General Studies/Chemistry/08_Periodic Classification": {
+            "correct": 0,
+            "wrong": 0
           }
         },
         "chapters": {
-          "Computer Awareness/10_Microsoft Office": 1
+          "Computer Awareness/10_Microsoft Office": 1,
+          "General Studies/Chemistry/08_Periodic Classification": 25
         },
-        "quizzes": 1
+        "quizzes": 2
       }
     }
   }

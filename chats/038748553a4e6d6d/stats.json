@@ -1,11 +1,236 @@
 {
   "questions": {
+    "04f03683f63d": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Who was recognised for his services in the discovery of inert gaseous elements i",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1f95b24f672d": {
       "asked": 1,
       "correct": 0,
       "last_asked": "2026-12-26T08:14:01Z",
       "q": "Which of the following is/are example(s) of Spreadsheets?",
       "quiz": "Computer Awareness/10_Microsoft Office",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "25d6f4e33b8f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which element of group 13 is a soft metal with a low melting point (303K) and is",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "33ca17f3644a": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which of the following group elements are called chalcogens?",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "40c39602190b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which radioactive element with atomic number 43 in the modern periodic table is ",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "4dc2ba18e171": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "In which year did AEB de Chancourtois organise the elements by atomic weight, by",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "511d945efb35": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Name the densest stable element known on earth.",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "5f4eb9205cac": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which element's symbol is derived from the Greek name hydrargyrum, meaning 'liqu",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "638a9a082eb5": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "In which group of the periodic table will you place the element with the electro",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "671281511d9c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "To which group do the alkaline earth metals such as radium, barium and strontium",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "6b5673a25e28": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which of the following, though placed in Group 1 of the modern periodic table, i",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "712081f6b652": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which property of an element is inversely related to its ionisation energy?",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "8ab05fd1aa48": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "According to Mendeleev's Periodic Table, which elements' properties matched up r",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "98b5f0cf6e2b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which element of Group 13 has atomic number 113 and the electronic configuration",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "afc79107c16b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which of the following elements is a member of the actinide series?",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "baf7b2db2917": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which element takes its name from the Greek word ‘aktis’, meaning ray?",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "bf84119c0cf9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "According to Newlands’ Law of Octaves, every eighth element has properties simil",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "c297a1d38330": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Why does the effective nuclear charge experienced by valence electrons decrease ",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "c919929963df": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which German chemist was the first to show a graphical representation of the per",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "e30fa6f2f29f": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "In the 1920s, who created the Left-Step Periodic Table (LSPT) of the chemical el",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "e35cc0f1ddd8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "What is the atomic number of Bohrium which is named after physicist Niels Bohr, ",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "e60ef439ded3": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "In 1887, the Royal Society, London gave the Davy Medal for the 'discovery of the",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "e709cd6318e4": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which of the following elements is a metalloid?",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "ed81808f4da7": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Which metalloid in the carbon group is chemically similar to its group neighbour",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f41d14ab69d4": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "The Nobel Prize in Chemistry 1951 was awarded jointly to Edwin Mattison McMillan",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "ff1c020c45ad": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T08:16:52Z",
+      "q": "Who conducted X-ray spectroscopic study of a large number of elements and showed",
+      "quiz": "General Studies/Chemistry/08_Periodic Classification",
       "skipped": 0,
       "wrong": 0
     }

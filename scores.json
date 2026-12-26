@@ -107,7 +107,13 @@
       }
     }
   },
-  "ephemeral": [],
+  "ephemeral": [
+    {
+      "at": "2026-12-26T08:20:12+00:00",
+      "chat": "-1004427675989",
+      "id": 57972
+    }
+  ],
   "last_quiz": {
     "name": "Idioms – Chapter 6: F",
     "questions": 10,
