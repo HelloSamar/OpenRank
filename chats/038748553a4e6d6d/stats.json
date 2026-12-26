@@ -9,6 +9,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "0c52b7a9523c": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T12:30:36Z",
+      "q": "Structural geology deals with:",
+      "quiz": "General Studies/Geography/05_Geomorphology",
+      "skipped": 0,
+      "wrong": 0
+    },
     "1f95b24f672d": {
       "asked": 1,
       "correct": 0,
@@ -33,6 +42,15 @@
       "last_asked": "2026-12-26T08:16:52Z",
       "q": "Which of the following group elements are called chalcogens?",
       "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "3434fc0b69f9": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T12:30:36Z",
+      "q": "Which of the following is the scientific discipline concerned with the descripti",
+      "quiz": "General Studies/Geography/05_Geomorphology",
       "skipped": 0,
       "wrong": 0
     },
@@ -105,6 +123,24 @@
       "last_asked": "2026-12-26T08:16:52Z",
       "q": "Which property of an element is inversely related to its ionisation energy?",
       "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "7c2e45bd538e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T12:30:36Z",
+      "q": "Exfoliation is a form of _________.",
+      "quiz": "General Studies/Geography/05_Geomorphology",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "7d97283f9d97": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T12:30:36Z",
+      "q": "The term physical geology was coined by __________.",
+      "quiz": "General Studies/Geography/05_Geomorphology",
       "skipped": 0,
       "wrong": 0
     },
@@ -213,6 +249,15 @@
       "last_asked": "2026-12-26T08:16:52Z",
       "q": "Which metalloid in the carbon group is chemically similar to its group neighbour",
       "quiz": "General Studies/Chemistry/08_Periodic Classification",
+      "skipped": 0,
+      "wrong": 0
+    },
+    "f15ed980b3dc": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-26T12:30:36Z",
+      "q": "The process that moves, elevates or builds up portions of the earth's crust is c",
+      "quiz": "General Studies/Geography/05_Geomorphology",
       "skipped": 0,
       "wrong": 0
     },

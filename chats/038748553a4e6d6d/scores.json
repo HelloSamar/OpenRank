@@ -1,9 +1,9 @@
 {
   "last_quiz": {
-    "name": "Chemistry – Chapter 8: Periodic Classification",
-    "questions": 25,
-    "quiz_id": "General Studies/Chemistry/08_Periodic Classification",
-    "timer": 15
+    "name": "Geography – Chapter 5: Geomorphology",
+    "questions": 5,
+    "quiz_id": "General Studies/Geography/05_Geomorphology",
+    "timer": 20
   },
   "monthly_posted": [],
   "months": {},
@@ -20,13 +20,18 @@
           "General Studies/Chemistry/08_Periodic Classification": {
             "correct": 0,
             "wrong": 0
+          },
+          "General Studies/Geography/05_Geomorphology": {
+            "correct": 0,
+            "wrong": 0
           }
         },
         "chapters": {
           "Computer Awareness/10_Microsoft Office": 1,
-          "General Studies/Chemistry/08_Periodic Classification": 25
+          "General Studies/Chemistry/08_Periodic Classification": 25,
+          "General Studies/Geography/05_Geomorphology": 5
         },
-        "quizzes": 2
+        "quizzes": 3
       }
     }
   }
