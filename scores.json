@@ -92,19 +92,26 @@
           "wrong": 1
         }
       }
+    },
+    "2026-12-26": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 1,
+          "name": "Samar",
+          "points": 1.5,
+          "quizzes": 1,
+          "seconds": 131.0,
+          "skipped": 8,
+          "wrong": 1
+        }
+      }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-26T04:30:59+00:00",
-      "chat": "-1004427675989",
-      "id": 57959
-    }
-  ],
+  "ephemeral": [],
   "last_quiz": {
-    "name": "Idioms – Chapter 4: D",
+    "name": "Idioms – Chapter 6: F",
     "questions": 10,
-    "quiz_id": "English Vocabulary/Idioms/04_D",
+    "quiz_id": "English Vocabulary/Idioms/06_F",
     "timer": 15
   },
   "members": {
@@ -134,13 +141,13 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 64,
+          "correct": 65,
           "name": "Samar",
-          "points": 77.0,
-          "quizzes": 32,
-          "seconds": 32955.8,
-          "skipped": 2194,
-          "wrong": 102
+          "points": 78.5,
+          "quizzes": 33,
+          "seconds": 33086.8,
+          "skipped": 2202,
+          "wrong": 103
         },
         "u42855314c4234a8f": {
           "correct": 53,
@@ -158,8 +165,13 @@
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [],
-      "played": 4,
+      "mistakes": [
+        [
+          "English Vocabulary/Idioms/06_F",
+          "b44d532cd8f7"
+        ]
+      ],
+      "played": 5,
       "topics": {
         "Chemistry": [
           0,
@@ -174,8 +186,8 @@
           6
         ],
         "Idioms": [
-          0,
-          4
+          1,
+          5
         ]
       }
     },
@@ -246,8 +258,8 @@
   "streaks": {
     "u23bf7a33a96f43dc": {
       "best": 4,
-      "count": 3,
-      "last": "2026-12-25"
+      "count": 4,
+      "last": "2026-12-26"
     },
     "u42855314c4234a8f": {
       "best": 3,
@@ -358,6 +370,10 @@
             "correct": 6,
             "wrong": 5
           },
+          "English Vocabulary/Idioms/06_F": {
+            "correct": 1,
+            "wrong": 1
+          },
           "English Vocabulary/One Word Substitutions/00_All chapters combined": {
             "correct": 0,
             "wrong": 0
@@ -407,6 +423,7 @@
           "English Vocabulary/Homonyms/00_All chapters combined": 10,
           "English Vocabulary/Idioms/03_C": 10,
           "English Vocabulary/Idioms/04_D": 10,
+          "English Vocabulary/Idioms/06_F": 10,
           "English Vocabulary/One Word Substitutions/00_All chapters combined": 10,
           "General Studies/Biology/00_All chapters combined": 10,
           "General Studies/Chemistry/00_All chapters combined": 10,
@@ -419,17 +436,17 @@
           "General Studies/Polity/00_All chapters combined": 10,
           "General Studies/Static GK/00_All chapters combined": 10
         },
-        "quizzes": 14
+        "quizzes": 15
       },
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 29,
+          "correct": 30,
           "name": "Samar",
-          "points": 38.0,
-          "quizzes": 7,
-          "seconds": 1314.8,
-          "skipped": 59,
-          "wrong": 40
+          "points": 39.5,
+          "quizzes": 8,
+          "seconds": 1445.8,
+          "skipped": 67,
+          "wrong": 41
         },
         "u42855314c4234a8f": {
           "correct": 37,
