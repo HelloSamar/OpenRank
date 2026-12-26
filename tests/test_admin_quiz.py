@@ -165,8 +165,8 @@ class MenuFlowTests(unittest.TestCase):
         self.assertIn("General Studies \u203A Biology", edit["text"])
         self.assertIn("Choose the chapter", edit["text"])
         self.assertEqual(names(edit["reply_markup"], "h"),
-                         ["00. All chapters combined \u00B7 919", "01. Cell Structure \u00B7 539",
-                          "02. Genetics \u00B7 80", "10. Ecology \u00B7 300"])
+                         ["All chapters combined", "Cell Structure",
+                          "Genetics", "Ecology"])
         back = [b["callback_data"] for b in buttons(edit["reply_markup"])]
         self.assertIn(f"aq:tok1:s:{GSN}:0", back)                                              # Back: the group
 
@@ -222,7 +222,7 @@ class MenuFlowTests(unittest.TestCase):
     def test_a_single_chapter_subject_still_offers_00(self):
         menu, api, _ = self.open()
         menu.handle(press(f"aq:tok1:u:{CHEM}"))
-        self.assertEqual(names(api.edits()[-1]["reply_markup"], "h"), ["00. All chapters combined \u00B7 473", "01. Atoms \u00B7 473"])
+        self.assertEqual(names(api.edits()[-1]["reply_markup"], "h"), ["All chapters combined", "Atoms"])
 
     def test_an_older_file_without_chapters_is_a_subject_of_its_own(self):
         menu, api, _ = self.open()
@@ -350,12 +350,12 @@ class MenuFlowTests(unittest.TestCase):
         menu.handle(press(f"aq:tok1:u:{node}"))
         first = api.edits()[-1]
         self.assertIn("page 1 of 2", first["text"])
-        self.assertEqual(names(first["reply_markup"], "h")[:3], ["00. All chapters combined \u00B7 100", "01. Topic 1 \u00B7 100",
-                                                           "02. Topic 2 \u00B7 100"])
+        self.assertEqual(names(first["reply_markup"], "h")[:3], ["All chapters combined", "Topic 1",
+                                                           "Topic 2"])
         self.assertEqual(len(names(first["reply_markup"], "h")), aq.CHAPTER_PAGE_SIZE)
         menu.handle(press(f"aq:tok1:c:{node}:1"))
         second = api.edits()[-1]
-        self.assertEqual(names(second["reply_markup"], "h"), [f"{n}. Topic {n} \u00B7 100" for n in (10, 11, 12, 13, 25, 30)])
+        self.assertEqual(names(second["reply_markup"], "h"), [f"Topic {n}" for n in (10, 11, 12, 13, 25, 30)])
         menu.handle(press(f"aq:tok1:h:{node}:15"))                                              # index counts across pages
         self.assertIn("Chapter 30: Topic 30", api.edits()[-1]["text"])
 
