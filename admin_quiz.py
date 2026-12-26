@@ -233,6 +233,7 @@ class _Menu:
     user_id: int
     nodes: Dict[int, Dict[str, Any]]
     touched: float
+    rich: bool = False                  # the message on screen is the chapter list (a rich message)
 
 
 def _label(text: str, limit: int = LABEL_LENGTH) -> str:
@@ -576,24 +577,31 @@ class AdminMenu:
             heading = "Start a quiz" + (f" \u00B7 {self.where}" if self.where else "")
         return f"\U0001F3AF {heading}{suffix}\n\nChoose the subject:", {"inline_keyboard": keyboard}
 
-    def _chapters_view(self, menu: _Menu, node_id: int, page: int) -> Tuple[str, Dict[str, Any]]:
+    def _chapters_view(self, menu: _Menu, node_id: int,
+                       page: int) -> Tuple[str, Dict[str, Any], Dict[str, Any]]:
         node = self._node(menu, node_id)
         chapters = node["chapters"]
         pages = _pages(len(chapters), CHAPTER_PAGE_SIZE)
         page = min(max(page, 0), pages - 1)
         first = page * CHAPTER_PAGE_SIZE
-        keyboard = []
-        for i, row in enumerate(chapters[first:first + CHAPTER_PAGE_SIZE]):
-            keyboard.append([{"text": _label(row["chapter"], CHAPTER_BUTTON_LENGTH),       # the name only
-                              "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:h:{node_id}:{first + i}"}])
+        buttons = [{"text": _label(row["chapter"], CHAPTER_BUTTON_LENGTH),             # the name only
+                    "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:h:{node_id}:{first + i}"}
+                   for i, row in enumerate(chapters[first:first + CHAPTER_PAGE_SIZE])]
+        controls = []
         nav = self._nav(menu, "c", f"{node_id}:", page, pages)
         if nav:
-            keyboard.append(nav)
-        keyboard.append([{"text": "\u2B05 Back",
+            controls.append(nav)
+        controls.append([{"text": "\u2B05 Back",
                           "callback_data": f"{CALLBACK_PREFIX}:{menu.token}:s:{node['parent']}:0"}, self._cancel(menu)])
         suffix = f"  (page {page + 1} of {pages})" if pages > 1 else ""
-        return (f"\U0001F3AF {self._path_name(menu, node_id)}{suffix}\n\nChoose the chapter:",
-                {"inline_keyboard": keyboard})
+        title = f"\U0001F3AF {self._path_name(menu, node_id)}{suffix}"
+        # Ordinary keyboard buttons are always centred. A rich message can put each button on the left.
+        rich = {"rich_message": {"blocks": [{"type": "paragraph", "text": title},
+                                            {"type": "paragraph", "text": "Choose the chapter:"}]
+                                 + [{"type": "buttons", "align": "left", "buttons": [button]} for button in buttons]},
+                "reply_markup": {"inline_keyboard": controls}}
+        centred = {"inline_keyboard": [[button] for button in buttons] + controls}      # used if rich is refused
+        return f"{title}\n\nChoose the chapter:", centred, rich
 
     def _count_view(self, menu: _Menu, subject_index: int, chapter_index: int) -> Tuple[str, Dict[str, Any]]:
         row = self._chapter(menu, subject_index, chapter_index)
@@ -648,10 +656,27 @@ class AdminMenu:
             nav.append({"text": "Next \u27A1", "callback_data": data(page + 1)})
         return nav
 
-    def _edit(self, menu: _Menu, text: str, markup: Optional[Dict[str, Any]]) -> None:
-        payload = {"chat_id": menu.chat_id, "message_id": menu.message_id, "text": text,
-                   "reply_markup": markup if markup is not None else {"inline_keyboard": []}}
-        self.api("editMessageText", payload)          # "message is not modified" is harmless
+    @staticmethod
+    def _done(result: Any) -> bool:
+        description = str((getattr(result, "data", None) or {}).get("description", ""))
+        return bool(result.ok) or "not modified" in description.lower()      # the same screen again
+
+    def _edit(self, menu: _Menu, text: str, markup: Optional[Dict[str, Any]],
+              rich: Optional[Dict[str, Any]] = None) -> None:
+        where = {"chat_id": menu.chat_id, "message_id": menu.message_id}
+        if rich is not None and self._done(self.api("editMessageText", {**where, **rich})):
+            menu.rich = True
+            return
+        screen = {"text": text, "reply_markup": markup if markup is not None else {"inline_keyboard": []}}
+        if self._done(self.api("editMessageText", {**where, **screen})) or not menu.rich:
+            menu.rich = False
+            return
+        # The chapter list could not be turned back into a normal message: send the screen as a new one.
+        sent = self.api("sendMessage", {"chat_id": menu.chat_id, **screen})
+        message_id = ((sent.data or {}).get("result") or {}).get("message_id") if sent.ok else None
+        if isinstance(message_id, int):
+            self.api("deleteMessage", where)
+            menu.message_id, menu.rich = message_id, False
 
     def _close_old(self, text: str) -> None:
         if self.menu is not None:
