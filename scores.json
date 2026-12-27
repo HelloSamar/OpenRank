@@ -120,7 +120,13 @@
       }
     }
   },
-  "ephemeral": [],
+  "ephemeral": [
+    {
+      "at": "2026-12-27T04:45:42+00:00",
+      "chat": "-1004427675989",
+      "id": 57988
+    }
+  ],
   "last_quiz": {
     "name": "Homonyms – Chapter 6: F",
     "questions": 10,
