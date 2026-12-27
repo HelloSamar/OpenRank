@@ -105,19 +105,26 @@
           "wrong": 1
         }
       }
+    },
+    "2026-12-27": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 0,
+          "name": "Samar",
+          "points": -0.5,
+          "quizzes": 1,
+          "seconds": 136.3,
+          "skipped": 9,
+          "wrong": 1
+        }
+      }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-26T08:20:12+00:00",
-      "chat": "-1004427675989",
-      "id": 57972
-    }
-  ],
+  "ephemeral": [],
   "last_quiz": {
-    "name": "Idioms – Chapter 6: F",
+    "name": "Homonyms – Chapter 6: F",
     "questions": 10,
-    "quiz_id": "English Vocabulary/Idioms/06_F",
+    "quiz_id": "English Vocabulary/Homonyms/06_F",
     "timer": 15
   },
   "members": {
@@ -150,11 +157,11 @@
         "u23bf7a33a96f43dc": {
           "correct": 65,
           "name": "Samar",
-          "points": 78.5,
-          "quizzes": 33,
-          "seconds": 33086.8,
-          "skipped": 2202,
-          "wrong": 103
+          "points": 78.0,
+          "quizzes": 34,
+          "seconds": 33223.1,
+          "skipped": 2211,
+          "wrong": 104
         },
         "u42855314c4234a8f": {
           "correct": 53,
@@ -176,9 +183,13 @@
         [
           "English Vocabulary/Idioms/06_F",
           "b44d532cd8f7"
+        ],
+        [
+          "English Vocabulary/Homonyms/06_F",
+          "bf460168cb4d"
         ]
       ],
-      "played": 5,
+      "played": 6,
       "topics": {
         "Chemistry": [
           0,
@@ -191,6 +202,10 @@
         "Geography": [
           0,
           6
+        ],
+        "Homonyms": [
+          0,
+          1
         ],
         "Idioms": [
           1,
@@ -264,9 +279,9 @@
   },
   "streaks": {
     "u23bf7a33a96f43dc": {
-      "best": 4,
-      "count": 4,
-      "last": "2026-12-26"
+      "best": 5,
+      "count": 5,
+      "last": "2026-12-27"
     },
     "u42855314c4234a8f": {
       "best": 3,
@@ -369,6 +384,10 @@
             "correct": 0,
             "wrong": 0
           },
+          "English Vocabulary/Homonyms/06_F": {
+            "correct": 0,
+            "wrong": 1
+          },
           "English Vocabulary/Idioms/03_C": {
             "correct": 0,
             "wrong": 0
@@ -428,6 +447,7 @@
         },
         "chapters": {
           "English Vocabulary/Homonyms/00_All chapters combined": 10,
+          "English Vocabulary/Homonyms/06_F": 10,
           "English Vocabulary/Idioms/03_C": 10,
           "English Vocabulary/Idioms/04_D": 10,
           "English Vocabulary/Idioms/06_F": 10,
@@ -443,17 +463,17 @@
           "General Studies/Polity/00_All chapters combined": 10,
           "General Studies/Static GK/00_All chapters combined": 10
         },
-        "quizzes": 15
+        "quizzes": 16
       },
       "users": {
         "u23bf7a33a96f43dc": {
           "correct": 30,
           "name": "Samar",
-          "points": 39.5,
-          "quizzes": 8,
-          "seconds": 1445.8,
-          "skipped": 67,
-          "wrong": 41
+          "points": 39.0,
+          "quizzes": 9,
+          "seconds": 1582.1,
+          "skipped": 76,
+          "wrong": 42
         },
         "u42855314c4234a8f": {
           "correct": 37,

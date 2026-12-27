@@ -1,5 +1,10 @@
 {
-  "chats": {},
+  "chats": {
+    "ae19e2113a517c3b": {
+      "questions": 10,
+      "quizzes": 1
+    }
+  },
   "date": "2026-12-27",
   "reminded_on": "2026-12-27"
 }
