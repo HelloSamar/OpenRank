@@ -185,20 +185,7 @@
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [
-        [
-          "English Vocabulary/Idioms/06_F",
-          "b44d532cd8f7"
-        ],
-        [
-          "English Vocabulary/Homonyms/06_F",
-          "bf460168cb4d"
-        ],
-        [
-          "General Studies/Economics/12_Statistics for Economics",
-          "64b1f905d981"
-        ]
-      ],
+      "mistakes": [],
       "played": 7,
       "topics": {
         "Chemistry": [
