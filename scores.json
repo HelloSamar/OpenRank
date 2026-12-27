@@ -109,29 +109,23 @@
     "2026-12-27": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 0,
+          "correct": 1,
           "name": "Samar",
-          "points": -0.5,
-          "quizzes": 1,
-          "seconds": 136.3,
-          "skipped": 9,
-          "wrong": 1
+          "points": 1.0,
+          "quizzes": 2,
+          "seconds": 226.3,
+          "skipped": 17,
+          "wrong": 2
         }
       }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-27T04:45:42+00:00",
-      "chat": "-1004427675989",
-      "id": 57988
-    }
-  ],
+  "ephemeral": [],
   "last_quiz": {
-    "name": "Homonyms – Chapter 6: F",
+    "name": "Economics – Chapter 12: Statistics for Economics",
     "questions": 10,
-    "quiz_id": "English Vocabulary/Homonyms/06_F",
-    "timer": 15
+    "quiz_id": "General Studies/Economics/12_Statistics for Economics",
+    "timer": 10
   },
   "members": {
     "2026-12-22": 24,
@@ -161,13 +155,13 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 65,
+          "correct": 66,
           "name": "Samar",
-          "points": 78.0,
-          "quizzes": 34,
-          "seconds": 33223.1,
-          "skipped": 2211,
-          "wrong": 104
+          "points": 79.5,
+          "quizzes": 35,
+          "seconds": 33313.1,
+          "skipped": 2219,
+          "wrong": 105
         },
         "u42855314c4234a8f": {
           "correct": 53,
@@ -193,17 +187,21 @@
         [
           "English Vocabulary/Homonyms/06_F",
           "bf460168cb4d"
+        ],
+        [
+          "General Studies/Economics/12_Statistics for Economics",
+          "64b1f905d981"
         ]
       ],
-      "played": 6,
+      "played": 7,
       "topics": {
         "Chemistry": [
           0,
           1
         ],
         "Economics": [
-          16,
-          6
+          17,
+          7
         ],
         "Geography": [
           0,
@@ -490,6 +488,31 @@
           "seconds": 1090.9,
           "skipped": 39,
           "wrong": 21
+        }
+      }
+    },
+    "2026-12-27T14:30Z": {
+      "activity": {
+        "answers": {
+          "General Studies/Economics/12_Statistics for Economics": {
+            "correct": 1,
+            "wrong": 1
+          }
+        },
+        "chapters": {
+          "General Studies/Economics/12_Statistics for Economics": 10
+        },
+        "quizzes": 1
+      },
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 1,
+          "name": "Samar",
+          "points": 1.5,
+          "quizzes": 1,
+          "seconds": 90.0,
+          "skipped": 8,
+          "wrong": 1
         }
       }
     }

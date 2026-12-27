@@ -3501,6 +3501,15 @@
       "skipped": 1,
       "wrong": 0
     },
+    "180ca8949e84": {
+      "asked": 1,
+      "correct": 1,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "The difference between a sample estimate and the true population value is the:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
+      "skipped": 0,
+      "wrong": 0
+    },
     "180e1bcae4aa": {
       "asked": 4,
       "correct": 0,
@@ -5254,6 +5263,15 @@
       "q": "She tied a belt around her ___.",
       "quiz": "Homonyms_vcb",
       "skipped": 0,
+      "wrong": 0
+    },
+    "23982cd34c48": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "A correlation coefficient of +1 shows:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
+      "skipped": 1,
       "wrong": 0
     },
     "23b3a343f770": {
@@ -14301,6 +14319,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "64b1f905d981": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "The median divides an ordered series into:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
+      "skipped": 0,
+      "wrong": 1
+    },
     "64d2e8f1848c": {
       "asked": 2,
       "correct": 0,
@@ -17424,6 +17451,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "7a9a599cc5be": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "A time series is data arranged according to:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
+      "skipped": 1,
+      "wrong": 0
+    },
     "7a9c1c53b63f": {
       "asked": 1,
       "correct": 0,
@@ -18376,6 +18412,15 @@
       "q": "Detailed examination of something complex",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "8050dab2920b": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "National Statistics Day in India is observed on:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
+      "skipped": 1,
       "wrong": 0
     },
     "808197aa10e2": {
@@ -21240,6 +21285,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "9397b1967e81": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "A frequency distribution shows:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
+      "skipped": 1,
+      "wrong": 0
+    },
     "93a5867f3a29": {
       "asked": 1,
       "correct": 0,
@@ -23102,6 +23156,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 1
+    },
+    "9ff7167e119e": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "If each value is increased by 5, the standard deviation:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
+      "skipped": 1,
+      "wrong": 0
     },
     "a0244869d37b": {
       "asked": 1,
@@ -30501,6 +30564,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "d75893a0ee64": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "Quartiles divide a distribution into:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
+      "skipped": 1,
+      "wrong": 0
+    },
     "d75da7627ef1": {
       "asked": 1,
       "correct": 0,
@@ -31246,6 +31318,15 @@
       "q": "A critical judge of any art and craft",
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
+      "wrong": 0
+    },
+    "dcb66f927452": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "An index number is mainly used to measure:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
+      "skipped": 1,
       "wrong": 0
     },
     "dcb95476e040": {
@@ -33585,6 +33666,15 @@
       "last_asked": "2026-12-13T06:31:00Z",
       "q": "To attract or please someone; to become interested in someone.",
       "quiz": "Idioms_idm",
+      "skipped": 1,
+      "wrong": 0
+    },
+    "ef42093c90ee": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-27T15:39:11Z",
+      "q": "Standard deviation is the positive square root of the:",
+      "quiz": "General Studies/Economics/12_Statistics for Economics",
       "skipped": 1,
       "wrong": 0
     },
