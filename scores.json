@@ -118,14 +118,27 @@
           "wrong": 2
         }
       }
+    },
+    "2026-12-30": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 0,
+          "name": "Samar",
+          "points": -0.5,
+          "quizzes": 1,
+          "seconds": 13.3,
+          "skipped": 0,
+          "wrong": 1
+        }
+      }
     }
   },
   "ephemeral": [],
   "last_quiz": {
-    "name": "Economics – Chapter 12: Statistics for Economics",
-    "questions": 10,
-    "quiz_id": "General Studies/Economics/12_Statistics for Economics",
-    "timer": 10
+    "name": "Computer Awareness – Chapter 7: Operating System",
+    "questions": 1,
+    "quiz_id": "Computer Awareness/07_Operating System",
+    "timer": 15
   },
   "members": {
     "2026-12-22": 24,
@@ -160,11 +173,11 @@
         "u23bf7a33a96f43dc": {
           "correct": 66,
           "name": "Samar",
-          "points": 79.5,
-          "quizzes": 35,
-          "seconds": 33313.1,
+          "points": 79.0,
+          "quizzes": 36,
+          "seconds": 33326.4,
           "skipped": 2219,
-          "wrong": 105
+          "wrong": 106
         },
         "u42855314c4234a8f": {
           "correct": 53,
@@ -182,10 +195,19 @@
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [],
-      "played": 7,
+      "mistakes": [
+        [
+          "Computer Awareness/07_Operating System",
+          "330d877102da"
+        ]
+      ],
+      "played": 8,
       "topics": {
         "Chemistry": [
+          0,
+          1
+        ],
+        "Computer Awareness": [
           0,
           1
         ],
@@ -274,8 +296,8 @@
   "streaks": {
     "u23bf7a33a96f43dc": {
       "best": 5,
-      "count": 5,
-      "last": "2026-12-27"
+      "count": 1,
+      "last": "2026-12-30"
     },
     "u42855314c4234a8f": {
       "best": 3,
@@ -484,25 +506,30 @@
     "2026-12-27T14:30Z": {
       "activity": {
         "answers": {
+          "Computer Awareness/07_Operating System": {
+            "correct": 0,
+            "wrong": 1
+          },
           "General Studies/Economics/12_Statistics for Economics": {
             "correct": 1,
             "wrong": 1
           }
         },
         "chapters": {
+          "Computer Awareness/07_Operating System": 1,
           "General Studies/Economics/12_Statistics for Economics": 10
         },
-        "quizzes": 1
+        "quizzes": 2
       },
       "users": {
         "u23bf7a33a96f43dc": {
           "correct": 1,
           "name": "Samar",
-          "points": 1.5,
-          "quizzes": 1,
-          "seconds": 90.0,
+          "points": 1.0,
+          "quizzes": 2,
+          "seconds": 103.3,
           "skipped": 8,
-          "wrong": 1
+          "wrong": 2
         }
       }
     }

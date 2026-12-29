@@ -7282,13 +7282,13 @@
       "wrong": 0
     },
     "330d877102da": {
-      "asked": 1,
+      "asked": 2,
       "correct": 0,
-      "last_asked": "2026-11-07T14:30:00Z",
+      "last_asked": "2026-12-29T19:14:34Z",
       "q": "Which of the following is/are example(s) of an Operating System?",
-      "quiz": "Computer Awareness_cmp",
+      "quiz": "Computer Awareness/07_Operating System",
       "skipped": 0,
-      "wrong": 0
+      "wrong": 1
     },
     "3311a25f6213": {
       "asked": 4,
