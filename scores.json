@@ -201,12 +201,7 @@
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [
-        [
-          "Computer Awareness/07_Operating System",
-          "330d877102da"
-        ]
-      ],
+      "mistakes": [],
       "played": 8,
       "topics": {
         "Chemistry": [
