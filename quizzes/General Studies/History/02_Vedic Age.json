@@ -8,51 +8,51 @@
    "Only 1"
   ],
   2,
-  "Both 1 and 2. Vedas are sruti (\"what is heard\") distinguishing them from other religious texts, which are called smrti (\"what is remembered\")."
+  "Both 1 and 2. The Vedas are heard revelation (Shruti) and the Rigveda has ten Mandalas."
  ],
  [
-  "Which Rigvedic God is considered an intermediary between God and men?",
+  "Which Rigvedic god was considered the intermediary between gods and humans?",
   [
    "Indra",
-   "Agni",
    "Varuna",
-   "Yama"
+   "Yama",
+   "Agni"
   ],
-  1,
-  "Agni. The Rigveda, with over a thousand hymns, praises deities like: Agni - the god of fir e; Indra - the warrior god; and Soma - a sacred plant from which a special ritual drink was prepared."
+  3,
+  "Agni. Agni carried sacrificial offerings to the gods."
  ],
  [
   "According to the Ashrama system of Vedic life, which of the following was the third stage of life?",
   [
    "Grihastha",
    "Sanyasa",
-   "Brahmacharya",
-   "Vanaprastha"
+   "Vanaprastha",
+   "Brahmacharya"
   ],
-  3,
-  "Vanaprastha, where a person handed over household responsibilities to the next generation, took an advisory role, and gradually withdrew from the world."
+  2,
+  "Vanaprastha. The stages are Brahmacharya, Grihastha, Vanaprastha and Sannyasa."
  ],
  [
   "The Vedangas are Hindu auxiliary disciplines that originated in ancient times and are linked to the study of the Vedas. These are _________ in number.",
   [
-   "fiv e",
-   "seven",
-   "four",
-   "six"
+   "Six",
+   "Five",
+   "Seven",
+   "Four"
   ],
-  3,
-  "Six. Vedanga literally means \"limbs of the Vedas,\" and refers to the six disciplines connected with studying the Vedas, the ancient Indian spiritual writings."
+  0,
+  "Six. They are Shiksha, Kalpa, Vyakarana, Nirukta, Chhandas and Jyotisha."
  ],
  [
   "According to the Varna system that was prevalent in the Vedic period, which of the following was NOT a Varna?",
   [
    "Brahmanas",
-   "Kshatriyas",
    "Samiti",
+   "Kshatriyas",
    "Vaishyas"
   ],
-  2,
-  "Samiti. The traditional caste system consists of a hierarchy of four castes (varnas) - Brahmins (priests and teachers), Kshatriyas (rulers and warriors), Vaishyas (merchants and cultivators), and…"
+  1,
+  "Samiti. The Samiti was a popular assembly, not a Varna."
  ],
  [
   "Which among the following was NOT a part of the three sections of the Rigvedic tribe?",
@@ -63,18 +63,18 @@
    "Warriors"
   ],
   0,
-  "Craftsman. The Rigvedic society was structured into three main varnas : Priests, who performed rituals and offered spiritual guidance; Warriors, who governed and protected the tribe and Ordinary…"
+  "Craftsman. The three groups were priests, warriors and ordinary people."
  ],
  [
   "A large number of words are derived from the word 'Go' meaning cow. A wealthy person was known as ________ in Vedic times.",
   [
-   "Gomat",
    "Gotra",
    "Gabaksha",
+   "Gomat",
    "Gaveshana"
   ],
-  0,
-  "Gomat. The term Gomat was derived from the Sanskrit word 'gomati' which means possessing or having cows."
+  2,
+  "Gomat. Gomat means a person who owns cattle."
  ],
  [
   "How many Mandalas were in Rig Vedic Samhita?",
@@ -85,29 +85,29 @@
    "20"
   ],
   1,
-  "10. Rig Veda is the oldest of the four Vedas. It is a collection of 10,600 verses and 1,028 hymns."
+  "10. The Rigveda contains 1,028 hymns arranged in ten Mandalas."
  ],
  [
   "Which of the following is the earliest literary record of Indian culture?",
   [
    "Yajurveda",
-   "Rigveda",
    "Atharvaveda",
+   "Rigveda",
    "Samaveda"
   ],
-  1,
-  "Rigveda. There are four Vedas: Rigveda, Samaveda, Yajurveda, and Atharvaveda."
+  2,
+  "Rigveda. The Rigveda is the oldest of the four Vedas."
  ],
  [
-  "Asikni, which was a part of Sapta-Sindhu, is the name of which of the following rivers in present times ?",
+  "Asikni, which was a part of Sapta-Sindhu, is the name of which of the following rivers in present times?",
   [
    "Jhelum",
    "Beas",
-   "Chenab",
-   "Ravi"
+   "Ravi",
+   "Chenab"
   ],
-  2,
-  "Chenab. Ancient names of Indian Rivers - Vitasta (Jhelum), Purushni (Ravi), Shatudri (Satluj), Vipasha (Beas), Sadanira (Gandak), Drishdvati (Ghaghara)."
+  3,
+  "Chenab. Asikni is the Vedic name of the Chenab."
  ],
  [
   "Which of the following Vedas is found in two recensions, black and white, and is full of rituals to be performed publicly or individually?",
@@ -118,21 +118,21 @@
    "Samaveda"
   ],
   2,
-  "Yajurveda : Notable Upanishads of Yajurveda - Brihadaranyaka, Isha, Taittriya, Katha, and Maithri."
+  "Yajurveda. The Yajurveda has Krishna (black) and Shukla (white) recensions of sacrificial formulae."
  ],
  [
   "In which of the following Vedas was Dasarajna war (the war of ten kings) mentioned?",
   [
    "Yajurveda",
    "Samaveda",
-   "Rigveda",
-   "Atharvaveda"
+   "Atharvaveda",
+   "Rigveda"
   ],
-  2,
-  "Rigveda (Book of Mantras). Dasarajna war was fought between King Sudas of the Bharata tribe and a confederation of ten tribes, including the Puru, Yadu, Turvasa, Anu, Druhyu, Alina, Paktha, Bhalanas…"
+  3,
+  "Rigveda. The Rigveda describes King Sudas of the Bharatas defeating a confederacy of ten tribes."
  ],
  [
-  "The main (chief) social unit of the Aryans was______ .",
+  "The chief social and political unit of the Aryans was _______.",
   [
    "Rajan",
    "Parishad",
@@ -140,32 +140,76 @@
    "Jana"
   ],
   3,
-  "Jana (Tribes). Gana - Tribal or clan based assemblies, Parishad - A small body similar to Samitis/sabhas consisting exclusively of Brahmins, Rajan - A kind of Chief or King."
+  "Jana. Jana means the tribe, the basic unit of Aryan political life."
  ],
  [
   "Which of the four Vedas contains a collection of magic spells and charms to fend off evil spirits and diseases?",
   [
    "Rig Veda",
+   "Atharva Veda",
    "Sama Veda",
-   "Yajur Veda",
-   "Atharva Veda"
+   "Yajur Veda"
   ],
-  3,
-  "Atharva Veda ('Book of magic spells') - Has 730 hymns/suktas, 5987 mantras, and 20 books (Khandas). Sama Veda ('Book of Chant') - The earliest reference for singing; 1875 verses."
+  1,
+  "Atharva Veda. The Atharvaveda contains charms against disease and evil."
  ],
  [
   "The Purva Mimansa school of philosophy was founded by ________ in ancient India.",
   [
+   "Jaimini",
    "Vyasa",
    "Kapila",
-   "Patanjali",
-   "Jaimini"
+   "Patanjali"
   ],
-  3,
-  "Jaimini. Purva Mimansa ('Prior Study') also known as Dharma Mimamsa and Karma Mimamsa ('Study of Actions')."
+  0,
+  "Jaimini. Jaimini composed the Mimamsa Sutras."
  ],
  [
-  "India was named 'Bharat' after the name of the Bharat clan. In which of the following Vedas is this clan first mentioned ?",
+  "India was named 'Bharat' after the name of the Bharat clan. In which of the following Vedas is this clan first mentioned?",
+  [
+   "Rigveda",
+   "Atharvaveda",
+   "Yajurveda",
+   "Samaveda"
+  ],
+  0,
+  "Rigveda. The Bharata clan appears in the Rigveda."
+ ],
+ [
+  "The language of the early Aryan texts was:",
+  [
+   "Ardh-Magadha Prakrit",
+   "Sanskrit",
+   "Prakrit",
+   "Persian"
+  ],
+  1,
+  "Sanskrit. The Vedic texts were composed in an early form of Sanskrit."
+ ],
+ [
+  "As per the Rigvedic or Early Vedic Period (1500-1000 BC), who among the following was a River Goddess?",
+  [
+   "Agni",
+   "Arika",
+   "Usha",
+   "Sindhu"
+  ],
+  3,
+  "Sindhu. Sindhu (Indus) is praised as a river goddess; Usha is the goddess of dawn."
+ ],
+ [
+  "In the Rig Veda there is a hymn in the form of a dialogue between Sage Vishvamitra and two rivers that were worshipped as goddesses. Which are these rivers?",
+  [
+   "Alakananda and Bhagirathi",
+   "Ravi and Chenab",
+   "Beas and Sutlej",
+   "Ganga and Yamuna"
+  ],
+  2,
+  "Beas and Sutlej. The hymn is a dialogue between Vishvamitra and the Vipash (Beas) and Shutudri (Sutlej)."
+ ],
+ [
+  "'Purusha Sukta' is a hymn from which Veda?",
   [
    "Atharvaveda",
    "Yajurveda",
@@ -173,72 +217,149 @@
    "Rigveda"
   ],
   3,
-  "Rigveda. There are 1028 Suktas in 10 Mandals (Chapters)."
- ],
- [
-  "The language of the Aryan texts was:",
-  [
-   "Ardh-Magadha Prakrit",
-   "Prakrit",
-   "Persian",
-   "Sanskrit"
-  ],
-  3,
-  "Sanskrit was the first language spoken in India. Ardhamagadhi Prakrit was a Middle Indo-Aryan language."
- ],
- [
-  "As per the Rigvedic or Early Vedic Period (1500-1000 BC), who among the following was a River Goddess?",
-  [
-   "Agni",
-   "Sindhu",
-   "Arika",
-   "Usha"
-  ],
-  1,
-  "Sindhu. The seven rivers mentioned in the Rig-Veda - Sindhu (Indus), Vitasta (Vehit/Jhelum), Asikni (Chenab), Prusni/Eravati (Ravi) Vipasha (Beas), Sutudri (Sutlej) and Sarasvati (which dried up)."
- ],
- [
-  "In the Rig Veda there is a hymn in the form of a dialogue between Sage Vishvamitra and two rivers that were worshipped as goddesses. Which are these rivers?",
-  [
-   "Alakananda and Bhagirathi",
-   "Ravi and Chenab",
-   "Ganga and Yamuna",
-   "Beas and Sutlej"
-  ],
-  3,
-  "Beas and Sutlej . The most prominent river in the Rig Veda is Saraswati."
- ],
- [
-  "'Purusha Sukta' is a hymn from which Veda?",
-  [
-   "Atharvaveda",
-   "Yajurveda",
-   "Rigveda",
-   "Samaveda"
-  ],
-  2,
-  "Rigveda. The most commonly used portion of the Sukta contains 24 mantras or stanzas. Purusha Suktam is dedicated to Lord Vishnu, who is described as the great Purusha in the hymn."
+  "Rigveda. The Purusha Sukta is in the tenth Mandala and describes the origin of the four Varnas."
  ],
  [
   "Which of the following is NOT part of six schools of Indian Philosophy?",
   [
    "Samkhya",
    "Yoga",
-   "Nyaya",
-   "Dravida"
+   "Dravida",
+   "Nyaya"
   ],
-  3,
-  "Dravida. Samkhya: Founded by - Kapila (Book - Samkhya sutra) : It holds that reality is constituted of two principles of one female (Prakriti) and the other male (Purusha)."
+  2,
+  "Dravida. The six schools are Samkhya, Yoga, Nyaya, Vaisheshika, Mimamsa and Vedanta."
  ],
  [
   "Who among the following wrote the basic text of Vaisheshika philosophy?",
   [
-   "Kanada",
    "Shankaracharya",
+   "Kanada",
    "Patanjali",
    "Jaimini"
   ],
+  1,
+  "Kanada. Kanada wrote the Vaisheshika Sutra."
+ ],
+ [
+  "Who among the following scholars is associated with the Tibet-home theory of the Aryans?",
+  [
+   "Bal Gangadhar Tilak",
+   "MacDonell",
+   "Dayanand Saraswati",
+   "Max Muller"
+  ],
+  2,
+  "Dayanand Saraswati. He argued in Satyarth Prakash that the original home of the Aryans was Tibet."
+ ],
+ [
+  "The Gayatri Mantra is found in which Mandala of the Rigveda?",
+  [
+   "First",
+   "Third",
+   "Seventh",
+   "Tenth"
+  ],
+  1,
+  "Third. It is attributed to Sage Vishvamitra and addressed to Savitr."
+ ],
+ [
+  "The words \"Satyameva Jayate\" are taken from which text?",
+  [
+   "Katha Upanishad",
+   "Chandogya Upanishad",
+   "Rigveda",
+   "Mundaka Upanishad"
+  ],
+  3,
+  "Mundaka Upanishad. They appear below the national emblem."
+ ],
+ [
+  "In the Vedic period, what was 'bali'?",
+  [
+   "A gold ornament",
+   "A popular assembly",
+   "A unit of land",
+   "A tribute or offering to the chief"
+  ],
+  3,
+  "A tribute or offering to the chief. Bali began as a voluntary offering and later became a regular tax."
+ ],
+ [
+  "Which Rigvedic god is called Purandara, the breaker of forts?",
+  [
+   "Varuna",
+   "Indra",
+   "Agni",
+   "Rudra"
+  ],
+  1,
+  "Indra. Indra is the most frequently invoked deity of the Rigveda."
+ ],
+ [
+  "Who is regarded as the founder of the Nyaya school of philosophy?",
+  [
+   "Kapila",
+   "Jaimini",
+   "Badarayana",
+   "Gautama"
+  ],
+  3,
+  "Gautama. Akshapada Gautama composed the Nyaya Sutras."
+ ],
+ [
+  "The Shatapatha Brahmana is attached to which Veda?",
+  [
+   "Yajurveda",
+   "Rigveda",
+   "Samaveda",
+   "Atharvaveda"
+  ],
   0,
-  "Kanada . It is an ancient Sanskrit text at the foundation of the Vaisheshika school of Hindu philosophy."
+  "Yajurveda. It belongs to the Shukla (White) Yajurveda."
+ ],
+ [
+  "Which is the only Brahmana text of the Atharvaveda?",
+  [
+   "Aitareya Brahmana",
+   "Gopatha Brahmana",
+   "Tandya Brahmana",
+   "Taittiriya Brahmana"
+  ],
+  1,
+  "Gopatha Brahmana. The Gopatha Brahmana is its sole surviving Brahmana."
+ ],
+ [
+  "Which Vedic sacrifice was performed at the consecration of a king?",
+  [
+   "Rajasuya",
+   "Ashvamedha",
+   "Vajapeya",
+   "Agnihotra"
+  ],
+  0,
+  "Rajasuya. The Rajasuya conferred sovereign status on the ruler."
+ ],
+ [
+  "Which Veda consists largely of verses set to melody for chanting at sacrifices?",
+  [
+   "Samaveda",
+   "Rigveda",
+   "Yajurveda",
+   "Atharvaveda"
+  ],
+  0,
+  "Samaveda. Most of its verses are taken from the Rigveda."
+ ],
+ [
+  "Which river is praised in the Rigveda as 'Naditama', the best of rivers?",
+  [
+   "Saraswati",
+   "Sindhu",
+   "Ganga",
+   "Yamuna"
+  ],
+  0,
+  "Saraswati. The hymns describe the Saraswati as a mighty river."
  ]
 ]
