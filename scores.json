@@ -201,20 +201,7 @@
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [
-        [
-          "General Studies/Geography/06_Landforms",
-          "d15085bbf4f8"
-        ],
-        [
-          "General Studies/Geography/06_Landforms",
-          "a1f90c91f910"
-        ],
-        [
-          "General Studies/Geography/06_Landforms",
-          "3c0fadb34bcc"
-        ]
-      ],
+      "mistakes": [],
       "played": 9,
       "topics": {
         "Chemistry": [
