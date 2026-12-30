@@ -4492,9 +4492,9 @@
       "wrong": 0
     },
     "1f71afaf00d0": {
-      "asked": 1,
-      "correct": 1,
-      "last_asked": "2026-12-24T03:46:33Z",
+      "asked": 2,
+      "correct": 2,
+      "last_asked": "2026-12-30T06:07:30Z",
       "q": "Mushroom rocks are formed due to _____.",
       "quiz": "General Studies/Geography/06_Landforms",
       "skipped": 0,
@@ -8486,6 +8486,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "3c0fadb34bcc": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-30T06:07:30Z",
+      "q": "Which landform is common at the mouth of the Narmada?",
+      "quiz": "General Studies/Geography/06_Landforms",
+      "skipped": 0,
+      "wrong": 1
     },
     "3c1dba6bf14b": {
       "asked": 2,
@@ -23463,6 +23472,15 @@
       "skipped": 0,
       "wrong": 0
     },
+    "a1f90c91f910": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-30T06:07:30Z",
+      "q": "Which of these is a plateau famous as the Roof of the World region?",
+      "quiz": "General Studies/Geography/06_Landforms",
+      "skipped": 0,
+      "wrong": 1
+    },
     "a1faa837cf45": {
       "asked": 1,
       "correct": 0,
@@ -29753,6 +29771,15 @@
       "quiz": "One‑Word Substitutions_ows",
       "skipped": 0,
       "wrong": 0
+    },
+    "d15085bbf4f8": {
+      "asked": 1,
+      "correct": 0,
+      "last_asked": "2026-12-30T06:07:30Z",
+      "q": "Which type of mountain is formed by faulting of land blocks?",
+      "quiz": "General Studies/Geography/06_Landforms",
+      "skipped": 0,
+      "wrong": 1
     },
     "d15564820f16": {
       "asked": 2,

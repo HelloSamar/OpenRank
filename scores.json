@@ -122,28 +122,22 @@
     "2026-12-30": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 0,
+          "correct": 1,
           "name": "Samar",
-          "points": -0.5,
-          "quizzes": 1,
-          "seconds": 13.3,
+          "points": 0.0,
+          "quizzes": 2,
+          "seconds": 46.2,
           "skipped": 0,
-          "wrong": 1
+          "wrong": 4
         }
       }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-29T19:14:55+00:00",
-      "chat": "-1004427675989",
-      "id": 58018
-    }
-  ],
+  "ephemeral": [],
   "last_quiz": {
-    "name": "Computer Awareness – Chapter 7: Operating System",
-    "questions": 1,
-    "quiz_id": "Computer Awareness/07_Operating System",
+    "name": "Geography – Chapter 6: Landforms",
+    "questions": 100,
+    "quiz_id": "General Studies/Geography/06_Landforms",
     "timer": 15
   },
   "members": {
@@ -177,13 +171,13 @@
     "2026-11-30T14:30Z": {
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 66,
+          "correct": 67,
           "name": "Samar",
-          "points": 79.0,
-          "quizzes": 36,
-          "seconds": 33326.4,
+          "points": 79.5,
+          "quizzes": 37,
+          "seconds": 33359.3,
           "skipped": 2219,
-          "wrong": 106
+          "wrong": 109
         },
         "u42855314c4234a8f": {
           "correct": 53,
@@ -201,8 +195,21 @@
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [],
-      "played": 8,
+      "mistakes": [
+        [
+          "General Studies/Geography/06_Landforms",
+          "d15085bbf4f8"
+        ],
+        [
+          "General Studies/Geography/06_Landforms",
+          "a1f90c91f910"
+        ],
+        [
+          "General Studies/Geography/06_Landforms",
+          "3c0fadb34bcc"
+        ]
+      ],
+      "played": 9,
       "topics": {
         "Chemistry": [
           0,
@@ -217,8 +224,8 @@
           7
         ],
         "Geography": [
-          0,
-          6
+          1,
+          9
         ],
         "Homonyms": [
           0,
@@ -514,23 +521,28 @@
           "General Studies/Economics/12_Statistics for Economics": {
             "correct": 1,
             "wrong": 1
+          },
+          "General Studies/Geography/06_Landforms": {
+            "correct": 1,
+            "wrong": 3
           }
         },
         "chapters": {
           "Computer Awareness/07_Operating System": 1,
-          "General Studies/Economics/12_Statistics for Economics": 10
+          "General Studies/Economics/12_Statistics for Economics": 10,
+          "General Studies/Geography/06_Landforms": 4
         },
-        "quizzes": 2
+        "quizzes": 3
       },
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 1,
+          "correct": 2,
           "name": "Samar",
-          "points": 1.0,
-          "quizzes": 2,
-          "seconds": 103.3,
+          "points": 1.5,
+          "quizzes": 3,
+          "seconds": 136.2,
           "skipped": 8,
-          "wrong": 2
+          "wrong": 5
         }
       }
     }
