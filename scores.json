@@ -131,19 +131,26 @@
           "wrong": 4
         }
       }
+    },
+    "2026-12-31": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 2,
+          "name": "Samar",
+          "points": 3.0,
+          "quizzes": 1,
+          "seconds": 55.5,
+          "skipped": 1,
+          "wrong": 2
+        }
+      }
     }
   },
-  "ephemeral": [
-    {
-      "at": "2026-12-30T06:08:48+00:00",
-      "chat": "-1004427675989",
-      "id": 58027
-    }
-  ],
+  "ephemeral": [],
   "last_quiz": {
-    "name": "Geography – Chapter 6: Landforms",
+    "name": "Subject Verb Agreement",
     "questions": 100,
-    "quiz_id": "General Studies/Geography/06_Landforms",
+    "quiz_id": "English Grammar/Subject Verb Agreement",
     "timer": 15
   },
   "members": {
@@ -197,14 +204,36 @@
           "wrong": 23
         }
       }
+    },
+    "2026-12-31T14:30Z": {
+      "users": {
+        "u23bf7a33a96f43dc": {
+          "correct": 2,
+          "name": "Samar",
+          "points": 3.0,
+          "quizzes": 1,
+          "seconds": 55.5,
+          "skipped": 1,
+          "wrong": 2
+        }
+      }
     }
   },
   "players": {
     "u23bf7a33a96f43dc": {
       "best_share": 0.64,
       "first": "2026-11-01T14:30Z",
-      "mistakes": [],
-      "played": 9,
+      "mistakes": [
+        [
+          "English Grammar/Subject Verb Agreement",
+          "3c0858b5cd1b"
+        ],
+        [
+          "English Grammar/Subject Verb Agreement",
+          "0a680b7e63ec"
+        ]
+      ],
+      "played": 10,
       "topics": {
         "Chemistry": [
           0,
@@ -217,6 +246,10 @@
         "Economics": [
           17,
           7
+        ],
+        "English Grammar": [
+          2,
+          2
         ],
         "Geography": [
           1,
@@ -299,8 +332,8 @@
   "streaks": {
     "u23bf7a33a96f43dc": {
       "best": 5,
-      "count": 1,
-      "last": "2026-12-30"
+      "count": 2,
+      "last": "2026-12-31"
     },
     "u42855314c4234a8f": {
       "best": 3,
@@ -513,6 +546,10 @@
             "correct": 0,
             "wrong": 1
           },
+          "English Grammar/Subject Verb Agreement": {
+            "correct": 2,
+            "wrong": 2
+          },
           "General Studies/Economics/12_Statistics for Economics": {
             "correct": 1,
             "wrong": 1
@@ -524,20 +561,21 @@
         },
         "chapters": {
           "Computer Awareness/07_Operating System": 1,
+          "English Grammar/Subject Verb Agreement": 5,
           "General Studies/Economics/12_Statistics for Economics": 10,
           "General Studies/Geography/06_Landforms": 4
         },
-        "quizzes": 3
+        "quizzes": 4
       },
       "users": {
         "u23bf7a33a96f43dc": {
-          "correct": 2,
+          "correct": 4,
           "name": "Samar",
-          "points": 1.5,
-          "quizzes": 3,
-          "seconds": 136.2,
-          "skipped": 8,
-          "wrong": 5
+          "points": 4.5,
+          "quizzes": 4,
+          "seconds": 191.7,
+          "skipped": 9,
+          "wrong": 7
         }
       }
     }
