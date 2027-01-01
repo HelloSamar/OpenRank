@@ -14,6 +14,13 @@
       }
     }
   },
+  "ephemeral": [
+    {
+      "at": "2027-01-01T18:51:45+00:00",
+      "chat": "1310729252",
+      "id": 575
+    }
+  ],
   "last_quiz": {
     "name": "Subject Verb Agreement",
     "questions": 10,
